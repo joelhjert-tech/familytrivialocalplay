@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { listPacks } from '../lib/api';
 import { socket } from '../lib/socket';
-import { PublicGameState, QuestionPackSummary, TIMER_OPTIONS } from '../types';
+import { GAME_MODES, GameMode, PublicGameState, QuestionPackSummary, TIMER_OPTIONS } from '../types';
 import { AnswerGrid } from '../components/AnswerGrid';
 import { Leaderboard } from '../components/Leaderboard';
 import { Timer } from '../components/Timer';
@@ -44,6 +44,7 @@ export function HostGame() {
   const [selectedIds, setSelectedIds] = useState<string[]>(requestedPackId ? [requestedPackId] : []);
   const [timerSeconds, setTimerSeconds] = useState<number>(20);
   const [questionCount, setQuestionCount] = useState<number | null>(null);
+  const [mode, setMode] = useState<GameMode>('classic');
   const [subFilters, setSubFilters] = useState<Record<string, string>>({});
   const [state, setState] = useState<PublicGameState | null>(null);
   const [qr, setQr] = useState('');
@@ -76,7 +77,7 @@ export function HostGame() {
     setError('');
     socket.emit(
       'host:create',
-      { packIds: selectedIds, origin: window.location.origin, timerSeconds, questionCount: questionCount ?? undefined },
+      { packIds: selectedIds, origin: window.location.origin, timerSeconds, questionCount: questionCount ?? undefined, mode },
       (reply: { ok: boolean; error?: string; state?: PublicGameState }) => {
         if (!reply.ok) setError(reply.error ?? 'Could not create room.');
         if (reply.state) setState(reply.state);
@@ -111,6 +112,25 @@ export function HostGame() {
           <section className="panel mx-auto max-w-2xl rounded-[2rem] p-6">
             <h2 className="text-3xl font-black">Create a new game room</h2>
             <p className="mt-2 text-white/70">Pick one or more question packs to combine, then share the room code or QR with players.</p>
+
+            <p className="mt-5 text-sm font-bold uppercase text-white/70">Game mode</p>
+            <div className="mt-2 grid gap-2 sm:grid-cols-2" role="group" aria-label="Select game mode">
+              {GAME_MODES.map((m) => (
+                <button
+                  key={m.id}
+                  type="button"
+                  className={`btn-press flex flex-col items-start gap-0.5 rounded-2xl border-2 px-4 py-3 text-left transition-colors ${
+                    mode === m.id ? 'border-emerald-300 bg-emerald-400/20' : 'border-white/15 bg-white/10'
+                  }`}
+                  aria-pressed={mode === m.id}
+                  onClick={() => setMode(m.id)}
+                >
+                  <span className="font-black">{m.label}</span>
+                  <span className="text-sm font-normal text-white/60">{m.description}</span>
+                </button>
+              ))}
+            </div>
+
             <p className="mt-5 text-sm font-bold uppercase text-white/70">Question packs</p>
             {packs.length === 0 ? (
               <p className="mt-2 rounded-2xl bg-white/10 p-4 text-white/80">
@@ -224,16 +244,19 @@ export function HostGame() {
             </div>
 
             <p className="mt-6 text-sm font-bold uppercase text-white/70">Question timer</p>
-            <p className="mt-1 text-sm text-white/60">Applies to every question this game.</p>
+            <p className="mt-1 text-sm text-white/60">
+              {mode === 'speed' ? 'Speed Rush locks every question to 10 seconds.' : 'Applies to every question this game.'}
+            </p>
             <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label="Select question timer duration">
               {TIMER_OPTIONS.map((seconds) => (
                 <button
                   key={seconds}
                   type="button"
-                  className={`btn-press min-w-[64px] rounded-2xl px-4 py-3 text-lg font-black transition-colors ${
-                    timerSeconds === seconds ? 'bg-amber-300 text-slate-950' : 'bg-white/10 text-white/80'
+                  disabled={mode === 'speed'}
+                  className={`btn-press min-w-[64px] rounded-2xl px-4 py-3 text-lg font-black transition-colors disabled:opacity-40 ${
+                    (mode === 'speed' ? 10 : timerSeconds) === seconds ? 'bg-amber-300 text-slate-950' : 'bg-white/10 text-white/80'
                   }`}
-                  aria-pressed={timerSeconds === seconds}
+                  aria-pressed={(mode === 'speed' ? 10 : timerSeconds) === seconds}
                   onClick={() => setTimerSeconds(seconds)}
                 >
                   {seconds}s
@@ -241,7 +264,7 @@ export function HostGame() {
               ))}
             </div>
             <p className="mt-2 rounded-2xl bg-black/25 p-3 text-center text-sm font-bold text-white/85">
-              Each question gives players {timerSeconds} seconds to answer.
+              Each question gives players {mode === 'speed' ? 10 : timerSeconds} seconds to answer.
             </p>
 
             <button
@@ -286,11 +309,19 @@ export function HostGame() {
             <div className="panel rounded-[2rem] p-6">
               <h2 className="mb-4 text-3xl font-black">Players</h2>
               <div className="grid gap-3 sm:grid-cols-2">
-                {state.players.map((player) => (
-                  <div key={player.id} className="rounded-2xl bg-white/15 p-4 text-xl font-black">
-                    {player.name}
-                  </div>
-                ))}
+                {state.players.map((player) => {
+                  const team = state.teams.find((t) => t.id === player.teamId);
+                  return (
+                    <div key={player.id} className="flex items-center justify-between gap-2 rounded-2xl bg-white/15 p-4 text-xl font-black">
+                      <span className="truncate">{player.name}</span>
+                      {team && (
+                        <span className="shrink-0 rounded-full px-3 py-1 text-sm font-bold" style={{ backgroundColor: team.color }}>
+                          {team.name}
+                        </span>
+                      )}
+                    </div>
+                  );
+                })}
                 {state.players.length === 0 && (
                   <div className="rounded-2xl bg-white/15 p-4 text-lg font-bold text-white/80">
                     No players connected. Press Test Questions to preview this pack.
@@ -335,8 +366,27 @@ function HostQuestionView({ state }: { state: PublicGameState }) {
           Reveal Now
         </button>
       </div>
-      <Leaderboard players={state.leaderboard} compact />
+      <div className="space-y-3">
+        {state.teamLeaderboard && <TeamLeaderboard teams={state.teamLeaderboard} />}
+        <Leaderboard players={state.leaderboard} compact />
+      </div>
     </section>
+  );
+}
+
+function TeamLeaderboard({ teams }: { teams: { id: string; name: string; color: string; score: number }[] }) {
+  return (
+    <div className="panel rounded-[2rem] p-3">
+      <h2 className="mb-2 text-lg font-black">Team Scores</h2>
+      <ol className="space-y-1.5">
+        {teams.map((team) => (
+          <li key={team.id} className="flex items-center justify-between gap-2 rounded-xl px-3 py-2 text-base font-extrabold" style={{ backgroundColor: team.color }}>
+            <span className="truncate">{team.name}</span>
+            <span className="tabular-nums">{team.score}</span>
+          </li>
+        ))}
+      </ol>
+    </div>
   );
 }
 
@@ -370,13 +420,18 @@ function HostAnswerReveal({ state }: { state: PublicGameState }) {
           </button>
         )}
       </div>
-      <Leaderboard players={state.leaderboard} />
+      <div className="space-y-3">
+        {state.teamLeaderboard && <TeamLeaderboard teams={state.teamLeaderboard} />}
+        <Leaderboard players={state.leaderboard} />
+      </div>
     </section>
   );
 }
 
 function FinalScoreboard({ state }: { state: PublicGameState }) {
-  const winner = state.leaderboard[0];
+  const winner = state.mode === 'survivor'
+    ? state.leaderboard.find((p) => !p.eliminated) ?? state.leaderboard[0]
+    : state.leaderboard[0];
   return (
     <section className="panel rounded-[2rem] p-6 text-center">
       <h2 className="text-5xl font-black">Final Results</h2>
@@ -389,6 +444,7 @@ function FinalScoreboard({ state }: { state: PublicGameState }) {
           <div className="text-4xl font-black text-amber-200">{winner.name} wins!</div>
         </div>
       )}
+      {state.teamLeaderboard && <TeamLeaderboard teams={state.teamLeaderboard} />}
       <Leaderboard players={state.leaderboard} />
       <button
         className="btn-press mt-6 rounded-[1.75rem] bg-sky-400 px-8 py-4 text-xl font-black text-slate-950 shadow-game"

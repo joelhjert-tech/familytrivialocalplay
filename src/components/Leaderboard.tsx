@@ -77,9 +77,15 @@ export function Leaderboard({ players, compact = false }: { players: Player[]; c
                 </span>
                 <span className="min-w-0">
                   <span className="flex items-center gap-1.5">
-                    <span className={`truncate ${compact ? 'max-w-28' : 'max-w-[10rem]'}`}>{player.name}</span>
+                    <span className={`truncate ${player.eliminated ? 'text-white/40 line-through' : ''} ${compact ? 'max-w-28' : 'max-w-[10rem]'}`}>{player.name}</span>
                     {!player.connected && (
                       <span className="shrink-0 rounded-full bg-black/30 px-2 py-1 text-xs font-bold uppercase tracking-wide">offline</span>
+                    )}
+                    {player.eliminated && (
+                      <span className="shrink-0 rounded-full bg-red-500/40 px-2 py-1 text-xs font-bold uppercase tracking-wide">out</span>
+                    )}
+                    {!player.eliminated && player.lives != null && (
+                      <span className="shrink-0 text-sm" aria-label={`${player.lives} lives left`}>{'❤'.repeat(player.lives)}</span>
                     )}
                   </span>
                   {!compact && (

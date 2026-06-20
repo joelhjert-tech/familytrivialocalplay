@@ -1,6 +1,30 @@
 import os from 'node:os';
 import type { Server, Socket } from 'socket.io';
-import { Player, PublicGameState, QuestionPack, TriviaQuestion } from './types';
+import { GameMode, Player, PublicGameState, QuestionPack, Team, TriviaQuestion } from './types';
+
+type ModeConfig = {
+  forceTimerSeconds: number | null;
+  basePoints: number;
+  minPoints: number;
+  wrongPenalty: number;
+  autoRevealWhenAllAnswered: boolean;
+  streakBonus: boolean;
+  teams: boolean;
+  survivorLives: number | null;
+};
+
+const MODE_PRESETS: Record<GameMode, ModeConfig> = {
+  classic: { forceTimerSeconds: null, basePoints: 1000, minPoints: 500, wrongPenalty: 100, autoRevealWhenAllAnswered: false, streakBonus: false, teams: false, survivorLives: null },
+  kids: { forceTimerSeconds: null, basePoints: 1000, minPoints: 1000, wrongPenalty: 0, autoRevealWhenAllAnswered: false, streakBonus: false, teams: false, survivorLives: null },
+  speed: { forceTimerSeconds: 10, basePoints: 1000, minPoints: 500, wrongPenalty: 100, autoRevealWhenAllAnswered: true, streakBonus: true, teams: false, survivorLives: null },
+  teams: { forceTimerSeconds: null, basePoints: 1000, minPoints: 500, wrongPenalty: 100, autoRevealWhenAllAnswered: false, streakBonus: false, teams: true, survivorLives: null },
+  survivor: { forceTimerSeconds: null, basePoints: 1000, minPoints: 500, wrongPenalty: 0, autoRevealWhenAllAnswered: false, streakBonus: false, teams: false, survivorLives: 3 },
+};
+
+const DEFAULT_TEAMS: Team[] = [
+  { id: 'red', name: 'Red Raptors', color: '#ef4444' },
+  { id: 'blue', name: 'Blue Bears', color: '#3b82f6' },
+];
 
 type Room = {
   code: string;
@@ -18,6 +42,9 @@ type Room = {
   joinUrl: string;
   adminPlayerId: string | null;
   decoyImageIdx: number | null;
+  mode: GameMode;
+  config: ModeConfig;
+  teams: Team[];
 };
 
 const DEFAULT_TIMER_SECONDS = 20;
@@ -28,10 +55,13 @@ export class GameManager {
 
   constructor(private io: Server) {}
 
-  createRoom(hostSocket: Socket, pack: QuestionPack, origin: string, timerSeconds?: number) {
+  createRoom(hostSocket: Socket, pack: QuestionPack, origin: string, timerSeconds?: number, mode?: GameMode) {
     const code = this.generateRoomCode();
     const hostIp = getLocalIp();
     const base = hostIp ? `http://${hostIp}:5173` : origin;
+    const resolvedMode: GameMode = mode && MODE_PRESETS[mode] ? mode : 'classic';
+    const config = MODE_PRESETS[resolvedMode];
+    const requestedTimer = TIMER_OPTIONS.includes(timerSeconds ?? DEFAULT_TIMER_SECONDS) ? (timerSeconds ?? DEFAULT_TIMER_SECONDS) : DEFAULT_TIMER_SECONDS;
     const room: Room = {
       code,
       hostSocketId: hostSocket.id,
@@ -44,10 +74,13 @@ export class GameManager {
       adminPlayerId: null,
       decoyImageIdx: null,
       timerEndsAt: null,
-      timerSeconds: TIMER_OPTIONS.includes(timerSeconds ?? DEFAULT_TIMER_SECONDS) ? (timerSeconds ?? DEFAULT_TIMER_SECONDS) : DEFAULT_TIMER_SECONDS,
+      timerSeconds: config.forceTimerSeconds ?? requestedTimer,
       timer: null,
       reveal: null,
       joinUrl: `${base}/join?room=${code}`,
+      mode: resolvedMode,
+      config,
+      teams: config.teams ? DEFAULT_TEAMS : [],
     };
     this.rooms.set(code, room);
     hostSocket.join(code);
@@ -86,6 +119,10 @@ export class GameManager {
       name: cleanName,
       score: 0,
       connected: true,
+      teamId: room.config.teams ? this.leastPopulatedTeam(room) : null,
+      lives: room.config.survivorLives,
+      streak: 0,
+      eliminated: false,
     };
     room.players.set(player.id, player);
     if (!room.adminPlayerId) room.adminPlayerId = player.id;
@@ -107,6 +144,9 @@ export class GameManager {
     room.questionIndex = -1;
     for (const player of room.players.values()) {
       player.score = 0;
+      player.lives = room.config.survivorLives;
+      player.streak = 0;
+      player.eliminated = false;
       delete player.lastAnswer;
     }
     this.nextQuestion(room);
@@ -115,12 +155,19 @@ export class GameManager {
   submitAnswer(socket: Socket, optionIndex: number) {
     const room = this.rooms.get(socket.data.roomCode);
     const player = room?.players.get(socket.data.playerId);
-    if (!room || !player || room.phase !== 'question' || !room.timerEndsAt) return;
+    if (!room || !player || player.eliminated || room.phase !== 'question' || !room.timerEndsAt) return;
     if (Date.now() > room.timerEndsAt) return;
     if (room.answers.has(player.id)) return;
     room.answers.set(player.id, { optionIndex, answeredAt: Date.now() });
     socket.emit('answer:locked', { optionIndex });
     this.emitRoom(room);
+
+    if (room.config.autoRevealWhenAllAnswered) {
+      const activePlayers = [...room.players.values()].filter((p) => p.connected && !p.eliminated);
+      if (activePlayers.length > 0 && activePlayers.every((p) => room.answers.has(p.id))) {
+        this.endQuestion(room);
+      }
+    }
   }
 
   reveal(socket: Socket) {
@@ -137,9 +184,26 @@ export class GameManager {
 
   setTimer(socket: Socket, timerSeconds: number) {
     const room = this.hostRoom(socket) ?? this.adminRoom(socket);
-    if (!room || !TIMER_OPTIONS.includes(timerSeconds)) return;
+    if (!room || room.config.forceTimerSeconds != null || !TIMER_OPTIONS.includes(timerSeconds)) return;
     room.timerSeconds = timerSeconds;
     this.emitRoom(room);
+  }
+
+  setTeam(socket: Socket, teamId: string) {
+    const room = this.rooms.get(socket.data.roomCode);
+    const player = room?.players.get(socket.data.playerId);
+    if (!room || !player || room.phase !== 'lobby' || !room.config.teams) return;
+    if (!room.teams.some((team) => team.id === teamId)) return;
+    player.teamId = teamId;
+    this.emitRoom(room);
+  }
+
+  private leastPopulatedTeam(room: Room): string {
+    const counts = new Map(room.teams.map((team) => [team.id, 0]));
+    for (const player of room.players.values()) {
+      if (player.teamId && counts.has(player.teamId)) counts.set(player.teamId, (counts.get(player.teamId) ?? 0) + 1);
+    }
+    return [...counts.entries()].sort((a, b) => a[1] - b[1])[0][0];
   }
 
   playerReady(socket: Socket) {
@@ -164,6 +228,9 @@ export class GameManager {
     room.timerEndsAt = null;
     for (const player of room.players.values()) {
       player.score = 0;
+      player.lives = room.config.survivorLives;
+      player.streak = 0;
+      player.eliminated = false;
       delete player.lastAnswer;
     }
     this.clearTimer(room);
@@ -207,6 +274,17 @@ export class GameManager {
       ? candidates[Math.floor(Math.random() * candidates.length)]
       : null;
     room.reveal = null;
+
+    if (room.config.survivorLives != null && room.players.size > 1) {
+      const alive = [...room.players.values()].filter((p) => !p.eliminated);
+      if (alive.length <= 1) {
+        room.phase = 'final';
+        room.timerEndsAt = null;
+        this.emitRoom(room);
+        return;
+      }
+    }
+
     if (room.questionIndex >= room.pack.questions.length) {
       room.phase = 'final';
       room.timerEndsAt = null;
@@ -226,17 +304,36 @@ export class GameManager {
     const question = room.pack.questions[room.questionIndex];
     const startedAt = (room.timerEndsAt ?? Date.now()) - room.timerSeconds * 1000;
     const stats = question.options.map(() => 0);
+    const { basePoints, minPoints, wrongPenalty, streakBonus, survivorLives } = room.config;
 
     for (const player of room.players.values()) {
+      if (player.eliminated) continue;
       const answer = room.answers.get(player.id);
       if (!answer) {
         player.lastAnswer = { optionIndex: -1, correct: false, points: 0 };
+        player.streak = 0;
+        if (survivorLives != null) {
+          player.lives = Math.max(0, (player.lives ?? survivorLives) - 1);
+          if (player.lives <= 0) player.eliminated = true;
+        }
         continue;
       }
       stats[answer.optionIndex] = (stats[answer.optionIndex] ?? 0) + 1;
       const correct = answer.optionIndex === question.correctIndex;
       const elapsedRatio = Math.min(Math.max((answer.answeredAt - startedAt) / (room.timerSeconds * 1000), 0), 1);
-      const points = correct ? Math.round(1000 - elapsedRatio * 500) : -100;
+      let points = correct ? Math.round(minPoints + (basePoints - minPoints) * (1 - elapsedRatio)) : -wrongPenalty;
+
+      if (correct) {
+        player.streak = (player.streak ?? 0) + 1;
+        if (streakBonus && player.streak > 1) points += Math.min(player.streak - 1, 5) * 50;
+      } else {
+        player.streak = 0;
+        if (survivorLives != null) {
+          player.lives = Math.max(0, (player.lives ?? survivorLives) - 1);
+          if (player.lives <= 0) player.eliminated = true;
+        }
+      }
+
       player.score += points;
       player.lastAnswer = { optionIndex: answer.optionIndex, correct, points };
     }
@@ -263,6 +360,16 @@ export class GameManager {
         }
       : null;
     const players = [...room.players.values()];
+    const teamLeaderboard = room.config.teams
+      ? room.teams
+          .map((team) => ({
+            id: team.id,
+            name: team.name,
+            color: team.color,
+            score: players.filter((p) => p.teamId === team.id).reduce((sum, p) => sum + p.score, 0),
+          }))
+          .sort((a, b) => b.score - a.score)
+      : null;
     return {
       roomCode: room.code,
       phase: room.phase,
@@ -278,6 +385,10 @@ export class GameManager {
       packTitle: room.pack.title,
       readyCount: room.readyPlayers.size,
       adminPlayerId: room.adminPlayerId ?? null,
+      mode: room.mode,
+      teams: room.teams,
+      teamLeaderboard,
+      livesMax: room.config.survivorLives,
     };
   }
 
