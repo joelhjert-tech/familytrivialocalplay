@@ -208,18 +208,29 @@ export function PlayerGame() {
           </div>
         </div>
 
-        {state.phase === 'lobby' && <PlayerWaiting roomCode={state.roomCode} state={state} isAdmin={playerId === state.adminPlayerId} />}
+        {state.phase === 'lobby' && <PlayerWaiting roomCode={state.roomCode} state={state} isAdmin={playerId === state.adminPlayerId} myTeamId={me.teamId ?? null} />}
         {state.phase === 'question' && state.currentQuestion && (
-          <PlayerQuestion state={state} pending={pending} locked={selected != null} onSelect={select} onSubmit={submit} isAdmin={playerId === state.adminPlayerId} shuffleOrder={shuffleOrder} />
+          me.eliminated ? (
+            <SpectatorView state={state} />
+          ) : (
+            <PlayerQuestion state={state} pending={pending} locked={selected != null} onSelect={select} onSubmit={submit} isAdmin={playerId === state.adminPlayerId} shuffleOrder={shuffleOrder} />
+          )
         )}
         {state.phase === 'reveal' && state.currentQuestion && (
-          <PlayerResult state={state} selected={me.lastAnswer?.optionIndex ?? selected} meCorrect={me.lastAnswer?.correct ?? false} points={me.lastAnswer?.points ?? 0} onReady={() => socket.emit('player:ready')} isAdmin={playerId === state.adminPlayerId} shuffleOrder={shuffleOrder} />
+          <PlayerResult state={state} selected={me.lastAnswer?.optionIndex ?? selected} meCorrect={me.lastAnswer?.correct ?? false} points={me.lastAnswer?.points ?? 0} onReady={() => socket.emit('player:ready')} isAdmin={playerId === state.adminPlayerId} shuffleOrder={shuffleOrder} eliminated={!!me.eliminated} />
         )}
         {state.phase === 'final' && (
           <section className="panel rounded-[2rem] p-6 text-center">
             <h1 className="text-4xl font-black">Final Score</h1>
-            <p className="mt-4 text-2xl font-black">You placed #{rank}</p>
+            <p className="mt-4 text-2xl font-black">
+              {state.mode === 'survivor' ? (me.eliminated ? 'Eliminated' : 'You survived!') : `You placed #${rank}`}
+            </p>
             <ScoreBadge score={me.score} />
+            {state.teamLeaderboard && (
+              <div className="mt-4">
+                <TeamLeaderboardCard teams={state.teamLeaderboard} />
+              </div>
+            )}
           </section>
         )}
       </div>
@@ -229,29 +240,80 @@ export function PlayerGame() {
 
 const TIMER_OPTIONS = [10, 15, 20, 30, 45, 60];
 
-function PlayerWaiting({ roomCode, state, isAdmin }: { roomCode: string; state: PublicGameState; isAdmin: boolean }) {
+function TeamLeaderboardCard({ teams }: { teams: { id: string; name: string; color: string; score: number }[] }) {
+  return (
+    <div className="panel rounded-[2rem] p-3">
+      <h2 className="mb-2 text-lg font-black">Team Scores</h2>
+      <ol className="space-y-1.5">
+        {teams.map((team) => (
+          <li key={team.id} className="flex items-center justify-between gap-2 rounded-xl px-3 py-2 text-base font-extrabold" style={{ backgroundColor: team.color }}>
+            <span className="truncate">{team.name}</span>
+            <span className="tabular-nums">{team.score}</span>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
+function SpectatorView({ state }: { state: PublicGameState }) {
+  return (
+    <section className="panel rounded-[2rem] p-6 text-center">
+      <h1 className="text-3xl font-black">You're out!</h1>
+      <p className="mt-2 text-white/70">Watch the rest of the round play out.</p>
+      {state.currentQuestion && <h2 className="mt-5 text-xl font-bold text-white/80">{state.currentQuestion.question}</h2>}
+      <div className="mt-5">
+        <Timer endsAt={state.timerEndsAt} />
+      </div>
+    </section>
+  );
+}
+
+function PlayerWaiting({ roomCode, state, isAdmin, myTeamId }: { roomCode: string; state: PublicGameState; isAdmin: boolean; myTeamId: string | null }) {
   return (
     <section className="panel rounded-[2rem] p-6 text-center">
       <p className="text-sm font-bold uppercase text-white/70">Room</p>
       <div className="my-3 text-6xl font-black tracking-[0.22em] text-amber-200">{roomCode}</div>
       <h1 className="text-3xl font-black">{isAdmin ? 'You are the admin' : 'Waiting for host to start'}</h1>
+      {state.teams.length > 0 && (
+        <div className="mt-5 text-left">
+          <p className="mb-2 text-sm font-bold uppercase text-white/70">Your team</p>
+          <div className="flex flex-wrap gap-2">
+            {state.teams.map((team) => (
+              <button
+                key={team.id}
+                type="button"
+                className={`btn-press rounded-xl px-4 py-2 font-black transition-opacity ${myTeamId === team.id ? 'opacity-100 ring-2 ring-white' : 'opacity-70'}`}
+                style={{ backgroundColor: team.color }}
+                onClick={() => socket.emit('player:set-team', { teamId: team.id })}
+              >
+                {team.name}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
       {isAdmin && (
         <div className="mt-5 space-y-4 text-left">
-          <div>
-            <p className="mb-2 text-sm font-bold uppercase text-white/70">Timer per question</p>
-            <div className="flex flex-wrap gap-2">
-              {TIMER_OPTIONS.map((s) => (
-                <button
-                  key={s}
-                  type="button"
-                  className={`btn-press rounded-xl px-4 py-2 font-black transition-colors ${state.timerSeconds === s ? 'bg-amber-300 text-slate-950' : 'bg-white/15'}`}
-                  onClick={() => socket.emit('player:admin-set-timer', { timerSeconds: s })}
-                >
-                  {s}s
-                </button>
-              ))}
+          {state.mode === 'speed' ? (
+            <p className="rounded-2xl bg-black/25 p-3 text-center text-sm font-bold text-white/85">Speed Rush: timer locked to 10s.</p>
+          ) : (
+            <div>
+              <p className="mb-2 text-sm font-bold uppercase text-white/70">Timer per question</p>
+              <div className="flex flex-wrap gap-2">
+                {TIMER_OPTIONS.map((s) => (
+                  <button
+                    key={s}
+                    type="button"
+                    className={`btn-press rounded-xl px-4 py-2 font-black transition-colors ${state.timerSeconds === s ? 'bg-amber-300 text-slate-950' : 'bg-white/15'}`}
+                    onClick={() => socket.emit('player:admin-set-timer', { timerSeconds: s })}
+                  >
+                    {s}s
+                  </button>
+                ))}
+              </div>
             </div>
-          </div>
+          )}
           <button
             className="btn-press w-full rounded-[1.75rem] bg-emerald-400 p-4 text-xl font-black text-slate-950 shadow-game"
             disabled={state.players.length === 0}
@@ -327,7 +389,7 @@ function PlayerQuestion({ state, pending, locked, onSelect, onSubmit, isAdmin, s
   );
 }
 
-function PlayerResult({ state, selected, meCorrect, points, onReady, isAdmin, shuffleOrder }: { state: PublicGameState; selected: number | null; meCorrect: boolean; points: number; onReady: () => void; isAdmin: boolean; shuffleOrder: number[] }) {
+function PlayerResult({ state, selected, meCorrect, points, onReady, isAdmin, shuffleOrder, eliminated }: { state: PublicGameState; selected: number | null; meCorrect: boolean; points: number; onReady: () => void; isAdmin: boolean; shuffleOrder: number[]; eliminated: boolean }) {
   const [ready, setReady] = useState(false);
   const connectedCount = state.players.filter((p) => p.connected).length;
 
@@ -346,9 +408,10 @@ function PlayerResult({ state, selected, meCorrect, points, onReady, isAdmin, sh
   return (
     <section>
       <h1 className={`mb-4 text-center text-3xl font-black ${meCorrect ? 'text-emerald-200' : 'text-red-200'}`}>
-        {meCorrect ? `Correct +${points}` : points < 0 ? `Wrong ${points}` : 'Not this time'}
+        {eliminated ? "You're out!" : meCorrect ? `Correct +${points}` : points < 0 ? `Wrong ${points}` : 'Not this time'}
       </h1>
       <AnswerGrid options={displayOptions} selectedIndex={selectedDisplay} correctIndex={correctDisplay} disabled />
+      {state.teamLeaderboard && <div className="mt-4"><TeamLeaderboardCard teams={state.teamLeaderboard} /></div>}
       {!ready ? (
         <button
           className="btn-press mt-6 w-full rounded-[1.75rem] bg-emerald-400 p-4 text-lg font-black text-slate-950 shadow-game"

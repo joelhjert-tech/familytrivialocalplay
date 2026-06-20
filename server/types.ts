@@ -1,5 +1,20 @@
 export type GamePhase = 'idle' | 'lobby' | 'question' | 'reveal' | 'leaderboard' | 'final';
 
+export type GameMode = 'classic' | 'kids' | 'speed' | 'teams' | 'survivor';
+
+export type Team = {
+  id: string;
+  name: string;
+  color: string;
+};
+
+export type TeamScore = {
+  id: string;
+  name: string;
+  color: string;
+  score: number;
+};
+
 export type TriviaQuestion = {
   question: string;
   options: string[];
@@ -30,6 +45,10 @@ export type Player = {
   name: string;
   score: number;
   connected: boolean;
+  teamId?: string | null;
+  lives?: number | null;
+  streak?: number;
+  eliminated?: boolean;
   lastAnswer?: {
     optionIndex: number;
     correct: boolean;
@@ -55,4 +74,8 @@ export type PublicGameState = {
   packTitle: string;
   readyCount: number;
   adminPlayerId: string | null;
+  mode: GameMode;
+  teams: Team[];
+  teamLeaderboard: TeamScore[] | null;
+  livesMax: number | null;
 };

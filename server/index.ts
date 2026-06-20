@@ -4,7 +4,7 @@ import http from 'node:http';
 import { Server } from 'socket.io';
 import { listQuestionPacks, readQuestionPack, writeQuestionPack } from './questionPacks';
 import { GameManager, getLocalIp } from './gameManager';
-import { QuestionPack } from './types';
+import { GameMode, QuestionPack } from './types';
 
 const PORT = Number(process.env.PORT) || 3001;
 const app = express();
@@ -84,12 +84,12 @@ app.post('/api/question-packs/:id', async (req, res, next) => {
 });
 
 io.on('connection', (socket) => {
-  socket.on('host:create', async ({ packIds, origin, timerSeconds, questionCount }: { packIds: string[]; origin: string; timerSeconds?: number; questionCount?: number }, cb) => {
+  socket.on('host:create', async ({ packIds, origin, timerSeconds, questionCount, mode }: { packIds: string[]; origin: string; timerSeconds?: number; questionCount?: number; mode?: GameMode }, cb) => {
     try {
       const ids = packIds?.length ? packIds : ['general'];
       const packs = await Promise.all(ids.map((id) => readQuestionPack(id)));
       const pack = combinePacks(packs, questionCount);
-      cb({ ok: true, state: games.createRoom(socket, pack, origin, timerSeconds) });
+      cb({ ok: true, state: games.createRoom(socket, pack, origin, timerSeconds, mode) });
     } catch {
       cb({ ok: false, error: 'Could not load question pack.' });
     }
@@ -98,6 +98,8 @@ io.on('connection', (socket) => {
   socket.on('player:join', ({ roomCode, name, previousPlayerId }, cb) => {
     cb(games.joinRoom(socket, roomCode, name, previousPlayerId));
   });
+
+  socket.on('player:set-team', ({ teamId }) => games.setTeam(socket, teamId));
 
   socket.on('host:start', () => games.startGame(socket));
   socket.on('host:reveal', () => games.reveal(socket));
