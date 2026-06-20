@@ -1,0 +1,642 @@
+{
+  "id": "otq-for-kids-006",
+  "title": "For Kids — Pack 6",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Kids",
+  "questions": [
+    {
+      "question": "In the Harry Potter books, what is the name of Hagrids three-headed dog?",
+      "options": [
+        "Fluffy",
+        "Norbert",
+        "Aragog",
+        "Fang"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Gabriel_Iglesias%2C_2018_%28URcS11Jws-Q%29.jpg",
+      "imageAttribution": "Bandai Namco Entertainment America / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "In the Harry Potter series Hagrid gets this flying object from Sirius Black and uses it as his main form of transport.",
+      "options": [
+        "A Carpet",
+        "A motorcycle",
+        "A ship",
+        "A broom"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2931/14688503106_3061e9ac0a_b.jpg",
+      "imageAttribution": "\"Motorcycling\" by NDDOT Photos is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In the Harry Potter series, Hagrid got kicked out of Hogwarts for possessing what giant creature?",
+      "options": [
+        "A griffon",
+        "A giant spider",
+        "A basilisk",
+        "Crumple Horned Snorkak"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1093/540994468_092d24b9f0_b.jpg",
+      "imageAttribution": "\"3D Giant Spider! (Victim's point-of-view)\" by jpctalbot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the Harry Potter series, Hermiones full name is Hermione Denise Granger.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the Harry Potter series, Professor Snape became headmaster of Hogwarts after the death of Dumbledore.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the Harry Potter series, Rons uncle Billius saw a grim and died 25 hours later.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the Harry Potter series, one of Albus Dumbledores closest friends and companions is Fawkes, a creature that resides in Dumbledores office. What kind of creature is Fawkes?",
+      "options": [
+        "Owl",
+        "Phoenix",
+        "Demon",
+        "Mouse"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Descent_of_Phoenix_with_a_crater_in_the_background_taken_by_Mars_Reconnaissance_Orbiter.jpg",
+      "imageAttribution": "NASA/Jet Propulsion Lab-Caltech/University of Arizona / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the Harry Potter series, what was the teaching position most coveted by Professor Snape?",
+      "options": [
+        "Care of magical Creatures",
+        "Potions",
+        "Divination",
+        "Defense Against the Dark Arts"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5166/5309101522_8847ac71b6_b.jpg",
+      "imageAttribution": "\"Defense Against the Dark Arts Classroom\" by HarshLight is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the Harry Potter universe, a hippogriff is a hybrid of what two animals?",
+      "options": [
+        "A hippopotamus and a vulture",
+        "An eagle and a lion",
+        "A hawk and a donkey",
+        "An eagle and a horse"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3859/14854849974_c9d26b0dce_b.jpg",
+      "imageAttribution": "\"Eagle armour for horse\" by quinet is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the Silver Chair, Eustace, Jill and Puddleglum rescue Rilian from the Silver Chair after he begs them to do it in whose name?",
+      "options": [
+        "in the name of the White Witch",
+        "in the name of God",
+        "in the name of Aslan",
+        "in the name of the Green Witch"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7320/8749134118_8af4d6dbf2_b.jpg",
+      "imageAttribution": "\"The Stage Door (Olympia Theatre In Dublin)\" by infomatique is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the animated film Sleeping Beauty, Aurora and Prince Phillip dance a waltz and do not notice the fairies magically changing the color of Auroras ball gown.  As the book closes, Auroras gown turns this color and remains this color.",
+      "options": [
+        "Pink",
+        "Blue",
+        "Purple",
+        "Green"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4068/4398321372_cf6841b555_b.jpg",
+      "imageAttribution": "\"Pink Car - Nissan Figaro\" by Flottesen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the animated movie Sleeping Beauty, just prior to Auroras 16th birthday, Maleficent is furious that she and her evil henchmen still cannot find Aurora. What does Maleficent do?",
+      "options": [
+        "She consults her crystal ball for Aurora.",
+        "She sends out her raven Diablo to find Aurora.",
+        "She disguises herself as a peasant and searches for Aurora.",
+        "She puts the prince under a spell and sends him to search for Aurora."
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Poems_%28IA_poems00lamb%29.pdf",
+      "imageAttribution": "[Lambert, Mary] [from old catalog] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the animated movie Sleeping Beauty, the fairies enter Maleficents castle and free the prince and give him these two magical objects.",
+      "options": [
+        "A robe and sword",
+        "A watch and a book",
+        "A sword and a shield",
+        "A rose and a robe"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7366/9764701461_df93abf309_b.jpg",
+      "imageAttribution": "\"Sword, helmet and shield\" by Average Jane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the book Anne of Green Gables Anne gets herself into many predicaments.  Which of the following is NOT one of them?",
+      "options": [
+        "She mistook a bottle of currant wine for the raspberry cordial she was supposed to serve for tea and got drunk.",
+        "She forgot to replace the cheesecloth cover on the pudding sauce and a mouse drowned in it.",
+        "She bought hair dye from a peddler and instead of the desired black, it turned her hair green.",
+        "She broke her slate over a schoolmates head when he teasingly called her carrots."
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8014/7625239448_6f83a59da8_b.jpg",
+      "imageAttribution": "\"Color Run-Ann Arbor, MI #flickr12days\" by Mike Boening Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the book Harry Potter and the Chamber of Secrets, Harry and Ron take a ride with the flying Ford Anglia and crash into what kind of tree?",
+      "options": [
+        "a black willow tree",
+        "a whomping willow tree",
+        "a deadwood Tree",
+        "a weeping willow tree"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/140/330598503_6d2efab149_m.jpg",
+      "imageAttribution": "\"harry-potter-book7\" by Colin ZHU is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the book Harry Potter and the Chamber of Secrets, Harry used the Hover Charm to destroy a pudding that Aunt Petunia had made for an important dinner party attended by Uncle Vernons potential client and the clients wife.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the book Harry Potter and the Chamber of Secrets, Tom Riddles diary falls into whose hands?",
+      "options": [
+        "Rons",
+        "Hermiones",
+        "Ginnys",
+        "Harrys"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7580/16022348632_df9b7f8619_b.jpg",
+      "imageAttribution": "\"Cocoa Snickerdoodles Ginny\" by thebittenword.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the book Harry Potter and the Chamber of Secrets, during the summer break Harry gets a visit from a character named Dobby. What kind of creature is Dobby?",
+      "options": [
+        "a house dwarf",
+        "a house Imp",
+        "a house nymph",
+        "a house elf"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/140/330598503_6d2efab149_m.jpg",
+      "imageAttribution": "\"harry-potter-book7\" by Colin ZHU is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the book Harry Potter and the Chamber of Secrets, what did Ron keep on doing to his Charms homework?",
+      "options": [
+        "scribbling on it",
+        "poking holes in it",
+        "making finger prints on it",
+        "dropping ink blots on it"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/140/330598503_6d2efab149_m.jpg",
+      "imageAttribution": "\"harry-potter-book7\" by Colin ZHU is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the book Harry Potter and the Half-Blood Prince, Harry almost killed Malfoy.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the book Harry Potter and the Half-Blood Prince, a corpse that is re-animated but isn’t alive is called what?",
+      "options": [
+        "Inferi",
+        "Infery",
+        "Infreri",
+        "Infrery"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Ava_inferi_%28Portugal%29.jpg",
+      "imageAttribution": "Constantine Agüirre / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "In the book Harry Potter and the Half-Blood Prince, when Harry went to his potions class the first time that year, there were 4 potions on Mr. Slughorns desk. What were they called?",
+      "options": [
+        "Veritaserum, Felix felicis, Amortentia and Poly juice potion",
+        "Veritaserum, hurnslug, setumaniea and felkamena",
+        "Poly juice potion, majoina, conastance and cenputok",
+        "Draught of the living death, milliitinie, carnaogdhor and gononala"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the book Peter and the Shadow Thieves, the starstuff was in what tower?",
+      "options": [
+        "Bloody Tower",
+        "White Tower",
+        "Prison Tower",
+        "Golden Tower"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3114/2915245296_1534ff5502_b.jpg",
+      "imageAttribution": "\"White Tower of Thessaloniki\" by dungodung is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the book Prince Caspian, what is the name of the Captain of the Mice, whom Aslan rewards with a new tail for the loyalty of his troops?",
+      "options": [
+        "Peepicheek",
+        "Cheekipeep",
+        "Reepicheep",
+        "Mickey"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Octodon_degus_%28twostoutmonks%29.jpg",
+      "imageAttribution": "two stout monks / Dwayne / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "In the book The Austere Academy, when Carmelita Spats called the Baudelaires cakesniffers, Mr. Poe said that was very rude of her.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the book The True Confessions of Charlotte Doyle, the crew wanted to get revenge on the Captain.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the book The Wind in the Willows, shortly after his escape and still in disguise, Mr. Toad meets a bargewoman and tricks her into giving him a job. The bargewoman discovers Toads trick and throws him overboard. He steals her horse and sells it to a Gypsy for what?",
+      "options": [
+        "Money and stew",
+        "A ride back to Toad Hall",
+        "Another disguise",
+        "A place to spend the night"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7377/9453863267_65dbcedfa4_b.jpg",
+      "imageAttribution": "\"Smoked to Perfection\" by saish746 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the chapter of Harry Potter and the Deadly Hallows, titled The Princes Tale, Lily states that these two boys idea of humor is, just evil.",
+      "options": [
+        "Mulciber and Avery",
+        "Macnair and Lucius",
+        "James and Sirius",
+        "Lucius and Lestrange"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the childrens novel Peter and the Shadow Thieves, James and Thomas are the two fastest Lost boys.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the fairy tale The Musicians of Bremen, four animals decide to become musicians upon finding that they are no longer useful to their owners. Which of the following is not one of the four animals?",
+      "options": [
+        "a pig",
+        "a rooster",
+        "a cat",
+        "a donkey"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2893/9376056863_9b36c48c6a_b.jpg",
+      "imageAttribution": "\"Nanjing musicians\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the final book in the Harry Potter series, it is revealed that Harry names one of his sons after Snape.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the final book of the Harry Potter series, Harry finally kills Snape.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the first book of the Harry Potter series, when Harry, Ron and Hermione went into the restricted corridor, what was the order of the obstacles to get to Quirrell?",
+      "options": [
+        "Keys, Devils Snare, chessboard, potions",
+        "Chessboard, keys, Devils Snare, potions",
+        "Devils Snare, chessboard, keys, potions",
+        "Devils Snare, keys, chessboard, potions"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the first chapter of Harry Potter and the Deathly Hallows, why was Snape late for a meeting with Lord Voldemort?",
+      "options": [
+        "He discovered something important.",
+        "He forgot what time it was.",
+        "He does not like meetings.",
+        "He was teaching."
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4444/37777719711_79fd49a157_b.jpg",
+      "imageAttribution": "\"A quantum computing primer by Scott Aaronson\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the first task of the Triwizard Tournament (Harry Potter and the Goblet of Fire ), each champion has to fight a different breed of dragon.  Which dragon does Fleur Delacour face?",
+      "options": [
+        "Swedish Short-Snout",
+        "Welsh Green",
+        "Hungarian Horntail",
+        "Chinese Fireball"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/53493547862_3365b43e7b_b.jpg",
+      "imageAttribution": "\"Welsh Green Dragon\" by quinet is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the following division problem, the quotient is 2: 12 / 6 = 2.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the movie Sleeping Beauty, back at home in the castle, Aurora finds a spinning wheel in the castles tower, pricks her finger on the spindle and falls into a deep sleep. Who finds Aurora?",
+      "options": [
+        "The queen",
+        "The king",
+        "The fairies",
+        "The prince"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3030/3058972390_01ab6f28c3.jpg",
+      "imageAttribution": "\"tooth fairy\" by wakefielddavid is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie Sleeping Beauty, on Auroras 16th birthday, the fairies decide to make two presents, but their attempts fail and they use their wands, thus giving away their location. What two items were the fairies making for Aurora?",
+      "options": [
+        "A gown and a cape",
+        "A cake and a gown",
+        "A cake and a quilt",
+        "A pie and a gown"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/In_the_land_of_the_blue_gown_%28IA_inlandofbluegown00littrich%29.pdf",
+      "imageAttribution": "Little, Alicia Bewicke / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the movie The Lion, the Witch and the Wardrobe Edmund asked if the White Witch had what candy?",
+      "options": [
+        "Turkish Delight",
+        "Laffy Taffy",
+        "Jolly Rancher",
+        "Turkish Joy"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4105/4947604592_579ef2c686_b.jpg",
+      "imageAttribution": "\"[lokums: the turkish delight]\" by mederndepe is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the movie The Lion, the Witch and the Wardrobe, Susan is the oldest of the four children.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the novel Peter and the Shadow Thieves, Slank is one of the Aster guards.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the novel Prince Caspian, what two creatures did the dwarf Nikabrik bring into Prince Caspians counsel in an attempt to convince him to use dark magic against King Miraz?",
+      "options": [
+        "A vampire and an ogre",
+        "A werewolf and an ogre",
+        "A hag and a werewolf",
+        "A hag and a vampire"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/A_collection_of_popular_tales_from_the_Norse_and_north_German_%28IA_collectionofpopudase%29.pdf",
+      "imageAttribution": "Dasent, George Webbe, Sir, 1817-1896\nAnderson, Rasmus Björn, 1846-1936\nBuel, James W. (James William), 1849-1920\nAsbjørnsen, Peter Christen, 1812-1885 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the novel Prince Caspian, which two people are responsible for Prince Caspians great interest in Old Narnia?",
+      "options": [
+        "His old nurse and his tutor, Cornelius",
+        "High King Peter and King Edmund",
+        "The magician Cornelius and the lion, Aslan",
+        "His aunt, the queen and the dwarf Rikabrik"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/The_old_lieutenant_and_his_son_%28microform%29_%28IA_cihm_09198%29.pdf",
+      "imageAttribution": "Macleod, Norman, 1812-1872 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the novel The Penultimate Peril, Jaques Snicket was one of the two people who signed into the hotel as J.S..",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the novel The Silver Chair, Aslan gives Jill and Eustace a task and four signs to help them find the way. What is the task?",
+      "options": [
+        "To kill the evil Green Witch, who has terrorized Narnia for a decade",
+        "To prevent an attack from the underworld upon Narnia",
+        "To free the talking beasts of Narnia from the tyranny of the Giants",
+        "To find the Prince Rilian, who has been missing for ten years"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the novel The Voyage of the Dawn Treader, the sea eventually becomes too shallow for the ship to continue and it must turn back, but several members of the crew will continue in the landing boat, hoping to reach Aslans country. On Aslans orders, which of the following characters was made to stay with the Dawn Treader for its return voyage?",
+      "options": [
+        "Caspian",
+        "Eustace",
+        "Edmund",
+        "Reepicheep"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3607/3497647653_9e0c3300d0_b.jpg",
+      "imageAttribution": "\"Caspian view\" by mark i geo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the novel The Wind in the Willows, Toad has crashed 6 cars, been put in the hospital for injuries 3 times, and has spent a great deal of money on fines. Toads friends decide to do this to save Toad since he has no sense when it comes to his obsessions.",
+      "options": [
+        "Put him under house arrest",
+        "Have him thrown in jail",
+        "Burn his cars",
+        "Make him live underground with Mole"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3441/3846236452_3532145872_b.jpg",
+      "imageAttribution": "\"Denzil Holles, 1st Baron Holles\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In the novel The Wind in the Willows, while Mr. Toad is in jail, this person becomes fond of him and helps him escape.",
+      "options": [
+        "Toads cellmate",
+        "The jailer",
+        "Toads attorney",
+        "The jailers daughter"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6044/6344758443_5d1031d29e_b.jpg",
+      "imageAttribution": "\"Yorkshire, Methley - loyal friend\" by jmc4 - Church Explorer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the popular Disney animated film Maleficent curses baby Aurora: she will die when she pricks her finger on a spinning wheels spindle.  Why does Maleficent arrive and curse the child?",
+      "options": [
+        "She was in line to inherit the kingdom before Aurora was born.",
+        "She is in love with the king.",
+        "She hates the queen, her sister.",
+        "She was not invited to the christening."
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Christening_of_the_Marquis_of_Titchfield_-_May_22nd_1893_%28IA_christeningofmar00port%29.pdf",
+      "imageAttribution": "Portland, William Arthur Henry, Duke of, 1893- / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the second book of A Series of Unfortunate Events, did Count Olaf trick the Baudelaires into thinking he was really Stephano?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "For Kids",
+  "theme": "For Kids"
+}

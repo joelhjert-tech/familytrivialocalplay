@@ -1,0 +1,290 @@
+{
+  "id": "science-and-nature",
+  "title": "Science & Nature",
+  "description": "From the smallest cells to the vastness of space — test your science smarts. 20 questions, evenly split across Easy, Medium, and Hard.",
+  "category": "Science, Tech & Gaming",
+  "questions": [
+    {
+      "question": "What gas do plants absorb from the atmosphere during photosynthesis?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "correctIndex": 2,
+      "category": "Biology",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Leaf_Structure_yue.svg"
+    },
+    {
+      "question": "What is the hardest natural substance on Earth?",
+      "options": [
+        "Quartz",
+        "Diamond",
+        "Titanium",
+        "Granite"
+      ],
+      "correctIndex": 1,
+      "category": "Geology",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Diamond_and_graphite2.jpg"
+    },
+    {
+      "question": "What force pulls objects toward the center of the Earth?",
+      "options": [
+        "Magnetism",
+        "Gravity",
+        "Friction",
+        "Tension"
+      ],
+      "correctIndex": 1,
+      "category": "Physics",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Albert_Einstein_Head.jpg"
+    },
+    {
+      "question": "Which animal is the largest mammal on Earth?",
+      "options": [
+        "African elephant",
+        "Blue whale",
+        "Giraffe",
+        "Polar bear"
+      ],
+      "correctIndex": 1,
+      "category": "Zoology",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/CINMS_-_Two_Blue_Whales_Aerial_Photo_%2827877575362%29.jpg"
+    },
+    {
+      "question": "What is the chemical formula for water?",
+      "options": [
+        "CO2",
+        "H2O",
+        "O2",
+        "NaCl"
+      ],
+      "correctIndex": 1,
+      "category": "Chemistry",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Periodic_table_large.svg"
+    },
+    {
+      "question": "How many legs does an insect have?",
+      "options": [
+        "Four",
+        "Six",
+        "Eight",
+        "Ten"
+      ],
+      "correctIndex": 1,
+      "category": "Zoology",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Monarch_Butterfly_Showy_Male_3000px.jpg"
+    },
+    {
+      "question": "Which sense organ is responsible for detecting light?",
+      "options": [
+        "Ear",
+        "Skin",
+        "Eye",
+        "Nose"
+      ],
+      "correctIndex": 2,
+      "category": "Biology",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Heart_diagram-en.svg"
+    },
+    {
+      "question": "Which planet has the most moons in our solar system?",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Neptune",
+        "Uranus"
+      ],
+      "correctIndex": 1,
+      "category": "Space",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Saturn_from_Cassini_Orbiter_%282004-10-06%29.jpg"
+    },
+    {
+      "question": "Which part of the human cell contains its genetic material?",
+      "options": [
+        "Mitochondria",
+        "Ribosome",
+        "Nucleus",
+        "Cytoplasm"
+      ],
+      "correctIndex": 2,
+      "category": "Biology",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Biological_cell.svg"
+    },
+    {
+      "question": "Which scientist developed the theory of general relativity?",
+      "options": [
+        "Isaac Newton",
+        "Niels Bohr",
+        "Albert Einstein",
+        "Galileo Galilei"
+      ],
+      "correctIndex": 2,
+      "category": "Physics",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Albert_Einstein_Head.jpg"
+    },
+    {
+      "question": "What is the process by which caterpillars transform into butterflies called?",
+      "options": [
+        "Hibernation",
+        "Metamorphosis",
+        "Pollination",
+        "Germination"
+      ],
+      "correctIndex": 1,
+      "category": "Biology",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Monarch_Butterfly_Showy_Male_3000px.jpg"
+    },
+    {
+      "question": "Which gas makes up the largest percentage of Earth's atmosphere?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Argon"
+      ],
+      "correctIndex": 2,
+      "category": "Earth Science",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg"
+    },
+    {
+      "question": "What organ pumps blood throughout the human body?",
+      "options": [
+        "Liver",
+        "Lungs",
+        "Heart",
+        "Kidneys"
+      ],
+      "correctIndex": 2,
+      "category": "Biology",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Heart_diagram-en.svg"
+    },
+    {
+      "question": "Which type of rock is formed from cooled volcanic lava?",
+      "options": [
+        "Sedimentary",
+        "Metamorphic",
+        "Igneous",
+        "Limestone"
+      ],
+      "correctIndex": 2,
+      "category": "Geology",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Igneous_rock_Santoroni_Greece.jpg"
+    },
+    {
+      "question": "Which layer of Earth's atmosphere contains the ozone layer?",
+      "options": [
+        "Troposphere",
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere"
+      ],
+      "correctIndex": 1,
+      "category": "Earth Science",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Atmospheric_ozone.svg"
+    },
+    {
+      "question": "What is the name of the powerhouse organelle that produces energy for a cell?",
+      "options": [
+        "Nucleus",
+        "Golgi apparatus",
+        "Mitochondria",
+        "Vacuole"
+      ],
+      "correctIndex": 2,
+      "category": "Biology",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Biological_cell.svg"
+    },
+    {
+      "question": "Which element has the atomic number 1 on the periodic table?",
+      "options": [
+        "Helium",
+        "Hydrogen",
+        "Lithium",
+        "Oxygen"
+      ],
+      "correctIndex": 1,
+      "category": "Chemistry",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Periodic_table_large.svg"
+    },
+    {
+      "question": "What is the term for a star's explosive death at the end of its life cycle?",
+      "options": [
+        "Black hole",
+        "Supernova",
+        "Nebula",
+        "Eclipse"
+      ],
+      "correctIndex": 1,
+      "category": "Space",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Supernova_remnant_N103B.jpg"
+    },
+    {
+      "question": "Which blood type is known as the 'universal donor'?",
+      "options": [
+        "AB positive",
+        "O negative",
+        "A positive",
+        "B negative"
+      ],
+      "correctIndex": 1,
+      "category": "Biology",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/ABO_blood_type.svg"
+    },
+    {
+      "question": "What unit is used to measure the intensity of an earthquake?",
+      "options": [
+        "Decibel",
+        "Richter scale",
+        "Pascal",
+        "Kelvin"
+      ],
+      "correctIndex": 1,
+      "category": "Earth Science",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Richter_scale.jpg"
+    }
+  ],
+  "subcategory": "Science",
+  "theme": "Science & Nature"
+}

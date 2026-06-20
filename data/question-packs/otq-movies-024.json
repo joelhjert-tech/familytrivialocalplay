@@ -1,0 +1,696 @@
+{
+  "id": "otq-movies-024",
+  "title": "Movies — Pack 24",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Of what nationality is the actor who plays Pontius Pilate in the 2004 movie The Passion of the Christ?",
+      "options": [
+        "Bulgarian",
+        "Greek",
+        "Russian",
+        "Italian"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Coat_of_Arms_of_the_Bulgarian_Empire.PNG",
+      "imageAttribution": "\"File:Coat of Arms of the Bulgarian Empire.PNG\" by Bulgarian Herald is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The 2004 movie Dawn of the Dead starred Gaylen Ross and Ving Rhames.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The idea for the 2004 movie Crash came to the director when his car was carjacked.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The line Behold Mother, I make all things new that Jesus speaks in the 2004 movie The Passion of the Christ is taken from what book of the New Testament?",
+      "options": [
+        "Gospel of Mark",
+        "Book of Revelation",
+        "Gospel of Luke",
+        "Acts of the Apostles"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4469/24346267598_cda3a10ddb_b.jpg",
+      "imageAttribution": "\"Book of Revelation\" by Crusty Da Klown is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "This 2004 movie has 3 different stories from the minds of 3 different directors from 3 different Asian countries.",
+      "options": [
+        "Hero",
+        "The Grudge",
+        "Three Extremes",
+        "Audition"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4008/4345807432_fbb39fc429_b.jpg",
+      "imageAttribution": "\"Indoor Garden\" by mynameisharsha is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This 2004 movie is about a secret organization during the reign of the Tang dynasty in China that rises up and opposes the government.  Star Zhang Ziyi lived with a blind girl to prepare for her role as a blind dancer who is suspected of being the daughter of the organizations leader.",
+      "options": [
+        "Hero",
+        "House of Flying Daggers",
+        "Iron Monkey",
+        "Crouching Tiger, Hidden Dragon"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/A_house_of_pomegranates_%28IA_houseofpomegrana00wild%29.pdf",
+      "imageAttribution": "Wilde, Oscar, 1854-1900\nRicketts, Charles S., 1866-1931\nShannon, Charles, 1863-1937 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This 2004 movie starring Ryan Gosling and Rachel McAdams, was about the summer love of a young teenage couple that are eventually separated due to social differences.",
+      "options": [
+        "Love Actually",
+        "The Notebook",
+        "Saving Private Ryan",
+        "Titanic"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/55/166007235_ea782848f0.jpg",
+      "imageAttribution": "\"Moleskine Notebook\" by jamesbastow is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This extremely expensive 2004 movie directed by Oliver Stone barely managed to cover its enormous production costs.",
+      "options": [
+        "Oceans Twelve",
+        "World Trade Center",
+        "Alexander",
+        "Troy"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2369/2200846351_ed18d07640_b.jpg",
+      "imageAttribution": "\"Alexander's 11th Birthday Cake\" by jonathanjonl is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This movie released in 2004 has the following tag:  Whats the worst thing you ever did?  It stars Kevin Bacon and Kyra Sedgwick.",
+      "options": [
+        "Tremors",
+        "Where The Truth Lies",
+        "Footloose",
+        "The Woodsman"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/The_Woodsman_Cast_%282015%29.jpg",
+      "imageAttribution": "Zombat2021 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "To what actor are Greg and his supposed son Jorge compared in the 2004 movie Meet the Fockers?",
+      "options": [
+        "Omar Sharif",
+        "All of these",
+        "Al Pacino",
+        "Marlon Brando"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2145/1547763844_50fb9b0fba_b.jpg",
+      "imageAttribution": "\"Marlon Brando\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "To what character from the 2004 movie Troy does this line belong: This war will never be forgotten. Nor will the heroes who fight in it?",
+      "options": [
+        "Achilles",
+        "Helen",
+        "Odysseus",
+        "Agamemnon"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1270/818743576_8ea5f5b925.jpg",
+      "imageAttribution": "\"Black Figure column Krater depicting Odysseus Escaping from the Cyclops's Cave Greek made in Athens 550-500 BCE terracotta (1)\" by mharrsch is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 2004 movie is the following quote from: Theres a slow-acting poison coursing through your system, which only I have the antidote for. Will you murder a mother and her child to save yourself? Listen carefully, if you will. There are rules.?",
+      "options": [
+        "Cabin Fever",
+        "Maniac",
+        "FeardotCom",
+        "Saw"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Farmall_F-12_tractor_with_saw_VA1.jpg",
+      "imageAttribution": "Acroterion / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What Grammy award-winning singer and songwriter played the role of Samuel Ramos in the 2004 action movie Man on Fire?",
+      "options": [
+        "Enrique Iglesias",
+        "Chayanne",
+        "Ricky Martin",
+        "Marc Anthony"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3475/3926753297_c19486c7f3.jpg",
+      "imageAttribution": "\"Speaker Nancy Pelosi, Marc Anthony, Jennifer Lopez, and Nydia Velázquez\" by Speaker Nancy Pelosi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actor played the role of Paul Rayburn, Johns old CIA sidekick, in the 2004 action movie Man on Fire?",
+      "options": [
+        "Christopher Walken",
+        "Mickey Rourke",
+        "Giancarlo Giannini",
+        "Mario Zaragoza"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Christopher_Walken_2018.jpg",
+      "imageAttribution": "\"Christopher Walken 2018\" by Pierre Vogel is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What actor portrayed King Philip II in the 2004 movie Alexander?",
+      "options": [
+        "Anthony Hopkins",
+        "Colin Farrell",
+        "Heath Ledger",
+        "Val Kilmer"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Val_Kilmer_Cannes.jpg",
+      "imageAttribution": "\"Val Kilmer Cannes\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What actor portrayed Paris in the 2004 movie Troy, based on Homers Iliad?",
+      "options": [
+        "Brad Pitt",
+        "Sean Bean",
+        "Peter OToole",
+        "Orlando Bloom"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3918/14786660724_e73018a68a_b.jpg",
+      "imageAttribution": "\"Stephen Colbert, Peter Jackson, Philippa Boyens, Benedict Cumberbatch, Cate Blanchett, Orlando Bloom, Evangeline Lilly, Luke Evans, Lee Pace, Graham McTavish, Elijah Wood & Andy Serkis\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What character did Orlando Bloom play in the 2004 movie Troy?",
+      "options": [
+        "Hector",
+        "Achilles",
+        "Odysseus",
+        "Paris"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2834/8969633553_ce8d4cc4a7.jpg",
+      "imageAttribution": "\"Reef offices, Paris, June 2000\" by simonov is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What do we first see Meg and Christine doing in the 2004 movie The Phantom of the Opera?",
+      "options": [
+        "Practicing their ballet for Hannibal.",
+        "Putting their ballet shoes on.",
+        "Running down the stairs and chalking their ballet shows.",
+        "Lighting a candle for Christines father."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What documentary features rugby playing quadriplegics going full tilt boogie for the gold at the 2004 Paraolympic games in Athens?",
+      "options": [
+        "Just Do It!",
+        "No Obstacle",
+        "Murderball",
+        "Powerball"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3540/3340038003_f940e4f1ed_b.jpg",
+      "imageAttribution": "\"Murderball\" by DeusXFlorida (11,059,330 views) - thanks guys! is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does Jack suspect about Greg in the 2004 comedy movie Meet the Fockers?",
+      "options": [
+        "That he does drugs",
+        "That he has a son",
+        "That he is gay",
+        "All of these"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2934/14401412431_25ef429511.jpg",
+      "imageAttribution": "\"By @aarpphoto 'Mr. Edwan Andres, lives on the hillside community of Tesser, outside of Cayes Jacmel. Mr. Andres goes out almost every day to get vegetables. He has one son who lives with him and his wife, but after a boating accident, his son lost his men\" by Pedro Fanega is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What fact about Gaylord does little Jack find very amusing in the 2004 comedy movie Meet the Fockers?",
+      "options": [
+        "That he is a nurse",
+        "That he came out in 9th place in some competition",
+        "His name",
+        "His big ears"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1090/845042166_cf14ec119c_b.jpg",
+      "imageAttribution": "\"He needs a nurse to care for his needs\" by Renee V is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What goes wrong at the airport when Greg and Pamela take the plane at the the beginning of the 2004 movie Meet the Fockers?",
+      "options": [
+        "Greg loses his suitcase.",
+        "None of these",
+        "Pam breaks her heel.",
+        "A baby vomits on Gregs shoulder."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Piazza_Cavour%2C_urban_square_in_None%2C_Italy.jpg",
+      "imageAttribution": "K.Weise / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What happens to the Donkey in the 2004 movie Shrek 2, one of the highest-grossing films in history?",
+      "options": [
+        "He is kidnapped.",
+        "He falls in love with a mare.",
+        "He becomes a father.",
+        "All of these"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Father_Christmas_has_become_a_crowd_favorite._Here_he_performs_for_the_2004_Elizabethan_Madrigal_Feast._DSC01099_%281634210260%29.jpg",
+      "imageAttribution": "Thomas Fowler / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is one of the reasons for which the 2004 movie Crash did not receive the Oscar for the best movie of 2004?",
+      "options": [
+        "It was beaten by Million Dollar Baby.",
+        "It was not nominated in that category at all.",
+        "It did not play for at least a week in Los Angeles.",
+        "It was beaten by the movie Ray."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/A_community_survey_made_in_Los_Angeles_city._Commission_of_Immigration_and_Housing_of_California_%28IA_communitysurveym00caliiala%29.pdf",
+      "imageAttribution": "California. Commission of immigration and housing / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of Bernie and Roz Fockers little dog in the 2004 comedy movie Meet the Fockers?",
+      "options": [
+        "Abraham",
+        "Isaak",
+        "Moses",
+        "Jeremiah"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5560/14895606581_4564396495_b.jpg",
+      "imageAttribution": "\"Sunrise over Utterslev Mose, Denmark\" by Kristoffer Trolle is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the nickname of the leader of the kidnappers in the 2004 action thriller movie Man on Fire?",
+      "options": [
+        "El Padre",
+        "The Voice",
+        "El Caliente",
+        "The Fingers"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5299/5540463792_5ed995cd6a_b.jpg",
+      "imageAttribution": "\"Speak up, make your voice heard\" by HowardLake is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the supposed beneficial property of the Blood Orchid that is the object of the search in the 2004 horror thriller movie Anacondas: The Hunt for the Blood Orchid?",
+      "options": [
+        "It makes its owner extremely lucky.",
+        "It prolongs life.",
+        "It gives eternal happiness.",
+        "All of these"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Prolonging_the_life_of_crossties_%28IA_prolonginglifeof11weis%29.pdf",
+      "imageAttribution": "Weiss, Howard F. (Howard Frederick) 4n / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What kind of animal character is Don Lino, voiced by Robert De Niro in the 2004 comedy movie Shark Tale?",
+      "options": [
+        "Octopus",
+        "Manta ray",
+        "Shark",
+        "Blue whale"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Tibur%C3%B3n_azul_%28Prionace_glauca%29%2C_canal_Fayal-Pico%2C_islas_Azores%2C_Portugal%2C_2020-07-27%2C_DD_14.jpg",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What kind of competition does Dakota Fannings character win in the 2004 action movie Man on Fire?",
+      "options": [
+        "A violin contest",
+        "A piano contest",
+        "A swimming race",
+        "A horse race"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7055/6891221163_c6b0499fd6_b.jpg",
+      "imageAttribution": "\"School swimming race\" by barbourians is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What name does the little girl in the 2004 movie Man on Fire give to her favorite teddy bear?",
+      "options": [
+        "W",
+        "Sam",
+        "Johnny",
+        "Creasy"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Portret_van_Edward_Creasy_Sir_Edward_Shepherd_Creasy_%28titel_op_object%29%2C_RP-F-2001-7-235A-5.jpg",
+      "imageAttribution": "\"Portret van Edward Creasy Sir Edward Shepherd Creasy (titel op object), RP-F-2001-7-235A-5\" by Rijksmuseum is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "What offensive word does little Jack pick up from Greg in the 2004 comedy movie Meet the Fockers?",
+      "options": [
+        "Moron",
+        "Pinhead",
+        "Bitch",
+        "Asshole"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3271/2920728290_93682c44f8_b.jpg",
+      "imageAttribution": "\"'Asshole's Garage' Too funny !\" by redvette is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What pet did Samuel Ramos and his wife Lisa buy for their daughter in the 2004 movie Man on Fire?",
+      "options": [
+        "Parrot",
+        "Cat",
+        "Horse",
+        "Dog"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Human%E2%80%93canine_friendship_-_girl_hugging_her_dog_tightly_at_golden_hour_in_Laos.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What politician did Scarlett Johansson campaign for in the 2004 US presidential election?",
+      "options": [
+        "Barack Obama",
+        "John Kerry",
+        "Dick Cheney",
+        "George Bush"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8745/17027784510_ebfedebafa_b.jpg",
+      "imageAttribution": "\"Συνάντηση του Υπουργού Εξωτερικών, κ. Νίκου Κοτζιά, με τον Υπουργό Εξωτερικών των Η.Π.Α. κ. John Kerry. (Ουάσιγκτων, Δευτέρα 20 Απριλίου 2015, στο State Department)\" by Υπουργείο Εξωτερικών is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What revelation is made about Pamela, played by Teri Polo, in the 2004 move Meet the Fockers?",
+      "options": [
+        "She has a disease.",
+        "She doesnt love Greg.",
+        "All of these",
+        "She is pregnant."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What singer and actress portrayed Gregs mother in the 2004 comedy movie Meet the Fockers?",
+      "options": [
+        "Barbra Streisand",
+        "Vanessa Williams",
+        "Cher",
+        "Tina Turner"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/74/210266217_594d727360.jpg",
+      "imageAttribution": "\"Barbra Streisand\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What star of Oceans Eleven, Oceans Twelve and Oceans Thirteen starred as detective Graham Waters in the 2004 movie Crash?",
+      "options": [
+        "George Clooney",
+        "Brad  Pitt",
+        "Don Cheadle",
+        "Matt Damon"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Don_Cheadle_UNEP_2011_%28cropped%29.jpg",
+      "imageAttribution": "\"Don Cheadle UNEP 2011 (cropped)\" by Bob Bekian is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What star of The Pursuit of Happiness played Christine Thayer, the wife of Cameron Thayer in the 2004 movie Crash?",
+      "options": [
+        "Thandie Newton",
+        "Angella Bassett",
+        "Christine Johnston",
+        "Christine Taylor"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Thandie_Newton_by_Gage_Skidmore_2.jpg",
+      "imageAttribution": "\"Thandie Newton by Gage Skidmore 2\" by Gage Skidmore is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What terrifying accident happened to the assistant director Jan Michelini, and later to actor James Caviezel, during the filming of the 2004 movie The Passion Of The Christ?",
+      "options": [
+        "They were struck by lightning.",
+        "They got bitten by a snake.",
+        "They nearly lost a finger.",
+        "They fell of a cliff."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5568/15074403899_10103e17c4_b.jpg",
+      "imageAttribution": "\"Dry Conditions and Lightning Strikes Make for a Long California Fire Season\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of criminal does Tom Cruise portray in the 2004 crime thriller movie Collateral?",
+      "options": [
+        "Rapist",
+        "Burglar",
+        "Abductor",
+        "Assassin"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/RudkhanCastle.JPG",
+      "imageAttribution": "Navid.k / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "What was Bernard Fockers occupation before he became a father according to the 2004 comedy movie Meet the Fockers?",
+      "options": [
+        "He was a doctor.",
+        "None of these",
+        "He was an attorney.",
+        "He was a painter."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4027/4426610518_3c086ff470_b.jpg",
+      "imageAttribution": "\"police trooper writing a ticket\" by woodleywonderworks is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of Dakota Fannings character in the 2004 movie Man on Fire?",
+      "options": [
+        "Patricia",
+        "Palomita",
+        "Paulina",
+        "Lupita"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7231/7097212739_bba69e7548_b.jpg",
+      "imageAttribution": "\"lupita dinner\" by _gee_ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the initial blueprint version of the 2004 movie The Passion Of The Christ?",
+      "options": [
+        "The Passion",
+        "Jesus",
+        "The Son",
+        "Christ"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1147/543805916_c48dc8a3c5_b.jpg",
+      "imageAttribution": "\"passion of ...\" by the_moment is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the pub in which the characters barricade themselves in the 2004 movie Shaun of the Dead?",
+      "options": [
+        "Winchester",
+        "Knotingham",
+        "Howitzer",
+        "Dorchester"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5576/14287903110_c572efd5f8_b.jpg",
+      "imageAttribution": "\"Winchester Cathedral, Interior, Hampshire\" by JackPeasePhotography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the wall created by Gregs father to celebrate his achievements in the 2004 movie Meet the Fockers?",
+      "options": [
+        "Wall of Bravery",
+        "Wall of Gaylord",
+        "Wall of Life",
+        "Wall of Fame"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What year was the movie Miracle released?",
+      "options": [
+        "2004",
+        "2003",
+        "2002",
+        "2005"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which 2004 movie is this audio clip from?",
+      "options": [
+        "Father of the Bride",
+        "American Wedding",
+        "Surviving Christmas",
+        "Meet the Fockers"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1157/1124336753_d7d818e6f7_b.jpg",
+      "imageAttribution": "\"237/365days - meet the fockers\" by badjonni is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which 2004 movie starring Don Cheadle, was about the hotelier Paul Rusesabagina?",
+      "options": [
+        "Schindlers List",
+        "Nigerian Nights",
+        "Hotel Rwanda",
+        "Hôtel des Mille Collines"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/30/96748417_a712109378_b.jpg",
+      "imageAttribution": "\"Hotel Rwanda poster\" by erat is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Grammy Award-nominated actor and rapper played Anthony in the 2004 movie Crash?",
+      "options": [
+        "Will Smith",
+        "Jay-Z",
+        "Ludacris",
+        "LL Cool J"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7176/6933860300_5b8cb8ab8e_b.jpg",
+      "imageAttribution": "\"Ludacris\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which Wayans brothers teamed up for the 2004 movie White Chicks?",
+      "options": [
+        "Keenen and Dwayne",
+        "Damon and Keenen",
+        "Shawn and Damon",
+        "Marlon and Shawn"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Crawford%2C_Dzingai_200_m_Berlin_2009.jpg",
+      "imageAttribution": "André Zehetbauer from Schwerin, Deutschland / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Which actor from the TV series Lost had a role in the 2004 Crash?",
+      "options": [
+        "Matthew Fox",
+        "Jorge Garcia",
+        "Terry OQuinn",
+        "Daniel Dae Kim"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Daniel_Dae_Kim_2025_%28cropped%29.jpg",
+      "imageAttribution": "\"Daniel Dae Kim 2025 (cropped)\" by PhilipRomanoPhoto is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

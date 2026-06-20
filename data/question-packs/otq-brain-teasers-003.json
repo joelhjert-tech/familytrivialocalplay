@@ -1,0 +1,656 @@
+{
+  "id": "otq-brain-teasers-003",
+  "title": "Brain Teasers — Pack 3",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Jack grabbed Janets hand and they began to GAMBOL in the sunshine. They felt like children, not a care in the world. What does gambol mean?",
+      "options": [
+        "to wager money on an outcome",
+        "to sing  a duet",
+        "to have sex",
+        "to frolic and leap playfully"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2295/2446822998_23043b59b1_m.jpg",
+      "imageAttribution": "\"THE MICHAEL JACKSON & JANET JACKSON COLLECTION CD\" by tipoyock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Jerry was worried he would mumble and slur his words, so he had to go slowly and try to ENUNCIATE each word. Words might get lost if you dont enunciate. What does enunciate mean?",
+      "options": [
+        "shout and project",
+        "mask drunkenness",
+        "pronounce articulately",
+        "mime and gesticulate"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Enunciator_intercom_Winchester_Mystery_House.jpg",
+      "imageAttribution": "\"Enunciator intercom Winchester Mystery House\" by Sgerbic is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Joe had 29 pairs of socks. How many socks did he have?",
+      "options": [
+        "60",
+        "58",
+        "56",
+        "29"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "John went to a party one night.  The next day he was asked if he met a lot people at the gathering.  Figure it out for yourself, John said.  Of the girls I spoke to, all but two were blondes, all but two were brunettes, and all but two were redheads.  How many girls did he talk to?",
+      "options": [
+        "3",
+        "6",
+        "4",
+        "2"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "Lets suppose that I offer you a bet under the following conditions: I bet $1 and claim that if you give me $5 I will give you $99 in return. Will you gain something from this bet?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "Marsha dug her FUNEREAL attire out of the closet. It consisted of a black dress and a black overcoat. What does funereal mean?",
+      "options": [
+        "monotoned",
+        "frumpy",
+        "oversized",
+        "having to do with a funeral"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Funereal_bush_brown_%28Bicyclus_funebris%29.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Matt and Julie asked their son How was your day at school? and they always received the same BRUSQUE answer-fine. Brusque means habitual, constant, the same.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 15
+    },
+    {
+      "question": "My first stop was the supermarket.  When I had completed my shopping and was in the parking lot, I spied this snazzy auto with the following vanity plate: 10S42.  What sport is the driver of this vehicle most likely a fan of?",
+      "options": [
+        "Golf",
+        "Badminton",
+        "Bowling",
+        "Tennis"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Rich%C3%A8l_Hogenkamp_-_Masters_de_Madrid_2015_-_11.jpg",
+      "imageAttribution": "Carlos Delgado / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "My grandson is about as many days as my son is weeks, and my grandson is as many months as I am in years. My grandson, my son and I together are 120  years. Can you tell me my age in years?",
+      "options": [
+        "65",
+        "78",
+        "72",
+        "84"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "My next errand took me all the way across town.  I decided to take a shortcut which put me on a boulevard of small, eclectic businesses.  One of these businesses I passed on my way was a fortune tellers shop.  A Cadillac was parked out front, which, I assume, belonged to the owner of the shop. What would be the most appropriate vanity plate for this automobile?",
+      "options": [
+        "PASS  THE CASH",
+        "N2IT",
+        "N3IT",
+        "N4IT"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/E-pow-x-in-minus-1-1-2-4.svg",
+      "imageAttribution": "Ciro.santilli / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Nine passengers carried with them enough food for five days. Several other passengers joined the first group and they all shared the same food, which was now enough for three days. How many passengers joined the first group?",
+      "options": [
+        "7",
+        "8",
+        "6",
+        "5"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "On the on-ramp to the freeway, I was behind an auto with the following plate:  4IS.  What is the likely profession of the driver of this car?",
+      "options": [
+        "Zoologist",
+        "Optometrist",
+        "Biologist",
+        "Geologist"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/A_Vision_Source_optometrist_retailer_in_Asheville%2C_North_Carolina_02.jpg",
+      "imageAttribution": "Harrison Keely / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "One iPod can hold 950 songs and 3 movies. How many iPods of this model would one person have to buy to have 27 movies and 8550 songs?",
+      "options": [
+        "8",
+        "10",
+        "7",
+        "9"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "One kid has a toy car with a strange remote control- it has only one button on it. When the car is switched on, it starts moving forward and doesnt stop until its switched off. When the boy presses the button, the car makes a 60 degree turn clockwise. Considering that this is a very lazy boy, try calculating the smallest number of times he has to press the button so that the car travels back to him.",
+      "options": [
+        "4",
+        "5",
+        "7",
+        "3"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "One of these pairs of numbers has this strange characteristic - when you subtract one of them from the other you get a number equal to what you will get if you divide one by the other. Can you spot it?",
+      "options": [
+        "25/4 and 5/4",
+        "24/6 and 24/8",
+        "3 and 2/12",
+        "30/6 and 36/6"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8200/8210762750_7642b21e39_b.jpg",
+      "imageAttribution": "\"3D Tin Can Phones\" by ccPixs.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "One watermelon weighs 10kg (22 lbs)  plus the half of its own weight. How much does it weigh?",
+      "options": [
+        "10kg (22 lbs)",
+        "25kg (55 lbs)",
+        "5kg (11 lbs)",
+        "20kg (44 lbs)"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/How_I_Met_Your_Mother_cast.jpg",
+      "imageAttribution": "Francis Orante / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Paul designs food displays for the local Supermarket. For one of his displays, he wants to set up soup cans in the form of a square pyramid. Hes decided to use 10 cans for each side of the square base of the pyramid. If each carton holds 25 soup cans, how many cartons will Paul need to open to build the pyramid?",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "16"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "Several rabbits and hens are placed together in a cage. How many rabbits and hens are there, if the total number of their heads is 35, and the combined number of their legs is 94?",
+      "options": [
+        "10 rabbits and 24 hens",
+        "13 rabbits and 20 hens",
+        "12 rabbits and 23 hens",
+        "20 rabbits and 13 hens"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/How_I_Met_Your_Mother_cast.jpg",
+      "imageAttribution": "Francis Orante / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Some of my relatives are 600 times younger than me. Can this be true?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "Sometimes we see 10 but say 22, see 4 but say 16.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 15
+    },
+    {
+      "question": "Somewhere, there is a very interesting village. And whats so interesting about it? Well, in this village there is a barber, a very special barber. He cuts the hair of everybody in the village that doesnt cut his own hair.  Who then cuts the barbers hair?",
+      "options": [
+        "The barber of another village",
+        "Noone",
+        "Himself",
+        "Such village cannot exist, it is a paradox"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/A-non-anthropocentric-solution-to-the-fermi-paradox.pdf",
+      "imageAttribution": "Vojin Rakić / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Stacy was extremely annoyed by Jills PECCADILLO. Jill constantly ate food with her mouth open. What does the word peccadillo mean?",
+      "options": [
+        "chewing loudly",
+        "vegetarian",
+        "disgusting manners",
+        "a petty fault"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Poems_%28IA_poemsillust00hood%29.pdf",
+      "imageAttribution": "Hood, Thomas, 1799-1845\nFoster, Myles Birket, 1825-1899, ill\nPayne, J. Bertrand (James Bertrand), 1833-1898 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Suppose youre taking a multiple-choice quiz.  One question has three choices - A, B, C.  You do not know the answer and guess A. The instructor then announces that C is incorrect. Should you switch to B before turning in your paper?",
+      "options": [
+        "No, it would be worse",
+        "Yes, this should help",
+        "It depends on when the announcement was made",
+        "It doesnt matter"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8631/16662556139_3cef6233d1_b.jpg",
+      "imageAttribution": "\"FINISH: The Paul Robinson Run For Rio 1 Mile Road Race - Kilcock - 17th March 2015\" by Peter Mooney is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Take two apples from three apples and what do you have?",
+      "options": [
+        "no apples",
+        "two apples",
+        "three apples",
+        "one apple"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8486/29234068141_543c2c2ca4_b.jpg",
+      "imageAttribution": "\"Two apples\" by freestocks.org is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "The fortune teller persuaded Anna that she needed a PHILTER to gain the attention of her beau. She only needed to apply the elixir and think of him. What does PHILTER mean?",
+      "options": [
+        "love potion",
+        "medicinal cream",
+        "makeup",
+        "alcoholic beverage"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1177/1062248754_e1172986c4_b.jpg",
+      "imageAttribution": "\"Anna\" by Salim Virji is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The king required FEALTY from all his vassals. What does the word fealty mean?",
+      "options": [
+        "allegiance",
+        "food",
+        "payment, rent",
+        "livestock"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/The_Footprint_of_Fealty%2C_Dunadd_Fort_-_geograph.org.uk_-_940508.jpg",
+      "imageAttribution": "\"The Footprint of Fealty, Dunadd Fort - geograph.org.uk - 940508\" by RichTea is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The local limo company have recently expanded their inventory and no longer have enough room for all of their limos. Fifteen of the limos have to be stored outside. If they decide to increase their garage space by 50%, this will give them enough room for all of their current limos, plus enough room to store another fifteen in the future. How many limos does the company currently own?",
+      "options": [
+        "60",
+        "80",
+        "85",
+        "75"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "The name of what is coded in the following: 86,smopuim?",
+      "options": [
+        "it does not mean anything",
+        "the name of a software product",
+        "a NASA aircraft",
+        "a secret CIA project"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3541/3374931902_258dbe9c6f_b.jpg",
+      "imageAttribution": "\"Employee souls at the last days of Megatest Teradyne\" by wbaiv is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The newly blooming lavender was a HARBINGER of spring. It was beautiful and fragrant. What does harbinger mean?",
+      "options": [
+        "an ode",
+        "rebirth",
+        "pleasant to the senses",
+        "a sign of things to come"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Jordan_Harbinger%2C_2021.jpg",
+      "imageAttribution": "Jordan Harbinger / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The rancid meat attracted flies and maggots and wafting from it was a FETID odor. What is the meaning of fetid?",
+      "options": [
+        "stinking",
+        "chemical",
+        "sweet",
+        "food"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6046/6378225345_b3d9923c5b_b.jpg",
+      "imageAttribution": "\"Fetid Holly\" by Dinesh Valke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The siblings were complete opposites. Tom was pedantic and read all the time and Lucy was LUDIC. She was always getting mud on her clothes. What is the meaning of ludic?",
+      "options": [
+        "outdoor-loving",
+        "playful",
+        "clumsy",
+        "illiterate"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2366/2478514667_c11f906e33_b.jpg",
+      "imageAttribution": "\"Doctor Tom Saves The Day!\" by aeu04117 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The single difference between the two cities A and B was that the citizens of A always said the truth, while the citizens of B never did. Once, a man who had never been to either city arrived at one of them. Which question should the man have asked in order to identify the city he was in? Have in mind, that people from A often visited their friends in B and vice versa.",
+      "options": [
+        "How old are you?",
+        "Are you married?",
+        "Is this city A ?",
+        "Are you a citizen of this city?"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4052/4715751864_179704383c_b.jpg",
+      "imageAttribution": "\"2nd Citizens Choice 2\" by Anonymous9000 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The stubs obtained by burning ten candles will yield one extra candle if you melt them all together. If you burned 100 candles, how many extra candles could you make?",
+      "options": [
+        "11",
+        "8",
+        "9",
+        "10"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "The train leaves in 2 minutes and the distance to the train station is 2 miles. If you drive the first mile at 30 miles/h, at what speed should you drive the second mile?",
+      "options": [
+        "It does not matter.",
+        "90 miles/h",
+        "120 miles/h",
+        "60 miles/h"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8388/8508041553_9d6c95da49_b.jpg",
+      "imageAttribution": "\"#etmooc @audreywatters asks 'Who Owns Your Education Data (and Why Does It Matter?)'\" by giulia.forsythe is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "The vegetable rhubarb is delicious but its leaves are poisonous. What did rhubarb originally mean?",
+      "options": [
+        "edible poison",
+        "beware",
+        "root of the barbarian",
+        "poisoned ruby"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4038/4548610892_1b8c629494_b.jpg",
+      "imageAttribution": "\"What I got to do to make you love me?\" by VanessaO is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "There are 15 birds sitting on the branches of a tree. A hunter goes by and shoots 3 of them. How many birds are left on the tree?",
+      "options": [
+        "12",
+        "10",
+        "3",
+        "0"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "There are these two country farmers milking their cows. While the one farmer is milking, a fly zooms into the cows ear. The cow starts jumping around, shaking its head and mooing. He tries to steady the cow and suddenly it settles down. He looks down and sees the fly swimming in the milk pail. He turns to his friend and asks Golly, howd that fly get down there so fast? His friend replies...___________________.",
+      "options": [
+        "its a miracle beyond understanding.",
+        "in one ear and out the other",
+        "in one ear and out the udder",
+        "ya win a few ya lose a few"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Plastic_Pants_suitable_for_nocturnal_enuresis_in_larger_child_or_small_adult.JPG",
+      "imageAttribution": "Headlock0225 / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "There are three lemons. One of them is lighter than the other two, which have the same weight. Can we tell which of the lemons is the lighter one with just one measurement on the scales?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "There are three sorts of apples in a basket. How many apples have to be taken from the basket, without looking, to be sure that there are at least 2 apples of the same sort?",
+      "options": [
+        "3",
+        "4",
+        "10",
+        "8"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "There is a branch with 10 birds on it. I shot 2 of them and then 1 more. How many birds are left on the branch?",
+      "options": [
+        "0",
+        "2",
+        "8",
+        "7"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "This animal, also known as Suricate, is a member of the mongoose family. It has a long, thin tail which is used for balance when standing on hind legs. It lives underground in colonies of up to 30 individuals that operate an early warning system where sentries stand guard beside the burrow entrances and warn of approaching danger from predators.",
+      "options": [
+        "Meerkat",
+        "Marmoset",
+        "Aye-aye",
+        "Jackrabbit"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Meerkat_%28Suricata_suricatta%29.jpg",
+      "imageAttribution": "Hans Hillewaert / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This food is one of the most versatile and convenient. You can boil it, fry it, poach it, scramble it, use it in baking. What is it?",
+      "options": [
+        "Sugar",
+        "Fish",
+        "Wheat",
+        "Egg"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6134/5930958714_c7923b027c_b.jpg",
+      "imageAttribution": "\"Egg\" by kjetil_r is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This is a gun dog breed which is subdivided into Springer, Cocker, Cavalier King Charles, etc.",
+      "options": [
+        "Collie",
+        "Spaniel",
+        "Labrador",
+        "Alsatian"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Edward_Duncan_-_Spaniel._The_Winner_of_the_Derby_Stakes_at_Epsom_1831_-_B1985.36.406_-_Yale_Center_for_British_Art.jpg",
+      "imageAttribution": "Edward Duncan / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "This is the smartest letter.",
+      "options": [
+        "A",
+        "Y",
+        "C",
+        "W"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "This is what you can see once in a minute, twice in a moment, but never in a thousand years.",
+      "options": [
+        "The sun",
+        "An eclipse",
+        "A Solstice",
+        "The letter M"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Latin_letter_M_with_hook.svg",
+      "imageAttribution": "Person or Persons Unknown / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This majestic bird can be golden, bald and tawny. One of the species is a symbol of the United States of America.",
+      "options": [
+        "Cuckoo",
+        "Eagle",
+        "Vulture",
+        "Owl"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Kaiseradler_Aquila_heliaca_2_amk.jpg",
+      "imageAttribution": "user:AngMoKio / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "Three cats can eat 3 mice in 1.5 hours. How long will it take 10 cats to eat 20 mice?",
+      "options": [
+        "10 hours",
+        "6 hours",
+        "3 hours",
+        "1.5 hour"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/How_I_Met_Your_Mother_cast.jpg",
+      "imageAttribution": "Francis Orante / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Three goddesses were sitting in an old Indian temple. Their names were Truth (who always tells the truth), Lie (who is always lying) and Wisdom (who sometimes lies). In order to figure out which goddess was which you posed the following questions to each: Asking the left one: Who is sitting next to you? Truth, she answered. Asking the middle one: Who are you? Wisdom. And at last question for the right one: Who is your neighbor? Lie, she replied. From left to right in what order are goddesses sitting?",
+      "options": [
+        "1. Truth 2. Lie 3. Wisdom",
+        "1. Wisdom 2. Truth 3. Lie",
+        "1. Wisdom 2. Lie 3. Truth",
+        "1. Lie 2.Truth 3. Wisdom"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Wisdom%2C_Wit%2C_and_Pathos.pdf",
+      "imageAttribution": "Ouida / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Three hunters, different in height, got stuck in a pit. They tried to get out of it and stepped one onto the other. However, the shortest, who was on top, could not reach the edge for just 5 cm. Can these three hunters ever get out of the pit without the help of anyone else or of any additional object?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "To ESCHEW something means to be attracted to it.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "Brain Teasers",
+  "theme": "Brain Teasers"
+}

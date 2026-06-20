@@ -1,0 +1,738 @@
+{
+  "id": "german-food-trivia",
+  "title": "German Food",
+  "description": "50 questions about German cuisine, from sausages and pretzels to festive specialties. Images: CC-licensed photos via Wikimedia Commons/Openverse where available.",
+  "category": "Hobbies & Lifestyle",
+  "subcategory": "Food & Drink",
+  "theme": "German Food",
+  "questions": [
+    {
+      "question": "What is 'Sauerkraut'?",
+      "options": [
+        "Fermented potato",
+        "Pickled cucumber",
+        "Pickled beetroot",
+        "Fermented cabbage"
+      ],
+      "correctIndex": 3,
+      "category": "Food: German Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/4059/4493542350_f6fcd456c3_b.jpg",
+      "imageAttribution": "\"Pickled Fermented Cabbage ( Kimchi)\" by Girl Interrupted Eating is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Bratwurst' is a type of what food, commonly grilled?",
+      "options": [
+        "Sausage",
+        "Bread roll",
+        "Pastry",
+        "Cheese"
+      ],
+      "correctIndex": 0,
+      "category": "Food: German Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/2287/2440906416_663830da68_b.jpg",
+      "imageAttribution": "\"Grilled Thai Sausage - Kao Gang\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'Schnitzel', a popular German dish?",
+      "options": [
+        "A breaded and fried meat cutlet",
+        "A meat stew",
+        "A roasted ham",
+        "A sausage soup"
+      ],
+      "correctIndex": 0,
+      "category": "Food: German Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/2155/2157401172_6c82371fe6.jpg",
+      "imageAttribution": "\"fried_chicken_cut\" by serenejournal is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Wiener Schnitzel' is traditionally made from what meat?",
+      "options": [
+        "Veal",
+        "Beef",
+        "Chicken",
+        "Pork"
+      ],
+      "correctIndex": 0,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3178/3061206804_f8ec975974_b.jpg",
+      "imageAttribution": "\"Kulbasti Char-grilled Veal with Mustard Sauce - degustation - Ottoman Cuisine\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'Pretzel' (Brezel) traditionally shaped like?",
+      "options": [
+        "A loaf",
+        "A ring",
+        "A twisted knot",
+        "A braid"
+      ],
+      "correctIndex": 2,
+      "category": "Food: German Food",
+      "difficulty": "Easy",
+      "timeLimit": 15
+    },
+    {
+      "question": "'Sauerbraten' is a pot roast that is traditionally marinated for several days in what?",
+      "options": [
+        "Beer",
+        "Milk",
+        "Wine only",
+        "Vinegar and spices"
+      ],
+      "correctIndex": 3,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51385207702_3ee7474e5a_b.jpg",
+      "imageAttribution": "\"Haydn and his Cockle Popcorn with chilli vinegar and spiced salt - Upstairs at No 1 - Cromer\" by Haydn Blackey is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What dish consists of mashed potatoes mixed with sausage and is a comfort food classic?",
+      "options": [
+        "Kartoffelpuffer",
+        "Bratkartoffeln (fried potatoes, common pairing)",
+        "Knödel",
+        "Spätzle"
+      ],
+      "correctIndex": 1,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20
+    },
+    {
+      "question": "'Spätzle' is a type of what, popular in southern Germany?",
+      "options": [
+        "Sausage",
+        "Cheese",
+        "Bread roll",
+        "Soft egg noodle/dumpling"
+      ],
+      "correctIndex": 3,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Suggested_demonstrations_using_dried_whole_egg_in_family_meals_%28IA_suggesteddemonst31unse%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is 'Knödel'?",
+      "options": [
+        "A type of dumpling",
+        "A type of bread",
+        "A type of cake",
+        "A type of sausage"
+      ],
+      "correctIndex": 0,
+      "category": "Food: German Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Pan_dumplings.jpg",
+      "imageAttribution": "SarKaLay စာကလေး / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "'Currywurst' is a popular German street food consisting of sausage topped with what?",
+      "options": [
+        "Mustard only",
+        "Curry-flavored ketchup sauce",
+        "Sauerkraut only",
+        "Cheese sauce"
+      ],
+      "correctIndex": 1,
+      "category": "Food: German Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Beverages_and_sauces_of_colonial_Virginia%2C_1607-1907_%28IA_cu31924095908871%29.pdf",
+      "imageAttribution": "L. S. F., 1858- / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What German dish translates to 'Berliner-style' but is also known as a jelly-filled doughnut?",
+      "options": [
+        "Strudel",
+        "Berliner (Pfannkuchen)",
+        "Lebkuchen",
+        "Stollen"
+      ],
+      "correctIndex": 1,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Berliner_Pfannkuchen_5.jpg",
+      "imageAttribution": "Sebastian Koppehel / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "'Black Forest cake' (Schwarzwälder Kirschtorte) is a chocolate cake layered with cream and what fruit?",
+      "options": [
+        "Blueberries",
+        "Cherries",
+        "Strawberries",
+        "Raspberries"
+      ],
+      "correctIndex": 1,
+      "category": "Food: German Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/3599/3621839233_e79b1f53b1_b.jpg",
+      "imageAttribution": "\"Cherries\" by amandabhslater is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'Lebkuchen'?",
+      "options": [
+        "A type of cheese",
+        "A type of sausage",
+        "A type of dumpling",
+        "A type of gingerbread"
+      ],
+      "correctIndex": 3,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Chocolate_covered_gingerbread_cookies_02.jpg",
+      "imageAttribution": "Kritzolina / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "'Stollen' is a traditional German fruitcake especially associated with which holiday?",
+      "options": [
+        "New Year",
+        "Easter",
+        "Oktoberfest",
+        "Christmas"
+      ],
+      "correctIndex": 3,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7519/16086302912_868ba25fb7_b.jpg",
+      "imageAttribution": "\"Merry Christmas ! [ Explored ]\" by Sunny M5 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'Rouladen'?",
+      "options": [
+        "Thin slices of beef rolled around a filling",
+        "A sausage casserole",
+        "A meat loaf",
+        "A pork chop dish"
+      ],
+      "correctIndex": 0,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3377/3649850915_57a3eb38a4_b.jpg",
+      "imageAttribution": "\"Grilled Cheese and Tomato Sushi Rolls - Makoto, Sydney AUD5.60\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Eisbein' is a dish made from what part of the pig?",
+      "options": [
+        "The ear",
+        "The loin",
+        "The belly",
+        "The pork knuckle/shank"
+      ],
+      "correctIndex": 3,
+      "category": "Food: German Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/7058/6870365757_e9e5269059.jpg",
+      "imageAttribution": "\"Χοιρινό κότσι - pork hock - kotsi xoirino\" by topsyntages.gr is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'Leberkäse', despite its name not actually containing liver in many recipes?",
+      "options": [
+        "A cheese",
+        "A type of meatloaf",
+        "A sausage casserole",
+        "A liver pâté"
+      ],
+      "correctIndex": 1,
+      "category": "Food: German Food",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    },
+    {
+      "question": "'Kartoffelpuffer' are made primarily from what ingredient?",
+      "options": [
+        "Grated potatoes",
+        "Flour",
+        "Beans",
+        "Cabbage"
+      ],
+      "correctIndex": 0,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/756_grated_potato_dumpling.JPG",
+      "imageAttribution": "\"756 grated potato dumpling\" by EinPole is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+    },
+    {
+      "question": "What is 'Apfelstrudel'?",
+      "options": [
+        "An apple soup",
+        "A pressed apple cider",
+        "A pastry filled with spiced apples",
+        "A fried apple cake"
+      ],
+      "correctIndex": 2,
+      "category": "Food: German Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/2782/4404985483_0c845f3714_b.jpg",
+      "imageAttribution": "\"Spiced Apple Crumb Muffins\" by Vegan Feast Catering is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Maultaschen' are a Swabian specialty similar to what Italian dish?",
+      "options": [
+        "Gnocchi",
+        "Lasagna",
+        "Ravioli",
+        "Risotto"
+      ],
+      "correctIndex": 2,
+      "category": "Food: German Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/1331/4729783805_f447ea5a10_b.jpg",
+      "imageAttribution": "\"Salmon Ravioli - insides - Green Tangerine VND169k set lunch\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What beverage is Germany particularly famous for producing, with regional varieties like Pilsner and Weissbier?",
+      "options": [
+        "Schnapps",
+        "Cider",
+        "Beer",
+        "Wine"
+      ],
+      "correctIndex": 2,
+      "category": "Food: German Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Hacker-Pschorr_Oktoberfest_Girl_Remix.jpg",
+      "imageAttribution": "File:Hacker-Pschorr Oktoberfest Girl.jpg by Markburger83\nDerivative work: Lauro Sirgado (talk · contribs) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "'Weisswurst' is a traditionally light-colored sausage from which region?",
+      "options": [
+        "Hesse",
+        "Brandenburg",
+        "Saxony",
+        "Bavaria"
+      ],
+      "correctIndex": 3,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2235/2741376104_e89d612bdc_b.jpg",
+      "imageAttribution": "\"Hohenschwangau Castle - Bavaria\" by joiseyshowaa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'Döner kebab', though originally Turkish, considered a very popular fast food in Germany?",
+      "options": [
+        "A grilled sausage platter",
+        "Meat in flatbread with vegetables and sauce",
+        "A meat soup",
+        "A meat-filled pastry"
+      ],
+      "correctIndex": 1,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3908/15105458009_e3cc2247b4.jpg",
+      "imageAttribution": "\"Flatbread of the Day\" by kurmanstaff is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Königsberger Klopse' are meatballs served in what type of sauce?",
+      "options": [
+        "A mustard sauce",
+        "A tomato sauce",
+        "A white caper sauce",
+        "A brown gravy"
+      ],
+      "correctIndex": 2,
+      "category": "Food: German Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/7002/6408123327_658712435b_b.jpg",
+      "imageAttribution": "\"Chicken Piccata\" by ralph and jenny is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'Brötchen'?",
+      "options": [
+        "A small bread roll",
+        "A dumpling",
+        "A type of sausage",
+        "A type of cake"
+      ],
+      "correctIndex": 0,
+      "category": "Food: German Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/4122/4916369321_2c15c8d7ce_b.jpg",
+      "imageAttribution": "\"Jelly Donuts\" by Vegan Feast Catering is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Pumpernickel' is a type of dense, dark bread made primarily from what grain?",
+      "options": [
+        "Oats",
+        "Barley",
+        "Wheat",
+        "Rye"
+      ],
+      "correctIndex": 3,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Secale_cereale_MHNT.BOT.2015.2.40.jpg",
+      "imageAttribution": "Roger Culos / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is 'Spargel', a much-celebrated seasonal vegetable in Germany?",
+      "options": [
+        "Green beans",
+        "White asparagus",
+        "Potatoes",
+        "Cabbage"
+      ],
+      "correctIndex": 1,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3326/3627699756_1dbff04d36.jpg",
+      "imageAttribution": "\"Eschenau - White Asparagus\" by roger4336 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Flammkuchen', similar to a thin-crust pizza, originates from the border region with which country?",
+      "options": [
+        "Switzerland",
+        "France (Alsace)",
+        "Austria",
+        "Poland"
+      ],
+      "correctIndex": 1,
+      "category": "Food: German Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/8439/8013898072_312b7fc379_b.jpg",
+      "imageAttribution": "\"France, Alsace, Forêt communale de St. Hippolyte.\" by (vincent desjardins) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'Senf'?",
+      "options": [
+        "German mayonnaise",
+        "German vinegar",
+        "German mustard",
+        "German ketchup"
+      ],
+      "correctIndex": 2,
+      "category": "Food: German Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/5012/5434344376_2b49759b37_b.jpg",
+      "imageAttribution": "\"German mustard-coloured sport coat bicycle day! #changeyourliferideabike - 021020112368\" by roland is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Glühwein' is a traditional drink found at German Christmas markets, similar to what?",
+      "options": [
+        "Spiced beer",
+        "Mulled wine",
+        "Hot chocolate",
+        "Hot cider"
+      ],
+      "correctIndex": 1,
+      "category": "Food: German Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/65535/50770406802_9b2b43ec91_b.jpg",
+      "imageAttribution": "\"Gingerbread house and mulled wine\" by 35mmMan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'Frikadellen'?",
+      "options": [
+        "Pan-fried meat patties similar to flat meatballs",
+        "A type of sausage casing",
+        "A type of dumpling",
+        "A potato pancake"
+      ],
+      "correctIndex": 0,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20
+    },
+    {
+      "question": "'Himmel und Erde' ('Heaven and Earth') is a dish combining mashed potatoes with what fruit?",
+      "options": [
+        "Pears",
+        "Apples (applesauce)",
+        "Cherries",
+        "Plums"
+      ],
+      "correctIndex": 1,
+      "category": "Food: German Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/65535/52466004271_ed39644aa1_b.jpg",
+      "imageAttribution": "\"A tisket, a tasket I bought Northern Spies in a basket. #michiganapples #northernspies #apples #applesauce #applepie\" by katerha is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'Zwiebelkuchen'?",
+      "options": [
+        "A sweet onion bread",
+        "A pickled onion dish",
+        "A savory onion tart/cake",
+        "An onion soup"
+      ],
+      "correctIndex": 2,
+      "category": "Food: German Food",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    },
+    {
+      "question": "'Käsespätzle' is a Swabian dish combining spätzle with what?",
+      "options": [
+        "Tomato sauce",
+        "Mushroom gravy",
+        "Melted cheese and fried onions",
+        "Cream sauce only"
+      ],
+      "correctIndex": 2,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3324/3241989257_ba0896651e_b.jpg",
+      "imageAttribution": "\"Radicchio, Pear, Hazelnut Salad with Pecorino Cheese and vincotto Dressing - Solarino AUD13.90\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What festival, held annually in Munich, is famous for its beer and traditional Bavarian food?",
+      "options": [
+        "Maifest",
+        "Christkindlmarkt",
+        "Karneval",
+        "Oktoberfest"
+      ],
+      "correctIndex": 3,
+      "category": "Food: German Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/3167/2814012336_83b09100d1_m.jpg",
+      "imageAttribution": "\"Oktoberfest dirndl\" by 24oranges.nl is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Labskaus' is a dish associated with German sailors, made from corned beef, potatoes, and what?",
+      "options": [
+        "Cabbage",
+        "Onions only",
+        "Beetroot",
+        "Carrots"
+      ],
+      "correctIndex": 2,
+      "category": "Food: German Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/3033/2695730538_3d9bf6c51c_b.jpg",
+      "imageAttribution": "\"Mixed Bean, Beetroot, and Roasted Potato Salad - Salad Bowl - Soulmama Vegetarian\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'Mettbrötchen'?",
+      "options": [
+        "A roll with cooked sausage",
+        "A roll with smoked fish",
+        "A roll with cheese spread",
+        "A bread roll topped with raw minced pork"
+      ],
+      "correctIndex": 3,
+      "category": "Food: German Food",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    },
+    {
+      "question": "'Rote Grütze' is a dessert made from cooked red berries, often served with what?",
+      "options": [
+        "Chocolate sauce",
+        "Honey",
+        "Caramel",
+        "Vanilla sauce or cream"
+      ],
+      "correctIndex": 3,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2448/3646892644_e610ff8f71_b.jpg",
+      "imageAttribution": "\"Beef Tenderloin - Guillaume at Bennelong\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'Sauerkrautsuppe'?",
+      "options": [
+        "A cabbage salad",
+        "A soup made with sauerkraut",
+        "A potato soup",
+        "A sausage stew"
+      ],
+      "correctIndex": 1,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20
+    },
+    {
+      "question": "'Hackepeter' refers to what type of food?",
+      "options": [
+        "A meat stew",
+        "Seasoned raw minced pork (similar to mett)",
+        "A grilled steak",
+        "A meat pie"
+      ],
+      "correctIndex": 1,
+      "category": "Food: German Food",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    },
+    {
+      "question": "What is 'Schwarzbrot'?",
+      "options": [
+        "A dark beer",
+        "A black licorice candy",
+        "A type of dark chocolate cake",
+        "Dark rye bread"
+      ],
+      "correctIndex": 3,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2720/4378855620_a344b7b33c_b.jpg",
+      "imageAttribution": "\"Insides - Dark Rye Bread\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Bienenstich' ('bee sting cake') is a yeast cake topped with what?",
+      "options": [
+        "Powdered sugar",
+        "Caramelized almonds",
+        "Chocolate shavings",
+        "Fresh berries"
+      ],
+      "correctIndex": 1,
+      "category": "Food: German Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Guirlache.jpg",
+      "imageAttribution": "Juan Antonio Capó Alonso / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What is 'Spätzle' typically served as an accompaniment to?",
+      "options": [
+        "Desserts",
+        "Salads",
+        "Soups only",
+        "Meat dishes with gravy"
+      ],
+      "correctIndex": 3,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Meat_dishes_at_low_cost_%28IA_meatdishesatlowc216unit%29.pdf",
+      "imageAttribution": "United States. Bureau of Human Nutrition and Home Economics. Foods and Nutrition Division / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "'Kassler' refers to what type of meat product?",
+      "options": [
+        "Smoked and cured pork loin",
+        "A chicken roll",
+        "A beef sausage",
+        "A lamb chop"
+      ],
+      "correctIndex": 0,
+      "category": "Food: German Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Institutional_meat_purchase_specifications_for_cured%2C_cured_and_smoked%2C_and_fully-cooked_pork_products_approved_by_USDA._Series_500_%28IA_CAT31103320_1998%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is 'Berliner Pfannkuchen' filled with, traditionally?",
+      "options": [
+        "Chocolate only",
+        "Cream cheese",
+        "Jam (often plum jam)",
+        "Custard only"
+      ],
+      "correctIndex": 2,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Deptford_-_The_Storage_Shed_contains_boxes_of_plum_jam_to_be_shipped_to_France._Black_lines_on_the_rafters_are_from_the_loco_chimneys_passing_underneath.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "'Reibekuchen' is another name for what dish, popular in the Rhineland?",
+      "options": [
+        "Onion rings",
+        "Apple fritters",
+        "Cheese fritters",
+        "Potato pancakes"
+      ],
+      "correctIndex": 3,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Frische%2C_selbstgemachte_Reibekuchen-8786.jpg",
+      "imageAttribution": "Raimond Spekking / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "True or False: Germany has a strict beer purity law historically known as the 'Reinheitsgebot'.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Food: German Food",
+      "difficulty": "Easy",
+      "timeLimit": 10
+    },
+    {
+      "question": "What is 'Grünkohl', a traditional northern German winter dish made with what vegetable?",
+      "options": [
+        "Spinach",
+        "Kale",
+        "Broccoli",
+        "Cabbage"
+      ],
+      "correctIndex": 1,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4073/4903233504_e9e168f60e_b.jpg",
+      "imageAttribution": "\"Kale Chips\" by Laurel Fan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Pfefferkuchen' is similar to which other German Christmas treat?",
+      "options": [
+        "Stollen",
+        "Lebkuchen (gingerbread)",
+        "Berliner",
+        "Baumkuchen"
+      ],
+      "correctIndex": 1,
+      "category": "Food: German Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8612/16050734409_09cfcff923.jpg",
+      "imageAttribution": "\"Loveletter ✉️❤️ #lebkuchen #gingerbread #loveletter #love #heart #messageforyou #recipeonwihel #wihel #lastminutechristmaspresent #betterlatethannever #latergram\" by ppc1337 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'Baumkuchen', a traditional German layered cake?",
+      "options": [
+        "A fruit-filled tart",
+        "A flat sponge cake",
+        "A 'tree cake' baked in layers on a rotating spit",
+        "A cream-filled roll"
+      ],
+      "correctIndex": 2,
+      "category": "Food: German Food",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    }
+  ]
+}

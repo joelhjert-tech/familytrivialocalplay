@@ -1,0 +1,710 @@
+{
+  "id": "otq-geography-009",
+  "title": "Geography — Pack 9",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "This European island is situated in the North Atlantic Ocean, south of the Arctic Circle. Its largest city is Reykjavik.",
+      "options": [
+        "Iceland",
+        "Ireland",
+        "Greenland",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8591/16166994600_474ff70ed4_b.jpg",
+      "imageAttribution": "\"Iceland\" by Kamil Porembiński is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This European river originates in Germany and empties in the Black Sea via a delta.",
+      "options": [
+        "The Volga",
+        "The Danube",
+        "The Rhine",
+        "All of these"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4046/4183006710_acc74830e1_b.jpg",
+      "imageAttribution": "\"Budapest - April 2003 - Danube Waterfront\" by Gareth1953 All Right Now is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Italian climber, who was in the first expedition to reach Mount Everest without oxygen tanks, later became the first person to climb the summit alone.",
+      "options": [
+        "Reinhold Messner",
+        "Laurie Skreslet",
+        "Jerzy Kukuczka",
+        "Tim Macartney"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Reinhold_Messner_at_Frankfurt_Book_Fair_2017_%2826%29_%28cropped%29.jpg",
+      "imageAttribution": "\"Reinhold Messner at Frankfurt Book Fair 2017 (26) (cropped)\" by Ptolusque is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This North American river is also called Kaniatarowanenneh, which means big waterway in Mohawk.",
+      "options": [
+        "Saint Lawrence River",
+        "Rio Grande",
+        "Colorado",
+        "Ohio River"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7021/6838989047_e1d4616423_b.jpg",
+      "imageAttribution": "\"Sunset Over the Saint Lawrence River\" by Benson Kua is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This Russian volcano, located on the Kamchatka Peninsula, is one of the most active volcanoes on the planet.",
+      "options": [
+        "Elbrus",
+        "Anik Mountain",
+        "Sikhote-Alin",
+        "Avachinsky"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/%D0%A2%D1%80%D0%B8_%D0%B2%D1%83%D0%BB%D0%BA%D0%B0%D0%BD%D0%B0_%D1%81_%D0%B2%D0%B5%D1%80%D1%88%D0%B8%D0%BD%D1%8B_%D0%B3._%D0%9E%D1%81%D1%82%D1%80%D0%B0%D1%8F.jpg",
+      "imageAttribution": "NadezhdaKhaustova / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This U.S. state was nicknamed Vacationland, and the nickname is used on license plates.",
+      "options": [
+        "Hawaii",
+        "Maine",
+        "Nevada",
+        "California"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3551/3844124631_f68f623f11_b.jpg",
+      "imageAttribution": "\"The Bush Summer Home at Kennebunkport, Maine\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This US President was born in South Carolina although he lived in Tennessee when he became president.",
+      "options": [
+        "William Henry Harrison",
+        "Zachary Taylor",
+        "Andrew Jackson",
+        "Jimmy Carter"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/11/14130889_c8197fce2e_b.jpg",
+      "imageAttribution": "\"Andrew Jackson\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This active volcano, whose name means long mountain in Hawaiian, is one of the five peaks that form the Island of Hawaii.",
+      "options": [
+        "Cotopaxi",
+        "Mauna Loa",
+        "Mount Kea",
+        "Hekla"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7449/15820293033_1a3b08fb95_b.jpg",
+      "imageAttribution": "\"Mauna Loa Macadamia Nut & Chocolate Factory\" by Prayitno / Thank you for (12 millions +) view is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This artificial island, whose name literally means Pepper Islet, is part of the Oresund Bridge, connecting Denmark with Sweden.",
+      "options": [
+        "Peberholm",
+        "Kansai",
+        "Flakfortet",
+        "Palm Islands"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Oresund_bridge_from_peberholm.jpg",
+      "imageAttribution": "\"Oresund bridge from peberholm\" by Karrock is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This bridge, that spans the Tagus River, is the longest bridge in Europe.",
+      "options": [
+        "Vizcaya Bridge",
+        "Guadiana International Bridge",
+        "Vasco da Gama Bridge",
+        "Merida Bridge"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Vasco_da_Gama_Bridge_03.JPG",
+      "imageAttribution": "\"Vasco da Gama Bridge 03\" by Osvaldo Gago (OsvaldoGago) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This city is Kenyas capital and the most populous city in East Africa.",
+      "options": [
+        "Cape Town",
+        "Nairobi",
+        "Port Louis",
+        "Tripoli"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8769/17147441710_bd31141bc8_b.jpg",
+      "imageAttribution": "\"Y1A1055 Nairobi\" by Ninara is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This city is the capital of the Kingdom of Morocco.",
+      "options": [
+        "Suva",
+        "Yaounde",
+        "Tehran",
+        "Rabat"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7522/15561665430_8a86d9eaec_b.jpg",
+      "imageAttribution": "\"Ruelle rouge, Kasbah des Oudayas (Rabat, Maroc)\" by Carlos ZGZ is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "This city, located in Colorado, is the highest city in the United States.",
+      "options": [
+        "Vail",
+        "Leadville",
+        "Colorado Springs",
+        "Denver"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Lake_County_Colorado_Incorporated_and_Unincorporated_areas_Leadville_Highlighted.svg",
+      "imageAttribution": "\"Lake County Colorado Incorporated and Unincorporated areas Leadville Highlighted\" by Arkyan is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This city, situated on the River Vltava, is sometimes called the mother of cities, the city of a hundred spires and the golden city.",
+      "options": [
+        "Athens",
+        "Rome",
+        "Prague",
+        "Bucharest"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4186/34349046671_b83b0b3acd_b.jpg",
+      "imageAttribution": "\"Prague\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This country has more than 60% of worlds lakes due to its special drainage system.",
+      "options": [
+        "Australia",
+        "Russia",
+        "Canada",
+        "The USA"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2110/13156906733_27e2f04f8b_b.jpg",
+      "imageAttribution": "\"Canada\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This country, situated in North Europe, has almost 200 000 lakes - more than any other country in the world.",
+      "options": [
+        "Finland",
+        "Sweden",
+        "The Netherlands",
+        "Georgia"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4384/35705270533_6f9c5b255b_b.jpg",
+      "imageAttribution": "\"Lumikki, Rovaniemi, Finland\" by pom'. is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This densely populated valley in the state of Utah is enclosed by steep mountains in every direction except the northwest.",
+      "options": [
+        "St. Lawrence Valley",
+        "Livermore Valley",
+        "Las Vegas Valley",
+        "Salt Lake Valley"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1357/5105191931_8b4c986720_b.jpg",
+      "imageAttribution": "\"Mormon family, Great Salt Lake Valley.\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This dormant volcano, which is 66 km northeast of Tehran, is the symbol of Iranian resistance against foreign rule.",
+      "options": [
+        "Mount Hood",
+        "Krakatoa",
+        "Mount Damavand",
+        "Krafla"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4132/4989464291_0c4a95c200_b.jpg",
+      "imageAttribution": "\"Mount Damavand\" by Ninara is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This famous Latin maxim, which is the official motto of South Carolina, means While I breathe, I hope.",
+      "options": [
+        "Si quaeris peninsulam amoenam circumspice",
+        "Nil sine numine",
+        "Salus populi suprema lex esto",
+        "Dum spiro spero"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Window_at_Beverly_Unitarian_Church_showing_motto_%22Dum_Spiro_Spero%22.jpg",
+      "imageAttribution": "Jenright / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This famous exclamation, which has been attributed to ancient scientist Archimedes, is the official state motto of California.",
+      "options": [
+        "Excelsior!",
+        "Virtute et armis",
+        "Ad astra per aspera",
+        "Eureka"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Eureka_Inn%2C_Entrance_Hall.jpg",
+      "imageAttribution": "Frank Schulenburg / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This famous writer, whose house was at 17 Gough Square in London, said: When a man is tired of London, he is tired of life, for there is in London all life can afford.",
+      "options": [
+        "Charles Dickens",
+        "Dr Samuel Johnson",
+        "Thomas Chestre",
+        "Tomas John Dibdin"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2433/3672680073_41fea3dc37_b.jpg",
+      "imageAttribution": "\"statue of Dr Samuel Johnson in Lichfield Market Square\" by ell brown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This freshwater-lake island, with a surface area of 2,766 km², is the biggest on Earth.",
+      "options": [
+        "Islandlake",
+        "Ainslie",
+        "Manitoulin Island",
+        "Isle of Wight"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7560/15192484624_1f762f5688.jpg",
+      "imageAttribution": "\"Girls' hockey team, Gore Bay, Manitoulin Island, Ontario, 1921 / Équipe de hockey féminine de Gore Bay, sur l’île Manitoulin (Ontario), 1921\" by BiblioArchives / LibraryArchives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This is the fourth-largest island in the world, and it is home to 5% of the plant and animal species on the planet.",
+      "options": [
+        "Jamaica",
+        "Madagascar",
+        "Tasmania",
+        "Cuba"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Satellite_image_of_Madagascar_in_September_2003.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This is the largest European island, and the ninth-largest island on the planet.",
+      "options": [
+        "Sicily",
+        "Sardinia",
+        "None of these",
+        "Cyprus"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Piazza_Cavour%2C_urban_square_in_None%2C_Italy.jpg",
+      "imageAttribution": "K.Weise / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This is the largest island in the Mediterranean Sea, famous for one of the worlds most active volcanoes - Etna.",
+      "options": [
+        "Sicily",
+        "Crete",
+        "Sardinia",
+        "Corse"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/20101207-etna-full_%2814213006863%29.jpg",
+      "imageAttribution": "sikeliakali / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "This is the longest river in Asia and its Chinese name, Chang Jiang, is literally translated to Long River. The critically endangered Chinese River Dolphin and Chinese paddlefish live only in this river. It takes its source in the Qinghai Province, flows for 6,380km (3964miles) and finally empties into the East China Sea. What is the name of this river?",
+      "options": [
+        "Irtysh",
+        "Huai River",
+        "Yangtze",
+        "Mekong"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8592/16428011100_c075e80790_b.jpg",
+      "imageAttribution": "\"Ezhou / 鄂州 | crossing Yangtze / 过长江\" by toehk is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This is the lowest lake on Earth, situated at about 400 meters below sea level on the border between Israel and Jordan.",
+      "options": [
+        "Issyk-Kul",
+        "Balkhash",
+        "Urmia",
+        "Dead Sea"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8363/8342843981_2bd5228399_b.jpg",
+      "imageAttribution": "\"Dead Sea\" by krebsmaus07 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This is the sixth largest island in the world, and the largest island that is entirely in Indonesia.",
+      "options": [
+        "Sumatra",
+        "New Guinea",
+        "Java",
+        "Borneo"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Mud_Cow_Racing_-_Pacu_Jawi_-_West_Sumatra%2C_Indonesia.jpg",
+      "imageAttribution": "Rodney Ee / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "This is the third-largest island on the planet, and it is also known as Kalimantan.",
+      "options": [
+        "Bali",
+        "Borneo",
+        "Taiwan",
+        "Java"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Sapong_Sabah_Gereja-Sidang-Injil-Borneo-SIB-Sapong-05.jpg",
+      "imageAttribution": "CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This is the twelfth-longest river in the world. It runs through China, Myanmar, Thailand, Laos, Cambodia and Vietnam. There are various theories about the source and the exact length of the river because there are several effluents of it that are too difficult to explore. Due to the many rapids and waterfalls, as well as the extreme changes in the flow of the river, sailing is extremely difficult. What is the name of this river?",
+      "options": [
+        "Mekong",
+        "Saskatchewan",
+        "Angara",
+        "Brahmaputra"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Mountains_Mekong_river_and_dwellings_seen_from_Mount_Phou_Si_at_dusk_in_Luang_Prabang_Laos.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This island country whose capital is Nicosia is the third-largest Mediterranean island.",
+      "options": [
+        "Cyprus",
+        "Crete",
+        "Malta",
+        "Lesbos"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1949/45146872302_c89728492d_b.jpg",
+      "imageAttribution": "\"Cyprus | Zypern\" by Astro_Alex is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This island in the Pacific Ocean is surrounded by a lagoon and a barrier reef.",
+      "options": [
+        "Bora Bora",
+        "Cyprus",
+        "Thasos",
+        "Tupai"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/43/123030394_722e9b08a4_b.jpg",
+      "imageAttribution": "\"bb8404_013, Bora Bora, French Polynesia\" by jimg944 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This island is located in the Indian Ocean and is also known as Ceylon.",
+      "options": [
+        "Borneo",
+        "Taiwan",
+        "Sumatra",
+        "Sri Lanka"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Sri_Lankan_elephant_%28Elephas_maximus_maximus%29_female_and_young_6.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This island is one of Indonesias 33 provinces.",
+      "options": [
+        "Java",
+        "Sumatra",
+        "Bali",
+        "Lombok"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1514/24574245912_01372faf47_b.jpg",
+      "imageAttribution": "\"seen early in the morning in Bali, Indonesia\" by keulefm3 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "This island is the third largest in Indonesia, and is probably known for its coffee. It is also home to unique (and endangered) species of elephants, tigers, and rhinoceroses. It is also one of two islands which have indigenous orangutans.",
+      "options": [
+        "Timor",
+        "Sumatra",
+        "New Guinea",
+        "Celebes"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Mud_Cow_Racing_-_Pacu_Jawi_-_West_Sumatra%2C_Indonesia.jpg",
+      "imageAttribution": "Rodney Ee / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "This island is well known in scientific fields for being home of five percent of the worlds plant and animal species, with 80% of them unique to it. The island is also the fourth biggest on Earth, with population of about 17,500,000 people.",
+      "options": [
+        "Greenland",
+        "Madagascar",
+        "New Guinea",
+        "Tasmania"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Satellite_image_of_Madagascar_in_September_2003.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This island, also known as Formosa, is the largest island of the Republic of China.",
+      "options": [
+        "Matsu",
+        "Taiwan",
+        "Penghu",
+        "Honshu"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3700/10666619824_c284cac163_b.jpg",
+      "imageAttribution": "\"2013 IRONMAN Taiwan (89)\" by ideaphoto is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This island, located in the Caribbean Sea, is the largest island of an archipelago called Greater Antilles. The city of Havana is located on it.",
+      "options": [
+        "Cuba",
+        "Hispaniola",
+        "Haiti",
+        "Jamaica"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3730/32451193790_d807e943b1_b.jpg",
+      "imageAttribution": "\"Cuba\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This island, located north of Australia, is the second-largest island on the planet.",
+      "options": [
+        "Tasmania",
+        "New Guinea",
+        "South Island",
+        "Sri Lanka"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Indonesia_Maluku-Western_New_Guinea_location_map.svg",
+      "imageAttribution": "\"Indonesia Maluku-Western New Guinea location map\" by NordNordWest is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/de/deed.en/. (BY-SA)"
+    },
+    {
+      "question": "This island, on which the volcano Etna is situated, is the largest Mediterranean island.",
+      "options": [
+        "Sicily",
+        "Corsica",
+        "Rhodes",
+        "Sardinia"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/20101207-etna-full_%2814213006863%29.jpg",
+      "imageAttribution": "sikeliakali / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "This island, sometimes called island of inspiration, is part of a very large country, and has a unique fauna.",
+      "options": [
+        "Hawaii",
+        "Tasmania",
+        "Madagascar",
+        "Greenland"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Oryctolagus_cuniculus_Tasmania_2.jpg",
+      "imageAttribution": "JJ Harrison (https://www.jjharrison.com.au/) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This island, the second largest in the world, is shared by Indonesia and another country. Because of its impenetrable swamps, jungles and towering mountains, it wasnt explored by outsiders until the past 100 years, and new tribes of humans with stone-age societies are still being discovered in the interior.",
+      "options": [
+        "New Guinea",
+        "Flores",
+        "Celebes",
+        "Sumatra"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Indonesia_Maluku-Western_New_Guinea_location_map.svg",
+      "imageAttribution": "\"Indonesia Maluku-Western New Guinea location map\" by NordNordWest is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/de/deed.en/. (BY-SA)"
+    },
+    {
+      "question": "This military complex in North Carolina is one of the largest in the world and home to the 82 Airborne, the Golden Knights, and U.S. Army Special Operations Command.",
+      "options": [
+        "Fort Bragg",
+        "Fort Campbell",
+        "Fort Polk",
+        "Fort Dix"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Glass_Beach_Fort_Bragg_2.jpg",
+      "imageAttribution": "Jef Poskanzer / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "This multifunctional facility is located at 225 West Douglas, Wichita, Kansas.",
+      "options": [
+        "Exploration Place",
+        "None of these",
+        "Century II Convention center",
+        "Hyatt hotel"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3450/3351997271_baa93ddc2d_b.jpg",
+      "imageAttribution": "\"The Monastery of Na’akuto La’ab\" by A.Davey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This river flows through the southern part of England and passes through the capital of the country.",
+      "options": [
+        "The Avon",
+        "All of these",
+        "The Thames",
+        "The Mersey"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52473264493_8c0f3aa917_b.jpg",
+      "imageAttribution": "\"Grosvenor Railway Bridge Over The Thames (Looking Downstream) - London.\" by Jim Linwood is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This river is the longest in the United States, and it gave its name to one of the states.",
+      "options": [
+        "The Missouri River",
+        "The Mississippi River",
+        "The Alabama River",
+        "The Ohio River"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Missouri-River-Morning-Drone-Shot.webm",
+      "imageAttribution": "Cpinto23 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This tiny Caribbean island is shared by France and the Netherlands.",
+      "options": [
+        "St. Lucia",
+        "St. Mark",
+        "St. Martin",
+        "St. Bartholomew"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7019/6444142125_62766374b4_b.jpg",
+      "imageAttribution": "\"The Salisbury and Noel Coward Theatre - St Martin's Lane, London - Million Dollar Quartet\" by ell brown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This tree is a very important part of the Madagascar dry deciduous forests and six species of it are endemic to the island.",
+      "options": [
+        "All of these",
+        "Bottle tree",
+        "Monkey bread tree",
+        "Upside-down tree"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This volcano, which is the largest in Europe, is located on the largest island in the Mediterranean Sea.",
+      "options": [
+        "Mount Etna",
+        "Hekla",
+        "El Misti",
+        "Santorini"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5288/5345848429_bdff74b9a8_b.jpg",
+      "imageAttribution": "\"Italy-2747 - Mount Etna Fox\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This water body, which is South Americas largest freshwater lake, is the highest commercially navigable lake.",
+      "options": [
+        "Nyasa",
+        "Nicaragua",
+        "Titicaca",
+        "Michigan"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3621/3400119624_1b9e0513b2_b.jpg",
+      "imageAttribution": "\"Lake Titicaca from la Isla de Amantani\" by wallygrom is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Geography",
+  "theme": "Geography"
+}

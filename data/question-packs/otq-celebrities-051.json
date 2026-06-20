@@ -1,0 +1,696 @@
+{
+  "id": "otq-celebrities-051",
+  "title": "Celebrities — Pack 51",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "What is the name of the beach movie that starred Tony Curtis along with Claudia Cardinale and Sharon Tate?",
+      "options": [
+        "Who Was That Lady",
+        "Dont Make Waves",
+        "Sex and the Single Girl",
+        "The Great Race"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Malibu.jpg",
+      "imageAttribution": "The original uploader was Nerval at Turkish Wikipedia. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of the celebrity who starred in a hit show on Disney channel?",
+      "options": [
+        "Ashley",
+        "Lindsay",
+        "Hilary",
+        "Lizze Mcguire"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/St_Hilary%2C_St_Hilary_of_Poitiers_-_geograph.org.uk_-_7140829.jpg",
+      "imageAttribution": "Dave Kelly / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What is the name of the character played by Paul Newman in The Long Hot Summer?",
+      "options": [
+        "Butch Cassidy",
+        "Doug Roberts",
+        "Ben Quick",
+        "Luke Jackson"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8041/8012071286_fbb340d3c9_b.jpg",
+      "imageAttribution": "\"Ben Quick Ranch & Fort\" by Jeffrey Beall is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the character played by Tom Hanks in the movie Bachelor Party?",
+      "options": [
+        "Allen Bauer",
+        "Paul Edgecomb",
+        "Sam Baldwin",
+        "Rick Gasko"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of the character played by Tom Hanks in the movie Castaway?",
+      "options": [
+        "Carl Hanratty",
+        "Jimmy Dugan",
+        "Chuck Noland",
+        "Paul Edgecomb"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3780/9716631629_bcb6f5bf47_b.jpg",
+      "imageAttribution": "\"Chuck Noland\" by the_jetboy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the character played by Tom Hanks in the movie Joe Versus the Volcano?",
+      "options": [
+        "Joe Banks",
+        "Walter Fielding Jr.",
+        "Allen Bauer",
+        "Sam Baldwin"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Joe_Biden_meets_Ad_Melkert.jpg",
+      "imageAttribution": "Official White House Photo by David Lienemann / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of the character portrayed by Tom Cruise in the Mission: Impossible movie series?",
+      "options": [
+        "Ethan Hawke",
+        "Ray Ferrier",
+        "Jim Phelps",
+        "Ethan Hunt"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Fifty_years_in_camp_and_field%2C_diary_of_Major-General_Ethan_Allen_Hitchcock%2C_U.S.A.%3B_%28IA_fiftyyearsincamp02hitc%29.pdf",
+      "imageAttribution": "Hitchcock, Ethan Allen, 1798-1870\nCroffut, W. A. (William Augustus), 1835-1915, ed / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of the character portrayed by Tom Hanks in the movie Splash?",
+      "options": [
+        "Allen Bauer",
+        "Joe Banks",
+        "Rick Gasko",
+        "Walter Fielding Jr."
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/US_Navy_060428-N-2911P-014_U.S._Navy_Photographer%27s_Mate_1st_Class_Bart_Bauer_assigned_to_Fleet_Combat_Camera_Group_Pacific%2C_photographs_U.S._Army_Soldiers_from_the_Dark_Knights_of_Delta_Company_%28cropped%29.jpg",
+      "imageAttribution": "U.S. Navy photo by Photographer's Mate 2nd Class John T. Parker / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of the famous building in New York in which John Lennon lived until his death?",
+      "options": [
+        "Dakota Building",
+        "Nebraska Building",
+        "Wyoming Building",
+        "Nevada Building"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/43/98553522_928df46bca_b.jpg",
+      "imageAttribution": "\"Dakota Building\" by Diego3336 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the film in which Bill Murray had his first leading role?",
+      "options": [
+        "Caddyshack",
+        "Meatballs",
+        "Stripes",
+        "Tootsie"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4002/5076895324_eb95e268db_b.jpg",
+      "imageAttribution": "\"Spaghetti with Meatballs 02\" by TheCulinaryGeek is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the lipstick Courteney Cox designed for CARGO, a Canadian cosmetics company?",
+      "options": [
+        "Cox",
+        "Coco",
+        "Courteney",
+        "Cece"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of the production company, founded by Adam Sandler?",
+      "options": [
+        "Meat and Matzo",
+        "Billy Gilmore",
+        "Forever Farley",
+        "Happy Madison"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Happy_Madison_Critical_Reception_2012.png",
+      "imageAttribution": "\"Happy Madison Critical Reception 2012\" by Tonetta777 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the prostitute character that features in several songs by Iron Maiden?",
+      "options": [
+        "Elizabeth",
+        "Belle",
+        "Judith",
+        "Charlotte"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2732/4107241797_1041946d6c_b.jpg",
+      "imageAttribution": "\"Charlotte Skyline at Sunset\" by James Willamor is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the salad dressing company that Paul Newman founded?",
+      "options": [
+        "Newmans Dressings",
+        "Newmans Own",
+        "The Hustler",
+        "Pauls Dressings"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/114/299453696_152a5eb616_b.jpg",
+      "imageAttribution": "\"Newman's Own\" by mountaintidetech is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the science that studies China, Chinese history and Chinese culture?",
+      "options": [
+        "Chinology",
+        "Cynology",
+        "Sinology",
+        "Cinelogy"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Martin_Winter_-_Sinologe.jpg",
+      "imageAttribution": "\"Martin Winter - Sinologe\" by Rudolf H. Boettcher is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the national anthem of Argentina?",
+      "options": [
+        "Himno Nacional de Argentina",
+        "Hino Nacional Argentino",
+        "Hino Nacional de Argentina",
+        "Himno Nacional Argentino"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7728/26881131666_b9d44ed2f7.jpg",
+      "imageAttribution": "\"11 de mayo. Día del Himno Nacional Argentino\" by ANSESGOB is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the official language of Argentina?",
+      "options": [
+        "Spanish",
+        "Italian",
+        "Guaraní",
+        "German"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Spanish_Civil_War_-_Mass_grave_-_Est%C3%A9par%2C_Burgos.jpg",
+      "imageAttribution": "Mario Modesto Mata / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the official language of Austria?",
+      "options": [
+        "Swiss",
+        "German",
+        "Austrian",
+        "Tyrolean"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4109/5070963521_a990487699.jpg",
+      "imageAttribution": "\"German nurse\" by timefornurses is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the predominant religion in Argentina?",
+      "options": [
+        "The Church of Jesus Christ of Latter-day Saints",
+        "Islam",
+        "Protestantism",
+        "Roman Catholicism"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/55/110220977_a723435e57_b.jpg",
+      "imageAttribution": "\"Roman Catholicism\" by tinou bao is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the profession of Danny Thomas son?",
+      "options": [
+        "Doctor",
+        "Producer",
+        "Director",
+        "Painter"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/154/389718580_6fad850475_b.jpg",
+      "imageAttribution": "\"Kiefer Sutherland donates $600.23 to produce The 1 Second Film\" by the1secondfilm is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the profession of Jack Blacks parents?",
+      "options": [
+        "Marine biologist",
+        "Journalists",
+        "Rocket scientists",
+        "Dentists"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6069/6039783936_a8e17207ef_b.jpg",
+      "imageAttribution": "\"Chaos Communication Camp 2011: Rocket Scientists\" by gurke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the real birth name of rapper The Notorious B.I.G., also known as Biggie Smalls?",
+      "options": [
+        "Curtis Jackson",
+        "Sean Kingston",
+        "Shawn Carter",
+        "Christopher Wallace"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7130/7503749474_8549e525b8_b.jpg",
+      "imageAttribution": "\"Tupac Shakur at Madame Tussaud's New York\" by InSapphoWeTrust is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the real birth name of recording artist and actor Usher?",
+      "options": [
+        "William",
+        "Richard",
+        "Ulysses",
+        "Usher"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7011/6649802661_9fa91c7840_b.jpg",
+      "imageAttribution": "\"Unknown men in top hats (groom and ushers?) by Wakefield, 1 High Street, Ealing\" by whatsthatpicture is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What is the real name of RB singer and actress Aaliyah?",
+      "options": [
+        "Amelia",
+        "Allie",
+        "Alexandra",
+        "Aaliyah"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3244/2371112347_86812782be_b.jpg",
+      "imageAttribution": "\"Aaliyah Live on Jay Leno's Tonight Show in 2001\" by MboyoT is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the real name of singer and actress Fergie from Black Eyed Peas?",
+      "options": [
+        "Melanie",
+        "Michelle",
+        "Alicia",
+        "Stacy"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3454/3398556160_557bfa8dd4_m.jpg",
+      "imageAttribution": "\"Stacy Herbert\" by Stacy Herbert is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the real name of the character, known as The Bride in Quentin Tarantinos Kill Bill movies?",
+      "options": [
+        "Beatrix Kido",
+        "Jane Dough",
+        "Jane Smith",
+        "Laura Pete"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the relationship between actresses Jane Fonda and Bridget Fonda?",
+      "options": [
+        "Grandmother and granddaughter",
+        "Aunt and niece",
+        "Cousins",
+        "Mother and daughter"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4/6885550_e3e4f8af96_b.jpg",
+      "imageAttribution": "\"Aunt and Nieces\" by LesterSpence is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the stage name of popular English model Katie Price, born Katrina Amy Alexandria Alexis Infield?",
+      "options": [
+        "Jordan",
+        "Giselle",
+        "Tyra",
+        "Tyrese"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8510/8423857990_7c512f3441.jpg",
+      "imageAttribution": "\"Women refugees from Syria queue to register on arrival at the Za'atari camp in Jordan\" by DFID - UK Department for International Development is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the title of Don Rickles  very successful autobiography?",
+      "options": [
+        "The Don Rickles Project",
+        "Mr. One-Liner",
+        "Don Rickles, A Life",
+        "Rickles Book"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the title of Heath Ledgers last movie?",
+      "options": [
+        "The Imaginarium of Doctor Parnassus",
+        "Im Not There",
+        "The Dark Knight",
+        "Lords of Dogtown"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3497/3976304386_025fea049d_b.jpg",
+      "imageAttribution": "\"Tom Waits and Lily Cole // The Imaginarium of Doctor Parnassus // TIFF09\" by fightingtheboss is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the title of Hilary Duffs first full-length studio album?",
+      "options": [
+        "Hilary Duff",
+        "Denial",
+        "Dignity",
+        "Metamorphosis"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3034/2961651155_418d246f43.jpg",
+      "imageAttribution": "\"METAMORPHOSIS - Plum hand-rolled & metallic hand-painted leather beads necklace & copper accent beads\" by EraPhernalia Vintage . . . [''playin' hook-y''] ;o is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the title of the Aerosmith album which included the timeless hit, Dream On?",
+      "options": [
+        "Night in the Ruts",
+        "Get Your Wings",
+        "Aerosmith",
+        "Toys in the Attic"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3083/3140527836_184d0ccdfa_b.jpg",
+      "imageAttribution": "\"All Xbox 360 Guitar Hero Games World Tour, 3, 2, Aerosmith\" by PhilipRood.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the title of the song by Coolio that was featured in the movie Dangerous Minds, and won a Grammy Award?",
+      "options": [
+        "Storm in Paradise",
+        "Gangstas Paradise",
+        "Dangerous Minds",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3231/5861376626_9c0c2f652c_b.jpg",
+      "imageAttribution": "\"Green Mill Lounge (Gangsta's Paradise)\" by Cooperweb is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the title of the song by Elton John which contains these lyrics? And I want you to be my acrobat, I want you to be my lover Oh there were others who would treat you cruel....",
+      "options": [
+        "Lady Samantha",
+        "Little Jeannie",
+        "Amy",
+        "Tiny Dancer"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/62/170618279_8cdbed5719.jpg",
+      "imageAttribution": "\"Little Jeannie\" by JCHaywire is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the title of the song containing these lyrics? Tread on my face if you like little lady Turn me inside out if you have to baby But dont you cross me off your list I am young and I aint never been kissed Never been kissed by a lady called ______.",
+      "options": [
+        "Heather",
+        "Suzie",
+        "Samantha",
+        "Amy"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the title of the very first feature film in which Winona Ryder appeared?",
+      "options": [
+        "1969",
+        "Beetlejuice",
+        "Square Dance",
+        "Lucas"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5230/5554203701_124a75b3d1_b.jpg",
+      "imageAttribution": "\"Exhibition Chamber, Lucas Cave\" by Blue Mountains Library, Local Studies is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the unusual name of Mark Ruffalos wife?",
+      "options": [
+        "Moondance",
+        "Sunshine",
+        "Star",
+        "Sunrise"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52043975697_5f42755887_b.jpg",
+      "imageAttribution": "\"Sunrise at Ramp 25\" by CapeHatterasNPS is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What is true about The Bob Newhart Show?",
+      "options": [
+        "The expression Hi, Bob was said 256 times.",
+        "The expression Love that Bob! was said 199 times.",
+        "Bobs character has trouble relating to his teenage daughter.",
+        "Bobs character is sued for malpractice in his psychiatry practice."
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/The_Photographic_times_%28IA_photographictime4110unse%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is unusual about the Buffalo Springfield album Last Time Around?",
+      "options": [
+        "It had a scented innersleeve.",
+        "Three different versions were released.",
+        "It was released after the band broke up.",
+        "It contains no original songs."
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5229/5723817812_bd38ebc4bd_b.jpg",
+      "imageAttribution": "\"3's A Crowd - Christopher's Movie Matinee_LP Front (1968)\" by slagheap is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is unusual about the opening credits of the sitcom Newhart?",
+      "options": [
+        "They show a scene from an old Bob Newhart show",
+        "They show Bob living in Chicago.",
+        "They show Bob and Marcia driving to Vermont.",
+        "They show a scene from On Golden Pond."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What job did Ed McMahon take in Maine when he was 15?",
+      "options": [
+        "radio announcer",
+        "auctioneer",
+        "bingo caller",
+        "ranch hand"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/47/254111921_50e3592b54_b.jpg",
+      "imageAttribution": "\"Ed McMahon\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What job did George Clooney have before he started his film career?",
+      "options": [
+        "Battery tester",
+        "Veterinary assistant",
+        "Underwear salesman",
+        "Tree planter"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5197/7096326845_60c67163d4_b.jpg",
+      "imageAttribution": "\"Alfred Hitchcock's The 39 Steps\" by Huntington Theatre Company is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What job did Kirk Douglas have before he turned to acting?",
+      "options": [
+        "Wrestler",
+        "All of these",
+        "Newspaper boy",
+        "Gardener"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4043/4270799469_009ab3ecdb_b.jpg",
+      "imageAttribution": "\"Newspaper Boys\" by AfghanistanMatters is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What job did Madonna hold, soon after her arrival in New York City?",
+      "options": [
+        "Cashier at Dunkin Donuts",
+        "Transit Worker",
+        "Theater Usher",
+        "Bookkeeper"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What kind of character did Jack Nicholson portray in the movie Terms of Endearment?",
+      "options": [
+        "A fired C.E.O. of an Electronics company",
+        "A retired astronaut",
+        "A fired cattle rancher",
+        "A retired banker"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/ShannonLucid.jpeg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What kind of phobia has Aretha Franklin occasionally had?",
+      "options": [
+        "Fear of flying",
+        "Fear of heights",
+        "Fear of cats",
+        "Fear of graveyards"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/INFOGRAPHIE_-_PEUR_EN_AVION_%28Infographic_-_fear_of_flying%29.png",
+      "imageAttribution": "Globetrotting philo / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What kind of tattoo did Mariah Carey get on her lower back?",
+      "options": [
+        "A cloud",
+        "Roses",
+        "A butterfly",
+        "An angel"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1117/1313486913_e7a02ad07f.jpg",
+      "imageAttribution": "\"butterfly 3\" by Vicky Brock is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What kind of tattoo did actress Susan Sarandon get on her upper back?",
+      "options": [
+        "her childrens faces",
+        "her childrens initials",
+        "her childrens birth dates",
+        "her childrens fingerprints"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Susan_Sarandon%2C_Festival_de_Sitges_2017_%28cropped%29.jpg",
+      "imageAttribution": "\"Susan Sarandon, Festival de Sitges 2017 (cropped)\" by GuillemMedina is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What king of tattoo did Gisele Bundchen get done on the inside of her left wrist?",
+      "options": [
+        "Her mothers initials",
+        "A bunny",
+        "A star",
+        "A strawberry"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8152/7271324448_cab1afb512_b.jpg",
+      "imageAttribution": "\"Star Trails\" by gfhdickinson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What lessons did Elizabeth Taylor start taking when she was only three?",
+      "options": [
+        "Acting lessons",
+        "Ballet lessons",
+        "Singing lessons",
+        "Piano lessons"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Ernst_Ludwig_Kirchner_-_Dance_Training_-_80.27_-_Minneapolis_Institute_of_Arts.jpg",
+      "imageAttribution": "Ernst Ludwig Kirchner / Wikimedia Commons (Public domain)"
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

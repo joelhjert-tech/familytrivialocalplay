@@ -1,0 +1,676 @@
+{
+  "id": "otq-movies-005",
+  "title": "Movies — Pack 5",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Who was the director of the 1959 film Operation Petticoat?",
+      "options": [
+        "Frank Capra",
+        "Mel Brooks",
+        "Blake Edwards",
+        "Alfred Hitchcock"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/330/31321132804_71cea721a5_b.jpg",
+      "imageAttribution": "\"Blake Edwards\" by Chris Hunkeler is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Why do Joe and Jerry disguise themselves as women in the 1959 comedy movie Some Like It Hot?",
+      "options": [
+        "Because they have witnessed a murder",
+        "Because they have perpetrated a crime",
+        "Because they want to get closer to girls",
+        "Because they like wearing stockings and wigs"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/655/31893163200_64ba50f65b_b.jpg",
+      "imageAttribution": "\"Harry Potter and the Deathly Hallows 12 – Beetle the Bard’s Tale of the Deathly Hallows\" by Umm, Who? is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the 1960 movie Spartacus, the role of Roman general and politician Marcus Licinius Crassus was played by Peter Ustinov.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In which city is the apartment from the 1960 comedy movie The Apartment located?",
+      "options": [
+        "Rome",
+        "London",
+        "New York City",
+        "Paris"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/149/424710073_18f6701cea_b.jpg",
+      "imageAttribution": "\"New York City Public Library front\" by melanzane1013 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This Irish-born Grammy Award-winning actor played King Arthur in the1967 film Camelot, based on the 1960 Broadway musical.",
+      "options": [
+        "Richard Harris",
+        "Robert Goulet",
+        "Laurence Olivier",
+        "Richard Burton"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5349/8996773123_ec2c4d672f_b.jpg",
+      "imageAttribution": "\"Harry Potter - Richard Harris Dumbledore\" by Spielbrick Films is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1960 movie, directed by John Sturges, is an American remake of the Japanese movie  Shichinin no samurai?",
+      "options": [
+        "The Dirty Dozen",
+        "The Wild Bunch",
+        "The Magnificent Seven",
+        "The Great Escape"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6151/6258849294_2884dfc9bb_b.jpg",
+      "imageAttribution": "\"Godalming - Oct 2011 - The Magnificent Seven\" by Gareth1953 All Right Now is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actress won the Academy Awards for Best Actress for the 1960 movie BUtterfield 8?",
+      "options": [
+        "Bette Davis",
+        "Elizabeth Taylor",
+        "Greta Garbo",
+        "Audrey Hepburn"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1243/1096429080_9a53db4c07_b.jpg",
+      "imageAttribution": "\"Elizabeth Taylor\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What celebrated film director worked on the 1960 horror movie Psycho?",
+      "options": [
+        "Stanley Kubrick",
+        "Alfred Hitchcock",
+        "Milos Forman",
+        "Woody Allen"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4088/4953288994_2c94775544.jpg",
+      "imageAttribution": "\"Alfred Hitchcock Presents\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What relative of Norman Bates exists in his head as his alternate personality in the 1960 movie Psycho?",
+      "options": [
+        "His wife",
+        "His mother",
+        "His father",
+        "His sister"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3770/10551982864_0d7c490713_b.jpg",
+      "imageAttribution": "\"Felix and his mother\" by mhaller1979 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "James Cagneys last film was the 1961 Billy Wilder satire One, Two, Three.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The 1961 movie West Side Story was base on this play by William Shakespeare.",
+      "options": [
+        "A Midsummer Nights Dream",
+        "Othello",
+        "Much Ado About Nothing",
+        "Romeo and Juliet"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Romeo_and_juliet_brown.jpg",
+      "imageAttribution": "Ford Madox Brown / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This fabulous woman was the first actor to qualify for the category of the winners of an Oscar, an Emmy, a Tony, and a Grammy. She won her Oscar in 1961 for best Supporting Actress  for her role in a musical, set in New York City.",
+      "options": [
+        "Rita Moreno",
+        "Audrey Hepburn",
+        "Rita Hayworth",
+        "Natalie Wood"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Rita_Moreno_face.jpg",
+      "imageAttribution": "\"Rita Moreno face\" by John Ferguson is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What character did Paul Newman portray in the 1961 movie The Hustler?",
+      "options": [
+        "Bowling player",
+        "Pool player",
+        "Baseball player",
+        "Chess player"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4033/4266560223_b8fff6b057_b.jpg",
+      "imageAttribution": "\"Pool player Jacko\" by JohnSeb is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Hollywood actress appeared in the 1961 movie Judgment at Nuremberg?",
+      "options": [
+        "Marlene Dietrich",
+        "Grace Kelly",
+        "Greta Garbo",
+        "Audrey Hepburn"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2014/1547775492_a3ef0f719a.jpg",
+      "imageAttribution": "\"Marlene Dietrich (1901-1992)\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "During what historical period is the 1962 movie To Kill a Mockingbird set?",
+      "options": [
+        "The Great Depression",
+        "The Vietnam War",
+        "The Jazz Age",
+        "The Second World War"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3059/2882358170_f0e6ae5806.jpg",
+      "imageAttribution": "\"Great Depression\" by Koshyk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Ernest Borgnine portrayed Lt. Quinton McHale on The Phil Silvers Show from 1962-1966.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The original version of Cape Fear was released in 1962.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "What British film director, born in Shanghai, China, directed three, including the first in the series of James Bond movies - Dr. No (1962), From Russia with Love (1963), and Thunderball (1965)?",
+      "options": [
+        "Guy Hamilton",
+        "John Glen",
+        "Lewis Gilbert",
+        "Terence Young"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Terence_Young_c.2019_%2840876045943%29_%28cropped%29.jpg",
+      "imageAttribution": "\"Terence Young c.2019 (40876045943) (cropped)\" by Andre Forget - Andrew Scheer is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "What actor portrayed Thomas Edward Lawrence in the 1962 movie Lawrence of Arabia?",
+      "options": [
+        "Alec Guinness",
+        "Anthony Quinn",
+        "Peter OToole",
+        "Omar Sharif"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5723/21914546569_dd3ea97d63_b.jpg",
+      "imageAttribution": "\"Lawrence of Arabia ( 1962 )\" by Prayitno / Thank you for (12 millions +) view is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What animal does Jane put in her sisters dish in the 1962 movie What Ever Happened to Baby Jane??",
+      "options": [
+        "Rat",
+        "Frog",
+        "Cockroach",
+        "Snake"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/23/25189523_366dd3f7ef_b.jpg",
+      "imageAttribution": "\"Mama Rat\" by enlewof is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What legendary singer and actor starred in the 1962 Cold War movie The Manchurian Candidate?",
+      "options": [
+        "Gene Kelly",
+        "Elvis Presley",
+        "Fred Astaire",
+        "Frank Sinatra"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/95/211213392_9290a30f69_b.jpg",
+      "imageAttribution": "\"Frank Sinatra\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of Scouts family in the 1962 classic To Kill a Mockingbird?",
+      "options": [
+        "McKinney",
+        "Mannete",
+        "Oswald",
+        "Finch"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Fringilla_coelebs_chaffinch_male_edit2.jpg",
+      "imageAttribution": "MichaelMaggs – Edited (sharpened, down-sampled, contrast corrected, noise removed) by: Arad / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "When did the The Longest Day war drama come out?",
+      "options": [
+        "1959",
+        "1962",
+        "1963",
+        "1964"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who directed the first Bond movie, Doctor No, in 1962?",
+      "options": [
+        "Peter R. Hunt",
+        "Terence Young",
+        "Guy Hamilton",
+        "John Glen"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Terence_Young_c.2019_%2840876045943%29_%28cropped%29.jpg",
+      "imageAttribution": "\"Terence Young c.2019 (40876045943) (cropped)\" by Andre Forget - Andrew Scheer is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "What does Professor Julius Kelp transform into in the 1963 comedy movie The Nutty Professor?",
+      "options": [
+        "A voluptuous woman",
+        "A dog",
+        "A smooth womanizer",
+        "A hamster"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4179/34213862230_7e1442a5fb_b.jpg",
+      "imageAttribution": "\"Nymphea girl\" by Gael Varoquaux is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What legendary Hollywood actress portrayed Queen Cleopatra in the 1963 movie Cleopatra, one of the most expensive movies in history?",
+      "options": [
+        "Ginger Rogers",
+        "Greta Garbo",
+        "Marilyn Monroe",
+        "Elizabeth Taylor"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1243/1096429080_9a53db4c07_b.jpg",
+      "imageAttribution": "\"Elizabeth Taylor\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of birds are the villains in Alfred Hitchcocks 1963 movie The Birds?",
+      "options": [
+        "Sparrows and robins",
+        "Seagulls and crows",
+        "Parrots and canaries",
+        "Falcons and hawks"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5223/5616343823_88a216cff1_b.jpg",
+      "imageAttribution": "\"Eagle chased by seagull and crow\" by alexfiles is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What year was the movie The Great Escape released?",
+      "options": [
+        "1965",
+        "1964",
+        "1962",
+        "1963"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who played the part of Julius Caesar in the 1963 movie Cleopatra, directed by Joseph L. Mankiewicz?",
+      "options": [
+        "Rex Harrison",
+        "Richard Burton",
+        "Charlton Heston",
+        "Roddy McDowell"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Rex_Harrison_Allan_Warren.jpg",
+      "imageAttribution": "Allan warren / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Woody Allens black-and-white movie Stardust Memories parodies the 1963 movie 8½ by this European director.",
+      "options": [
+        "Ingmar Bergman",
+        "Bernardo Bertolucci",
+        "Francois Ozon",
+        "Federico Fellini"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Photo_Brunella_Bovo_in_a_scene_from_Lo_sceicco_bianco%2C_a_1952_film_directed_by_Federico_Fellini_1952_-_Touring_Club_Italiano_04_1437.jpg",
+      "imageAttribution": "\"Brunella Bovo in a scene from Lo sceicco bianco, a 1952 film directed by Federico Fellini\" by Unknown authorUnknown author is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "According to the ending credits of the movie Animal House, Boon and Katy got married in 1964 and divorced in what year?",
+      "options": [
+        "1967",
+        "1965",
+        "1971",
+        "1969"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Henry Grace played General Eisenhower in The Longest Day. Which statement about him is untrue?",
+      "options": [
+        "Grace had portrayed Eisenhower in two other war movies before 1964.",
+        "Grace was never an actor until this movie.",
+        "Zanuch considered using Eisenhower to play himself.",
+        "The Germans never figured that Eisenhower would be in charge of the attack."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How long was Mel Brooks married to his second wife?",
+      "options": [
+        "1964 - 2000",
+        "1964 - 2005",
+        "1964-1965",
+        "1964 - 2009"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Mel_Brooks.jpg",
+      "imageAttribution": "\"Mel Brooks\" by Towpilot is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Johnny graduated from Hollywood High School in 1964.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The semi-autobiographical short stories which A Christmas Story was based on were originally published in what magazine in 1964-1966?",
+      "options": [
+        "Saturday Evening Post",
+        "Playboy",
+        "Hustler",
+        "Life"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/205/493933478_39b165308b_b.jpg",
+      "imageAttribution": "\"Latin Playboys - Dose\" by Marco Raaphorst is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "These lines can be heard in what 1964 movie starring Sean Connery? Mei-Lei: Can I do anything for you, Mr. Bond? James Bond: Uh, just a drink. A martini, shaken, not stirred.",
+      "options": [
+        "Goldfinger",
+        "Thunderball",
+        "The Man with the Golden Gun",
+        "Quantum of Solace"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7504/16023559546_f138e24f13_b.jpg",
+      "imageAttribution": "\"Goldfinger Bodypainting\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This actor, who portrayed Mr. McCardle, Juror #9 in 12 Angry Men, passed away in 1964 after a brilliant career in early television and motion pictures.",
+      "options": [
+        "Joseph Sweeney",
+        "John Fiedler",
+        "Ed Begley",
+        "Jack Warden"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Coat_of_arms_of_James_Joseph_Sweeney.svg",
+      "imageAttribution": "\"Coat of arms of James Joseph Sweeney\" by Linestamp is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "This villain from a 1964 Bond movie ranks #49 on AFIs list of the 50 top villains.",
+      "options": [
+        "Auric Goldfinger",
+        "Dr. No",
+        "Blofield",
+        "The Russians"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3547/3438520135_ab99d7f4fa_b.jpg",
+      "imageAttribution": "\"Goldfinger\" by Steve Snodgrass is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What pathological phobia does Marnie have in Alfred Hitchcocks 1964 movie Marnie?",
+      "options": [
+        "Color red",
+        "All of these",
+        "Men",
+        "Thunderstorms"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the director of the 1964 comedy movie Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb?",
+      "options": [
+        "Steven Spielberg",
+        "Alfred Hitchcock",
+        "Stanley Kubrick",
+        "Martin Scorsese"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3020/3075592257_e8d39d15f0_b.jpg",
+      "imageAttribution": "\"Stanley Kubrick: Lingerie model smoking in an office, Chicago, 1949\" by trialsanderrors is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "El Dorado stars actors such as James Caan, Robert Mitchum and John Wayne. Shooting of the movie started in late 1965 with the release following in this year.",
+      "options": [
+        "1967",
+        "1966",
+        "1965",
+        "1975"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1965 this American singer and actress won her first Tony for her work on Flora the Red Menace. Her Oscar came in 1972 for Cabaret.",
+      "options": [
+        "Judy Garland",
+        "Rita Moreno",
+        "Liza Minelli",
+        "Madelyn Kahn"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5252/5508565349_f95963b63e.jpg",
+      "imageAttribution": "\"Liza Minelli (1975)\" by Iberia Airlines is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the 1965 movie, Thunderball, James Bond is sent to what city, to make contact with Domino?",
+      "options": [
+        "Nassau",
+        "Trinidad",
+        "Honolulu",
+        "Macau"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7261/7109374535_c4ce6045ed_b.jpg",
+      "imageAttribution": "\"Nassau - Four Cruise Ships\" by roger4336 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the 1965 movie, Thunderball, how many atomic bombs are stolen from the jet fighter that disappears from radar?",
+      "options": [
+        "One",
+        "Two",
+        "None",
+        "Three"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2908/14223350131_387ee3a75b_b.jpg",
+      "imageAttribution": "\"The Family Picture : Parents and Two Daughters\" by Faisal Akram Ether is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This street parade, seen in the 1965 film, Thunderball, helps Bond elude his pursuers.",
+      "options": [
+        "Holiputra",
+        "Agawinti",
+        "Junkanoo",
+        "Milabudu"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Junkanoo.jpg",
+      "imageAttribution": "\"Junkanoo\" is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who sang the theme song to 1965 James Bond movie, Thunderball?",
+      "options": [
+        "Dean Torrence",
+        "Tom Jones",
+        "Englebert Humperdinck",
+        "Paul Anka"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Sir_Tom_Jones_at_The_Queen%27s_Birthday_Party_%28cropped%29.jpg",
+      "imageAttribution": "\"Sir Tom Jones at The Queen's Birthday Party (cropped)\" by Raph_PH is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "William Friedkin moved to Hollywood in 1965. In 1967 he released his first feature, Good Times, starring this famous duo.",
+      "options": [
+        "Sonny and Cher",
+        "The Captain and Tennille",
+        "Diana Ross and Marvin Gaye",
+        "Elvis Presley and Nancy Sinatra"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Sonny-and-Cher.jpg",
+      "imageAttribution": "\"Sonny-and-Cher\" by Peter Denton is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the 1966 movie Batman, based on the ABC TV series, all but one of the villains listed were played by the TV series actors/actresses. Which character was not played by one of the original actors?",
+      "options": [
+        "Penguin",
+        "Riddler",
+        "Joker",
+        "Catwoman"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7145/6500927451_478507c7d0.jpg",
+      "imageAttribution": "\"Catwoman's Lair\" by Masked Builder is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the 1966 movie The Good, the Bad and the Ugly, the gold is buried in an unmarked grave next to the grave of Arch Stanton.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Prior to becoming a famous director, he was a member of one of the top comedy duos of the 1960s. His first big movie Whos Afraid of Virginia Woolf (1966) was followed by The Graduate (1967).",
+      "options": [
+        "Mike Nichols",
+        "Don Siegel",
+        "Sike Jonze",
+        "Paul Greengrass"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Mike_Nichols_Funny_Face.jpg",
+      "imageAttribution": "\"Mike Nichols Funny Face\" by Stanley_Donen_(left)_interviewed_by_Mike_Nichols.jpg: Adam Schartoff derivative work: Reclus is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

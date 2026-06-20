@@ -1,0 +1,302 @@
+{
+  "id": "counter-strike-trivia",
+  "title": "Counter-Strike",
+  "description": "20 questions about tactical squads, bomb sites, and competitive maps. Images: CC-licensed photos via Wikimedia Commons/Openverse where available.",
+  "category": "Science, Tech & Gaming",
+  "subcategory": "Gaming",
+  "theme": "Counter-Strike",
+  "questions": [
+    {
+      "question": "What are the two main opposing teams in Counter-Strike?",
+      "options": [
+        "Red Team and Blue Team",
+        "Police and Gangsters",
+        "Terrorists and Counter-Terrorists",
+        "Marines and Aliens"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Easy",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the classic game mode 'Defuse,' what must Counter-Terrorists prevent Terrorists from doing?",
+      "options": [
+        "Planting and detonating a bomb",
+        "Stealing a vehicle",
+        "Rescuing hostages",
+        "Capturing a flag"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/8364/8362657982_7bec5cea91_b.jpg",
+      "imageAttribution": "\"Ramsgate Wind Tunnels,Air Raid Tunnels, by Dan Hogben (17)\" by Disco-Dan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which iconic rifle, known for its high damage and distinctive wooden stock, is a favored Terrorist-side weapon for long-range engagements?",
+      "options": [
+        "M4A4",
+        "MP5",
+        "Desert Eagle",
+        "AK-47"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3638/3590665627_6fefb92c3f_b.jpg",
+      "imageAttribution": "\"AK-47 Assault Rifle\" by brian.ch is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of the classic competitive map set in an Italian-style town, with one bomb site near a clock tower and another near a marketplace?",
+      "options": [
+        "de_nuke",
+        "de_dust2",
+        "cs_office",
+        "de_inferno"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/6042/6309091252_a91bf83d0b_b.jpg",
+      "imageAttribution": "\"LAVERDA 750. ITALIAN FOUR STROKE TWIN.1970s\" by ronsaunders47 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What economic mechanic in Counter-Strike requires players to manage money earned from kills and round outcomes to purchase weapons each round?",
+      "options": [
+        "Loot Crates",
+        "Experience Leveling",
+        "Skill Points",
+        "The Buy Menu / Economy System"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Medium",
+      "timeLimit": 20
+    },
+    {
+      "question": "Counter-Strike originated as a community-made modification for which game?",
+      "options": [
+        "Half-Life",
+        "Quake II",
+        "Doom",
+        "Unreal Tournament"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3291/3080617459_ece21bed8e_b.jpg",
+      "imageAttribution": "\"Half-Life\" by Long Zheng is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is the name of the game mode where Counter-Terrorists must escort hostages to a designated rescue zone?",
+      "options": [
+        "Hostage Rescue",
+        "Defuse",
+        "Demolition",
+        "Arms Race"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Training_scene_of_the_hostage_rescue_operators_of_the_Kumamoto_Prefectural_Police.png",
+      "imageAttribution": "\"Training scene of the hostage rescue operators of the Kumamoto Prefectural Police\" by Kumamoto Prefectural Police is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "question": "Which grenade type creates a temporary visual obstruction by filling an area with thick smoke?",
+      "options": [
+        "Incendiary Grenade",
+        "Flashbang",
+        "HE Grenade",
+        "Smoke Grenade"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/3252/3042217512_d13dc20c3a_b.jpg",
+      "imageAttribution": "\"Preparing to Throw a Smoke Grenade\" by włodi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which grenade type temporarily blinds and deafens players caught in its effect radius?",
+      "options": [
+        "Flashbang",
+        "Molotov",
+        "Decoy Grenade",
+        "Smoke Grenade"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/3020/2495979891_93d58bba0c_b.jpg",
+      "imageAttribution": "\"Flashbang no solicitors sign (observe footnote)\" by mmechtley is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "In a standard competitive Counter-Strike match, how many players are typically on each team?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Medium",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which weapon category includes the AWP, prized for its high one-shot-kill potential at long range?",
+      "options": [
+        "Submachine Gun",
+        "Shotgun",
+        "Pistol",
+        "Sniper Rifle"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/3484/3872495431_800fb8afd3_b.jpg",
+      "imageAttribution": "\"Snayperskaya Vintovka Dragunova a.k.a Dragunov Sniper Rifle\" by brian.ch is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which piece of equipment protects a player from instant headshot kills in addition to body armor?",
+      "options": [
+        "Helmet",
+        "Night Vision Goggles",
+        "Heavy Vest",
+        "Gas Mask"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2191/1937831204_9e860e482b.jpg",
+      "imageAttribution": "\"F-35 Joint Strike Fighter Developmental Pilot Helmet\" by Image Editor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "When a player is eliminated during a round, what typically happens to their weapons?",
+      "options": [
+        "They transfer to a random teammate",
+        "They are automatically returned to the buy menu",
+        "They drop on the ground for others to pick up",
+        "They are permanently destroyed"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/2696/4461926966_bcf17f3248_b.jpg",
+      "imageAttribution": "\"The intelligent White-necked Ravens know where climbers have lunch and wait for food\" by Jorge Lascar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the term for the designated safe period at the start of a round when players can purchase weapons and equipment?",
+      "options": [
+        "Buy Time",
+        "Prep Phase",
+        "Loadout Window",
+        "Freeze Time"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4716/39695110975_e29a0b246c_b.jpg",
+      "imageAttribution": "\"BUYING TIME\" by Galantucci Alessandro is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which iconic Counter-Strike map is set in a desert compound featuring two bomb sites connected by a long central corridor?",
+      "options": [
+        "de_aztec",
+        "de_dust2",
+        "de_train",
+        "de_inferno"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/3395/3575070443_aa5ba03781_b.jpg",
+      "imageAttribution": "\"Bar counter - London Hotel, Balmain East NSW\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Counter-Strike was originally created by Minh 'Gooseman' Le and Jess Cliffe before being acquired by which company?",
+      "options": [
+        "Activision",
+        "Valve",
+        "id Software",
+        "Epic Games"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/3133/3080615755_cc4aca4975_b.jpg",
+      "imageAttribution": "\"Valve Software\" by Long Zheng is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "In the classic competitive format, what number of round wins is traditionally required to win a full match?",
+      "options": [
+        "10",
+        "12",
+        "16",
+        "20"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    },
+    {
+      "question": "What is the common term for the explosive device that Terrorists plant and Counter-Terrorists must defuse?",
+      "options": [
+        "C4",
+        "Mine",
+        "Dynamite",
+        "Grenade"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/English_Opening_1._c4_chess_opening.png",
+      "imageAttribution": "Dom32628 / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Which powerful semi-automatic pistol, known for high damage and recoil, is commonly nicknamed the 'Deagle'?",
+      "options": [
+        "Desert Eagle",
+        "P250",
+        "Five-SeveN",
+        "Tec-9"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/DesertEagle_50AE.jpg",
+      "imageAttribution": "Bobbfwed / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which incendiary throwable creates a spreading fire that damages players who walk through it?",
+      "options": [
+        "Smoke Grenade",
+        "Flashbang",
+        "Molotov / Incendiary Grenade",
+        "Decoy Grenade"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Counter-Strike",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Training_bijstandseenheid_12_%28molotov_zoom%29.jpg",
+      "imageAttribution": "Ministerie van Defensie / Wikimedia Commons (CC BY-SA 4.0)"
+    }
+  ]
+}

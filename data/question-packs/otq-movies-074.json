@@ -1,0 +1,696 @@
+{
+  "id": "otq-movies-074",
+  "title": "Movies — Pack 74",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "What was the name of the deity whose statue Achilles beheaded in the film Troy?",
+      "options": [
+        "Aphrodite",
+        "Zeus",
+        "Apollo",
+        "Hercules"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48230363551_c3153ffc9a_b.jpg",
+      "imageAttribution": "\"Armstrong and Aldrin during Apollo 11 landing rehearsal\" by Apollo Image Gallery is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What was the name of the featured family in the film My Big Fat Greek Wedding?",
+      "options": [
+        "Melcuri",
+        "Zorba",
+        "Vaidalos",
+        "Portokalos"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7186/7102347671_b4ceaab41d_b.jpg",
+      "imageAttribution": "\"Les 3 Brasseurs Montréal\" by Serge Melki is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the fictional early 19th century Swiss family who was shipwrecked on a desert island in the south Pacific?",
+      "options": [
+        "Mills",
+        "Carouso",
+        "Robinson",
+        "Parkinson"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/185/464340873_81738e2a30_b.jpg",
+      "imageAttribution": "\"Meet The Robinsons in 3D\" by rabsteen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the fishing vessel used in the attempts to catch the great white shark in the movie Jaws?",
+      "options": [
+        "Shark Catcher",
+        "The Pacific Princess",
+        "The SS Minnow",
+        "The Orca"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2319/2190700451_7fb6d9f35a_b.jpg",
+      "imageAttribution": "\"Killer Whale (Orcinus orca)\" by Franco Folini is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the high school in the movie Porkys which Pee Wee and the other boys attended?",
+      "options": [
+        "Seward County",
+        "Sandy Beach",
+        "Angel Beach",
+        "Palm County"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/791/41445499272_09d43d9c07_b.jpg",
+      "imageAttribution": "\"“‘This is about the human cost of war’: Los Angeles beach goers are reminded about sacrifices for independence by memorial” ⚖️\" by anokarina is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the high school that Carrie White attended in the 70s movie Carrie?",
+      "options": [
+        "Berkowitz High School",
+        "Manson High School",
+        "Bates High School",
+        "Wilkes High School"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7652/16551897217_2ee2d7c10a.jpg",
+      "imageAttribution": "\"'Aladdin' earned best-ever label, Irlam panto 1957.\" by Irlam,Cadishead,Rixton with Glazebrook old photos is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the main terrorist played by Alan Rickman in Die Hard?",
+      "options": [
+        "Karl Evans",
+        "Hans Gruber",
+        "Jorge Schuman",
+        "James Lolskan"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2243/2166043834_2e28c673c9.jpg",
+      "imageAttribution": "\"Hans Gruber\" by HeatherLWilliams is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the man who ran the neighbourhood the boys lived in in the film Sleepers?",
+      "options": [
+        "King Lenny",
+        "King Benny",
+        "Lucky Lucifer",
+        "Lucky Luciano"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/%28Portrait_of_Benny_Goodman%2C_400_Restaurant%2C_New_York%2C_N.Y.%2C_ca._July_1946%29_%28LOC%29_%284976474143%29.jpg",
+      "imageAttribution": "The Library of Congress / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the name of the motel where Tina Turner stayed after she left Ike Turner in the hotel room?",
+      "options": [
+        "The Ramada Inn",
+        "Super 8",
+        "Days Inn",
+        "Motel 6"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Hotel_Connaught_WLM2012.JPG",
+      "imageAttribution": "MRDXII / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What was the name of the planet that Ripley landed on in Alien 3?",
+      "options": [
+        "Auriga 5",
+        "Saturn 3",
+        "Nostromo 121",
+        "Fiorina 161"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Aerial_photographs_2010-by-RaBoe-45.jpg",
+      "imageAttribution": "© Ra Boe / Wikipedia  \n\nCreate the proper attribution for your usage by clicking on this button!\n\n This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Germany license.Attribution: Ra Boe / Wikipedia\nYou are free:\nto share – to copy, distribute and transmit the work\nto remix – to adapt the work\nUnder the following conditions:\nattribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\nshare alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/3.0/de/deed.enCC BY-SA 3.0 deCreative Commons Attribution-Share Alike 3.0 detruetrue\nInternet: Titel Foto: Ra Boe / Wikipedia, Original; Lizenz: CC by-sa 3.0\nPrint: Titel Foto: Ra Boe / Wikipedia,  Lizenz: CC by-sa 3.0\n\n \nI have published this image as author Ra Boe under the \"CC-BY-SA-3.0\" in Wikipedia. This means that free, commercial usage outside of Wikipedia is permitted under the following licence terms: \n\nOnline media:\nThe author \" RaBoe/Wikipedia \" is named\nA weblink to the original image is provided: //commons.wikimedia.org/wiki/File:Aerial_photographs_2010-by-RaBoe-45.jpg\nA copy of, or the Uniform Resource Identifier (https://creativecommons.org/licenses/by-sa/3.0/de/legalcode) for, this License with every copy\nPrint media:\nThe author \" RaBoe/Wikipedia\" is named\nA copy of, or the Uniform Resource Identifier (https://creativecommons.org/licenses/by-sa/3.0/de/legalcode) for, this License with every copy\nPlease send me a specimen copy or the URL of the website where the image is used. \nPlease write an email to raboe001-at-web.de, if you \n\nneed the image in a higher resolution\nneed my postal address for sending a specimen copy\nhave further questions about the terms of the licence\nPS: In case of refusal of the above terms the author reserves the right to take legal action. \nThis license and the rights granted hereunder will terminate automatically upon any breach by you of the terms of this license. In this case the author reserves to demand declaration to cease and desist, and compensation (according to the MFM fee references currently in force). Any of the above conditions can be waived if you get permission from the copyright holder.\n\n \n\n\nFoto selbst aufgenommen mit Nikon-D50: Objektiv Tamron 18 - 250 mmvon Wikipedia-User: Ra Boe\nThis photo was taken with an Nikon-D50:, Objective Tamron 18 - 250 mm by Wikipedia user: Ra Boe / Wikimedia Commons (CC BY-SA 3.0 de)"
+    },
+    {
+      "question": "What was the name of the recently deceased family who finally had to realise that they were dead in the movie Beetlejuice?",
+      "options": [
+        "Maitland",
+        "Giordano",
+        "Deitz",
+        "Donovan"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3828/9596707162_58f237692c_b.jpg",
+      "imageAttribution": "\"High Street, Maitland, N.S.W.\" by maitland.city library is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What was the name of the school bus driver in the movie Princess Protection Program?",
+      "options": [
+        "Alyssa",
+        "Gwen",
+        "Helga",
+        "Helen"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Love_of_Paris_and_Helen_by_Jacques-Louis_David.jpg",
+      "imageAttribution": "Jacques-Louis David / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the name of the single parent family in the dramatic movie Pay It Forward?",
+      "options": [
+        "McKinney",
+        "Travis",
+        "Wellington",
+        "Parkinson"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5758/20845706206_4710a4172b_b.jpg",
+      "imageAttribution": "\"Kevin McKinney Acoustic, Shelley King Band, and Andy Macintyre at One-2-One Bar\" by MarkScottAustinTX is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the song played at the beginning of Rocky IV?",
+      "options": [
+        "Eye of the Lion",
+        "Eye of the Tiger",
+        "Eye of the Panther",
+        "Eye of the Lizard"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7352/8980755470_b9e4ecd7ec_b.jpg",
+      "imageAttribution": "\"Eye of the Tiger\" by Jaf-Photo is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the structure/statue in the film Cars, that McQueen dragged around town, ripping up the streets?",
+      "options": [
+        "Stanford",
+        "Stanley",
+        "Billy Joe",
+        "Bob"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/StanleyAndNut.jpg",
+      "imageAttribution": "Taspictures / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What was the name of the town featured in the movie Blazing Saddles?",
+      "options": [
+        "Brick Ville",
+        "Rock Ville",
+        "Rock Ridge",
+        "Stone Ridge"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3270/2589535463_fd2db2e65f_b.jpg",
+      "imageAttribution": "\"Deborah Sampson Gannett at Rock Ridge Cemetery[...]\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the wagon cook in the western series Rawhide?",
+      "options": [
+        "Pete",
+        "Rowdy",
+        "Wishbone",
+        "Charley Grub"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3168/5794905716_71ce802aa9_b.jpg",
+      "imageAttribution": "\"wishbone spiral\" by paul bica is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the number of the bowling lane Rosie bowled in in the movie Princess Protection Program?",
+      "options": [
+        "6",
+        "18",
+        "4",
+        "15"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the occupation of Steve Martins character in the comedy film Planes, Trains  Automobiles?",
+      "options": [
+        "Advertising executive",
+        "Attorney",
+        "Director of sales",
+        "Doctor"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/727/22610824274_4c8ca36203_b.jpg",
+      "imageAttribution": "\"Carlo Salvioni, Director of Sales and Marketing, IMS health\" by Frontiers Conferences is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the original title of  the movie Dont Tell Mom the Babysitters Dead?",
+      "options": [
+        "The Real World",
+        "Fast Food Family",
+        "Wheres the Babysitter",
+        "Summer Vacation"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4/8648226_9a2133eba1_b.jpg",
+      "imageAttribution": "\"GoogleMaps Satellite View Real-World-Mix\" by kokogiak is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the other name of Doc Hudson, an ex-racecar in the movie Cars?",
+      "options": [
+        "Guido",
+        "The Hudson Hornet",
+        "The Horton Hornet",
+        "Lightning McQueen"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/%2752_Hudson_Hornet_%28MIAS_%2716%29.jpg",
+      "imageAttribution": "Bull-Doser / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the planes destination in the film Snakes on a Plane?",
+      "options": [
+        "Bali",
+        "Los Angeles",
+        "New York",
+        "Hawaii"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1930/45620529611_910ce1234c_b.jpg",
+      "imageAttribution": "\"Los Angeles on early morning\" by Söki is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the race of humans that fought against the Fellowship and their Allies in Lord of the Rings?",
+      "options": [
+        "Noldorin",
+        "Mûmakil",
+        "Easterlings",
+        "Istari"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7015/6707578531_cd60447f57_b.jpg",
+      "imageAttribution": "\"Olivia Newton John and John Easterling\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the rating for the film Little Miss Sunshine?",
+      "options": [
+        "G",
+        "PG-13",
+        "R",
+        "PG"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the real name of the woman in the movie Chinatown who approached Jake claiming to be Evelyn Cross Mulwray?",
+      "options": [
+        "Ingrid Sample",
+        "Penelope Cramdon",
+        "Lana Lutts",
+        "Ida Sessions"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/FileIda_Auken_%28SF%29_miljominister_Danmark._Nordiska_radets_session_i_Kopenhamn_2011_Crop.jpg",
+      "imageAttribution": "\"File:FileIda Auken (SF) miljominister Danmark. Nordiska radets session i Kopenhamn 2011 Crop.jpg\" by Johannes Jansson/norden.org is licensed under CC BY 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.5/dk/deed.en. (BY)"
+    },
+    {
+      "question": "What was the reason for the emergency landing in the movie Airplane!?",
+      "options": [
+        "A sudden drop in cabin pressure caused the flight crew to become unconscious.",
+        "The flight crew became violently ill after having fish for dinner.",
+        "Smoke in the cockpit caused the flight crew to become unconscious.",
+        "The planes core computer malfunctioned and systemically disabled the flight crew."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the robot repairing on the outside of the ship in the movie WALL-E?",
+      "options": [
+        "a door",
+        "the deck",
+        "a light",
+        "He wasnt fixing anything, he was on a break."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2577/3707136453_5520997f4f_b.jpg",
+      "imageAttribution": "\"Wall\" by Tim Green aka atoach is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the surname of Tonys family featured in the movie Saturday Night Fever?",
+      "options": [
+        "Moffo",
+        "Manero",
+        "DiVito",
+        "Capo"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Alejandro_Gertz_Manero_%28cropped%29.png",
+      "imageAttribution": "Mexican government / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What was the surname of the detective in the series of movies which featured a Honolulu super sleuth and his sons?",
+      "options": [
+        "Olando",
+        "Lee",
+        "Motto",
+        "Chan"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Genghis_Khan.jpg",
+      "imageAttribution": "AnonymousUnknown author court painter, The Yuan Dynasty (1279–1368) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What weapon does Puss in Boots always carry around in the Shrek movies?",
+      "options": [
+        "Knife",
+        "Sword",
+        "Revolver",
+        "Whip"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1970/44516961705_12a4f6b9b9_b.jpg",
+      "imageAttribution": "\"Keep Your Paws Off My Sword!\" by DaPuglet is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What weapon was used to shoot the crown off Rosies head in the movie Princess Protection Program?",
+      "options": [
+        "knife",
+        "shot gun",
+        "sword",
+        "rifle"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7406/11958796586_b197b3439f_b.jpg",
+      "imageAttribution": "\"Rosie Girl to Start off 2014\" by Photography by Brian Lauer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What were Anthony, Skip and Jose delivering at the beginning of the movie Dead Presidents?",
+      "options": [
+        "milk",
+        "newspapers",
+        "mail",
+        "packages"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7158/6851044473_9a067d51e5_b.jpg",
+      "imageAttribution": "\"Anthony Callea\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What were C-3POs last words in Revenge of the Sith?",
+      "options": [
+        "The maker has returned!",
+        "Oh no!",
+        "Yes, Your Highness.",
+        "Oh, dear."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2478/4056192332_8875f6df63_b.jpg",
+      "imageAttribution": "\"House Republican Press Conference on Health Care Reform House Republican Leader John Boehner (R-OH)\" by House GOP Leader is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What were the Bosss henchmens names in Lucky Number Slevin?",
+      "options": [
+        "Elvis  Sloe",
+        "Sloe  Gin",
+        "Mr. Goodkat  Sloe",
+        "Elvis  Costello"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51284759467_285157ef5e_b.jpg",
+      "imageAttribution": "\"promising year for sloe gin\" by conall.. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What were the five major crime families of New York in The Godfather?",
+      "options": [
+        "Bonnano, Cuneo, Stracci, Tattaglia, Gambino",
+        "Corleone, Tattaglia, Barzini, Stracci, Cuneo",
+        "Tattaglia, Genovese, Barzini, Lucchese, Bonnano",
+        "Genovese, Gambino, Colombo, Corleone, Massino"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What were the main characters on Weird Science wearing on their heads when the created Lisa?",
+      "options": [
+        "Ski caps",
+        "Bras",
+        "Underwear",
+        "Nothing"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3102/2665865490_0b859fb0d5_b.jpg",
+      "imageAttribution": "\"The 'Pretty' Avon Bra\" by outofmytree is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What were the names of chief Brodys two sons in the movie Jaws?",
+      "options": [
+        "Neal and Bob",
+        "Michael and Sean",
+        "Anthony and Bobby",
+        "Greg and Peter"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2678/4185269047_631b2e7154.jpg",
+      "imageAttribution": "\"Mark Sheppard, Gigi Edgley, Nectar Rose, Jewel Staite, Christina Hendricks, Michael Fairman & Sean Maher\" by vagueonthehow is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What were the names of the dogs that attacked the butler in The Aristocats?",
+      "options": [
+        "Lafayette and Napoleon",
+        "Boneparte and Gilligan",
+        "Gilbert and Lafayette",
+        "Napoleon and Boneparte"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA5L21ldDQwMjQ2Ny1pbWFnZS5qcGc.jpg",
+      "imageAttribution": "\"Lafayette 'Lave' Napoleon Cross, Catcher\" by themet is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What were the names of the men that attempted to rob the bank in the movie Dog Day Afternoon?",
+      "options": [
+        "Sonny and Mickey",
+        "Sonny and Sal",
+        "Sam and Sal",
+        "Bonnie and Clyde"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49632985951_a020d34d7d_b.jpg",
+      "imageAttribution": "\"Ligammari 00000235 Oct_1949\" by Ligammari (Frank & Rose Graziano) family archive is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What were the names of the policeman and the cab driver in the movie Its a Wonderful Life?",
+      "options": [
+        "Bert and Ernie",
+        "Dave and Bill",
+        "Steven and Casey",
+        "Joe and Jim"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What were the names of the tests that Jeff was given in Saw III?",
+      "options": [
+        "classroom, angel, rack",
+        "intestine pool, flammable jelly, razor wire maze",
+        "needle pit, furnace, razor box",
+        "rack, freezer room, intestine pool"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7024/6675133811_0d579b6b80_b.jpg",
+      "imageAttribution": "\"Jeff Rowley Big Wave Surfer Jaws Peahi Maui First Australian to Paddle in 4 January 2012 Xvolution Media\" by Jeff Rowley Big Wave Surfer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What word does Bruce Almighty use as an exclamation when he feels happy or ironically when he feels taken in?",
+      "options": [
+        "Beautiful!",
+        "Wonderful!",
+        "Marvelous!",
+        "Sweet!"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Beautiful_Demoiselle_Calopteryx_virgo.jpg",
+      "imageAttribution": "Richard Bartz / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "What word/phrase did the Waco Kid say that he started to hear in his sleep in the movie Blazing Saddles?",
+      "options": [
+        "Draw",
+        "Youre Dead",
+        "Stick Em Up",
+        "Reach for It  Mister"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2242/2190826647_274685daa9_b.jpg",
+      "imageAttribution": "\"drawing\" by Bekathwia is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What work brought Rose Sayer, a character from the movie, The African Queen, to Africa?",
+      "options": [
+        "Cartography",
+        "Missionary",
+        "Research",
+        "Exploration"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/12/18803909_8b440d1015_b.jpg",
+      "imageAttribution": "\"Kurds and Missionaries\" by sanbeiji is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When Billy Ray is begging for money on the street in the movie Trading Places, he has a sign around his neck.  What does the sign say?",
+      "options": [
+        "A grateful war veteran thanks you. Merry Christmas",
+        "I will work for food",
+        "I am not going to lie. I want money for a beer",
+        "I am down on my luck, how bout forking over a buck"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/The_history_of_the_Thirty-ninth_regiment_Illinois_volunteer_veteran_infantry%2C_%28Yates_phalanx.%29_in_the_war_of_the_rebellion_%28IA_historyofthirtyn00clar%29.pdf",
+      "imageAttribution": "Clark, Charles M., 1834- [from old catalog] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "When Bob Gale originally wrote Back to the Future, the time machine was which of the following?",
+      "options": [
+        "Phone booth",
+        "Wrist watch",
+        "Refrigerator",
+        "Delorean"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/11/14517725_650525f54e.jpg",
+      "imageAttribution": "\"Refrigerator Display\" by Pat Guiney is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When Bob from the movie What About Bob? is on the bus to go to Lake Winnipesaukee in New Hampshire, what does he have around his neck?",
+      "options": [
+        "his goldfish Gil in a glass jar",
+        "some garlic cloves in a bottle",
+        "his lucky rabbits foot",
+        "a container of antibacterial soap"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "When Chunk from the movie The Goonies is locked up with scary Sloth he throws what kind of candy bar at him?",
+      "options": [
+        "Baby Ruth",
+        "Hersey Bar",
+        "Snickers",
+        "Milky Way"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/107/289937876_fa46c64446_b.jpg",
+      "imageAttribution": "\"Baby Ruth candy bar\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When Chunk gets locked in the freezer with the dead body in the film The Goonies, what else is in there with him?",
+      "options": [
+        "Hanging meat",
+        "Boxes",
+        "Sloth",
+        "Ice Cream"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4021/4343142522_e642459420_b.jpg",
+      "imageAttribution": "\"Ice Cream Break\" by leosaumurejr is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When Crash asks Annie (Susan Sarandon) if she has a job in the movie Bull Durham, she said she teaches part time at a local junior college. What subjects does she say she teaches?",
+      "options": [
+        "American Literature  Poetry",
+        "Creative Writing  Philosophy",
+        "American  British Literature",
+        "English 101  Beginning Composition"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

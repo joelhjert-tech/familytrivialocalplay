@@ -1,0 +1,672 @@
+{
+  "id": "otq-history-001",
+  "title": "History — Pack 1",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "History",
+  "questions": [
+    {
+      "question": "The Vikings adopted Christianity around 1000 AD.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "At the battle of Hastings (1066) an army of Normans, led by William the Conqueror, defeated the Anglo-Saxon forces. Who actually were Normans?",
+      "options": [
+        "Vikings from Norway",
+        "A mixture of Dutch, French and Spanish",
+        "Vikings who settled in Normandy and spoke French",
+        "French"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Memorial_essay_on_some_phases_of_the_maritime_life_of_France_and_England_directly_traceable_to_the_vikings_%28IA_memorialessayons02rayo%29.pdf",
+      "imageAttribution": "Ray, Olaf Edward, 1856- [from old catalog]\nPettersen, Wilhelm (Wilhelm Mauritz), 1860-1932 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What historical event took place on October 14, 1066 AD?",
+      "options": [
+        "The Vikings landed in America",
+        "The Muslims retook Jerusalem",
+        "The Chinese first used fireworks in battle",
+        "England was conquered by the Normans in the Battle of Hastings"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Battle_of_Hastings_map.jpg",
+      "imageAttribution": "Vissarion / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The second Crusade, launched in 1145, was the most successful of all Crusades.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Frederick I Barbarossa, who was crowned Holy Roman Emperor in 1155, belonged to what royal dynasty?",
+      "options": [
+        "Austrian Habsburgs",
+        "Hohenstaufen",
+        "Spanish Habsburg",
+        "German Habsburgs"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Armoiries_empereurs_Hohenstaufen.svg",
+      "imageAttribution": "\"Armoiries empereurs Hohenstaufen\" is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these events occurred on December 29, 1170 AD?",
+      "options": [
+        "Thomas Becket, Archbishop of Canterbury, was slain in his church",
+        "Mongols crossed the Danube river into Hungary",
+        "Danish ships landed at Greenland and claimed it as a province",
+        "Black Plague began in Genoa, Italy"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/St._Thomas_of_Canterbury%2C_his_death_and_miracles_%28IA_cu31924088007814%29.pdf",
+      "imageAttribution": "Abbott, Edwin Abbott, 1838-1926 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Fourth Crusade (1202–1204) was called upon by Pope Innocent II and was originally intended to retake Jerusalem by conquering this country.",
+      "options": [
+        "Bulgaria",
+        "Turkey",
+        "Egypt",
+        "The Byzantine Empire"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4098/5396682516_4c2c538def_b.jpg",
+      "imageAttribution": "\"Photo Diary of #Egypt Revolution on 28 Jan 2011 by @SultanAlQassemi #Jan25\" by kentbye is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Yuan Dynasty was the first foreign dynasty to rule over all of China. It was officially established by this Mongolian ruler in 1271 and ruled over China until 1368.",
+      "options": [
+        "Kublai Khan",
+        "Batu Khan",
+        "Genghis Khan",
+        "Ogedei Khan"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Kublai_Khan%27s_Stone_Tablet.JPG",
+      "imageAttribution": "\"Kublai Khan's Stone Tablet\" by Xin is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "The Song Dynasty (960-1279) ruled over all of the territories of China.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "In what year was the first microwave oven manufactured by Tappan and offered in the USA for $1300.00?",
+      "options": [
+        "1957",
+        "1955",
+        "1954",
+        "1956"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "During the Wars of Scottish Independence, this 1314 battle resulted in a decisive Scottish victory over England.",
+      "options": [
+        "Battle of Falkirk",
+        "Battle of Culloden",
+        "Battle of Bannockburn",
+        "Battle of Inverness"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2830/10449195216_346c7bedd4.jpg",
+      "imageAttribution": "\"Image taken from page 200 of 'A History of the Battle of Bannockburn fought A.D. 1314, with notices of the principal warriors who engaged in that conflict ... With map and armorial bearings'\" by mechanicalcurator is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Battle of Crécy, which took place on 26 August 1346, was one of the most important battles of a war conflict between which two countries?",
+      "options": [
+        "France and England",
+        "France and Flanders",
+        "France and Spain",
+        "France and Prussia"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3262/2675734090_a511a6243a_b.jpg",
+      "imageAttribution": "\"[New France, New Englande, New Scotlande, and New Foundlande]\" by Norman B. Leventhal Map Center at the BPL is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This is the biggest gun ever to be completed. It was 43 m (141 feet) long, weighed 1350 tons and fired 7 ton shells at range of 40 km (25 miles). It was capable of piercing a meter (3.3 feet) of steel or 7 meters (23 feet) of concrete. One of the two ever built guns of this type was called Schwerer Gustav. What was the name of the other one?",
+      "options": [
+        "Sturmtiger",
+        "Leopold",
+        "Robert",
+        "Dora"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3713/11088221913_9579a8d858_b.jpg",
+      "imageAttribution": "\"Castello di Montalto Dora\" by Ferruccio Zanone is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Duke Kazimir of Stettin, a member of the Teutonic Knights, insulted King Wladislaw II of Poland when he demanded the King come out and fight like a man. King Wladislaw answered when, by 7:00 p.m. July 15, 1410, 18,000 of the Order of Teutonic Knights were dead or dying and 14,000 of the Order were taken prisoner. Can you name this battle?",
+      "options": [
+        "Battle of Agincourt",
+        "Battle of Tours",
+        "Battle of Blenheim",
+        "Battle of Tannenberg"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Bundesarchiv_Bild_103-121-018%2C_Tannenberg%2C_Hindenburg_auf_Schlachtfeld.jpg",
+      "imageAttribution": "Hugo Vogel / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This famous siege took place in 1453 under the command of Sultan Mehmed II. It marked the end of the Eastern Roman Empire and made Ottoman rule over the Balkans and Eastern Mediterranean inevitable. Although the city was one of the richest in the world and was thought to be impregnable, Mehmed II marched through its streets and was later nick-named the Conqueror. What was the name of this great city?",
+      "options": [
+        "Constantinople",
+        "Damascus",
+        "Rome",
+        "Vienna"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3709/11312038135_469bda6a21_b.jpg",
+      "imageAttribution": "\"Turkey-03166 - Walls of Constantinople\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "These wars for the English throne were fought between 1455 and 1485.",
+      "options": [
+        "English Civil War",
+        "War of the two brothers",
+        "All of these",
+        "Wars of the Roses"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7249/6996390978_cb2be5ae63_b.jpg",
+      "imageAttribution": "\"War of the roses RIP pops x\" by pipilongstockings is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Christopher Columbus reached the Americas in 1492, dooming the fate of native inhabitants. The siege of Tenochtitlan marked the end of one of the mightiest American civilizations- the Aztec Empire. This was the name of the conquistador that defeated the Aztecs.",
+      "options": [
+        "Francisco Pizarro",
+        "Pedro de Alvarado",
+        "Hernan Cortes",
+        "Panfilo de Narvaez"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/169/471607875_8676907d56_b.jpg",
+      "imageAttribution": "\"Hernan Cortes by Orozco\" by Fabien Dany is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This kingdom, the largest in the Late Intermediate period of the cultural history of Peru, was eventually conquered by the Inca Empire in 1493.",
+      "options": [
+        "Chimor",
+        "Chan Chan",
+        "Wanka",
+        "Moche"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Mapa_Chimor.svg",
+      "imageAttribution": "\"Mapa Chimor\" by QQuantum is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Until 1494, wars were protracted and relatively bloodless, the sieges of towns slow and uncertain. However, war erupted in 1494 when the massive use of cannon made sieges last hours. To what event does this refer?",
+      "options": [
+        "The French invasion of Italy",
+        "The Ottoman siege of Constantinople",
+        "The French invasion of the English held counties of  Normandy  Aquitaine",
+        "The Dutch siege of  s Hertogenbosch"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5211/5483697666_ac1ff2a0af_b.jpg",
+      "imageAttribution": "\"How 'Experts' Saw World War II\" by roger4336 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which great journey was funded by an English king?",
+      "options": [
+        "Giovanni da Verrazzanos to Manhattan (1524)",
+        "Ferdinand Magellans round trip around the world (1519-1521)",
+        "Giovanni Cabotos to Newfoundland (1497)",
+        "Christopher Columbuss to the West Indies (1492)"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Cabotstamp.jpg",
+      "imageAttribution": "The original uploader was Jcmurphy at English Wikipedia. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "At the time of the Battle of Trenton, the Hessian garrison numbered some 1500 men. Twenty soldiers were killed and eighty wounded. About how many soldiers were taken prisoner?",
+      "options": [
+        "250",
+        "900",
+        "75",
+        "600"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "The period between 1500 - 1800 saw wars transform from wars of attrition to wars of extermination.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Were was the First Turkish-Portuguese War fought in 1509?",
+      "options": [
+        "In the Indian Ocean",
+        "In Portugal",
+        "In Turkey",
+        "On Cyprus and other islands of the Mediterranean"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/009_Pod_of_Spinner_dolphins_swimming_in_the_Indian_ocean_Photo_by_Giles_Laurent.jpg",
+      "imageAttribution": "Giles Laurent / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Magellan set out on his voyage around the world on this day.",
+      "options": [
+        "March 3, 1522",
+        "October 12, 1512",
+        "January 21, 1532",
+        "September 20, 1519"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Frari_%28Venice%29_nave_left_-_Altar_of_Madona_di_Ca%27Pesaro.jpg",
+      "imageAttribution": "\"<div class='fn'> <div style='font-weight:bold;display:inline-block;'><div style='display:inline-block' dir='ltr' lang='en'><i>Pesaro Madonna (Madonna di Ca’ Pesaro) <span class='mw-valign-text-top' typeof='mw:File/Frameless'><a href='https://www.wikidata.org/wiki/Q572697#P1476' title='Edit this at Wikidata'><img alt='Edit this at Wikidata' src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/10px-OOjs_UI_icon_edit-ltr-progressive.svg.png' decoding='async' width='10' height='10' class='mw-file-element' srcset='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/15px-OOjs_UI_icon_edit-ltr-progressive.svg.png 1.5x, https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png 2x' data-file-width='20' data-file-height='20'></a></span></i></div></div><div style='display: none;'>title QS:P1476,en:'Pesaro Madonna (Madonna di Ca’ Pesaro) <span class='mw-valign-text-top' typeof='mw:File/Frameless'><a href='https://www.wikidata.org/wiki/Q572697#P1476' title='Edit this at Wikidata'><img alt='Edit this at Wikidata' src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/10px-OOjs_UI_icon_edit-ltr-progressive.svg.png' decoding='async' width='10' height='10' class='mw-file-element' srcset='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/15px-OOjs_UI_icon_edit-ltr-progressive.svg.png 1.5x, https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png 2x' data-file-width='20' data-file-height='20'></a></span>'</div> <div style='display: none;'>label QS:Len,'Pesaro Madonna (Madonna di Ca’ Pesaro) <span class='mw-valign-text-top' typeof='mw:File/Frameless'><a href='https://www.wikidata.org/wiki/Q572697#P1476' title='Edit this at Wikidata'><img alt='Edit this at Wikidata' src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/10px-OOjs_UI_icon_edit-ltr-progressive.svg.png' decoding='async' width='10' height='10' class='mw-file-element' srcset='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/15px-OOjs_UI_icon_edit-ltr-progressive.svg.png 1.5x, https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png 2x' data-file-width='20' data-file-height='20'></a></span>'</div> <div style='display: none;'>label QS:Lit,'Pala Pesaro'</div> <div style='display: none;'>label QS:Lfr,'Madonna di Ca' Pesaro'</div> <div style='display: none;'>label QS:Lru,'Мадонна Пезаро'</div> <div style='display: none;'>label QS:Lde,'Pesaro Madonna'</div> <div style='display: none;'>label QS:Lpt,'Madona de Pesaro'</div> <div style='display: none;'>label QS:Lzh,'聖母、聖徒和佩薩羅家族的成員'</div> <div style='display: none;'>label QS:Llt,'Pezaro Madona'</div> <div style='display: none;'>label QS:Ltr,'Pesaro Meryemi'</div> <div style='display: none;'>label QS:Lja,'ペーザロ家の祭壇画'</div> <div style='display: none;'>label QS:Larz,'بيزارو مادونا'</div> <div style='display: none;'>label QS:Lpl,'Madonna rodziny Pesaro'</div> <div style='display: none;'>label QS:Lhe,'מדונת פזארו'</div> <div style='display: none;'>label QS:Lnl,'Pesaro Madonna'</div> <div style='display: none;'>label QS:Lsk,'Madona Pesarovcov'</div> <div style='display: none;'>label QS:Lcs,'Madona rodu Pesaro'</div> <div style='display: none;'>label QS:Lsl,'Pesarova Madona'</div> <div style='display: none;'>label QS:Les,'Pala Pesaro'</div> <div style='display: none;'>label QS:Lth,'พระแม่มารีเปซาโร'</div></div>\" by Titian is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Gustav has been a common name for Swedish monarchs since the reign of Gustav Vasa or Gustav I. He became king in 1521, after leading the rebellion against King Christian II of this country who controlled most of the Sweden.",
+      "options": [
+        "Germany",
+        "Spain",
+        "England",
+        "Denmark"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48006383881_51a30cbe17_b.jpg",
+      "imageAttribution": "\"Denmark\" by Astro_Alex is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When did the term milliner appear for the first time?",
+      "options": [
+        "In 1786",
+        "In 1694",
+        "In 1529",
+        "In 1342"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51656624677_0d041a66c2_b.jpg",
+      "imageAttribution": "\"GSFC_20211105_2022-1529-0_007\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Battle of Cajamarca, in which the last Inca emperor was captured, took place in which year?",
+      "options": [
+        "1530",
+        "1532",
+        "1555",
+        "1560"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Jacques Cartier, a notable discoverer of the Renaissance period, was the first French explorer to reach Quebec in which year?",
+      "options": [
+        "1524",
+        "1530",
+        "1534",
+        "1544"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "On July 19, 1545 King Henry VIII prepared to watch the new pride of his fleet sail out to engage the French.  However, he ended up watching a disaster as this heavy ship heeled over and rapidly capsized when water poured into the lower gun ports.",
+      "options": [
+        "Mary Rose",
+        "Belgrano",
+        "Queen Mary",
+        "Lusitania"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7039/6935086747_b537511270_b.jpg",
+      "imageAttribution": "\"Rose Mary Rose バラ メアリー ローズ\" by T.Kiya is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What period of time during the Eighty Years War (1568- 1648) is referred to as the Twelve Years Truce?",
+      "options": [
+        "1635 to 1647",
+        "1598 to 1610",
+        "1569 to 1581",
+        "1609 to 1621"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Eighty_Years_War_Collage.jpg",
+      "imageAttribution": "DavidDijkgraaf / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Galleys undoubtedly revolutionized the War at Sea, the main reason being the far superior fire power over any other sea-going ship at the time. On October 7th, 1571 for the first time galleys were in the forefront of a major sea battle. Which battle was this?",
+      "options": [
+        "The Battle of Lepanto",
+        "The Battle of Gravelines",
+        "The Battle of Svensksund",
+        "The Battle of Terheyden"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/%28Venice%29_Allegoria_della_battaglia_di_Lepanto_-_Gallerie_Accademia.jpg",
+      "imageAttribution": "Didier Descouens / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "When did Francis Drake enter San Francisco bay and what country did he claim it for?",
+      "options": [
+        "1579 - Britain",
+        "1536 - France",
+        "1603 - Portugal",
+        "1610 - Spain"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3338/3407771659_baeef46406.jpg",
+      "imageAttribution": "\"Elizabeth I, late 1580s\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "October 13th 1582 does not exist in Poland.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Gregorian Calendar was introduced in 1582. Which one of these countries was among the first to adopt it?",
+      "options": [
+        "Russia",
+        "England",
+        "France",
+        "Poland-Lithuania"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Banner_of_Poland-Lithuania.svg",
+      "imageAttribution": "\"Banner of Poland-Lithuania\" by 117-M-I-K-E, with assets by Sodacan, Heralder, Odejea, and Thetaspilt. is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the nickname of William, Prince of Orange, Count of Nassau (Willem, Prins van Oranje, Graaf van Nassau), killed in 1584 in the city of Delft?",
+      "options": [
+        "The Conqueror",
+        "The Wealthy",
+        "The Bold",
+        "The Silent"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6227/6308048699_3490fa07b3_b.jpg",
+      "imageAttribution": "\"Power washing the silent hot pool stones, keeping it clean!, wearing protective gear, headphones, clear face mask, green rubber suit, blue rubber gloves, Breitenbush Hot Springs, Breitenbush, Marion County, Oregon, USA\" by Wonderlane is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Tsar Pushka, the biggest cannon of its time, was created in Russia in 1586 and was later used to defend the Kremlin.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Who or what destroyed the Great Spanish Armada in 1588?",
+      "options": [
+        "A hurricane off the coast of Ireland",
+        "Admiral Nelson at Trafalgar",
+        "Francis Drakes attack in the English Channel",
+        "Dutch warships"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4460/37049252764_015540deb2_b.jpg",
+      "imageAttribution": "\"THE DAY AFTER OPHELIA VISITED DUBLIN [DAMAGED TREE IN KINGS INNS PARK]-133292\" by infomatique is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "From 1594 onwards, the development of Volley Fire began to have a critical impact. Count William Louis wrote a letter, describing what he had learned from the drill practice used by the Ancient Roman armies, as described by writers such as Aelian. To whom did he send this letter?",
+      "options": [
+        "John Bingham",
+        "Gustavus Adolphus",
+        "Count Maurice",
+        "Louis de Motgomery"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Headstone_of_Count_Maurice_Coreth_-_geograph.org.uk_-_7506906.jpg",
+      "imageAttribution": "Adrian S Pye / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "In 1596, navigator Cornelis de Houtman set  foot on the shore of  what future colonial possession?",
+      "options": [
+        "Dutch East Indies (Indonesia)",
+        "New Netherlands (North America)",
+        "Ceylon (Shri Lanka)",
+        "Surinam (Dutch Guyana)"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://images.metmuseum.org/CRDImages/es/original/DP-34230-032.jpg",
+      "imageAttribution": "\"Masonic Medal commemorating the 10th anniversary of the lodge “Amicitia,” in the city of Soerabaya, Dutch East Indies (Indonesia)\" by Unknown is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "In 1598 the Imjin war in Asia ended with a devestating defeat of the Japanese Navy by the Allied Korean and Chinese Navies, ending the Japanese invasion of Korea. In what battle was the Japanese fleet decisively defeated?",
+      "options": [
+        "The battle of Hansan-do",
+        "The battle of Noryang",
+        "The battle of Sacheon",
+        "The battle of Okpo"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Battle_of_Noryang.JPG",
+      "imageAttribution": "\"Battle of Noryang\" by RYU Cheol (Ryuch) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This Swedish city was founded by Gustav II Adolf, who was known by the Latinized name Gustavus Adolphus and was King of Sweden from 1611 until his death.",
+      "options": [
+        "Stockholm",
+        "Goteborg",
+        "Malmo",
+        "Lund"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/G%C3%B6teborgs_domkyrka_%28Gothenburg_Cathedral%29%2C_Gothenburg%2C_Sweden_-_20100924.jpg",
+      "imageAttribution": "Ankara / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Shakespeares theater, The Globe, was destroyed by fire in 1613. Which Queen saw its reopening?",
+      "options": [
+        "Elisabeth I",
+        "Anne",
+        "Victoria",
+        "Elisabeth II"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Queen_Elisabeth_II.JPG",
+      "imageAttribution": "\"Queen Elisabeth II\" is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The Mayflower returned to England in 1621.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "When did Boston become a settlement and who led it?",
+      "options": [
+        "1502 - William James",
+        "1630 - John Winthrop",
+        "1590 - Charles H. Connelly III",
+        "1610 - James Kennedy"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/29/67836679_0702d13304_b.jpg",
+      "imageAttribution": "\"Old South Meeting House, Freedom Trail, Boston, Massachusetts\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Harvard College was founded in what year?",
+      "options": [
+        "1790",
+        "1802",
+        "1636",
+        "1785"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Between 1639 and 1858 Japan was largely isolated from the outside world. The port of Nagasaki was only open to Dutch and Chinese ships. In 1858 Commander Perry forced the Japanese Shogun to stop preventing trade. What was one of the results of this event?",
+      "options": [
+        "A rise to power of the Shogunate",
+        "The assassination of  Tokugawa Yoshinobu",
+        "The loss of Nagasaki to a foreign power",
+        "The Meiji Restoration"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/335/32125507142_e673bbd7b8_b.jpg",
+      "imageAttribution": "\"Museum of the Meiji Restoration\" by D-Stanley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Dutch independence from Spain (1648) was recognized in this Treaty.",
+      "options": [
+        "Treaty of Soissons",
+        "Treaty of Antwerp",
+        "Treaty of Beijing",
+        "Treaty of Munster"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://images.metmuseum.org/CRDImages/dp/original/DP823140.jpg",
+      "imageAttribution": "\"Proclamation of the Treaty of Munster\" by Wenceslaus Hollar is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Charles X Gustav (Karl X Gustaf) was a descendant of the House of Palatinate-Zweibrücken. On July 10, 1655, he left Sweden to engage in the Second  Northern War (1655-1660) which started with the occupation of Dünaburg by the Swedes on July 1, 1655. Eventually his armies occupied most of this European country.",
+      "options": [
+        "Prussia",
+        "Lithuania",
+        "Russia",
+        "Poland"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5552/14231860348_95d2994579_b.jpg",
+      "imageAttribution": "\"Gdynia - Poland\" by altotemi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "During a hot night in  August 1658, this ship was wrecked on Maamakunudhoo Atoll, while en route to Bengal. There was a small treasure onboard this ship: eight chests of silver and gold from West Africa.",
+      "options": [
+        "The Persia Merchant",
+        "Santa Maria",
+        "Adventure",
+        "Queen Annes Revenge"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3008/2942096816_3b7d5c1cbb.jpg",
+      "imageAttribution": "\"New Shop Keepers\" by kamshots is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the last successful foreign invasion of Britain?",
+      "options": [
+        "Spanish in 1588",
+        "Dutch in 1688",
+        "German in 1940",
+        "Norman in 1066"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3508/4056443987_7be34952ea.jpg",
+      "imageAttribution": "\"Admiral George Churchill, younger brother of the Duke of Marlborough\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    }
+  ],
+  "subcategory": "History",
+  "theme": "History"
+}

@@ -1,0 +1,682 @@
+{
+  "id": "otq-celebrities-001",
+  "title": "Celebrities — Pack 1",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "In this 1971George Lucas film, Sid Haig plays the prisoner NCH.",
+      "options": [
+        "The Rain People",
+        "Finnians Rainbow",
+        "Star Wars Episode IV: A New Hope",
+        "THX 1138"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what country was composer Johann Sebastian Bach born on March 31, 1685?",
+      "options": [
+        "Switzerland",
+        "Germany",
+        "Austria",
+        "Hungary"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1355/1243968682_42adfa2a6c.jpg",
+      "imageAttribution": "\"Germany Lindau\" by Fr Antunes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Composer Ludwig van Beethoven was born around 16 December 1770 in this German city.",
+      "options": [
+        "Dusseldorf",
+        "Bonn",
+        "Berlin",
+        "Hamburg"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3107/2296270551_b8fa49a0e4_b.jpg",
+      "imageAttribution": "\"my classroom in bonn\" by austinevan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "These three people were all born on May 12th. One of them was a notable humanitarian born in 1820 and part of the Royal Red Cross, the other one was a famous actress born in 1907 who won an Oscar for a role in On Golden Pond and the third one was a famous comedian born in 1937 who had 5 Emmy nominations.",
+      "options": [
+        "Florence Nightingale-Candice Bergan-Tim Conway",
+        "Henry Dunant-Jane Fonda-Chevy Chase",
+        "Florence Nightingale-Katerine Hepburn-George Carlin",
+        "Karl Marx-Candice Bergen-Mort Sahl"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Author and poet Oscar Wilde was born in this European country on October 16, 1854.",
+      "options": [
+        "Denmark",
+        "Ireland",
+        "Scotland",
+        "England"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Ireland_%28MODIS%29.jpg",
+      "imageAttribution": "Jeff Schmaltz / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the following was introduced as the currency of Denmark in 1873?",
+      "options": [
+        "Krone (Crown)",
+        "Mark",
+        "Danish Pound",
+        "Euro"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%EC%84%9C%EB%B4%89%EC%B4%9D_%EA%B8%88%EA%B4%80_%EA%B8%88%EC%A0%9C%EB%93%9C%EB%A6%AC%EA%B0%9C.jpg",
+      "imageAttribution": "National Museum of Korea / Wikimedia Commons (KOGL Type 1)"
+    },
+    {
+      "question": "Albert Einstein was born on March 14, 1879 on the territory of what present day country?",
+      "options": [
+        "Switzerland",
+        "Hungary",
+        "Germany",
+        "Austria"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1355/1243968682_42adfa2a6c.jpg",
+      "imageAttribution": "\"Germany Lindau\" by Fr Antunes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Boris Karloff was born in 1887 in London, England.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "His inability to maintain a serious relationship with a woman, led this artist to numerous depressive conditions. This made his brother have him taken to a psychiatric asylum in Arles, in 1888.",
+      "options": [
+        "Claude Monet",
+        "Vincent van Gogh",
+        "Leonardo da Vinci",
+        "Paul Gaugin"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4140/4830790769_c83db8cfed.jpg",
+      "imageAttribution": "\"Vincent van Gogh\" by KUUNSTKUULTUR is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Film legend Charlie Chaplin was born on April 16, 1889 in this country of the United Kingdom.",
+      "options": [
+        "Ireland",
+        "Wales",
+        "Scotland",
+        "England"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7501/16085205752_7e9b8bfab7_b.jpg",
+      "imageAttribution": "\"London, England\" by rick ligthelm is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Writer Agatha Christie, who became the best-selling author of all time, was born in this country on September 15, 1890.",
+      "options": [
+        "Wales",
+        "Ireland",
+        "England",
+        "Scotland"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7501/16085205752_7e9b8bfab7_b.jpg",
+      "imageAttribution": "\"London, England\" by rick ligthelm is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Actor Buster Keaton was born in Piqua, Kansas on October 4, what year?",
+      "options": [
+        "1875",
+        "1895",
+        "1885",
+        "1890"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Duke Ellington was born on April 29, 1899 in which city?",
+      "options": [
+        "Baltimore, Maryland",
+        "Washington, D.C.",
+        "Atlanta, Georgia",
+        "New York City"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/110/272804879_3142f28321.jpg",
+      "imageAttribution": "\"Public Domain: Vietnam War Protest in Washington, D.C. by Frank Wolfe, October 21, 1967 (NARA)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This Prussian-born musician/impresario began as a cigar manufacturer. In 1899 he built his first music venue in New York City. It was the first of many. He, his sons and grandsons formed a dynasty that was very influential in American entertainment.",
+      "options": [
+        "George M. Cohan",
+        "Oscar Hammerstein",
+        "Irving Berlin",
+        "Bert Williams"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2610/5814983622_ebfc49e2d3_b.jpg",
+      "imageAttribution": "\"A bell's not a bell 'til you ring it, A song's not a song 'til you sing it, Love in your heart wasn't put there to stay, Love isn't love 'til you give it away! Oscar Hammerstein II\" by katerha is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This entertainer is considered one of the most influential jazz musicians. His first two names are  Edward Kennedy. He was born in Washington, D.C. in 1899. Who was this great composer/pianist/band leader?",
+      "options": [
+        "Count Basie",
+        "Duke Ellington",
+        "E.K. Capitol  Dibbs",
+        "Willie Bobo"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/73/201206080_952d106d0b_b.jpg",
+      "imageAttribution": "\"Duke Ellington\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "I was born in April of 1900 and died just 17 days after the filming of my last movie was completed. Some of my co-stars included Katharine Hepburn, Elizabeth Taylor, Mickey Rooney and Gene Kelly. Who am I?",
+      "options": [
+        "Paul Harvey",
+        "Humphrey Bogart",
+        "Spencer Tracy",
+        "Maury Povich"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1926/44438918510_d1380f439b_b.jpg",
+      "imageAttribution": "\"1939 DeSoto Sedan with Spencer Tracy\" by aldenjewell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Find the correct statement about Lee Strasberg.",
+      "options": [
+        "He was born in 1901 in NYC and died in 1982 in Boca Raton, Florida",
+        "He was born in Chicago in 1909 and died in NYC in 2001.",
+        "He was born in 1901 in what is now Ukraine and died in 1982.",
+        "He was born in London in 1899 and died in Los Angeles in 1992."
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "When was Gary Cooper born?",
+      "options": [
+        "1931",
+        "1941",
+        "1901",
+        "1921"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "This play, set on October 8, 1904, was written by Steve Martin in 1994.",
+      "options": [
+        "Picasso at the Lapin Agile",
+        "The Tempest",
+        "The Sleeping Prince",
+        "Saved"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Picasso_at_the_Lapin_Agile%2C_OVO%2C_St_Albans%2C_Mar_2011.jpg",
+      "imageAttribution": "\"Picasso at the Lapin Agile, OVO, St Albans, Mar 2011\" by MichaelMaggs is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Greta Garbo was born on 18 September 1905 in this country.",
+      "options": [
+        "Sweden",
+        "Switzerland",
+        "Germany",
+        "Norway"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7420/14008959744_71c8ab757a_b.jpg",
+      "imageAttribution": "\"Sweden Flags By Alang7™\" by Alang7™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Legendary actress Greta Garbo was born on September 18, 1905 in this European country.",
+      "options": [
+        "Sweden",
+        "Switzerland",
+        "Finland",
+        "Denmark"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7420/14008959744_71c8ab757a_b.jpg",
+      "imageAttribution": "\"Sweden Flags By Alang7™\" by Alang7™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which statement is true about Sanford Meisner?",
+      "options": [
+        "He was born in Los Angeles in 1929 and died in New York City in 2007.",
+        "He was born in New York City in 1905 and died in California in 1997.",
+        "He was born in London, England in 1931 and  died in New York City in 2001.",
+        "He was born in Chicago in 1927 and died in California in 2008."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who was the first of the Marx Brothers to go on stage in, 1905?",
+      "options": [
+        "Groucho",
+        "Manfred",
+        "Harpo",
+        "Chico"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3859/14168550059_79201750ab_b.jpg",
+      "imageAttribution": "\"Groucho Marx\" by Free for Commercial Use is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what country was Academy Award winner Katharine Hepburn born on May 12, 1907?",
+      "options": [
+        "Australia",
+        "United States",
+        "United Kingdom",
+        "Canada"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Great_Seal_of_the_United_States_%28reverse%29.svg",
+      "imageAttribution": "Ipankonin / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What year was John Wayne born?",
+      "options": [
+        "1909",
+        "1905",
+        "1903",
+        "1907"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "When was John Wayne born?",
+      "options": [
+        "May 26, 1907",
+        "November 26, 1907",
+        "September 26, 1907",
+        "April 26, 1907"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6127/6201925791_f57933c70e_b.jpg",
+      "imageAttribution": "\"RADM Mordicai Endicott\" by U.S. Navy Seabee Museum is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which statement is true about Will Lee?",
+      "options": [
+        "He was born in Philadelphia, PA, in 1922.",
+        "He was born in Pittsburgh in 1916.",
+        "He was born in Halifax, Nova Scotia in 1919.",
+        "He was born in Brooklyn, New York in 1908."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2847/12407136564_5684758580.jpg",
+      "imageAttribution": "\"Theo Bamberg 'Okito' 1920\" by puzzlemaster is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This German-born cellist came to the USA to play with the Metropolitan Opera and then began writing his own operettas. He wrote The Naughty Marietta in 1910.",
+      "options": [
+        "Victor Wertz",
+        "Herbert  Block",
+        "Victor Herbet",
+        "Herbert Lom"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Le_Roi_s%27amuse%2C_th%C3%A9%C3%A2tre_de_Dax%2C_dimanche_29_septembre_1879._2017.0.3491.jpg",
+      "imageAttribution": "\"Le Roi s'amuse, théâtre de Dax, dimanche 29 septembre 1879. 2017.0.3491\" by Herbert et Cie, imprimeur is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "When did Louis Prima live?",
+      "options": [
+        "1909-1969",
+        "1910- 1978",
+        "1923-1999",
+        "1914-1992"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3590/4611256030_1fe8b0bdbc_b.jpg",
+      "imageAttribution": "\"LOUIS PRIMA ルイ プリマ（赤坂）\" by yto is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year was Karl Malden born?",
+      "options": [
+        "1912",
+        "1923",
+        "1950",
+        "1908"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "The first radio station in Australia was launched in this year.",
+      "options": [
+        "1901",
+        "1925",
+        "1934",
+        "1912"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What type of clothing did Coco Chanel introduce in her boutique in Deauville in 1913?",
+      "options": [
+        "Corsets",
+        "Women’s sportswear",
+        "All of these",
+        "Lingerie"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8699/28433333475_3aece6e96b_b.jpg",
+      "imageAttribution": "\"Men and Women's Sportswear by Lorna Kiplagat - at the Fashion Show\" by UNCTAD is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Danny Thomas was born  on January 6, 1914. Which of the following statements is true?",
+      "options": [
+        "He was born Jacoveen Amosh  Jahoob in  Louisville, Kentucky.",
+        "He was born Danyen Amosh Jaycovi in Toledo, Ohio.",
+        "He was born Amos Muzyad Jahoob in Deerfield, Michigan.",
+        "He was born Thomas Danyen Amosh in Lansing, Michigan."
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1914, when he was one year old, Lloyd Bridges won a Fat Baby contest. The man who gave him the  prize is known as the most obese American President. Who is he?",
+      "options": [
+        "W.H. Taft",
+        "Woodrow Wilson",
+        "Warren G. Harding",
+        "William McKinley"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Cabinet_card_of_William_Howard_Taft_by_Pach_Brothers_-_Cropped_to_image.jpg",
+      "imageAttribution": "Pach Brothers, restored by Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which statement is true about Gregory Pecks birth?",
+      "options": [
+        "He was born Eldred Gregory Peck on April 5, 1916 in La Jolla, California.",
+        "He was born Ronald Richard Gregory on April 5, 1914 in San Francisco, California.",
+        "He was born Richard Gregory Peck on April 5, 1917 in Santa Barbara, California.",
+        "He was born Gregory Edward Peck on April 5, 1915 in Pasadena, California."
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1917 Charlie Chaplin became the first male actor to ever earn one million dollars as part of a deal with which company?",
+      "options": [
+        "Paramount Pictures",
+        "Keystone Film Company",
+        "Warner Bros.",
+        "First National Exhibitors Circuit"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Associated_First_National_Pictures_Reception_for_Presidential_Candidate_-_Oct_1920_EH.jpg",
+      "imageAttribution": "Associated First National Pictures Association / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 1917, Buster Keaton befriended which American silent film actor?",
+      "options": [
+        "Oliver Norvel Hardy",
+        "W.C. Fields",
+        "Gloria   Emily Swanson",
+        "Roscoe Fatty  Arbuckle"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7160/6752054409_fe65688c9b_b.jpg",
+      "imageAttribution": "\"Roscoe 'Fatty' Arbuckle and third wife Addie McPhail\" by Orange County Archives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1917, Duke Ellington formed his first music group, named what?",
+      "options": [
+        "The Dukes Serenaders",
+        "The Orioles",
+        "The Moochers",
+        "The Washingtonians"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3028/2414909606_477c3b3e05_b.jpg",
+      "imageAttribution": "\"Old man with a banjo...\" by Goodnight London is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "John F. Kennedy, 35th President of the United States, was born in this US state on May 29, 1917.",
+      "options": [
+        "Nevada",
+        "North Carolina",
+        "Utah",
+        "Massachusetts"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3602/5805753622_72183e9a07_b.jpg",
+      "imageAttribution": "\"Tornado Track near Sturbridge, Massachusetts\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does Charlie Chaplins character bring along in his suitcase when checking in the health spa in the 1917 short comedy film The Cure?",
+      "options": [
+        "Cigarettes",
+        "Alcohol",
+        "Drugs",
+        "Candy"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7324/11134356333_1b6157110d_b.jpg",
+      "imageAttribution": "\"THE ALCOHOLIC'S LIFESTYLE 1960\" by roberthuffstutter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the dog from Charlie Chaplins silent movie A Dogs Life from 1918?",
+      "options": [
+        "Oscar",
+        "Scraps",
+        "Noodles",
+        "Fido"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Oz_Patchwork_Girl.jpg",
+      "imageAttribution": "André Koehne / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "When did Uta Hagen live?",
+      "options": [
+        "1922-2008",
+        "1905-1983",
+        "1934-2006",
+        "1919-2004"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7613/16221262264_406966b1ab_b.jpg",
+      "imageAttribution": "\"1950 Blatz Beer with Uta Hagen Advertisement Life April 24 1950\" by SenseiAlan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Comedian and actor, Rodney Dangerfield was born Jacob Cohen on November 22, 1921 in which US state?",
+      "options": [
+        "Connecticut",
+        "California",
+        "New York",
+        "Pennsylvania"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/149/424710073_18f6701cea_b.jpg",
+      "imageAttribution": "\"New York City Public Library front\" by melanzane1013 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What child actor starred alongside Charlie Chaplin as his adopted son and sidekick in the 1921 silent dramedy movie The Kid?",
+      "options": [
+        "Carl Miller",
+        "Tom Wilson",
+        "Henry Bergman",
+        "Jackie Coogan"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Chaplin_The_Kid_edit.jpg",
+      "imageAttribution": "Unknown photographer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the first fragrance released by Coco Chanel in 1921?",
+      "options": [
+        "Chanel No. 5",
+        "Chanel No. 19",
+        "Coco Mademoiselle",
+        "Chanel No. 22"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8334/8097431414_1335a3732f_b.jpg",
+      "imageAttribution": "\"Chanel N°5\" by lilivanili is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which line presents Steve Allens date and place of birth?",
+      "options": [
+        "December 26, 1932, Drake, Iowa",
+        "December 26, 1926, Encino, California",
+        "December 26, 1935, Tempe, Arizona",
+        "December 26, 1921, New York City"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Visiting_New_York_city-_buyers_manual_%28IA_visitingnewyorkc00swee%29.pdf",
+      "imageAttribution": "[Sweetsson, Henry, inc.] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which was the first movie in which Stan Laurel and Oliver Hardy both appeared in 1921, albeit not as a team?",
+      "options": [
+        "A Lucky Dog",
+        "The Second Hundred Years",
+        "The Bohemians",
+        "The  Piano Movers"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/11/14444358_b9871524b5_b.jpg",
+      "imageAttribution": "\"lucky dog waiting for a treat\" by emdot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When was Redd Foxx born?",
+      "options": [
+        "12/9/1927 in Chicago, IL.",
+        "12 /9//1922 in Saint Louis, MO",
+        "12 /9/1932 in Kansas City, MO",
+        "12/9/1937 in East Saint Louis, IL"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What does Charlie Chaplin dress like to get rid of his prison uniform in his 1923 movie The Pilgrim?",
+      "options": [
+        "A doctor",
+        "A priest",
+        "A wrestler",
+        "An old lady"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7054/6823180968_e74f040331_b.jpg",
+      "imageAttribution": "\"Tana Toraja, Salu funeral, priest\" by Arian Zwegers is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Buster Keaton produced, directed and starred in which 1924 comedy film?",
+      "options": [
+        "The Electric House",
+        "The Playhouse",
+        "Sherlock, Jr.",
+        "One Week"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5609/15471639410_1d35c6d196_b.jpg",
+      "imageAttribution": "\"Sherlock Jr.\" by www.brevestoriadelcinema.org is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

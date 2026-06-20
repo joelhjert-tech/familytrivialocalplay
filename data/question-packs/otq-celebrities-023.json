@@ -1,0 +1,628 @@
+{
+  "id": "otq-celebrities-023",
+  "title": "Celebrities — Pack 23",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "Albert Einstein possessed one of the most talked about and copied hairstyles in history. How did he often handle curious people who stopped him in the street to ask questions about his theories?",
+      "options": [
+        "He said, I would gladly talk to you, sir, but Im afraid I am late for my appointment.",
+        "He would start explaining his theories in a perplexing and totally confusing way",
+        "He would say, Pardon me, sorry! Always I am mistaken for Professor Einstein.",
+        "He would pretend that he did not hear."
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Alec Baldwin and Kim Basinger named their daughter after this country.",
+      "options": [
+        "Ireland",
+        "China",
+        "India",
+        "Israel"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Ireland_%28MODIS%29.jpg",
+      "imageAttribution": "Jeff Schmaltz / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Alexis and Patricia Arquette co-starred in a movie called Last Exit to Brooklyn.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Alice in Chains lead singer William DuVall was a member of what band prior to joining Alice in Chains?",
+      "options": [
+        "Sevendust",
+        "Black Label Society",
+        "Brian Jonestown Massacre",
+        "Comes With the Fall"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8531/8489924809_020853a8d8_b.jpg",
+      "imageAttribution": "\"Pride Comes Before A Fall 1\" by Charisma: http://pixeltinkerbell.blogspot.com is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Alice in Chains performed live in the movie Singles.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "All Scandinavian countries have a cross on their flags. What colors are the cross and the background of the Danish flag?",
+      "options": [
+        "a blue cross on white background",
+        "a yellow cross on blue background",
+        "a white cross on red background",
+        "a large white cross on blue background"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3690/11534675394_b7ed3c8e96_b.jpg",
+      "imageAttribution": "\"(HQ) Modern Apartment in Kiev, Ukraine\" by Mikhail Golub is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "All of the Arquette siblings were born in a commune in Virginia.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "All zodiac signs have an opposite (called a polarity). Taurus is ruled by Venus and its opposite sign is ruled by Pluto. What zodiac sign is Tauruss polarity?",
+      "options": [
+        "Leo",
+        "Cancer",
+        "Gemini",
+        "Scorpio"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7611/16317145464_b8a8752f8e_b.jpg",
+      "imageAttribution": "\"Zodiac project: Scorpio\" by saikoxix is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Alternative rock band, Weezer has had the same members throughout their career.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Although John Wayne and Gary Cooper were good friends, John Wayne hated this Gary Cooper role.",
+      "options": [
+        "Cole Harden in The Westerner",
+        "Will Kane in High Noon",
+        "Casanova Brown in Casanova Brown",
+        "Ashley Wilkes in Gone With the Wind"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Citizen-Kane-Welles-Podium.jpg",
+      "imageAttribution": "RKO Radio Pictures, still photographer Alexander Kahle / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Although he is known as the voice of Mufasa the father lion in The Lion King and Darth Vader in the Star Wars film trilogy, this actor suffers from a speech impediment - he stutters.",
+      "options": [
+        "James Earl Jones",
+        "Robert Deniro",
+        "Clint Eastwood",
+        "Leonardo Dicaprio"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/James_Earl_Jones_%288516667383%29.jpg",
+      "imageAttribution": "\"James Earl Jones (8516667383)\" by Eva Rinaldi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Although his claims to be related to former Vice President Al Gore remain dubious, this fiery American author, playwright and social critic is definitely the stepbrother of Jacqueline Onassis.",
+      "options": [
+        "Gore Vidal",
+        "Irwin Corey",
+        "Herbert Khoury",
+        "Leslie Gore"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Gore_Vidal_2_Shankbone_2009_NYC.jpg",
+      "imageAttribution": "\"Gore Vidal 2 Shankbone 2009 NYC\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Although his friends call William H. Macy Bill he could not use Bill Macy as his stage name because there already was a Bill Macy - an actor best known for his portrayal of Walter Findlay, the long-suffering husband of what popular sitcom character?",
+      "options": [
+        "Edith",
+        "Rhoda",
+        "Maude",
+        "Betty"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3274/2847781537_0d7e97980d_b.jpg",
+      "imageAttribution": "\"Maude Fealy by Lizzie Caswall Smith, ca. 1901\" by trialsanderrors is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Although this comedian initially considered becoming a lawyer, he eventually got into comedy. My father heard the story of the Menendez brothers. He quit playing the lottery. He said ‘Screw it, I’ve got twelve kids. Any one of them could snap.",
+      "options": [
+        "George Lopez",
+        "Paul Rodriguez",
+        "Tino Tavaras",
+        "Carlos Mencias"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Paul_Rodriguiez_1998.jpg",
+      "imageAttribution": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel  Maryland, USA / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "American comedian, Rodney Dangerfield had two significant relationships in his life, with which two of these women?",
+      "options": [
+        "Paula Bernstein and Joyce Mathison",
+        "Joan Childs and Marian Martaugh",
+        "Joyce Indig and Joan Childs",
+        "Joan Indig and Paula Bernstein"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "An Academy Award winning Actress thanked Vincent DOnofrio in her acceptance speech.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "An elephant in Dumbo, the Queen of Hearts in Alice in Wonderland, and Flora in Sleeping Beauty were some of the best roles of this voice actress.",
+      "options": [
+        "Edith Head",
+        "Nancy Cartwright",
+        "Lucille La Verne",
+        "Verna Felton"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/32/63372040_499021f9af_b.jpg",
+      "imageAttribution": "\"Opera House, Woodland, California\" by basykes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Andy Griffith appeared in episodes of The Love Boat and Fantasy Island.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Andy Griffith began a life-long friendship with this actor, after meeting him on the movie set of No Time for Sergeants.",
+      "options": [
+        "Don Knotts",
+        "Jamie Farr",
+        "Will Hutchins",
+        "Nick Adams"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Don_Knotts_1975.JPG",
+      "imageAttribution": "CBS Television / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Andy Griffith stated that Matlock was his favorite role.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Andy Khachaturian is a former drummer of alternative metal band System of a Down.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Angelina Jolie and Brad Pitts adopted child, Zahara Marley Jolie-Pitt is from what country?",
+      "options": [
+        "Ethiopia",
+        "Zambia",
+        "Indonesia",
+        "Cambodia"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7147/6492198175_742ce8273f_b.jpg",
+      "imageAttribution": "\"Boys near Bahir Dar, Ethiopia\" by Rod Waddington is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Angelina Jolie had a sexual relationship with her Foxfire co-star Jenny Shimizu.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Angelina Jolie was 5 years old when her parents divorced.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Anthony Quinn won his first Oscar for his role in this movie.",
+      "options": [
+        "Viva Zapata!",
+        "Zorba the Greek",
+        "Lawrence of Arabia",
+        "Wild Is the Wind"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3100/2565395111_386768512e_b.jpg",
+      "imageAttribution": "\"Viva Zapata\" by Jill Clardy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Antonio Banderas starred in the movie Women on the Verge of a Nervous Breakdown, directed by Pedro Almodóvar.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Antonio Banderas, who speaks English, sings in Spanish and plays in a many Latin American movies, was born in which country?",
+      "options": [
+        "Cuba",
+        "USA",
+        "Spain",
+        "Argentina"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Palacio_Real_de_Olite%2C_Navarra%2C_Espa%C3%B1a%2C_2015-01-06%2C_DD_07-09_HDR.JPG",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Aretha Franklin became godmother of this RB singer.",
+      "options": [
+        "Mariah Carey",
+        "Lauryn Hill",
+        "Beyonce Knowles",
+        "Whitney Houston"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Whitney_Houston_%28cropped3%29.JPEG",
+      "imageAttribution": "PH2 Mark Kettenhofen / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Argentina is the second largest country in terms of area and population on the continent it is located.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Arnold Schwarzenegger co-starred in Jingle All the Way with funnyman Eddie Murphy.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "As a 12-year-old Mark Cuban sold garbage bags.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "As a child, Angelina Jolie wanted to become what?",
+      "options": [
+        "funeral Director",
+        "ballet dancer",
+        "bunny",
+        "fairy"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7263/6861972988_ca5ea25f59_b.jpg",
+      "imageAttribution": "\"Funeral directors advertise in Dagenham & Redbridge programme\" by EEPaul is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "As a child, Sid Haig grew so quickly that he lost much of his motor coordination, so his parents enrolled him in dancing lessons. At what age did Sid Haig become a paid dancer in vaudeville acts?",
+      "options": [
+        "11",
+        "16",
+        "21",
+        "7"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "As a teenager Orlando Bloom was diagnosed with dyslexia.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "As a young man Sanford Meisner got a job acting as an extra in They Knew What They Wanted, an unimportant play except that this person was the  plays director.",
+      "options": [
+        "Uta Hagen",
+        "Lee Strasberg",
+        "Sir Richard  Partons",
+        "Stella Adler"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lee_Strasberg-1976.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "As a youth Danny Trejo considered a career as a boxer. While this did not happen, Trejo did become the state prison champion in both the lightweight and welterweight divisions. In which state did this occur?",
+      "options": [
+        "Nevada",
+        "California",
+        "Texas",
+        "New Mexico"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2796/4051232045_9220e349e6_b.jpg",
+      "imageAttribution": "\"Ventura, California (13)\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "As he was getting few movie roles, Don Rickles switched to comedy. What type of stand-up best describes his act?",
+      "options": [
+        "ethnic accents and comedy",
+        "situational humor",
+        "impersonations",
+        "insult comedy"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Don_Rickles_1.jpg",
+      "imageAttribution": "John Mathew Smith &amp; www.celebrity-photos.com from Laurel  Maryland, USA / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Ashley Judd attended the University of Kentucky, where she majored in what subject?",
+      "options": [
+        "Biochemistry",
+        "French",
+        "Physics",
+        "Spanish"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6014/5896775761_006361cd9b_b.jpg",
+      "imageAttribution": "\"French bulldog\" by br1dotcom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Ashley Judd got her start playing a supporting role on Star Trek: The Next Generation.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Ashley Judd is an etymologist.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "At an early age (12-14), Bob Hope won prizes for his impersonation of what person?",
+      "options": [
+        "Buster Keaton",
+        "Douglas Fairbanks",
+        "Charlie Chaplin",
+        "Winston Churchill"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2128/1535376771_c2fdb233ec_b.jpg",
+      "imageAttribution": "\"Charlie Chaplin\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "At the age of 17, Mary J. Blige recorded a cover of a song by this Grammy-winning female RB artist.",
+      "options": [
+        "Diana Ross",
+        "Chaka Khan",
+        "Aretha Franklin",
+        "Anita Baker"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Anita_Baker_1998.jpg",
+      "imageAttribution": "\"Anita Baker 1998\" by Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "At the age of 3, Terrence Howard witnessed his mother stab a man in self defense.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "At the age of 7, Naomi Campbell appeared in a music video of this celebrated musician.",
+      "options": [
+        "Bob Marley",
+        "George Michael",
+        "Sting",
+        "Elton John"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3184/3710070156_e977226782.jpg",
+      "imageAttribution": "\"bob-marley\" by kronic.it is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "At the age of seventeen, Stephen Fry was imprisoned for 3 months for what illegal activity?",
+      "options": [
+        "Assault",
+        "Reckless driving",
+        "Fraud",
+        "Indecency"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "At what age did Elizabeth Taylor appear in a motion picture for the first time?",
+      "options": [
+        "Nine",
+        "Fifteen",
+        "Seven",
+        "Four"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4057/4632313768_35a62e8ca1_b.jpg",
+      "imageAttribution": "\"The Nine Emperor Gods\" by Nestor's Blurrylife is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "At what age did Tom Felton start acting?",
+      "options": [
+        "9",
+        "6",
+        "8",
+        "7"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "At what age did actress Natasha Richardson make her film debut?",
+      "options": [
+        "Eight",
+        "Four",
+        "Six",
+        "Ten"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48185896622_d3cff855fd_b.jpg",
+      "imageAttribution": "\"On the line...........four spot chaser. Explored.\" by pete. #hwcp is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "At what point of her career did Cameron Diaz start taking acting lessons?",
+      "options": [
+        "After getting the lead female role in The Mask",
+        "She never did, as she said it was useless.",
+        "Right before shooting Charlies Angels",
+        "At school"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Spite_and_Science_%E2%80%90_Denial_Exploring_the_Role_of_Spitefulness_in_Conspiracy_Ideation_and_COVID-19_Conspiracy_Beliefs.pdf",
+      "imageAttribution": "David S. Gordon and Megan E. Birney / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Audrey Hepburn became a goodwill ambassador to this organization after filming her last movie.",
+      "options": [
+        "Greenpeace",
+        "UNICEF",
+        "The Red Cross",
+        "UNESCO"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5570/14496181410_1e6c332a87_b.jpg",
+      "imageAttribution": "\"A young Syrian refugee girl in Lebanon shows a basket that she’s just learnt how to make and decorate at a UNICEF vocational training session supported by UK aid.\" by DFID - UK Department for International Development is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

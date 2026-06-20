@@ -1,0 +1,686 @@
+{
+  "id": "otq-for-kids-014",
+  "title": "For Kids — Pack 14",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Kids",
+  "questions": [
+    {
+      "question": "Which of the following Harry Potter characters is not a prefect?",
+      "options": [
+        "Tom Riddle",
+        "Harry Potter",
+        "Pansy Parkinson",
+        "Ron Weasley"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/140/330598503_6d2efab149_m.jpg",
+      "imageAttribution": "\"harry-potter-book7\" by Colin ZHU is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following animals does NOT symbolize one of the four Hogwarts Houses, described in the Harry Potter series of books?",
+      "options": [
+        "Eagle",
+        "Panda",
+        "Serpent",
+        "Lion"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Lightmatter_panda.jpg",
+      "imageAttribution": "Aaron Logan / Wikimedia Commons (CC BY 1.0)"
+    },
+    {
+      "question": "Which of the following are Harry Potters enemies at school?",
+      "options": [
+        "Sirius, Remus",
+        "Malfoy, Neville",
+        "Dumbledore, Snape",
+        "Malfoy, Snape"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6137/5930468068_17fd34368f_b.jpg",
+      "imageAttribution": "\"Alan Rickman\" by ellasportfolio is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following characters are described as trustworthy in Harry Potter and the Prisoner of Azkaban?",
+      "options": [
+        "James Potter, Remus Lupin, Sirius Black",
+        "James Potter, Remus Lupin",
+        "James Potter, Sirius Black, Peter Pettigrew",
+        "James Potter only"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8446/7931849616_63cf249a82_b.jpg",
+      "imageAttribution": "\"The Marauders and Lily (new)\" by Spielbrick Films is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following characters in the Harry Potter books is a poltergeist?",
+      "options": [
+        "Moaning Myrthle",
+        "Peeves",
+        "Nearly-headless Nick",
+        "The Bloody Baron"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7729/26799609574_f4ba48de8f_b.jpg",
+      "imageAttribution": "\"victor pizzey pet peeves on youtube\" by victor pizzey felecia187 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which of the following classes was taught by Professor Snape in the Harry Potter series?",
+      "options": [
+        "Divination",
+        "Potions",
+        "Charms",
+        "Astronomy"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Potion_station.png",
+      "imageAttribution": "Hogwarts Legacy / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Which of the following events is associated with Independence Day?",
+      "options": [
+        "Emancipation Proclamation",
+        "Louisiana Purchase",
+        "Declaration of Independence",
+        "Boston Tea Party"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/200/495055538_ecdc90d4a0.jpg",
+      "imageAttribution": "\"Public Domain: Clintons Looking at the Declaration of Independence, 1999 (NARA)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which of the following fictional characters, depicted by Lemony Snicket, is a poet?",
+      "options": [
+        "Uncle Monty",
+        "Duncan Quagmire",
+        "Kit Snicket",
+        "Isadora Quagmire"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following is Annes surname in the book Anne of Green Gables?",
+      "options": [
+        "Pye",
+        "Blythe",
+        "Shirley",
+        "Cuthbert"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6004/5900296869_ccfee68e59_b.jpg",
+      "imageAttribution": "\"Strawberry Fields, Caroline Barton Hair & Beauty Studio, Darjeeling Indian Restaurant and Fortune Inn Cantonese Restaurant - Stratford Road, Shirley\" by ell brown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following is NOT a Deathly Hallow?",
+      "options": [
+        "Resurrection Stone",
+        "Magical Mirror",
+        "Elder Wand",
+        "Invisibility Cloak"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/27/102244217_15122709ea.jpg",
+      "imageAttribution": "\"Magic Mirror Eye\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following is NOT true about an adverb?",
+      "options": [
+        "modifies clauses",
+        "modifies nouns",
+        "modifies adjectives",
+        "modifies verbs"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following is a famous quote by John Paul Jones, the well-known American naval hero from the American Revolutionary War?",
+      "options": [
+        "I have a dream.",
+        "Give me liberty or give me death.",
+        "I have not yet begun to fight.",
+        "I shall return."
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/170/442721697_b683c6eb2b_b.jpg",
+      "imageAttribution": "\"John Paul Jones\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following is not a name for Voldemort, the chief antagonist of the Harry Potter series?",
+      "options": [
+        "Dark Master",
+        "Dark Lord",
+        "You-Know-Who",
+        "He-Who-Must-Not-Be-Named"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3229/2933682056_002f8484a2.jpg",
+      "imageAttribution": "\"『Dark Master（ダークマスター）』\" by RC:Dialogue is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following items cannot be found in a colonial classroom?",
+      "options": [
+        "Quill pen",
+        "Fireplace",
+        "Crayon",
+        "Horn book"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2480/4022801992_ef49878397_b.jpg",
+      "imageAttribution": "\"Being creative with wax crayons...\" by netsnake is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following numbers doesnt belong to the others: 3, 9, 15, 20?",
+      "options": [
+        "3",
+        "9",
+        "15",
+        "20"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following sentences uses a comma incorrectly?",
+      "options": [
+        "To stay in shape for competition, athletes must exercise on a regular basis to ensure top performance.",
+        "Most of the evidence seemed convincing. Still, the credibility of some witnesses was in question.",
+        "Preparing and submitting his report to the review board for evaluation and possible publication, was one of the most difficult tasks Bill had ever attempted.",
+        "After the adjustment for inflation, real wages have decreased while corporate profits have grown."
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following statements most correctly describes Puddleglum the Marsh-Wiggles outlook on life in C.S. Lewiss book The Silver Chair?",
+      "options": [
+        "He is an optimist and is usually proved wrong",
+        "He is an optimist, but is usually proved right",
+        "He is a pessimist and is usually proved right",
+        "He is a pessimist, but is usually proved wrong"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following was NOT a reason why the US entered World War One on the side of Britain and France?",
+      "options": [
+        "German submarines began sinking US ships in 1917.",
+        "The US had strong cultural and commercial ties with Britain and France.",
+        "France and Britain were democratic and Germany was not.",
+        "President Wilson wanted to destroy communism."
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following were mentioned in the book The Ersatz Elevator?",
+      "options": [
+        "The King of Arizona",
+        "The President of Nepal",
+        "The Prime Minister of New York",
+        "The Grand Admiral of Canada"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8571/15924490113_af70fc5dff_b.jpg",
+      "imageAttribution": "\"February #conservationlands15 Social Media Takeover: Top 15 Places on National Conservation Lands for Night Sky Viewing\" by mypubliclands is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following words can be used as an adjective?",
+      "options": [
+        "door",
+        "mom",
+        "lazy",
+        "car"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6237/6314823786_ae4990e9ee_b.jpg",
+      "imageAttribution": "\"Lazy Cat\" by martie1swart is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following words is NOT an opposite of big?",
+      "options": [
+        "small",
+        "little",
+        "huge",
+        "miniscule"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these Disney animated features is not based on a book written by an European author?",
+      "options": [
+        "One Hundred and One Dalmatians",
+        "The Many Adventures of Winnie the Pooh",
+        "Mulan",
+        "Bambi"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8218/8286835729_414ded3666_b.jpg",
+      "imageAttribution": "\"Mulan by Missoni @ Harrods London\" by Loco Steve is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these Harry Potter characters is not a member of the D.A.?",
+      "options": [
+        "Luna",
+        "Cho",
+        "Malfoy",
+        "Anthony"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Draco_Malfoy_fanart_-_Cor-Sa.jpg",
+      "imageAttribution": "Cor-Sa on DeviantArt / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which of these Hogwarts founders was Lord Voldemorts ancestor?",
+      "options": [
+        "Ravenclaw",
+        "Huffelpuff",
+        "Slytherin",
+        "Gryffendore"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Salazar_Slytherin%27s_Locket_%28cropped%29.jpg",
+      "imageAttribution": "\"Salazar Slytherin's Locket (cropped)\" by Robert Clarke is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these Nickelodeon animated shows stars a big headed kid who also has a very big brain?",
+      "options": [
+        "Jimmy Neutron",
+        "Drake and Josh",
+        "Neutron, Boy Genius",
+        "The fairly odd parents"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Entrance_Jimmy_Neutron%27s_Atomic_Flyer.JPG",
+      "imageAttribution": "\"Entrance Jimmy Neutron's Atomic Flyer\" by Nesjrien is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these characters does Harry kiss in Harry Potter and the Half-Blood Prince?",
+      "options": [
+        "Cho",
+        "No one",
+        "Ginny",
+        "Hermione"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/PIA23882-MarsHelicopterIngenuity-20200429_%28trsp%29.png",
+      "imageAttribution": "NASA/JPL-Caltech / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these characters does Voldemort NOT kill in the final Harry Potter book Harry Potter and the Deathly Hallows?",
+      "options": [
+        "Tonks",
+        "Severus Snape",
+        "Hagrid",
+        "Professor Lupin"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/The_Making_of_Harry_Potter_29-05-2012_%28Rubeus_Hagrid%29.jpg",
+      "imageAttribution": "\"The Making of Harry Potter 29-05-2012 (Rubeus Hagrid)\" by Karen Roe from Bury St Edmunds, Suffolk, UK is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these characters is Harry Potters best friend?",
+      "options": [
+        "Dudley",
+        "Ron",
+        "George",
+        "Fred"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/386/31390794134_c384efe93b_b.jpg",
+      "imageAttribution": "\"Harry Potter and the Deathly Hallows 10 – Ron Returns\" by Umm, Who? is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these characters kissed Harry after a lesson of DA in Harry Potter and the Order of the Phoenix?",
+      "options": [
+        "Hermione",
+        "Cho",
+        "Ginny",
+        "Blaise"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5565/15092570675_c9d422479a.jpg",
+      "imageAttribution": "\"Fishing near the Kinh Cho Gao.Định Tường xưa, the Rice Market Canal - Photos from Rob Whitehurst 1970-72\" by Tommy Japan 79 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these fairy tales by Danish author Hans Christian Andersen has a happy ending?",
+      "options": [
+        "The Snow Queen",
+        "All of these",
+        "The Little Match Girl",
+        "The Little Mermaid"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/The_Snow_Queen%2C_illustrations_to_Hans_Christian_Andersen_MET_DP804164.jpg",
+      "imageAttribution": "Franz Wacik / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Which of these fictional characters is the leader of the Death Eaters?",
+      "options": [
+        "Voldemort",
+        "Rookwood",
+        "Bellatrix",
+        "Igor Karkaroff"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/268/32231959700_f1fcc52ecb_b.jpg",
+      "imageAttribution": "\"Harry Potter and the Deathly Hallows 30 – Harry vs. Voldemort\" by Umm, Who? is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is NOT part of the full name of the fictional character Albus Dumbledore?",
+      "options": [
+        "Brian",
+        "Percival",
+        "Roderick",
+        "Wulfric"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1724/42709086682_197efc05c3_b.jpg",
+      "imageAttribution": "\"Sky Cries Mary - 2018 - 12 - Roderick Wolgamott\" by Joe Mabel is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these is a rational fear according to the book the The Wide Window by Lemony Snicket?",
+      "options": [
+        "Fear of monsters under your bed",
+        "Fear of lemon meringue pie",
+        "Fear of heights",
+        "Fear of realtors"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these items is not used in an American football game?",
+      "options": [
+        "Helmet",
+        "Stick",
+        "Padding",
+        "Football"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/The_Photographer.jpg",
+      "imageAttribution": "Joaquim Alves Gaspar / Wikimedia Commons (CC BY 2.5)"
+    },
+    {
+      "question": "Which of these statements about George Washington is true?",
+      "options": [
+        "all of these",
+        "He was the first president of the United States.",
+        "He was a successful Virginia plantation owner.",
+        "He was commander of the American Continental Army during the Revolutionary War."
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/George_Washington_Carver_c1910_-_Restoration.jpg",
+      "imageAttribution": "Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these statements is NOT true about the Cold War?",
+      "options": [
+        "There was never any actual warfare in the Cold War.",
+        "It was partly a clash of very different ideologies.",
+        "It began soon after World War Two ended, partly because of Soviet domination of Eastern Europe.",
+        "Nuclear weapons were a threat to both sides in the Cold War."
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which one of these numbers does not fit in the sequence: 2 4 6 7 9 12 11?",
+      "options": [
+        "11",
+        "9",
+        "12",
+        "6"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which pairing is not correct?",
+      "options": [
+        "James - Antlers",
+        "Pettigrew - Wormtail",
+        "Lupin - Moony",
+        "Sirius - Padfoot"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Antler_coral_%28Pocillopora_grandis%29_with_blue_damselfish_%28Pomacentrus_pavo%29_Moorea.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which potion did Harry make to win a bottle of Liquid Luckin Chapter 9?",
+      "options": [
+        "Veritaserum",
+        "Draught of Living Death",
+        "Draught of Death",
+        "Felix Felicis"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1832/28892204247_2dd2b0ce54_b.jpg",
+      "imageAttribution": "\"2018-097 (front)\" by Community Archives of Belleville & Hastings County is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which potion in the Harry Potter series increases the luck of the drinker?",
+      "options": [
+        "Everlasting Elixirs",
+        "Emerald Green Potion",
+        "Confusing Concoction",
+        "Felix Felicis"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2943/32331240833_0d322f9497_b.jpg",
+      "imageAttribution": "\"Harry Potter Book Night 2017 - Felix Felicis Potion\" by Javcon117* is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which potion, introduced in Harry Potter and the Philosophers Stone, lengthens the lifespan of the drinker as long as they keep drinking it?",
+      "options": [
+        "Strengthening Solution",
+        "Mandrake Restorative Draft",
+        "Draught of Living Death",
+        "Elixir of Life"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8200/8199974967_ee4a79e439_b.jpg",
+      "imageAttribution": "\"'The elixir of life', A cup of Union Pacific Tea Co's Tea 'and don't you forget it.' [front]\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which set of characters from A Series of Unfortunate Events contains only people who lived through the entire series?",
+      "options": [
+        "Count Olaf, Mr. Baudelaire, Carmelita Spats",
+        "Violet Baudelaire, Jerome Squalor, Aunt Josephine",
+        "Violet Baudelaire, Klaus Baudelaire, Beatrice Snicket",
+        "Klaus Baudelaire, Sunny Baudelaire, Duncan Quagmire"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement is true about some of the pages of the book The Ersatz Elevator?",
+      "options": [
+        "They are just rectangles of black.",
+        "They look like someone spilled tea on them.",
+        "They can only be read if you hold the book up to a mirror.",
+        "They are deliberately placed out of order."
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4030/4482259433_b97973924b_b.jpg",
+      "imageAttribution": "\"In the Bordeaux Fog // #photog\" by mescon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which subject was Hermione not taking at 9am?",
+      "options": [
+        "Divination",
+        "Arithmancy",
+        "Muggle Studies",
+        "Potions"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Potion_station.png",
+      "imageAttribution": "Hogwarts Legacy / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Which three names can J.S. stand for in the books of A Series of Unfortunate Events?",
+      "options": [
+        "Jaques Snicket, Joseph Spat, Judy Spree",
+        "Jaques Snicket, Judy Spree, Justice Strauss",
+        "Jaques Snicket, Jerome Squalor, Justice Strauss",
+        "Joseph Spat, Jerome Squalor, Justice Strauss"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "While looking for the Sorcerers Stone, Ron and Harry Potter must play a life-size version of this game.",
+      "options": [
+        "Monopoly",
+        "Checkers",
+        "Chess",
+        "Scrabble"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7189/6918664049_77ca6fcef6_b.jpg",
+      "imageAttribution": "\"Reflected Chess pieces\" by Adrian Askew is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "While walking across the island of Felimath, featured in the book The Voyage of the Dawn Treader, Caspian, Reepicheep and the three children come across a band of men who they discover to be what?",
+      "options": [
+        "Castaways",
+        "Pirates",
+        "Ghosts",
+        "Slave Traders"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Boleslav_of_Bohemia_and_Jewish_slave_trader.jpg",
+      "imageAttribution": "\"Boleslav of Bohemia and Jewish slave trader\" by Sodabottle is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who  are Jimmys best friends on the show The Adventures of Jimmy Neutron: Boy Genius?",
+      "options": [
+        "Carl and Bolbi",
+        "Carl and Sheen",
+        "Bolbi and Nick",
+        "Sheen and Bob"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Correspondence_%3FMaximowicz_%28Carl%29_and_Engelmann_%28George%29%2C_%28IA_mobot31753004060288%29.pdf",
+      "imageAttribution": "Maximowicz, C. J., / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who accused Hermione of having a thing for famous wizards in Harry Potter and the Goblet of Fire?",
+      "options": [
+        "Madame Maxime",
+        "Mr. Crouch",
+        "Ludo Bagman",
+        "Rita Skeeter"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4152/4972674634_e164743b50_m.jpg",
+      "imageAttribution": "\"Rita Skeeter\" by anniehp is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who breaks Harry Potters nose in Harry Potter and the Half-Blood Prince, the sixth novel in the series?",
+      "options": [
+        "Proffesor Snape",
+        "Lucious Malfoy",
+        "Draco Malfoy",
+        "Lord Voldemort"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2611/3756252876_21917d410c.jpg",
+      "imageAttribution": "\"Lauren Lopez as Draco Malfoy\" by sermoa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "For Kids",
+  "theme": "For Kids"
+}

@@ -1,0 +1,680 @@
+{
+  "id": "otq-movies-003",
+  "title": "Movies — Pack 3",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Who directed and starred in the 1941 drama film Citizen Kane?",
+      "options": [
+        "Herbert Wells",
+        "Orson Welles",
+        "Omar Sharif",
+        "Anthony Quinn"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2727/4489787620_ed65c266db_b.jpg",
+      "imageAttribution": "\"03-08-1952_10329 Orson Welles\" by IISG is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "From what 1942 movie is the line Louis, I think this is the beginning of a beautiful friendship?",
+      "options": [
+        "Citizen Kane",
+        "Casablanca",
+        "Sunset Boulevard",
+        "On the Waterfront"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5460/6919835830_576c46c97b_b.jpg",
+      "imageAttribution": "\"Community Management à Casablanca\" by luc legay is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How many Academy Awards did the 1942 baseball movie The Pride of the Yankees win out of eleven nominations?",
+      "options": [
+        "Six",
+        "One",
+        "None",
+        "Eleven"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2413/2893549851_ef5121f78b_b.jpg",
+      "imageAttribution": "\"one\" by andrechinn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the 1942 movie, Casablanca, who is the bartender at Ricks Café Americain?",
+      "options": [
+        "Pytor",
+        "Karl",
+        "Abdul",
+        "Sascha"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2907/14415814368_85251a0423_b.jpg",
+      "imageAttribution": "\"Sascha's Designs Red Hunger\" by ~Xiu Xiu~ is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Walt Disneys 1942 animated movie Bambi caused a phenomenon called the Bambi effect. What is it related to?",
+      "options": [
+        "Orphaned children",
+        "Feeling sympathy for animals",
+        "Men who get overly emotional",
+        "Children who become independent at young age"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Big_Beautiful_Face_Statue_in_Tenerife.png",
+      "imageAttribution": "\"Big Beautiful Face Statue in Tenerife\" by epSos.de is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Hollywood actress starred in the 1942 film Casablanca, ranked the second best movie of all time by the American Film Institute?",
+      "options": [
+        "Greta Garbo",
+        "Ingrid Bergman",
+        "Katharine Hepburn",
+        "Audrey Hepburn"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7452/10377488026_6270b9bc33_b.jpg",
+      "imageAttribution": "\"Ingrid Bergman.\" by Bernard Spragg is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What board game does Rick play throughout the 1942 film, Casablanca?",
+      "options": [
+        "Mancala",
+        "Chess",
+        "Risk",
+        "Go"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7189/6918664049_77ca6fcef6_b.jpg",
+      "imageAttribution": "\"Reflected Chess pieces\" by Adrian Askew is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is Ricks last name in the 1942 movie set during World War II, Casablanca?",
+      "options": [
+        "Renault",
+        "Marcus",
+        "Donaldson",
+        "Blaine"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6057/6347944748_01ccf94561_b.jpg",
+      "imageAttribution": "\"Dagchen Rinpoche's Seattle retinue (Liz, Eugenia, Danny, Adrienne, Kathy, Maliki, Blaine) at an audience with Dilgo Khyentse Rinpoche. HH Dilgo Khyentse was giving Dagchen Sakya a Long Life Wang, Naropa, Boulder, Colorado, USA, 1976\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the final line of the 1942 Michael Curtiz film, Casablanca?",
+      "options": [
+        "Louis, this could be the start of a beautiful friendship.",
+        "Round up the usual suspects.",
+        "Heres looking at you, kid.",
+        "Well always have Paris."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What song from a Top Ten movie is rated Number 2 by the AFI, after the all-time favorite Over the Rainbow?",
+      "options": [
+        "Mrs. Robinson (The Graduate 1967)",
+        "Singin in the Rain  (same title, 1952)",
+        "Its Hard Out Here for a Pimp ( Hustle and Flow 2005)",
+        "As Time Goes By (Casablanca 1942)"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "When was the film Bambi released?",
+      "options": [
+        "1942",
+        "1946",
+        "1933",
+        "1936"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1943, Butterfly McQueen appeared in this Vincent Minelli/ Busby Berkly directed movie with an African- American cast including Ethel Waters, Louis Armstrong, and Eddie Rochester Anderson.",
+      "options": [
+        "Duel in the Sun",
+        "Harlem Revue of 1943",
+        "Affectionately Yours",
+        "Cabin in the Sky"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/129/386662891_4c1cc4885c.jpg",
+      "imageAttribution": "\"Cabins in the Sky: Alpine Motel sign, Burkesville, KY\" by Pen Waggener is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 1944 Oscar-winning musical, starring Judy Garland under the direction of Vincente Minnelle, tells the story of four sisters living in St. Louis during the Louisiana Purchase Exposition Worlds Fair.",
+      "options": [
+        "Meet me in St. Louis",
+        "Touch of Evil",
+        "Psycho",
+        "High Society"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4866/46180905701_1d2b02260e.jpg",
+      "imageAttribution": "\"Meet Me In St Louis with French subtitles on. I’m 2 punk 4 U\" by Jofus | JoeTheDough is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the horse saved and trained by Velvet Brown in the 1944 movie National Velvet?",
+      "options": [
+        "Berry",
+        "The Apple",
+        "The Pie",
+        "Cherry"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2467/5755026926_11e094e940_b.jpg",
+      "imageAttribution": "\"Birthday pie\" by Droid Gingerbread is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What movie is famous for its depiction of the Omaha beachhead assault of 1944 in its opening 24 minutes?",
+      "options": [
+        "The Thin Red Line",
+        "Letters from Iwo Jima",
+        "Saving Private Ryan",
+        "Full Metal Jacket"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1829/29504279518_e4378c6b1c_b.jpg",
+      "imageAttribution": "\"Saving Private Ryan\" by Nithi clicks is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What shocking discovery does detective Mark McPherson make about the murdered Laura in the 1944 mystery movie Laura?",
+      "options": [
+        "Laura is actually a man.",
+        "Such person never existed.",
+        "She is actually alive.",
+        "She turns out to be his sister."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1957/45581470721_7c7492a325_b.jpg",
+      "imageAttribution": "\"Dinosaur books!\" by solarisgirl is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who directed the 1944 film Arsenic and Old Lace, which is based on a play by Joseph Kesselring?",
+      "options": [
+        "Frank Capra",
+        "WIlford Jackson",
+        "Alfred Hitchcock",
+        "Charles Chaplin"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Walk_of_fame%2C_frank_capra.JPG",
+      "imageAttribution": "\"Walk of fame, frank capra\" by sailko is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who portrays Elaine Harper Brewster in the 1944 movie Arsenic and Old Lace?",
+      "options": [
+        "Claudette Colbert",
+        "Priscilla Lane",
+        "Ingrid Bergman",
+        "Katharine Hepburn"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Priscilla_Horton_%28Mrs._German_Reed%29_as_Ariel.jpg",
+      "imageAttribution": "Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 1945, Robert Altman joined the military service and served as what?",
+      "options": [
+        "a marine",
+        "a sapper",
+        "a member of tank crew",
+        "a pilot"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Robert_Altman_Cannes.jpg",
+      "imageAttribution": "\"Robert Altman Cannes\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In a separate AFI poll that ranks 100 of  Americas Most Inspiring Movies, the 1946 movie Its a Wonderful Life leads the pack.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In this 1946 movie, set during Christmas time, Harry Bailey said the following about his brother, played by James Stewart: To my big brother George - the richest man in town!",
+      "options": [
+        "White Christmas",
+        "Somewhere in Dreamland",
+        "Its a Wonderful Life",
+        "The Gift of the Magi"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Its-a-Wonderful-Life-1.png",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Sylvester Stallone was born on 6 July 1946 in New York City. He is often referred as Sly- his nickname, which comes from Sylvester. Do you know what his middle name is?",
+      "options": [
+        "Alois",
+        "Gerald",
+        "Enzio",
+        "Graham"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Enzio_Cetrangolo.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is Alan Rickmans birth date?",
+      "options": [
+        "February 22, 1946",
+        "January 21, 1946",
+        "February 21, 1946",
+        "February 21, 1945"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7176/27101256986_427c652c26_m.jpg",
+      "imageAttribution": "\"February 21, 1946 - Gauvreau\" by sprarchives is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was Mary Baileys maiden name in the 1946 classic Its a Wonderful Life?",
+      "options": [
+        "Lamb",
+        "Reed",
+        "Hatch",
+        "Wilson"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Where is the 1946 horror movie The Beast With Five Fingers set?",
+      "options": [
+        "Romania",
+        "China",
+        "Alaska",
+        "Italy"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8443/7851642002_0645cb6328_b.jpg",
+      "imageAttribution": "\"Italy, Florence, Duomo, Basilica of Saint Mary of the Flower (2) August 2012\" by Smo_Q is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which actor, featured in Its  A Wonderful Life (1946) appeared in the most Top 100 American films?",
+      "options": [
+        "Agnes Moorehead",
+        "John Turturro",
+        "Ward Bond",
+        "Walter Brennan"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2026/1547782524_85427ee61e_b.jpg",
+      "imageAttribution": "\"John Wayne & Ward Bond\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Actor Johnny Crawford was born March 26, 1947.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "What Hollywood actress turned down a role in Alfred Hitchcocks 1947 movie The Paradine Case?",
+      "options": [
+        "All of these",
+        "Judy Garland",
+        "Greta Garbo",
+        "Audrey Hepburn"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Greta_Garbo_in_Queen_Christina%2C_1933.jpg",
+      "imageAttribution": "Metro-Goldwyn-Mayer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which statement is true about John Larroquettes birth?",
+      "options": [
+        "He was born 11/23/1952 in Boston",
+        "He was  born 11/24/1957 in Chicago",
+        "He was born 11/26/1962 in  Providence",
+        "He was  born  11/25/1947 in New Orleans"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The portrayal of what Shakespearean character brought Laurence Olivier an Academy Award for Best Actor in 1948?",
+      "options": [
+        "Hamlet",
+        "Othello",
+        "Henry V",
+        "Romeo"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7294/10174550015_9d15491db2_b.jpg",
+      "imageAttribution": "\"Hamlet\" by MCAD Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 1948 movie portrays the life of an aspiring ballerina and her trials and tribulations professionally and personally and reflects a Hans Christian Anderson tale about ballet slippers. What is the name of this Academy Award-winning film?",
+      "options": [
+        "The Red Shoes",
+        "The Adventure",
+        "Things to Come",
+        "Its a Wonderful Life"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2677/4203720802_24ec94772c_b.jpg",
+      "imageAttribution": "\"day 6 - those red shoes\" by nikitamehta is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How does Cody Jarrett die in the 1949 crime movie White Heat?",
+      "options": [
+        "He kills himself.",
+        "He is shot dead.",
+        "In a car accident.",
+        "His mother stabs him to death."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2916/32851097763_8820153974_b.jpg",
+      "imageAttribution": "\"Israel-04663 - Valley of Sorek\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the 1949 mystery movie directed by Carol Reed and featuring Orson Welles.",
+      "options": [
+        "The First Man",
+        "The Fourth Man",
+        "The Third Man",
+        "The Second Man"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Fillmregisseur_Carol_Reed_%28van_de_film_The_Third_Man%29_in_Amsterdam%2C_Bestanddeelnr_903-7969.jpg",
+      "imageAttribution": "\"Fillmregisseur Carol Reed (van de film The Third Man) in Amsterdam, Bestanddeelnr 903-7969\" by Jack de Nijs for Anefo / Anefo is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "What 1949 movie won Oscar for Best Picture?",
+      "options": [
+        "Bridge On the Rover Kwai",
+        "Lawrence of Arabia",
+        "All the Kings Men",
+        "Ben Hur"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/91/240257902_a1a7209a7a.jpg",
+      "imageAttribution": "\"Sean and Robin Wright Penn, All the King's Men Premiere\" by attit is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What weapon does Judy Hollidays character, Doris Attinger, use to wound her adulterous husband in the 1949 romantic comedy Adams Rib?",
+      "options": [
+        "Gun",
+        "Axe",
+        "Knife",
+        "Nail file"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3615/3346942587_c477aa31a2_b.jpg",
+      "imageAttribution": "\"Guns, guns, guns\" by paljoakim is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "From 1950-1953, Butterfly McQueen appeared in the TV sitcom Beulah. Which Academy Award winner played the title role?",
+      "options": [
+        "Ethel Waters",
+        "Amanda Randolph",
+        "Hattie McDaniels",
+        "Louise Beavers"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3931/15385801366_611da65bb2_b.jpg",
+      "imageAttribution": "\"Gone With The Wind (1939) - Vivien Leigh & Hattie McDaniel\" by BudCat14/Ross is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what African country was the 1950 movie The Black Rose mostly filmed?",
+      "options": [
+        "Morocco",
+        "Egypt",
+        "Algeria",
+        "All of these"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Morocco_Africa_Flickr_Rosino_December_2005_84514010_edited_by_Buchling.jpg",
+      "imageAttribution": "Rosa Cabecinhas and Alcino Cunha / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "The original version of Father of the Bride arrived in theaters in 1950. What was the title of its 1951 sequel?",
+      "options": [
+        "Life with Baby!",
+        "Full Circle",
+        "Father of the Bride Part II",
+        "Fathers Little Dividend"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3712/9423861246_76f7df6378.jpg",
+      "imageAttribution": "\"El padre es abuelo\" by Kirby York is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What 1950 animated Walt Disney film, based on a fairy tale by Charles Perrault, featured the songs A Dream Is a Wish Your Heart Makes, So This Is Love, Sing Sweet Nightingale, The Work Song, and the Oscar-nominated Bibbidi-Bobbidi-Boo?",
+      "options": [
+        "The Princess and the Pea",
+        "Snow White",
+        "Sleeping Beauty",
+        "Cinderella"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8/7633302_ec5491eeac_b.jpg",
+      "imageAttribution": "\"cinderella ball\" by foreversouls is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Woody Woodpecker appeared in the 1950 sci-fi film Rocketship X-M.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Did Rock Madison star in the 1951 sci-fi film Man Beast?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the movie Raging Bull, Robert De Niros character loses his middleweight championship on February 14th 1951, in a fight called the St. Valentines Day Massacre. Who did he lose the championship to?",
+      "options": [
+        "Sugar Ray Robinson",
+        "Ingemarr Johannson",
+        "Billy O Toole",
+        "Rocky Graziano"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Jean_Wanes_-_cropped.jpg",
+      "imageAttribution": "\"<div class='fn'> Boxkampf im Hallenstadion, Sugar Ray Robinson gegen Jean Wanès</div>\" by Comet Photo AG is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This director, who made 1986s Down and Out in America and 1976s The Stronger, was blacklisted in 1951 by the House Un-American Activities Committee.",
+      "options": [
+        "Ed Wood",
+        "Gore Verbinski",
+        "Paul Greengrass",
+        "Lee Grant"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/96/255833364_ce038eb681_b.jpg",
+      "imageAttribution": "\"Lee Grant\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What character did Humphrey Bogart portray in the 1951 movie, The African Queen?",
+      "options": [
+        "Charlie Allsworth",
+        "Martin Worth",
+        "Charlie Alnutt",
+        "Charlie Anderson"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What one favor did Charlie ask the captain of the war boat, in the 1951 movie, The African Queen?",
+      "options": [
+        "He asked if he could have one last drink, since Rose had dumped all his liquor overboard.",
+        "He asked for a decent cigar, seeing as how all of his had been drenched down the rapids.",
+        "He asked if the captain could marry them before they were executed.",
+        "He asked if they could execute him first, so he would not have to witness Roses hanging."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What should humans do in order to keep planet Earth safe in the 1951 science fiction movie The Day the Earth Stood Still?",
+      "options": [
+        "Curb their aggression",
+        "All of these",
+        "Stop destroying the environment",
+        "Become vegetarians"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6028/5980279305_9552146593_b.jpg",
+      "imageAttribution": "\"Corner of Mission and Lincoln Park in Lincoln Heights\" by ubrayj02 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the German ship that patrolled the lake in the 1951 movie, The African Queen?",
+      "options": [
+        "Bismarck",
+        "Von Braun",
+        "Louisa",
+        "Henrietta"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Louisa_May_Alcott%2C_c._1870_-_Warren%27s_Portraits%2C_Boston.jpg",
+      "imageAttribution": "Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who directed the 1951 classic, The African Queen?",
+      "options": [
+        "John Sturges",
+        "John Huston",
+        "Walter Huston",
+        "Michael Curtiz"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/John_Huston_1979.jpg",
+      "imageAttribution": "Unknown authorUnknown author, distributed by: Embassy Pictures / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Made in 1952 in black and white, this movie is the highest ranked western film (# 33) among the AFI Top 100 American movies.",
+      "options": [
+        "The Magnificent Seven",
+        "High Noon",
+        "Butch Cassidy and the Sundance Kid",
+        "The Searchers"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5587/14108679889_eb3824ba6c_b.jpg",
+      "imageAttribution": "\"Flickr Friday: High Noon | The sun is burning down from the sky and everyone’s getting ready to shoot! Take a stab at it and show us your interpretation of our latest theme.\" by Flickr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This drama is set in 1952 and is listed as the 4th best sports film of all time by the American Film Institute.",
+      "options": [
+        "Field of Dreams",
+        "Rudy",
+        "Rocky",
+        "Hoosiers"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3172/2946591057_b208dde987_b.jpg",
+      "imageAttribution": "\"Happy Hoosier Halloween\" by Theresa Thompson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

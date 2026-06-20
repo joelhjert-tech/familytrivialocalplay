@@ -1,0 +1,636 @@
+{
+  "id": "otq-for-kids-005",
+  "title": "For Kids — Pack 5",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Kids",
+  "questions": [
+    {
+      "question": "In A Series of Unfortunate Events, whose head was always hidden behind a cloud of smoke?",
+      "options": [
+        "Phils",
+        "Beatrices",
+        "Carmelita Spats",
+        "Sirs"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3252/2866189979_6a92927d96_b.jpg",
+      "imageAttribution": "\"Sir Robert Clayton (outside St. Thomas' Hospital, London)\" by Kathleen Tyler Conklin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In American football, the player who throws the ball to the other players on the field is called what?",
+      "options": [
+        "Quarterback",
+        "Running back",
+        "Kicker",
+        "Tight End"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3835/14602569157_35d9dd0f6b_b.jpg",
+      "imageAttribution": "\"07302014 - AD at Let's Read, Let's Move with at Library of Congress with Acting Surgeon General Boris D. Lushniak, NFL Hall of Famer Quarterback Warren Moon and Chef Pati Jinich (37)\" by US Department of Education is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Andersens fairy tale The Princess and the Pea, a young woman arrives at the royal familys gate and claims to be a real princess. Who decides to test the validity of her claim by placing a pea under her mattresses?",
+      "options": [
+        "the Queen",
+        "the King",
+        "the Princes sister",
+        "the Prince"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3343/3487798004_29386563f3.jpg",
+      "imageAttribution": "\"James Hepburn, 4th Earl of Bothwell, third husband of Mary, Queen of Scots\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In Harry Potter and the Chamber of Secrets, Harry Potter destroyed Riddles Diary with one of the Basilisks poisonous fangs.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Harry Potter and the Chamber of Secrets, the car which Harry and Ron rode on to Hogwarts, when they werent able to board on Hogwarts Express, crashed into the Whomping Willow.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Harry Potter and the Deathly Hallows, Ron leaves the group when they are in the forest of Dean.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Harry Potter and the Deathly Hallows, Severus Snape was headmaster for a period of time.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Harry Potter and the Deathly Hallows, there is a chapter called The Bribe. What is the 138th word in this chapter?",
+      "options": [
+        "They",
+        "Aberforth",
+        "Came",
+        "Hallows"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In Harry Potter and the Half-Blood Prince we find out that Albus Dumbledore destroyed one of Voldemorts horcruxes. In what item was the horcrux contained?",
+      "options": [
+        "Ring",
+        "Diary",
+        "Necklace",
+        "Sword"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8097/8476801743_393abb9f2d_b.jpg",
+      "imageAttribution": "\"Diamond Ring\" by Jeffrey Beall is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In Harry Potter and the Half-Blood Prince, Cho Chang waves to Harry once but then hurries away with Marietta.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Harry Potter and the Half-Blood Prince, The Minister of Magic came only once to visit the Prime Minister.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Harry Potter and the Half-Blood Prince, is Dumbledores blood the only blood used in the Cavern by the sea where the Horcrux is hidden?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In Harry Potter and the Half-Blood Prince, the half-blood prince tells Harry to do what to his potion?",
+      "options": [
+        "Stir clockwise until the potion turns as clear as water",
+        "Add a counterclockwise stir after every seventh clockwise stir",
+        "Stir counterclockwise until the potion turns as clear as water",
+        "Add a clockwise stir after every seventh counterclockwise stir"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In Harry Potter and the Half-Blood Prince, was the horcrux Dumbledore and Harry recovered fake?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In Harry Potter and the Half-Blood Prince, when Harry is visiting Weasleys Wizard Wheezes, what is the last product mentioned before he followed Draco Malfoy into Knockturn Alley?",
+      "options": [
+        "Decoy Detonator",
+        "Pygmy Puff",
+        "Fever Fudge",
+        "Nose Bleed Nougat"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/707/22273983500_8dc732eca1_b.jpg",
+      "imageAttribution": "\"Baby Pygmy Puffs Now In Stock\" by evil nickname is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Harry Potter and the Half-Blood Prince, who delivered the Prime Minister the message that the Minister of Magic had sent?",
+      "options": [
+        "An oil painting",
+        "Amelia Bones",
+        "None of these",
+        "Herbert Chorley"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5561/14202845418_c1e857baae_b.jpg",
+      "imageAttribution": "\"digital-oil-painting-16\" by walmarc04 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In Harry Potter and the Order of the Phoenix the headquarters of the organization was in Sirius family home.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Harry Potter and the Prisoner of Azkaban, Hermione is given a time turner so she is able to make it to all of her extra classes.  Which of the following classes does she not take?",
+      "options": [
+        "Arithmancy",
+        "Astronomy",
+        "Ancient Runes",
+        "Alchemy"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Alchemy_elements_chart_annotated_metatron.jpg",
+      "imageAttribution": "Pablo Carlos Budassi / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In Harry Potter and the Prisoner of Azkaban, Rubeus Hagrid was appointed by Headmaster Albus Dumbledore as the new teacher of what subject?",
+      "options": [
+        "Care of Magical Creatures",
+        "Potions",
+        "Transfiguration",
+        "Defense Against the Dark Arts"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7239/7387692194_b54dc22a24_b.jpg",
+      "imageAttribution": "\"The Making of Harry Potter 29-05-2012\" by Karen Roe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Harry Potter and the Prisoner of Azkaban, when Snape taught the Defence Against the Dark Arts, what was the subject the class talked and read about?",
+      "options": [
+        "Werewolves",
+        "Hippogriffs",
+        "Mermaids",
+        "Boggarts"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3178/2493604415_230048038b_b.jpg",
+      "imageAttribution": "\"When the werewolves come out..\" by rkhrmns is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Neds Declassified School Survival Guide, who dares Moze to wear a frilly dress with flowers for 48 hours?",
+      "options": [
+        "Ned Bigby",
+        "Simon Nelson Cook",
+        "Nobody dares her that",
+        "Billy Loomer"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1/1125038_5da3db80d2_b.jpg",
+      "imageAttribution": "\"An Ugly Pumpkin\" by Afroswede is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Peter and the Shadow Thieves, what is the name of Fighting Prawns oldest daughter?",
+      "options": [
+        "Raven",
+        "Dana",
+        "Brilliant Ruby",
+        "Shining Pearl"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3152/2967835766_0562e19c2f_b.jpg",
+      "imageAttribution": "\"shining pearls\" by Cornelia Kopp is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In The Last Battle chronicles, which earned C.S. Lewis a Carnegie Medal, two children return to save Narnia from Shift who tricks the donkey Puzzle into impersonating the Great Lion. What kind of creature is Shift?",
+      "options": [
+        "Ape",
+        "Centaur",
+        "Unicorn",
+        "Faun"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5112/14426462544_7f6155eb40_b.jpg",
+      "imageAttribution": "\"Campo de' Fiori - Giordano Bruno - Ape - Roma\" by altotemi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In The Silver Chair, Eustace Scrubb returns to Narnia with his schoolmate Jill Pole, who attends what school with him?",
+      "options": [
+        "Educational High School",
+        "Experiment House",
+        "English School for Grammar",
+        "Experimentation Hall"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Seismic_Faults_Observation_and_Experience_House.jpg",
+      "imageAttribution": "\"Seismic Faults Observation and Experience House\" by Alpsdake is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In The Silver Chair, Jill and Eustace are allowed the privilege to ride what creature, which is most often too proud to be ridden?",
+      "options": [
+        "Unicorn",
+        "Gryphon",
+        "Centaur",
+        "Pegasus"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/111/258119720_74699d194d_b.jpg",
+      "imageAttribution": "\"The Centaur\" by eschipul is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In The Silver Chair, Jill has a dream in which she sees what two words out of the window of her room?",
+      "options": [
+        "Have Faith",
+        "Trust Me",
+        "Never Surrender",
+        "Under Me"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8838/18013841231_ce48a55430_b.jpg",
+      "imageAttribution": "\"Coming at me and under me.\" by Counselman Collection is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In The Silver Chair, Prince Rilian is found to be under the enchantment of the Green Witch.  What happens to Rilian for one hour each night under the Witchs spell?",
+      "options": [
+        "He forgets who he is and goes on a murderous rampage",
+        "He enters the world of dreams and comes back with ingredients for the Witchs potions",
+        "He relives the death of his mother through the eyes of the serpent that killed her",
+        "He remembers who he is and must be tied to a Silver Chair to prevent his escape"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In The True Confessions of Charlotte Doyle, the men from the crew plan to kill Charlotte because she supported the Captain.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In The Voyage of the Dawn Treader, Lucy and Edmund Pevensie return to Narnia along with a boy named Eustace. What relation is Eustace to Lucy and Edmund?",
+      "options": [
+        "Nephew",
+        "Uncle",
+        "Cousin",
+        "Brother"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Victoria_and_her_cousin%2C_1852.jpg",
+      "imageAttribution": "Franz Xaver Winterhalter / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In The Voyage of the Dawn Treader, after rescuing Lord Rhoop, the voyagers land upon another island where they find a large banquet table and three Lords of Narnia, each in an enchanted sleep due to what?",
+      "options": [
+        "Eating the fruit from the banquet table",
+        "Drinking the wine from the flagon on the table",
+        "Insulting the daughter of the Lord of the island",
+        "Touching the stone knife laying on the table"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In The Voyage of the Dawn Treader, the three children travel to Narnia by what magical object?",
+      "options": [
+        "A looking glass",
+        "A doorway",
+        "A painting",
+        "A wardrobe"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+      "imageAttribution": "Leonardo da Vinci / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In The Wind in the Willows, Mr. Toad tries to hitchhike back to the River Bank community. What is the significance of the car and driver that give Toad a ride?",
+      "options": [
+        "It is Toads car, and Badger is the driver",
+        "It is Rats car, and Badger is the driver",
+        "It is the same car that Toad stole earlier",
+        "It is an undercover police car"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Lilies_that_fester%2C_and_Love%27s_constancy%3B_%28IA_liliesthatfester00poel%29.pdf",
+      "imageAttribution": "Poel, William, 1852- [from old catalog] ed\nArden of Feversham. [from old catalog]\nEdward III (Drama) [from old catalog] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In Webkinz World, What is the maximum amount of Kinzcash (from the tips can) that Arte will accept?",
+      "options": [
+        "100",
+        "10",
+        "1",
+        "50"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In baseball, what is the name of the player who squats behind the hitter and catches the ball?",
+      "options": [
+        "Catcher",
+        "Short Stop",
+        "Manager",
+        "Pitcher"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3288/3117982049_e1e7081407_b.jpg",
+      "imageAttribution": "\"Christmas Wind Spiral Catcher Whirly Gig\" by DeaPeaJay is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In mathematics, is a right angle equal to 100 degrees?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In order to escape, Toad from The Wind in the Willows is dressed in disguise. What is he disguised as?",
+      "options": [
+        "A police officer",
+        "An attractive female",
+        "The jailer",
+        "A washerwoman"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8058/8230697174_ff0aa5be6d_b.jpg",
+      "imageAttribution": "\"The washerwoman's dream of coming east and happiness. [front]\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the Blackstar animates series, which of these was not a name of the little people known as the Trobbits?",
+      "options": [
+        "Burble",
+        "Carpo",
+        "Dargo",
+        "Balkar"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1081/1122987793_08ab22a670_b.jpg",
+      "imageAttribution": "\"Dargo on the beach\" by where are the joneses is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the Disney film Sleeping Beauty, the fairies find out that Prince Phillip is the man Aurora loves and the only one who can break the spell, but Maleficents henchmen capture him and take him to Maleficents castle. What is the castle called?",
+      "options": [
+        "The Lair",
+        "The Den of Thorns",
+        "The Forbidden Mountain",
+        "The Dark Palace"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4294/35548330320_f1e7d541c1_b.jpg",
+      "imageAttribution": "\"Night at the Forbidden Mountain\" by Thanks for over 2 million views!! is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the Disney movie Sleeping Beauty, Princess Aurora is born to King Stefan and Queen Leah and they name her Aurora after what Roman goddess?",
+      "options": [
+        "The goddess of the dawn",
+        "The goddess of the moon",
+        "The goddess of the forests",
+        "The goddess of the clouds"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://images.metmuseum.org/CRDImages/dp/original/DPB871031.jpg",
+      "imageAttribution": "\"Aurora, Goddess of the Dawn, from the Goddesses of the Greeks and Romans series (N188) issued by Wm. S. Kimball & Co.\" by William S. Kimball & Company is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "In the Disney movie Sleeping Beauty, once Aurora falls into her deep sleep, the fairies freeze time until the spell is broken.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the Disney movie Sleeping Beauty, when Aurora returns to the cabin, the fairies tell her who she really is and take her to the castle to see her parents.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the Disney movie, The Beauty and the Beast, all of the residents of the Beasts castle were mystical creatures.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the Dueling Club, a chapter in Harry Potter and the Chamber of Secrets, what is the 251st to last word?",
+      "options": [
+        "Wand",
+        "Malfoy",
+        "Ron",
+        "Tongue"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5055/5473619436_1f3a4034b4_b.jpg",
+      "imageAttribution": "\"tongue triptych - Goob\" by Chris Penny is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the Harry Potter books, Fred and George invented a lot of products for their store, Weasleys Wizard Wheezes.  Which of the following products was not one invited by Fred and George?",
+      "options": [
+        "Self-Inking Quills",
+        "Fever Fudge",
+        "Coughing Cakes",
+        "Pygmy Puff"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Codeine_phosphate_cakes.jpg",
+      "imageAttribution": "David J (sebilden), / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "In the Harry Potter books, Hagrid was forbidden to use an actual wand. What did he use instead?",
+      "options": [
+        "A pink umbrella",
+        "A cane",
+        "A tree branch",
+        "A walking stick"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3912/14769147803_ee834e99f3_b.jpg",
+      "imageAttribution": "\"Pink Umbrella\" by halfrain is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the Harry Potter books, Professor Binns is a ghost that teaches History of Magic.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the Harry Potter books, if a person is a parselmouth, then he or she is able to understand what?",
+      "options": [
+        "Women",
+        "Snakes",
+        "Centaurs",
+        "Elfs"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/22/32689486_9c0666ca67_b.jpg",
+      "imageAttribution": "\"Robo-snakes\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the Harry Potter books, the Bloody Baron is Slytherins ghost.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the Harry Potter books, this potion causes the drinker to become infatuated or obsessed with the one who gave it to them.",
+      "options": [
+        "Wit-Sharpening Potion",
+        "Elixir to Induce Euphoria",
+        "Love Potion",
+        "Pepperup Potion"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5246/5313839818_b0e842a35f_b.jpg",
+      "imageAttribution": "\"Love potion no.09\" by jinterwas is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the Harry Potter books, what is Harrys classmate Hermiones full name?",
+      "options": [
+        "Hermione Cassandra Granger",
+        "It was never mentioned.",
+        "Hermione James Dumbledore",
+        "Hermione Jean Granger"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Hermione_Granger.jpg",
+      "imageAttribution": "Mademoiselle Ortie / Elodie Tihange / Wikimedia Commons (CC BY-SA 4.0)"
+    }
+  ],
+  "subcategory": "For Kids",
+  "theme": "For Kids"
+}

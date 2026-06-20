@@ -1,0 +1,682 @@
+{
+  "id": "otq-celebrities-011",
+  "title": "Celebrities — Pack 11",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "What is the name of Macaulay Culkins character in the 1989 movie Uncle Buck, where he plays the 8-year old son of the Russels?",
+      "options": [
+        "Michael",
+        "Miles",
+        "Mike",
+        "Matthew"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Vanellus_miles_miles.jpg",
+      "imageAttribution": "Toby Hudson / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What popular fictional villain did Jack Nicholson portray in the 1989 movie Batman?",
+      "options": [
+        "The Penguin",
+        "The Mad Hatter",
+        "The Joker",
+        "The Riddler"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8508/8455500301_9a7c1fe18f_b.jpg",
+      "imageAttribution": "\"The Joker\" by Annoying Noises is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of names were chosen for some of the characters of the 1989 movie Cyborg, starring Jean-Claude Van Damme?",
+      "options": [
+        "Brands of musical instruments",
+        "Gun brands",
+        "Names of towns and cities",
+        "Names of automobile manufacturers"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/People%27s_musical_instruments%2C_Ukraine_%2814398806779%29.png",
+      "imageAttribution": "Vladimir Pustovit / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Which of these actors did not star opposite Sean Connery in the 1989 movie Family Business?",
+      "options": [
+        "Dustin Hoffman",
+        "Matthew Broderick",
+        "Robert De Niro",
+        "All of these"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Robert_De_Niro_KVIFF_portrait.jpg",
+      "imageAttribution": "che (Please credit as \"Petr Novák, Wikipedia\" in case you use this outside Wikimedia projects.) / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "Which of these movies did not feature comic actor Jonathan Winters?",
+      "options": [
+        "Moon Over Parador  1988",
+        "The Shadow  1994",
+        "The Adventures of Rocky and Bullwinkle 2000",
+        "Hollywood, Hollywood  1989"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2008/1539310652_a340769c9d_b.jpg",
+      "imageAttribution": "\"Bette Davis\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Why were detectives Tango and Cash, portrayed by Sylvester Stallone and Kurt Russell, imprisoned in the 1989 movie Tango  Cash?",
+      "options": [
+        "They were framed for murder.",
+        "They refused to obey an order.",
+        "They were drug smugglers.",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Kyllikki_saari_murder_site_rossmo_2_1_1_1.png",
+      "imageAttribution": "Merikanto / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Actors Macaulay Culkin (Home Alone, 1990) and Chris Pine (Princess Diaires 2: Royal Engagement, 2004) share the same birthday.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "After becoming clean, Aerosmith started recording album after album. The sound became crisp, clean, and hard. The tours were amazing. Steven was a one-man-wrecking ball. They experienced an unheard-of success. So much so that on February 21, 1990, they were invited to appear and perform on Saturday Night Live, where they blew the roof off the joint. What skit, which later became a movie, did they appear in?",
+      "options": [
+        "Blues Brothers",
+        "Waynes World",
+        "Fire Marshall Bill",
+        "Wild and Crazy Guys"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/33/35748896_a93e1eec8d_b.jpg",
+      "imageAttribution": "\"Garth's AMC Pacer from Wayne's World\" by alistairmcmillan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Does Willem Dafoe star with Nicolas Cage in the 1990 movie Wild at Heart?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1990, Charles Lane was rushed to the hospital with chest pains and when the doctor asked him if he was a smoker, he replied, No, I quit the habit 45 minutes ago.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "In what movie based on a play by William Shakespeare did Mel Gibson star in 1990?",
+      "options": [
+        "Hamlet",
+        "Much Ado About Nothing",
+        "Romeo and Juliet",
+        "Othello"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7294/10174550015_9d15491db2_b.jpg",
+      "imageAttribution": "\"Hamlet\" by MCAD Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Natasha Richardson starred opposite Christopher Walken and Rupert Everett in this 1990 movie.",
+      "options": [
+        "Widows Peak",
+        "Past Midnight",
+        "The Comfort of Strangers",
+        "The Handmaids Tale"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5328/8769102361_e738e30f6f_b.jpg",
+      "imageAttribution": "\"The Comfort of Strangers\" by Nevborg is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "On the cover of what popular magazine was young model Cameron Diaz featured in 1990?",
+      "options": [
+        "Cosmopolitan",
+        "Harpers Bazaar",
+        "Seventeen",
+        "Vogue"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5208/5315554528_b050679e47_b.jpg",
+      "imageAttribution": "\"Anthems for a Seventeen-Year-Old Girl\" by duh.denise is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Baldwin appeared in the 1990 movie Flatliners, as Joe Hurley.",
+      "options": [
+        "Daniel",
+        "Stephen",
+        "Alec",
+        "William"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3134/2710872076_9df27fdc89_b.jpg",
+      "imageAttribution": "\"Steve Kinser Williams Grove 1986\" by Ted Van Pelt is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Tom Savini directed this George A. Romero remake in 1990. The movie is different from the original in two main ways: it portrays Barbara as an active and strong heroine and contains much more gore.",
+      "options": [
+        "Night of the Living Dead",
+        "Friday the 13th",
+        "Dawn of the Dead",
+        "The Texas Chainsaw Murder"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2375/2267538480_caf32659c9_b.jpg",
+      "imageAttribution": "\"'Night of the Living Dead' or 'The Attack of the Plastic Dummies'\" by foxypar4 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Academy Award-winning actor co-starred with Robin Williams in the 1990 drama movie Awakenings?",
+      "options": [
+        "Dustin Hoffman",
+        "Christopher Walken",
+        "Robert De Niro",
+        "Tom Hanks"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Robert_De_Niro_KVIFF_portrait.jpg",
+      "imageAttribution": "che (Please credit as \"Petr Novák, Wikipedia\" in case you use this outside Wikimedia projects.) / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "What character did Winona Ryder portray in the 1990 movie Mermaids?",
+      "options": [
+        "Kate Flax",
+        "Carrie",
+        "Charlotte Flax",
+        "Rachel Flax"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7671/17306643521_965792f1f2_b.jpg",
+      "imageAttribution": "\"Great Exhibition 1851, London - List of Expenses occured by NZ Exhibit\" by Archives New Zealand is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What honorary award did Liza Minnelli receive in 1990?",
+      "options": [
+        "Tony Award",
+        "Grammy Legend Award",
+        "Honorary Academy Award",
+        "All of these"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/John_Legend_%26_Chrissy_Teigen_Grammys_2017.png",
+      "imageAttribution": "Rogue Artists / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "What is the name of Nicolas Cages son born on December 26, 1990?",
+      "options": [
+        "Kal-El",
+        "David",
+        "Waren",
+        "Weston"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Town_Hall%2C_Weston%2C_Massachusetts_-_DSC00522.JPG",
+      "imageAttribution": "Daderot / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of Winona Ryders character in the 1990 movie Welcome Home, Roxy Carmichael?",
+      "options": [
+        "Peaches",
+        "Winky",
+        "Pixie",
+        "Dinky"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Rosa_%27Dinky%27_01.jpg",
+      "imageAttribution": "Wilrooij / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of these actors was originally offered the role of Detective John Kimble in the 1990 comedy Kindergarten Cop?",
+      "options": [
+        "Bill Murray",
+        "Chevy chase",
+        "Clint Eastwood",
+        "Chuck Norris"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bill_Murray-8882.jpg",
+      "imageAttribution": "\"Bill Murray-8882\" by Harald Krichel is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Arnold Schwarzenneger and Danny DeVito were originally offered to star in this 1991 film before starring in Twins.",
+      "options": [
+        "Uncle Buck",
+        "Mr. Nanny",
+        "Lethal Weapon",
+        "Suburban Commando"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/1959_Plymouth_Savoy_Sedan_%2825799554336%29.jpg",
+      "imageAttribution": "Sicnag / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "For what 1991 movie was actor Patrick Swayze nominated for the MTV Movie Award for Most Desirable Male?",
+      "options": [
+        "To Wong Foo, Thanks for Everything! Julie Newmar",
+        "City of Joy",
+        "Point Break",
+        "Ghost"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/141/345245027_9f551c709a_b.jpg",
+      "imageAttribution": "\"Point break\" by fabbio is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How does Macaulay Culkins character, Thomas, die in the 1991 movie My Girl?",
+      "options": [
+        "From an allergic reaction",
+        "He is shot dead",
+        "He drowns",
+        "In a car crash"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8625/16106156884_24a84542c1_b.jpg",
+      "imageAttribution": "\"Phacelia gina-glenneae\" by USFWS Mountain Prairie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1991 Renée Zellweger graduated from the University of Texas at Austin. What was her major?",
+      "options": [
+        "German Language",
+        "Theater - Acting",
+        "Art",
+        "English Language"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3252/2816366168_763e40c676.jpg",
+      "imageAttribution": "\"Please stop abusing the English language.\" by lungstruck is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1991 Sarah Jessica Parker appearred in “L.A.Story. Who was the male star of the movie?",
+      "options": [
+        "Woody Allen",
+        "Johnny Depp",
+        "Nicolas Cage",
+        "Steve Martin"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Steve_Martin.jpg",
+      "imageAttribution": "\"Steve Martin\" by Towpilot is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Lynyrd Skynyrds three disc set, released in 1991, was simply titled Box Set.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Name Halle Berrys first movie. It was released in 1991 and her characters name was Vivian.",
+      "options": [
+        "Strictly Business",
+        "Boomerang",
+        "Swordfish",
+        "Jungle Fever"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Jungle_Fever_in_Frome_-_geograph.org.uk_-_5323236.jpg",
+      "imageAttribution": "Jaggery / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "On the cover of what magazine did Demi Moore appear nude and pregnant in 1991?",
+      "options": [
+        "Vogue",
+        "Rolling Stone",
+        "Harpers Bazaar",
+        "Vanity Fair"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7110/7755450504_20722d5888_b.jpg",
+      "imageAttribution": "\"Anne Harriet Fish: Dancing Couples No. 2, cover for Vanity Fair, 1921\" by trialsanderrors is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The actor who played Danny Thomas son on TV committed suicide in 1991.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "This 1991 movie was Macaulay Culkins third movie with John Hughes and his second movie with John Candy.",
+      "options": [
+        "My Girl",
+        "Home Alone 2: Lost in New York",
+        "Jacobs Ladder",
+        "Only the Lonely"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3590/3693352120_115c35e551_b.jpg",
+      "imageAttribution": "\"only the lonely\" by bandita is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This 1991 movie, directed by Mick Jackson, tells the story of weatherman Harris K. Telemacher, portrayed by Steve Martin.",
+      "options": [
+        "L.A. Story",
+        "Grand Canyon",
+        "Pennies From Heaven",
+        "The Out of Towners"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4058/4414893255_24b90bb912.jpg",
+      "imageAttribution": "\"Last stand in the Happy Hotel\" by Brian Rinker Creative is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Baldwin met his future wife on the set of The Marrying Man in 1991.",
+      "options": [
+        "Alec",
+        "William",
+        "Daniel",
+        "Stephen"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7156/6512558775_5a4a8e9fcf_b.jpg",
+      "imageAttribution": "\"ALEC CROW - 21st Century Disenfranchisement\" by DonkeyHotey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What accident did Kirk Douglas survive in 1991?",
+      "options": [
+        "Plane crash",
+        "Shipwreck",
+        "Car crash",
+        "Helicopter crash"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/LAPD_Bell_206_Jetranger.jpg",
+      "imageAttribution": "Mfield - Matthew Field, http://www.photography.mattfield.com / Wikimedia Commons (CC BY 2.5)"
+    },
+    {
+      "question": "What animated television series aired Saturday mornings from September 14, 1991 on NBC, where the main character looked like and was voiced like Macaulay Culkin?",
+      "options": [
+        "Macaulay Culkin Goes Undercover",
+        "Wish Kid starring Macaulay Culkin",
+        "Make A Wish With Macaulay Culkin",
+        "The Magic Glove Of Macaulay Culkin"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/John_Cena_with_wish_kid_fan_Savannah.JPG",
+      "imageAttribution": "Jennifer Gasparovic, wish coordinator / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What character did Robin Williams portray in the 1991 movie Hook?",
+      "options": [
+        "Tootles",
+        "Jack Banning",
+        "Peter Pan",
+        "Captain Hook"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2060/2542232270_ef53310f8e_b.jpg",
+      "imageAttribution": "\"MICHAEL JACKSON MJJINNOCENT JANET PETER PAN\" by tipoyock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the occupation of Winona Ryders character Corky in the 1991 movie Night on Earth?",
+      "options": [
+        "Nurse",
+        "Taxi driver",
+        "Stripper",
+        "Musician"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2810/10907485103_38c72d074d_b.jpg",
+      "imageAttribution": "\"Taxi Driver\" by Street Photography candid is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What magazine rated actor Patrick Swayze The Sexiest Man Alive in 1991?",
+      "options": [
+        "Rolling Stone",
+        "Elle",
+        "Vogue",
+        "People"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Isabella_L%C3%B6vin_signing_climate_law_referral.jpg",
+      "imageAttribution": "Johan Schiff/Miljöpartiet de gröna / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What was the name of Julia Roberts character in the 1991 Steven Spielberg movie Hook?",
+      "options": [
+        "Wendy Darling",
+        "Princess Galathea",
+        "Tinker Bell",
+        "Medea"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3186/2685812402_c7f3626dfa_b.jpg",
+      "imageAttribution": "\"Tinker Bell\" by _Max-B is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following movies did not star John Travolta?",
+      "options": [
+        "Phenomenon (1996)",
+        "The Doors (1991)",
+        "Urban Cowboy (1980)",
+        "Pulp Fiction (1994)"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Huijeongdang_Hall_interior_through_open_doors_at_Changdeokgung_Palace_in_Seoul.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Who played Bob in the 1991 film What About Bob?, starring Richard Dreyfuss?",
+      "options": [
+        "Nick Nolte",
+        "Joe Piscopo",
+        "Charlie Korsmo",
+        "Bill Murray"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bill_Murray-8882.jpg",
+      "imageAttribution": "\"Bill Murray-8882\" by Harald Krichel is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Alec Baldwin starred opposite this Hollywood actress in the 1992 romantic fantasy movie Prelude to a Kiss?",
+      "options": [
+        "Melanie Griffith",
+        "Julia Roberts",
+        "Kim Basinger",
+        "Meg Ryan"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Meg_Ryan_2009_portrait.jpg",
+      "imageAttribution": "\"Meg Ryan 2009 portrait\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Bengt Lagerberg started playing drums for The Cardigans in 1992.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "In 1992  Bernie Mac made his film debut in this comedy about a con artist who gets a job at a credit card  company.",
+      "options": [
+        "MoMoney",
+        "Im Gonna Git You Sucka",
+        "Punchline",
+        "Blankman"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3918/14383011792_1303083b29.jpg",
+      "imageAttribution": "\"#momoney\" by petrr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1992 Russell Crowe starred with Anthony Hopkins in this movie in which big business is taught to smell the roses.",
+      "options": [
+        "Inside Moves",
+        "L.A. Confidential",
+        "Spotswood",
+        "All the Right Moves"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Census_Bureau_map_of_Spotswood%2C_New_Jersey.png",
+      "imageAttribution": "United States Census Bureau / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 1992 Sid Haig felt he was being typecast and stated, Ill never play another stupid heavy again, and I dont care if that means that I never work, ever. Sid stopped acting and trained in, became licensed in and worked as what?",
+      "options": [
+        "Insurance salesman",
+        "High school teacher",
+        "Hypnotherapist",
+        "Truck driver"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Valerie_Austin%2C_Hypnotherapist.jpg",
+      "imageAttribution": "Ssaco / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In 1992, Arnold Schwarzenegger became the first owner of a Hummer vehicle manufactured for civilian use (this is true). The original Hummer was so large, that it was classified as a large truck.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "In a movie from 1992, Keanu Reeves played Jonathan Harker- a young lawyer who is assigned to a gloomy village in eastern Europe. What was the title of the movie?",
+      "options": [
+        "The Devils Advocate",
+        "Dracula",
+        "Speed",
+        "The Firm"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Bela_Lugosi_as_Dracula%2C_anonymous_photograph_from_1931%2C_Universal_Studios.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In this 1992 superhero film, Michelle Pfeiffer plays Selina Kyle, a timid secretary, who discovers her bosss evil plan to suck power from the city.",
+      "options": [
+        "Batman Forever",
+        "Batman Returns",
+        "Batman and Robin",
+        "Batman"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1270/564428335_2adc68a09e_b.jpg",
+      "imageAttribution": "\"The end of Batman Returns\" by Dave Keeshan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In this little known 1992 comedy,  William Peterson played a character named Frank Scanlon.  Name the movie.",
+      "options": [
+        "For the Boys",
+        "Passed Away",
+        "Riding in Cars With Boys",
+        "Weekend at Bernies"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Passed_Away_-_geograph.org.uk_-_2430113.jpg",
+      "imageAttribution": "Andy Farrington / Wikimedia Commons (CC BY-SA 2.0)"
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

@@ -1,0 +1,626 @@
+{
+  "id": "otq-movies-058",
+  "title": "Movies — Pack 58",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "The main characters from the movie Say Anything are Lloyd and Diane.  What are their last names?",
+      "options": [
+        "Dibler and Count",
+        "Dobler and Court",
+        "Miller and Jones",
+        "Brown and Green"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4875/31353122217_2bb2493733_b.jpg",
+      "imageAttribution": "\"Say Anything 02\" by GabboT is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The male protagonist of Sleepless in Seattle and his friend, Greg, cry when seeing this movie.",
+      "options": [
+        "Captains Courageous",
+        "The Dirty Dozen",
+        "Casablanca",
+        "All Quiet on the Western Front"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Dirty_Dozen_Races_18K_%26_6K%2C_London_South%2C_September_2014_IMG_2578_%2815411382356%29.jpg",
+      "imageAttribution": "Funk Dooby from Kent, UK / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "The man playing Juror #1 in 12 Angry Men was a premier character actor throughout his career, acting in over 100 programs and movies. In Death Wish, he played Bennett, an aging man victimized by street hoodlums.",
+      "options": [
+        "Jack Klugman",
+        "Martin Balsam",
+        "E.J. Marshall",
+        "Lee J. Cobb"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/San_Marino%2C_Steve_Scott_and_Academy_Award_Winner_Martin_Balsam_%28cropped%29_-_Martin_Balsam.jpg",
+      "imageAttribution": "\"San Marino, Steve Scott and Academy Award Winner Martin Balsam (cropped) - Martin Balsam\" by Stefanianj is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The mercenary group, featured in the movie Blood Diamond, was loosely based on Executive Outcomes, a real mercenary group that once operated in Africa. In which country was Executive Outcomes based?",
+      "options": [
+        "Libya",
+        "Sudan",
+        "South Africa",
+        "Somalia"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7326/10346101216_f55a3fbd70_b.jpg",
+      "imageAttribution": "\"Great White Shark in South Africa\" by travelbagltd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The movie Blood Diamond, set in the civil war in Sierra Leone, was made by Warner Bros. Pictures. What promise did the company not keep?",
+      "options": [
+        "To donate money to the UN  commission dealing with blood diamonds",
+        "To provide prosthetics to the children of Sierra Leone.",
+        "To film the movie in Sierra Leone",
+        "To match all charitable contributions made by the movies cast and crew"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/The_Glendale_Evening_News_1918-05-16_%28IA_cgl_003467%29.pdf",
+      "imageAttribution": "Cowan, A.T. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The movie Fast Times at Ridgemont High is based on a book with the same title, written by which author?",
+      "options": [
+        "John Hughes",
+        "Cameron Crowe",
+        "Arthur C. Clarke",
+        "Dean Cameron"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Cameron_Crowe_2005.jpg",
+      "imageAttribution": "\"Cameron Crowe 2005\" by Tony Shek is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The movie Fear and Loathing in Las Vegas is based on the eponymous book, written by this famous counterculture author and journalist.",
+      "options": [
+        "Hunter S. Thompson",
+        "Cameron Crowe",
+        "Lester Bangs",
+        "Tom Wolfe"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2309/2365675208_5185895b68.jpg",
+      "imageAttribution": "\"Hunter S Thompson\" by StickerGiant is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The movie Forrest Gump was based on a novel published several years before the movie was released.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The movie Memento premiered on this film festival.",
+      "options": [
+        "Toronto Film Festival",
+        "Sundance Film Festival",
+        "Deauville Festival of American Film",
+        "Venice Film Festival"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Werner_Herzog_Venice_Film_Festival_2009.jpg",
+      "imageAttribution": "\"Werner Herzog Venice Film Festival 2009\" by Nicolas Genin is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The movie Monty Pythons Life Brian was banned in Sweden.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The movie Pirates of the Caribbean: The Curse of the Black Pearl was directed by Gore Verbinski and produced by Jerry Bruckheimer.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The movie Red Dawn is set in the city of Calumet, which is located in what U.S. state?",
+      "options": [
+        "Wyoming",
+        "Utah",
+        "Montana",
+        "Colorado"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/15/68184844_6a11904df0_b.jpg",
+      "imageAttribution": "\"Colorado State Capitol, Denver, Colorado\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The movie Sleepless in Seattle runs 105 minutes. For how many minutes are the lead actor and lead  actress in the same scene?",
+      "options": [
+        "22",
+        "2",
+        "44",
+        "15"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The movie Superbad centers around two high school students trying to get laid before going to college.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The movie Suspiria was about a fancy ballet academy run by a coven of witches.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The movie The Blair Witch Project is based on a real legend.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The movie The Breakfast Club was rated PG-13.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The movie The Lost Boys won only two awards. It won the Saturn Award for Best Horror Film and Corey Feldman won Best Young Actor in a Horror Motion Picture.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The movie Waynes World was shot in a little over one month.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The movie is Casablanca . He said, Heres looking at you, kid . What did she say?",
+      "options": [
+        "Of all the gin joints, in all the towns, in all the world, he had to be here.",
+        "Well always have Paris.",
+        "Play it again, Sam.",
+        "Play it, Sam. Play As Time Goes By."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Play_and_play_materials_for_the_pre-school_child_%28IA_playplaymaterial00mitc%29.pdf",
+      "imageAttribution": "Mitchell, Harriet / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The movie “The Last Emperor” follows Puyis life from his ascension to the throne as a small boy to his imprisonment and political rehabilitation.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The movie, The Notebook is a love story, where an elderly man reads bits and pieces of a love story of two young lovers, to his female companion. It later becomes apparent that the female companion is in fact Allie, who is now suffering from what disease?",
+      "options": [
+        "Alzheimers Disease",
+        "Aarskog syndrome",
+        "Cancer",
+        "Obsessive-compulsive disorder"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1594/24524716351_f762c70a64_b.jpg",
+      "imageAttribution": "\"Alzheimer’s Disease, Spreads through the Brain\" by National Institutes of Health (NIH) is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "The music for the movie The Conversation was composed before the movie was shot. Name the composer who was the directors brother-in-law.",
+      "options": [
+        "David Shire",
+        "Randy Newman",
+        "John Williams",
+        "Paul Williams"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5647/21649741296_b5ea043353.jpg",
+      "imageAttribution": "\"Caithness Constabulary – Sgt David Miller (1861-1885)\" by conner395 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The new food products in Soylent Green are called Soylent Yellow, Red, and Green. The term soylent comes from two foods. One is soy bean. What is the other?",
+      "options": [
+        "Lettuce",
+        "Lentils",
+        "Lean meat",
+        "Lean chicken"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6/69655578_2792ec56fa_b.jpg",
+      "imageAttribution": "\"Puy lentils\" by WordRidden is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The new recruits are taking turns introducing themselves in the barracks in the movie Stripes. Complete the following analogy: John Winger:  Im gonna volunteer my leadership to this platoon. An Army without leaders is like....",
+      "options": [
+        "an airplane without a pilot",
+        "a foot without a big toe",
+        "a chicken without a beak",
+        "a guitar without a pick"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3834/12561460075_b00c406d77_b.jpg",
+      "imageAttribution": "\"Custom Stripes (2) By Alang7™\" by Alang7™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The new recruits in the comedy movie Stripes are taking turns introducing themselves in the barracks: Cruiser: I joined the army cause my father and my brother were in the army. I thought Id better join before I got drafted. Who responds: Son, there aint no draft no more?",
+      "options": [
+        "Sargeant Hulka",
+        "General Barnacke",
+        "Colonel Glass",
+        "Captain Stillman"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The nickname Oscar was bestowed on the golden statuette in honor of what person?",
+      "options": [
+        "Betty Daviss husband",
+        "No one knows for sure",
+        "Oscar Mayer",
+        "Oscar Homolka"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7032/6712571043_2f77a4fb78_b.jpg",
+      "imageAttribution": "\"Happy Martin Luther King Day: Holding a Jewel of meditation looking into one's own mind, Buddha statue in the lotus mudra, snow, Broadview, Seattle, Washington, USA, Saha Planet Earth, 'Tolerable' (Sanskrit Saha, 'Tolerable' as in 'barely tolerable')\" by Wonderlane is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "The once spoiled and petulant heroine weeps for the love and lover she lost. But she soon brightens and declares, “Ill go home, and Ill think of some way to get him back! After all, tomorrow is another day! Name this movie, based on a Pulitzer Prize winning book, which garnered a record eight Oscars.",
+      "options": [
+        "Wuthering Heights",
+        "It Happened One Night",
+        "Gone With the Wind",
+        "Citizen Kane"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2191/1545206317_389fd02fbd.jpg",
+      "imageAttribution": "\"Gone With The Wind\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The only Academy Award Robert Altman won, was the Academy Honorary Award for lifetime achievement. How many times was he nominated for best director?",
+      "options": [
+        "5",
+        "1",
+        "7",
+        "3"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The only thing taken from the Indian Village where Indiana and Co. end up in Indiana Jones and the Temple of Doom is a missing Sacred Stone.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The original Batman swore an oath to himself never to kill another human-an oath he has attempted to hold true to, ever since.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The original Saw movie was shot in 18 days.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The original reward  for killing the shark in the movie Jaws was 10,000 dollars.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The portrayal of which of these characters brought Tom Hanks an Academy Award for Best Actor?",
+      "options": [
+        "James A. Lovell",
+        "Andrew Beckett",
+        "Chuck Noland",
+        "Captain John H. Miller"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/53969230181_d2d6ddc937_b.jpg",
+      "imageAttribution": "\"Coach Andrew Beckett (ret from coaching)\" by Steve Melega is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "The protagonist of this slasher movie carries a chainsaw and wears a mask with holes all around?",
+      "options": [
+        "Friday the 13th",
+        "Halloween",
+        "Scream",
+        "Nightmare on Elmstreet"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Friday_the_13th_%28franchise%29_logo.svg",
+      "imageAttribution": "Warner Bros. Entertainment Inc. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The quote, I wont kill you, but I dont have to save you is from what movie?",
+      "options": [
+        "Matrix Reloaded",
+        "Batman Begins",
+        "Pirates of the Caribbean: The Curse of the Black Pearl",
+        "Lord of the Rings, Two Towers"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/21/39266264_2806b1ff6f.jpg",
+      "imageAttribution": "\"Batman Begins\" by Enygmatic-Halycon is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The recruits are trying to finish basic training on their own after Sergeant Hulka is injured. They have to prepare to drill in front of General Barnicke at graduation. Training isnt going well and the men are getting discouraged until John Winger offers the following pep talk. Complete the line: Winger: Were Americans, with a capital A, huh? You know what that means? Do ya? That means that our forefathers were kicked out of every decent country in the world. We are the wretched refuse. Were the underdog. Were ______!",
+      "options": [
+        "heroes",
+        "kings",
+        "trash",
+        "mutts"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2833/9303566329_55b42de141_b.jpg",
+      "imageAttribution": "\"106 views\" by cogdogblog is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The roles of Mildred Ratched and Randle P. McMurphy earned Oscars for the starring actors in this movie.",
+      "options": [
+        "American Beauty",
+        "One Flew over the Cuckoos Nest",
+        "Amadeus",
+        "Driving Miss Daisy"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/One_Flew_Over_the_Cuckoo%27s_Nest_Logo.png",
+      "imageAttribution": "Warner Bros. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The ruby slippers Dorothy wears in the film The Wizard of Oz were actually encrusted with genuine rubies.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The scene from Dirty Dancing where Johnny is running his hand down Babys arm and side had to be re-shot many times because the director did not like the way Jennifer was laughing.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The script for Spaceballs, a Mel Brooks parody of the Star Wars and Star Trek franchises, was approved by George Lucas.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The second Another Cinderella Story music video starts with this character relaxing on a bus bench.",
+      "options": [
+        "Dustin",
+        "Joey",
+        "Britt",
+        "Natalia"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/JoeHarrisBrooklyn.jpg",
+      "imageAttribution": "Erik Drost / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "The sequel to The Lost Boys is titled The Tribe. However, it was originally intended to be entitled The Lost Girls.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The setting is a campfire. Gathered around are Captain America, Billy, and the lawyer, George Hanson.  The lawyer looks around and says, Nic-nic-nic. What cult movie are you watching?",
+      "options": [
+        "Five Easy Pieces",
+        "Reefer Madness",
+        "Easy Rider",
+        "The Day the World Stood Still"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2167/2076814805_4456d4260a.jpg",
+      "imageAttribution": "\"Easy Rider\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The setting of The City of God is in this cyti.",
+      "options": [
+        "Madrid",
+        "Barcelona",
+        "Caracas",
+        "Rio de Janeiro"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7353/12991669365_6534de9bbd_b.jpg",
+      "imageAttribution": "\"Carnaval 2014 - Rio de Janeiro\" by Ndecam is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The song Everybody Wang Chung Tonight is playing in the background of the strip club where Ruth Lanier is working, when Chance comes in to question her.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The stewardess in the film The Big Bus, played by Stockard Channing, nearly died in what way?",
+      "options": [
+        "being crushed by a flying spare tire",
+        "drowning in a room filled with soft drinks",
+        "None of these",
+        "being sucked into a handicapped toilet"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7077/7228922734_247bc92685_b.jpg",
+      "imageAttribution": "\"Big Bus Miami Metrobus MB69 sightseeing bus 'Heather'\" by interbeat is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The store in the movie The Goonies is located at what intersection?",
+      "options": [
+        "27th Street and Leif Erickson Dr.",
+        "37th Street and Highway 30",
+        "48th Street and Highway 40",
+        "29th Street and Highway 30"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49076566611_9469c763dd_b.jpg",
+      "imageAttribution": "\"former W 47th Street Bridge site - Cleveland\" by Tim Evanson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The success of Rocky was so great that Stallone returned to the franchise a number of times. He even directed Rocky II, III and IV. In 1982s Rocky III, this professional wrestler made his first mainstream exposure as Thunderlips.",
+      "options": [
+        "Vince K. McMahon",
+        "Scott Hall",
+        "Macho Man Randy Savage",
+        "Hulk Hogan"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3382/3415258483_ec9b38bb73_b.jpg",
+      "imageAttribution": "\"hulk hogan\" by hodgers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The success of Sylvester Stallone came with the blockbuster Rocky. He wrote the movie and also played the lead role. How many days did it take him to write Rocky?",
+      "options": [
+        "26",
+        "3",
+        "7",
+        "48"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

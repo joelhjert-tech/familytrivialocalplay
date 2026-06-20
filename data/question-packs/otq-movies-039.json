@@ -1,0 +1,662 @@
+{
+  "id": "otq-movies-039",
+  "title": "Movies — Pack 39",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "In Fast Times at Ridgemont High, this actor played Brads friend, who was behind the counter at All American Burger, when Brad was fired. In Fast Times at Ridgemont High, the role of Brads friend, who was behind the counter at All American Burger when Brad was fired, was played by what actor?",
+      "options": [
+        "Nicolas Cage",
+        "Tom Cruise",
+        "Charlie Sheen",
+        "Kevin Bacon"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/212/455943112_a4df3d966f_b.jpg",
+      "imageAttribution": "\"Nicolas Cage\" by Kirk W is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Friday the 13th, we see Alice, Bill and Brenda playing a game of Strip Monopoly. Who won the game?",
+      "options": [
+        "Brenda",
+        "Bill",
+        "Alice",
+        "Nobody won."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6028/5917584294_5d3419d4c4_b.jpg",
+      "imageAttribution": "\"San Diego Watercolors, 1960s scenes...\" by roberthuffstutter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In High School Musical, Jason asks how Mr. Darbus  vacation went.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Indiana Jones and the Temple of Doom, what two objects are Indiana Jones and Willie trying to get while the panicked crowd in the nightclub kick them around?",
+      "options": [
+        "A sacred relic and a diamond",
+        "a diamond and a tube of poison antidote",
+        "a map and a diamond",
+        "a gun and a ruby"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5466/6908157840_31a9ebc4cb_b.jpg",
+      "imageAttribution": "\"old indiana jones\" by Mario A. P. is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In Its a Mad, Mad, Mad, Mad World, Captain Culpepper finds the money and heads to Canada.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Its a Mad, Mad, Mad, Mad World, how much money did Smiler hide?",
+      "options": [
+        "$350,000",
+        "$225,000",
+        "$425,000",
+        "$100,00"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3125/3083332692_86a1aed533_b.jpg",
+      "imageAttribution": "\"Two straight men holding hands indicating its ok to be gay! Its ok to show natural affection!\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Its a Mad, Mad, Mad, Mad World, once the witnesses have heard about the money Smiler has stashed, they begin their race to Santa Rosita. Unbeknownst to them, the Captain of the the Santa Rosita police department, C. G. Culpepper, has been working on Smilers case and suspects that the others know where the money is. Consequently, he tracks their movements, hoping to be led to the money. Who played this cagey police captain?",
+      "options": [
+        "Humphrey Bogart",
+        "E. G. Marshall",
+        "Spencer Tracy",
+        "Cary Grant"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1926/44438918510_d1380f439b_b.jpg",
+      "imageAttribution": "\"1939 DeSoto Sedan with Spencer Tracy\" by aldenjewell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Its a Mad, Mad, Mad, Mad World, what happens at the new gas station owned by Irwin and Ray?",
+      "options": [
+        "All of the various groups looking for the money show up at the gas station at the same time.",
+        "Lennie Pike destroys the gas station.",
+        "nothing",
+        "The gas station blows up."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In Its a Mad, Mad, Mad, Mad World, what were the professions of the five people who witnessed Smiler Grogans death?",
+      "options": [
+        "teacher, nurse, dentist, foreman, and professional sports player",
+        "edible seaweed company owner, dentist, two comedy writers, and truck driver",
+        "doctor, lawyer, Indian chief, vagabond, and secretary",
+        "business manager, stunt man, scientist, movie producer, and psychiatrist"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3125/3083332692_86a1aed533_b.jpg",
+      "imageAttribution": "\"Two straight men holding hands indicating its ok to be gay! Its ok to show natural affection!\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Its a Wonderful Life, what was Clarences rank?",
+      "options": [
+        "A.I.T- Angel in Training",
+        "rookie",
+        "AS2-Angel Second Class",
+        "A2C-Angel Second Class"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In Jackass: The Movie, when Johnny Knoxville is dressed as the old man and he is shoplifting he says that he was once the lover of which one of these people?",
+      "options": [
+        "Lon Cheney",
+        "Cary Grant",
+        "Greta Garbo",
+        "Anne Francis"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/198/476959569_adc55b8126_b.jpg",
+      "imageAttribution": "\"Lon's Cabin\" by aperte is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In James Bonds Goldfinger, 007 knows the name of the villains plan, and this saves his life.  What was the name?",
+      "options": [
+        "Operation Barbarossa",
+        "Operation Crossbow",
+        "Operation Torch",
+        "Operation Grand Slam"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2632/4177923082_3f140014bc_b.jpg",
+      "imageAttribution": "\"007 MOVED WITH LIGHTENING SPEED ...\" by mrbill78636 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In James Bonds Goldfinger, Oddjob uses what deadly weapon also used by John Steed in detective series The Avengers?",
+      "options": [
+        "Hat",
+        "Belt",
+        "Tie",
+        "Shoe"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ronald_Reagan_with_cowboy_hat_12-0071M_edit.jpg",
+      "imageAttribution": "Michael Evans / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In James Bonds Thunderball, what means of communication does the British government use, to let the S.P.E.C.T.R.E. organization know that their terms are acceptable?",
+      "options": [
+        "Radio",
+        "Billboard",
+        "Television",
+        "Big Ben"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2932/14659808052_b11c699de4_b.jpg",
+      "imageAttribution": "\"Big Ben\" by b.donaghey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Johnny Dangerously, what did Johnny give his mother for her 29th birthday?",
+      "options": [
+        "a cartoon of cigarettes",
+        "an iron",
+        "a sweater",
+        "an ashtray"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/54/189037864_322f6628dc_b.jpg",
+      "imageAttribution": "\"Johnny Dangerous & Juba Kalamka\" by nullboy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Journey to the Center of the Earth guide Hans Belke has what kind of pet?",
+      "options": [
+        "Squirrel",
+        "Peacock",
+        "Rooster",
+        "Duck"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1704/25135524522_d4d26c108a_b.jpg",
+      "imageAttribution": "\"Sitting Duck\" by Charles Patrick Ewing is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Journey to the Center of the Earth, the person who leads the expedition to the Earths core is honoured with what?",
+      "options": [
+        "Honorary degree",
+        "Knighthood",
+        "Painting",
+        "Visit from the Queen"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Orders_of_knighthood_Iberia.svg",
+      "imageAttribution": "\"Orders of knighthood Iberia\" by Tyk is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In Little Miss Sunshine, who played the mom, Sheryl?",
+      "options": [
+        "Lauren Graham",
+        "Blythe Danner",
+        "Toni Collette",
+        "Sheryl Fenn"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5349/8968234713_f16a66910f_b.jpg",
+      "imageAttribution": "\"Toni Collette\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In Lord of the Rings, what is Boromir’s younger brother’s name?",
+      "options": [
+        "Haldir",
+        "Albert",
+        "Eomer",
+        "Faramir"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Allegiances_and_Betrayals_of_Frodo_and_Faramir.svg",
+      "imageAttribution": "\"Allegiances and Betrayals of Frodo and Faramir\" by Ian Alexander is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In Lord of the Rings, what was the name of the bread given by the Elves to the Fellowship?",
+      "options": [
+        "Sindarin",
+        "Athelas",
+        "Lembas",
+        "Quenya"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/NE_Lemba_from_Limete_Tower.png",
+      "imageAttribution": "\"NE Lemba from Limete Tower\" by Zoocat56; derivative of work by Steeve P is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In Lord of the Rings, which of these is a son of Denethor II, the twenty-sixth and last Ruling Steward of Gondor?",
+      "options": [
+        "Aragorn",
+        "Faramir",
+        "Baramir",
+        "Theoden"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Allegiances_and_Betrayals_of_Frodo_and_Faramir.svg",
+      "imageAttribution": "\"Allegiances and Betrayals of Frodo and Faramir\" by Ian Alexander is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In Major League Harry Doyle is play-by-play man for the Indians. What is his sidekicks first name?",
+      "options": [
+        "Murray",
+        "Matty",
+        "Mikey",
+        "Monty"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3048/2959769568_88ee963fea_b.jpg",
+      "imageAttribution": "\"Roma - Campanile di Trinità dei Monti\" by Sabrina Campagna Live Music Photographer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Major League, in the tiebreaker game for the playoffs against the NY Yankees, the Indians are down 2-0 before Cerrano hits a two-run homer to tie. In what inning did Cerrano hit his homer?",
+      "options": [
+        "7th",
+        "8th",
+        "6th",
+        "9th"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/DSC04443_18th_Perfect_Game_in_Major_League_Baseball_History.jpg",
+      "imageAttribution": "\"File:DSC04443 18th Perfect Game in Major League Baseball History.jpg\" by myisrblue529 on Flickr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Mean Girls, what present from her parents did Gretchen have to reject because Regina told her that she wasnt allowed to wear it?",
+      "options": [
+        "black fedora hat",
+        "silver Fendi purse",
+        "Gold hoop earrings",
+        "red Ugg boots"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In Mel Brooks Silent Movie, Non is the only spoken word. Who has the only speaking part in Silent Movie?",
+      "options": [
+        "Marty Feldman",
+        "Marcel Marceau",
+        "Mel Brooks",
+        "Sid Caesar"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Marcel_Marceau_-_1971.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In Memento, Teddys phone number 555-0134 is identical to the number of which character from the movie Fight Club?",
+      "options": [
+        "The Narrator",
+        "Robert Bob Paulson",
+        "Marla Singer",
+        "Tyler Durden"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Marla_Singer_Live.jpg",
+      "imageAttribution": "\"Marla Singer Live\" by Sisko78 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In Michael Curtizs movie, Casablanca, who arrives at Ricks club with the priceless letters of transit?",
+      "options": [
+        "Sascha",
+        "Ferrari",
+        "Ugarte",
+        "Laszlo"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7018/6606339601_8a6b7e8816.jpg",
+      "imageAttribution": "\"Introducing Dr. Marco Ugarte\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In National Treasure, who plays Ian Howe, the treasure seeker who wants the treasure solely for the riches?",
+      "options": [
+        "Harvey Keitel",
+        "Sean Bean",
+        "Justin Bartha",
+        "Christopher Plummer"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/AV0A6306_Sean_Bean.jpg",
+      "imageAttribution": "\"AV0A6306 Sean Bean\" by 9EkieraM1 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In No Country for Old Men, how much does Moss pay the college boys at the Mexican border for their coat?",
+      "options": [
+        "200 dollars",
+        "500 dollars",
+        "1000 dollars",
+        "twenty five dollars"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3189/2721616919_a1526ee533_b.jpg",
+      "imageAttribution": "\"Country Music Festival de Mirande - 14/07/2008\" by Jamiecat * is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In No Country for Old Men, how much money was in the satchel Moss found at the crime scene?",
+      "options": [
+        "6 million dollars",
+        "586, 000 dollars",
+        "a million dollars",
+        "2 million dollars"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3189/2721616919_a1526ee533_b.jpg",
+      "imageAttribution": "\"Country Music Festival de Mirande - 14/07/2008\" by Jamiecat * is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Operation Petticoat who portrayed Lt. (j.g.) Nicholas Holden?",
+      "options": [
+        "Cary Grant",
+        "Tony Curtis",
+        "Dick Sargent",
+        "Gavin MacLeod"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2060/1548813614_0e4ea77645_b.jpg",
+      "imageAttribution": "\"Tony Curtis\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In P.T. Andersons There Will Be Blood, which one of the Sunday Family tells Daniel about the oil?",
+      "options": [
+        "Mary",
+        "Eli",
+        "Paul",
+        "Abel"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2068/2279021868_c2751a5fa7_b.jpg",
+      "imageAttribution": "\"Peter, Paul, and Mary\" by Joe Shlabotnik is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Pirates of the Caribbean, Jack Sparrow intended to pick up a crew in Tortuga.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Pirates of the Caribbean: At Worlds End, Will stabbed the heart of Davy Jones with his fathers knife.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Point Break, during the final escape, Bodhi wants the pilot to fly to what Mexican town?",
+      "options": [
+        "San Felix",
+        "San Fernando",
+        "San Felipe",
+        "San Francisco"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/USA-2016-Puerto_Rico-San_Juan-Castillo_San_Felipe_del_Morro_10.jpg",
+      "imageAttribution": "Godot13 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In Pulp Fiction, how long did Butchs daddy hide the gold watch while in the POW camp?",
+      "options": [
+        "5 years",
+        "3 years",
+        "4 years",
+        "2 years"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5025/5651270181_0f4acc4284_b.jpg",
+      "imageAttribution": "\"Pulp Fiction Tarot: Queen of Coins\" by Billy Ray Jr. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Pulp Finction, when Butch frees himself from Zeds basement and goes upstairs to the pawn shop, he picks up several items before deciding on the samurai sword.  Which of the following items did Butch not pick up?",
+      "options": [
+        "Big Hammer",
+        "Chainsaw",
+        "Bowie Knife",
+        "Louisville Slugger"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Bowie_Knife_by_Tim_Lively_16.jpg",
+      "imageAttribution": "\"Bowie Knife by Tim Lively 16\" by Tim Lively is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In Raiders of the Lost Ark, Indiana Jones leaves for Nepal to get the Headpiece to the Staff of Ra from Abner Ravenwood. What route does his plane take to get to Nepal?",
+      "options": [
+        "Los Angeles, Anchorage, Tokyo, Hong Kong, Nepal",
+        "New York, Paris, Cairo, Nepal",
+        "San Francisco, Hawaii, Wake Island, Philippines, Nepal",
+        "Chicago, San Diego, Hawaii, Jakarta, Delhi, Nepal"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Phisical_Map_of_the_World_-_January_2015.pdf",
+      "imageAttribution": "CIA - The World Factbook / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In Resident Evil: Apocalypse the only returning actors from the first movie were Mila Jovovich and Mike Epps.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Return of the Jedi, Luke severs one of Darth Vaders body parts in a lightsaber fight.  What part does Vader lose?",
+      "options": [
+        "Left leg",
+        "Left Hand",
+        "Right Leg",
+        "Right Hand"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5493/10818729463_a6b7cbbab1_b.jpg",
+      "imageAttribution": "\"Bones of the right hand\" by liverpoolhls is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In Rocky IV, Rockys wife, Adrian, didnt join him the first time he flew to Russia.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Ron Whites life, who is Sluggo?",
+      "options": [
+        "his bulldog",
+        "his best friend from grade school",
+        "his shop teacher from high school",
+        "his grandmothers neighbor"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/81/210679647_4f62def503_b.jpg",
+      "imageAttribution": "\"Mom and Ron White!\" by Urthstripe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Saturday Night Fever, this actress portrayed the aloof Stephanie Mangano, who after much urging, agreed to be Tony Maneros partner in a dance competition.",
+      "options": [
+        "Donna Pescow",
+        "Fran Drescher",
+        "Ellen Travolta",
+        "Karen Gorney"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In Saturday Night Fever, this character, portrayed by Barry Miller, fell off the bridge and died.",
+      "options": [
+        "Frank",
+        "Enzo",
+        "Gino",
+        "Bobby"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2635/5712963763_f71272899a_b.jpg",
+      "imageAttribution": "\"Mr. and Mrs. Frank Kern and their trained dog Bobbie, ca. 1905\" by trialsanderrors is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Saw II, the needle pit test was meant for which character?",
+      "options": [
+        "Xavier",
+        "Gus",
+        "Amanda",
+        "Obi"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3080/2640472768_61fbacf374_b.jpg",
+      "imageAttribution": "\"Xavier's good foot.\" by Gramody is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In Saw III the shotgun collar was one of Jeffs tests.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Saw III, the classroom trap, the first trap we see, involves which character?",
+      "options": [
+        "Troy",
+        "Jeff",
+        "Amanda",
+        "Kerry"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7787/28845419103_a432351d1f_b.jpg",
+      "imageAttribution": "\"Giovanni Domenico Tiepolo (1727−1804): The Greeks Entering Troy / Kreikkalaiset tunkeutuvat Troijaan / Grekerna invaderar Troja\" by Finnish National Gallery is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "In Shrek the Third Queen Lillian was voiced by Dame Judy Dench.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Sin City, Jackie Boy shoots himself.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Smokey and the Bandit, after Cletus and the Bandit win the bet, they take a double-or-nothing offer from Big and Little Enos to retrieve clam chowder from Boston.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

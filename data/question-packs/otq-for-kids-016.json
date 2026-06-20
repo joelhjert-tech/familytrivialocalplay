@@ -1,0 +1,20 @@
+{
+  "id": "otq-for-kids-016",
+  "title": "For Kids — Pack 16",
+  "description": "1 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Kids",
+  "questions": [
+    {
+      "question": "Zachariah, a character from the book The True Confessions of Charlotte Doyle, is brutally beaten to death by the Captain and Mr. Hollybrass.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "For Kids",
+  "theme": "For Kids"
+}

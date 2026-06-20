@@ -1,0 +1,290 @@
+{
+  "id": "computer-trivia",
+  "title": "Computer Trivia",
+  "description": "From keyboards and kernels to hackers and history — test your tech knowledge. 20 questions across Easy, Medium, and Hard. Images courtesy of Wikimedia Commons (freely licensed).",
+  "category": "Science, Tech & Gaming",
+  "questions": [
+    {
+      "question": "Ctrl+C copies text. What letter completes the keyboard shortcut Ctrl+___ for pasting?",
+      "options": [
+        "P",
+        "X",
+        "V",
+        "Z"
+      ],
+      "correctIndex": 2,
+      "category": "Basics",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Computer_keyboard.jpg"
+    },
+    {
+      "question": "Google, Apple, Meta, and Amazon are the 'Big Four' in tech. Which company, co-founded by Bill Gates, is sometimes added to make the 'Big Five'?",
+      "options": [
+        "Intel",
+        "IBM",
+        "Microsoft",
+        "Samsung"
+      ],
+      "correctIndex": 2,
+      "category": "Companies",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Macintosh_128k_transparency.png"
+    },
+    {
+      "question": "What acronym describes a computer's fast, temporary working memory that loses all its data the moment the machine is switched off?",
+      "options": [
+        "ROM",
+        "GPU",
+        "SSD",
+        "RAM"
+      ],
+      "correctIndex": 3,
+      "category": "Hardware",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Printed_circuit_board.jpg"
+    },
+    {
+      "question": "Steve Jobs co-founded Apple in 1976. The other co-founder was also called Steve. What was his surname?",
+      "options": [
+        "Gates",
+        "Ballmer",
+        "Wozniak",
+        "Allen"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Steve_Wozniak_by_Gage_Skidmore.jpg"
+    },
+    {
+      "question": "Computer engineer Doug Engelbart invented which common input device? His first prototype was carved from wood.",
+      "options": [
+        "Keyboard",
+        "Joystick",
+        "Trackpad",
+        "Mouse"
+      ],
+      "correctIndex": 3,
+      "category": "Hardware",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Computer_mouse_1.jpg"
+    },
+    {
+      "question": "Which search engine giant began life at Stanford University under the working name 'BackRub' before its two founders settled on a new name?",
+      "options": [
+        "Yahoo",
+        "AltaVista",
+        "Bing",
+        "Google"
+      ],
+      "correctIndex": 3,
+      "category": "Companies",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Printed_circuit_board.jpg"
+    },
+    {
+      "question": "What three-letter standard, first released in 1996, became the universal way to connect keyboards, mice, flash drives, and other peripherals to a computer?",
+      "options": [
+        "GPU",
+        "TCP",
+        "USB",
+        "IDE"
+      ],
+      "correctIndex": 2,
+      "category": "Hardware",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/USB_flash_drive.jpg"
+    },
+    {
+      "question": "Which open-source operating system, first released by Linus Torvalds in 1991, has an endearing penguin called Tux as its official mascot?",
+      "options": [
+        "FreeBSD",
+        "Linux",
+        "Unix",
+        "Solaris"
+      ],
+      "correctIndex": 1,
+      "category": "Software",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Tux.svg"
+    },
+    {
+      "question": "Which tech giant, nicknamed 'Big Blue', used the single word 'THINK' as its company motto for over 40 years?",
+      "options": [
+        "Apple",
+        "Oracle",
+        "IBM",
+        "Microsoft"
+      ],
+      "correctIndex": 2,
+      "category": "Companies",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/IBM_PC_5150.jpg"
+    },
+    {
+      "question": "What internet meme, dating to around 2008, involves tricking someone into clicking a link that unexpectedly plays Rick Astley's 1987 hit 'Never Gonna Give You Up'?",
+      "options": [
+        "Catfishing",
+        "Phishing",
+        "Rickrolling",
+        "Spoofing"
+      ],
+      "correctIndex": 2,
+      "category": "Culture",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Computer_keyboard.jpg"
+    },
+    {
+      "question": "In Stanley Kubrick's '2001: A Space Odyssey', what is the name of the ship's murderous AI computer, famous for the line 'I'm afraid I can't do that'?",
+      "options": [
+        "Colossus",
+        "HAL 9000",
+        "SHODAN",
+        "GLaDOS"
+      ],
+      "correctIndex": 1,
+      "category": "Culture",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/HAL9000.svg"
+    },
+    {
+      "question": "Which distributed version control system, created by Linux developer Linus Torvalds in 2005, became the industry-standard tool for tracking code changes?",
+      "options": [
+        "SVN",
+        "Git",
+        "Mercurial",
+        "Perforce"
+      ],
+      "correctIndex": 1,
+      "category": "Software",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Git-logo.svg"
+    },
+    {
+      "question": "Which open-source content management system, first released in 2003, now powers roughly 40% of all websites on the internet?",
+      "options": [
+        "Drupal",
+        "Joomla",
+        "WordPress",
+        "Squarespace"
+      ],
+      "correctIndex": 2,
+      "category": "Software",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/WordPress_logo.svg"
+    },
+    {
+      "question": "Which developer platform, famous for its half-cat, half-octopus mascot called the Octocat, is the world's largest host of open-source software and code repositories?",
+      "options": [
+        "GitLab",
+        "GitHub",
+        "Bitbucket",
+        "SourceForge"
+      ],
+      "correctIndex": 1,
+      "category": "Software",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/GitHub_logo_2013.svg"
+    },
+    {
+      "question": "The ACM A.M. Turing Award is often called the 'Nobel Prize of Computing'. Which British mathematician and codebreaker — persecuted for his sexuality — is it named after?",
+      "options": [
+        "Charles Babbage",
+        "John von Neumann",
+        "Alan Turing",
+        "Ada Lovelace"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Alan_Turing_Aged_16.jpg"
+    },
+    {
+      "question": "Which semiconductor company, founded in 1993 and best known for its GeForce graphics cards, takes its name from the Latin word for 'envy'?",
+      "options": [
+        "AMD",
+        "Nvidia",
+        "Qualcomm",
+        "ARM"
+      ],
+      "correctIndex": 1,
+      "category": "Companies",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/BFG_NVIDIA_GeForce_9500_GT.jpg"
+    },
+    {
+      "question": "The Atanasoff-Berry Computer, considered the world's first electronic digital computer, was built at Iowa State University in the 1930s. What was John Atanasoff's co-builder's surname?",
+      "options": [
+        "Eckert",
+        "Berry",
+        "Mauchly",
+        "Zuse"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/IBM_PC_5150.jpg"
+    },
+    {
+      "question": "Which computer worm, first discovered in 2010, was specifically engineered to sabotage Iran's nuclear programme by destroying roughly 20% of its uranium centrifuges?",
+      "options": [
+        "WannaCry",
+        "Conficker",
+        "Stuxnet",
+        "Mirai"
+      ],
+      "correctIndex": 2,
+      "category": "Security",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Printed_circuit_board.jpg"
+    },
+    {
+      "question": "In 1997, reigning world chess champion Garry Kasparov was defeated in a six-game match by an IBM supercomputer. What was the computer's name?",
+      "options": [
+        "Deep Thought",
+        "Alpha Zero",
+        "Deep Blue",
+        "Watson"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Deep_Blue.jpg"
+    },
+    {
+      "question": "Which 19th-century English mathematician, whose surname rhymes with a root vegetable, designed the 'Analytical Engine' and is widely credited as the father of the programmable computer?",
+      "options": [
+        "George Boole",
+        "Charles Babbage",
+        "John Napier",
+        "Ada Lovelace"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Charles_Babbage_by_Antoine_Claudet_c1847-51-crop.jpg"
+    }
+  ],
+  "subcategory": "Technology",
+  "theme": "Computers"
+}

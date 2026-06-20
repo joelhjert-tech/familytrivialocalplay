@@ -1,0 +1,698 @@
+{
+  "id": "otq-general-063",
+  "title": "General Knowledge — Pack 63",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Who  wrote the concertos called The Four Seasons?",
+      "options": [
+        "Vivaldi",
+        "Schumann",
+        "Mozart",
+        "Corelli"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Vivaldi_web_browser_logo.svg",
+      "imageAttribution": "\"Vivaldi web browser logo\" by Vivaldi Technologies is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "Who are the presidents on Mount Rushmore?",
+      "options": [
+        "Adams, Washington, Johnson, F. Roosevelt",
+        "Washington, Jefferson, T. Roosevelt, Lincoln",
+        "Washington, Adams, Lincoln, Hamilton",
+        "Lincoln, Kennedy, Regan, Washington"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3102/2711227708_db43485613_b.jpg",
+      "imageAttribution": "\"USA COAST TO COAST (1992) - MOUNT RUSHMORE NATIONAL MEMORIAL\" by Rui Ornelas is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who built the famous monument Taj Mahal?",
+      "options": [
+        "Shah Jehan",
+        "Akbar",
+        "Aurangzeb",
+        "Babur"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4001/4476210060_798646657c_b.jpg",
+      "imageAttribution": "\"Taj Mahal as viewed by Shah Jehan\" by Habeeb MD is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who composed and performed the ballad Goodbye Yellow Brick Road?",
+      "options": [
+        "Michael Bolton",
+        "Elton John",
+        "The Beatles",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Elton_John_2011_Shankbone_2_%28cropped%29.JPG",
+      "imageAttribution": "\"Elton John 2011 Shankbone 2 (cropped)\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Who created the first billion dollar company?",
+      "options": [
+        "Andrew Carnegie",
+        "Alexander Farkas",
+        "Samuel Walton",
+        "J.P. Morgan"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5167/5278985031_d61f53395e_b.jpg",
+      "imageAttribution": "\"Panel from Diego Rivera's mural at Unity House, depicting a Civil War scene. Key figures include John Brown, Abraham Lincoln, and J.P. Morgan. The mural also includes a quote that addresses the emancipation of labor and slavery.\" by Kheel Center, Cornell University Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who discovered the gyroscope effect, now used for measuring orientation?",
+      "options": [
+        "Thomas A. Edison",
+        "Leon Foucault",
+        "Booker T. Washington",
+        "Johann Bohenberger"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who does Michael Corleone give the kiss of death in one of the most memorable scenes of the movie Godfather II?",
+      "options": [
+        "Kay Corleone",
+        "Sonny Corleone",
+        "Tom Hagen",
+        "Fredo Corleone"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2616/3725220212_e7ca4bd865_b.jpg",
+      "imageAttribution": "\"Tahoe fishing boat\" by Twinkletoes61 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who does not belong to this list of high school dropouts: Julie Andrews, Marlon Brando, Johnny Depp, Demi Moore, Avril Lavigne, Christina Applegate, Jude Law, Leah Remini, John Travolta, Ed Norton.",
+      "options": [
+        "Avril Lavigne",
+        "Leah Remini",
+        "Johnny Depp",
+        "Ed Norton"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Ed_Norton_and_Shauna_Robertson_TIFF_2025_%28cropped%29.jpg",
+      "imageAttribution": "\"Ed Norton and Shauna Robertson TIFF 2025 (cropped)\" by Max Surprenant is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "Who drew the first pollitical cartoon published in an American newspaper?",
+      "options": [
+        "Ben Franklin",
+        "Samuel Freeman",
+        "Dr. Seuss",
+        "Thomas Nast"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
+      "imageAttribution": "Joseph-Siffred Duplessis / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who had Solomons wisdom, Hercules strength, Atlas stamina, Zeus power, Achilles courage, and Mercurys speed?",
+      "options": [
+        "Captain Marvel",
+        "Captain America",
+        "The Hulk",
+        "Superman"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Captain_Marvel_Logo_Black.svg",
+      "imageAttribution": "Walt Disney Studios Motion Pictures / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who invented a process to remove caffeine from coffee for the first time?",
+      "options": [
+        "Roselius and Wimmer",
+        "Rostand and Martin",
+        "Banting and Best",
+        "Nestle and Sanders"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who invented the armonica, a musical instrument made up of a series of tuned spinning  bowls?",
+      "options": [
+        "Sir Edward Elgar",
+        "Benjamin Franklin",
+        "Dean Shostak",
+        "Thomas Edison"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3521/3298399953_fc30ba57ea_b.jpg",
+      "imageAttribution": "\"Benjamin Franklin, Born in...Boston!\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who invented the ball point pen?",
+      "options": [
+        "Elias Schaeffer",
+        "Elias Howe",
+        "John Fitzsimmons Waterman",
+        "Jozsef Laszlo Biro"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who invented the doll that says Momma?",
+      "options": [
+        "Henry Ford",
+        "Benjamin Banneker",
+        "Alexander Graham Bell",
+        "Thomas Alva Edison"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5601/15347249479_665d13dab1_b.jpg",
+      "imageAttribution": "\"DSC00827 - Alexander Graham Bell Museum\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who invented the first working television system?",
+      "options": [
+        "Thomas Edison",
+        "Alexander Graham Bell",
+        "John Logie Baird",
+        "Benjamin Franklin"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/John_Logie_Baird%2C_Bust.jpg",
+      "imageAttribution": "\"John Logie Baird, Bust\" by Bill Jarvie is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is Captain Quints first mate on the Orca?",
+      "options": [
+        "David Brown",
+        "Matt Hooper",
+        "Richard Zanuck",
+        "Carl Gottlieb"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52407279694_5f7e788841_b.jpg",
+      "imageAttribution": "\"Jaws - Figure - 8 in. - Matt Hooper - NECA - December, 2022\" by monstersforsale is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Who is Cat Woman?",
+      "options": [
+        "Samantha Wayne",
+        "Pam Isley",
+        "Sarah Connor",
+        "Selina Kyle"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Eartha_Kitt_Catwoman_debut_1967.jpg",
+      "imageAttribution": "American Broadcasting Company / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who is Han Solos first mate on the Millennium Falcon?",
+      "options": [
+        "R2-D2",
+        "Darth Vader",
+        "Chewbacca",
+        "Yoda"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4438/36510786166_e36d74a704_b.jpg",
+      "imageAttribution": "\"Chewbacca cosplayer with attendees\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is Harry Potters best friend and schoolmate?",
+      "options": [
+        "Neville Longbottom",
+        "Sirius Black",
+        "Albus Dumbledore",
+        "Ron Weasley"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Ron_Weasley.jpg",
+      "imageAttribution": "\"Ron Weasley\" by Mademoiselle Ortie / Elodie Tihange is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is Hiroo Onoda?",
+      "options": [
+        "The last Japanese casualty from World War II",
+        "The founder of Mazda",
+        "This is the real name of Tojo.",
+        "The Japanese fisherman who first sees Godzilla in the movie of the same name"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8026/7386777758_2b5302f5e3_b.jpg",
+      "imageAttribution": "\"'Across the Tarawa Reef 1943' -- Marine Corps Museum Triangle (VA) 2012\" by Ron Cogswell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is Katie Hnida?",
+      "options": [
+        "The first female to be a  professional boxer",
+        "The first female to play NCAA Division 1 football",
+        "The first  American female to ride on the Space Shuttle",
+        "The first female Prime Minister of Ecuador"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who is Mother Gooses cat in the self-titled newspaper comic strip?",
+      "options": [
+        "Princess",
+        "Angel",
+        "Attila",
+        "The Duchess"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7242/7272395352_eac7346685_b.jpg",
+      "imageAttribution": "\"Hungary-0064 - József Attila\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is Mrs. Murphys best friend in the Rita Mae Brown series?",
+      "options": [
+        "Puce",
+        "Pinky",
+        "Kahula",
+        "Tucker Tee"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3198/3136565041_2b06f98a46_b.jpg",
+      "imageAttribution": "\"Candy Caned out!\" by Nieve44/Luz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is P.L. Travers most famous literary character?",
+      "options": [
+        "Frankenstein",
+        "Mary Poppins",
+        "Scrooge",
+        "Scarlett OHara"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4078/4893191658_8f6b84dfa2_b.jpg",
+      "imageAttribution": "\"Vintage Disney Mary Poppins Plate by Sun Valley Melmac\" by GranniesKitchen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is Shreks sidekick in the films Shrek, Shrek 2, and Shrek the Third?",
+      "options": [
+        "Puss in Boots",
+        "The Frog King",
+        "Fairy Godmother",
+        "Donkey"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/81/218390185_5db6f899fc_b.jpg",
+      "imageAttribution": "\"funny donkey\" by gidibao is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is considered the Father of Modern Dentistry?",
+      "options": [
+        "Horace Wells",
+        "Lucien Hobbs",
+        "Norman Kingsley",
+        "Pierre Fauchard"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3041/2751739607_9de86be5b9.jpg",
+      "imageAttribution": "\"Bust of Pierre Fauchard in Nagoya, Japan\" by Robert Sanzalone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is considered the first American to be killed in the Cold War?",
+      "options": [
+        "Alan Funt",
+        "Allen Dulles",
+        "William Donovan",
+        "John Birch"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/John_Birch_-_birch_wooded.jpg",
+      "imageAttribution": "John Birch / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who is considered the worlds first photojournalist?",
+      "options": [
+        "Eadweard Muybridge",
+        "Jacob Riis",
+        "Matthew  Brady",
+        "Minor White"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Sleeping%2C_homeless_children_-_Jacob_Riis.jpg",
+      "imageAttribution": "Jacob Riis (1849-1914) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who is regarded as the first professional (American style) football player?",
+      "options": [
+        "William Heffelfinger",
+        "Red Grange",
+        "Jay Berwanger",
+        "Jim Thorpe"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Pudge_heffelfinger.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who is the author of the novel East of Eden?",
+      "options": [
+        "Steven Spielberg",
+        "Elia Kazan",
+        "John Steinbeck",
+        "Eugene ONeill"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2418/2565417359_b404581539_b.jpg",
+      "imageAttribution": "\"John Steinbeck on Writing...\" by Jill Clardy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the cat detective in the Carole Nelson Douglas series set in Las Vegas?",
+      "options": [
+        "Lucky Louie",
+        "Tom Thumb",
+        "Mr. Letemride",
+        "Midnight Louie"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1966/43091866470_3629884f5e.jpg",
+      "imageAttribution": "\"Louie has been waking up every night at midnight and insisting on a parent-accompanied nap on his pull-out sofa bed... or screams. While I was reasoning with his screaming self for an hour or so about the benefits of allowing all members of the family to\" by Buster Benson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the creator of the first steam locomotive?",
+      "options": [
+        "Richard Trevithick",
+        "Ronald Von Heldenberger",
+        "Robert Fulton",
+        "Robert Watts"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Trevithick_Richard_Linnell.jpg",
+      "imageAttribution": "John Linnell / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who is the crime-solving cat hero of the Rita Mae Brown books?",
+      "options": [
+        "Mrs. Murphy",
+        "Old Deuteronomy",
+        "Tucker Tee",
+        "Mama Morton"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5154/14033456888_f18542b4e2.jpg",
+      "imageAttribution": "\"Alberton Baptist Church : Mrs Murphy\" by City of PAE Libraries’ local historical photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the father of the fictional black cat Midnight Louie?",
+      "options": [
+        "Louie Temple Barr",
+        "Louis the LVII",
+        "Noontime Louie",
+        "Three OClock Louie"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who is the first State of the Union Address attributed to?",
+      "options": [
+        "Jefferson Thomas",
+        "George Washington",
+        "John Adams",
+        "James Madison"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/George_Washington_Carver_c1910_-_Restoration.jpg",
+      "imageAttribution": "Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who is the first performer/band to have at least 36 Billboard Top Ten albums?",
+      "options": [
+        "The Beatles",
+        "Elvis Presley",
+        "The Rolling Stones",
+        "Frank Sinatra"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/26/62164680_943c49c041_b.jpg",
+      "imageAttribution": "\"some girls - the rolling stones 1978\" by oddsock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the first singer to have two singles that sold over 30 million copies worldwide?",
+      "options": [
+        "Bruce Springsteen",
+        "Yanni",
+        "Elton John",
+        "Bing Crosby"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Los_Angeles_%28California%2C_USA%29%2C_Hollywood_Boulevard%2C_Bing_Crosby_--_2012_--_5009.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Who is the hapless kitty villain who is constantly being outwitted by the little bird Tweety Pie?",
+      "options": [
+        "Sylvester",
+        "Tom",
+        "Wil E. Cat",
+        "Garfield"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4105/4840620570_6e35cc69a0_b.jpg",
+      "imageAttribution": "\"Sylvester Stallone\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the inventor of Tupperware?",
+      "options": [
+        "Earl Tupper",
+        "John Smith",
+        "David Silas",
+        "Janis Tupperware"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Earl_Tupper.ogg",
+      "imageAttribution": "JohnAnkerBow / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Who is the mysterious murderer from the urban legend known as The Babysitter and the Man Upstairs?",
+      "options": [
+        "The father of the children",
+        "The babysitters boyfriend",
+        "A madman",
+        "The neighbor"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51128657879_530c213c53_b.jpg",
+      "imageAttribution": "\"MADMAN note\" by suRANTo dwi saputra is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Who is the odd one of the four writers?",
+      "options": [
+        "Thomas More",
+        "Edmund Spenser",
+        "Charles Dickens",
+        "Christopher Marlowe"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2127/2492674128_44e6a4c14f_b.jpg",
+      "imageAttribution": "\"Charles Dickens\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the only President who had a patent?",
+      "options": [
+        "Hoover",
+        "Lincoln",
+        "Jefferson",
+        "Washington"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1403/1437635296_140a069ea5.jpg",
+      "imageAttribution": "\"Lincoln Christ’s Hospital School, Lincoln, England\" by Lincolnian (Brian) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the second US president?",
+      "options": [
+        "Martin Van Buren",
+        "John Adams",
+        "James Monroe",
+        "Thomas Jefferson"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Gilbert_Stuart%2C_John_Adams%2C_c._1800-1815%2C_NGA_42933.jpg",
+      "imageAttribution": "\"<div class='fn'> <i>John Adams </i></div>\" by Gilbert Stuart is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Who is widely regarded as the father of British Secret Service?",
+      "options": [
+        "Sir Richard Burton",
+        "Christopher Marlowe",
+        "Daniel Defoe",
+        "Edward Ames, Duke of Harrington"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1214/1351799339_f09efeb02f_b.jpg",
+      "imageAttribution": "\"Daniel Defoe, Stoke Newington, N16\" by Ewan-M is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who killed Achilles according to Greek mythology?",
+      "options": [
+        "Hector aided by the Nereids",
+        "Priam aided by Paris",
+        "Peleus aided by Thetis",
+        "Paris aided by Apollo"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who killed Jesse James, one of the legendary figures of the Wild West?",
+      "options": [
+        "Charley Ford",
+        "Frank James",
+        "John Carradine",
+        "Robert Ford"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Douglas_Robert_Ford_2018.jpg",
+      "imageAttribution": "\"Douglas Robert Ford 2018\" by Andrew Scheer is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Who killed the Nemean Lion, one of the most vicious monsters in Greek mythology?",
+      "options": [
+        "Zeus",
+        "Cronus",
+        "Heracles",
+        "King Eurystheus"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3142/2580450634_7aec6f6acb_b.jpg",
+      "imageAttribution": "\"Attic amphora Heracles Erymanthian Boar (Rycroft Painter MAN) 01\" by Zaqarbal is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who lost the Battle of Marathon?",
+      "options": [
+        "Xerces I",
+        "Darius I",
+        "Cyrus I",
+        "Parimedes"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Shekel_Darius_I_firing_CdM.jpg",
+      "imageAttribution": "\"Shekel Darius I firing CdM\" by Jastrow is licensed under CC BY 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.5/. (BY)"
+    },
+    {
+      "question": "Who made an assassination attempt on Ronald Reagan?",
+      "options": [
+        "James Brady",
+        "Lee Harvey Oswald",
+        "John Hinckley, Jr.",
+        "Jack Ruby"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/John_Hinckley%2C_Jr._Mugshot.png",
+      "imageAttribution": "United States Federal Bureau of Investigation / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who made the first chocolate bar?",
+      "options": [
+        "J. S. Fry  Sons",
+        "Nestle",
+        "Mars",
+        "Hershey"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52239818315_0338c030ab_b.jpg",
+      "imageAttribution": "\"J S Fry & Sons\" by Bycroft Boy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

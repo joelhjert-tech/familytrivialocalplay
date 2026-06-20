@@ -1,0 +1,636 @@
+{
+  "id": "otq-movies-055",
+  "title": "Movies — Pack 55",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Richard Todd played British Major John Howard in the war drama The Longest Day. Which statement about him is true?",
+      "options": [
+        "Todds twin brother was also in the movie.",
+        "Todd was married to Elizabeth Taylor at the time.",
+        "Seventeen years after he hit the beaches on D-Day, Todd portrayed an attacking British soldier.",
+        "Todds father and uncle had participated in the D-Day attack."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6223/6853552114_1124b8178a_b.jpg",
+      "imageAttribution": "\"MDA fundraising breakfast - WTMA's Richard Todd\" by North Charleston is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Rick Moranis and Steve Martin or Jack Nicholson and Jonathan Haze in a flower store.",
+      "options": [
+        "On A Clear Day, You Can See Forever",
+        "Flowers for Algernon",
+        "Little Shop of Horrors",
+        "Night of the Living Dead"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Little_Shop_of_Horrors_Mushnick%27s_interior.JPG",
+      "imageAttribution": "Roger Corman / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Robert Aldrich directed the war movie The Dirty Dozen.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Robert Altman directed numerous episodes of several television series. One episode of a TV show, directed by him, was so controversial, that Congressional hearings were held, and the show was cancelled at the end of the season. What was the name of the show?",
+      "options": [
+        "Alfred Hitchcock Presents",
+        "Bonanza",
+        "Route 66",
+        "Bus Stop"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2748/4247948122_390d55e390_b.jpg",
+      "imageAttribution": "\"Zen bus stop\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Robert Altmans film The Player was nominated for three Academy Awards. How many awards did it win?",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "3"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Robert De Nero starred as a priest in the movie Sleepers.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Robert De Niro gained 60 lbs. during mid-shooting of Raging Bull to convert himself from the young muscular boxer to the fat, washed up person his character becomes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Robert De Niro won his first Academy Award for Best Actor for his performance in this movie.",
+      "options": [
+        "The Godfather, Part II",
+        "Raging Bull",
+        "Taxi Driver",
+        "The Deer Hunter"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4137/4830257701_5a08cea929_b.jpg",
+      "imageAttribution": "\"Raging Bull\" by basheertome is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Robert DeNiro and Danny DeVito were first considered for the roles of burglars Harry and Marv in the hilarious movie Home Alone.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Robert Duvall stars in No Country for Old Men, which won Best Picture at the 80th annual Academy Awards,.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Robert Langdon, the main character in the movie The Da Vinci Code helps in the solving of a murder case by using his skills in what profession?",
+      "options": [
+        "Psychologist",
+        "Detective",
+        "Museum curator",
+        "Symbologist"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/S%C3%ADmbolo_moderno_de_contabilidad.jpg",
+      "imageAttribution": "\"Símbolo moderno de contabilidad\" by Arquitecto Dicken Castro de Colombia is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Robin Williams provided the voice of Jafar in the animated feature Aladdin.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Rockys original trainer returns in Rocky Balboa to help prepare him for his exhibition fight.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Rory Calhoun was the star of The Texan, a weekly western series that ran on CBS.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Rowan Atkinson is know for his over-articulation of the sound B. Why does he do that?",
+      "options": [
+        "In order to sound funnier.",
+        "To overcome his stuttering.",
+        "None of these",
+        "Because it allows him to spit while he talks."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Kanpurs.png",
+      "imageAttribution": "\"Kanpurs\" by Umeshdwivedi kanpur is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Rowan Atkinsons passion for these objects caused him to amass an impressive collection.",
+      "options": [
+        "Stamps",
+        "Cars",
+        "Bicycles",
+        "Coins"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2185/2258477735_c8016893d7_b.jpg",
+      "imageAttribution": "\"car\" by carolinqua is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Ruth Lanier (Rick Chances informant) has a line in the film where she talks about the stars. Basically, she says that the stars:",
+      "options": [
+        "are the windows to the soul.",
+        "havent been visible lately, due to the presence of the smog/marine layer.",
+        "never shine so bright as when were guilty.",
+        "are the eyes of God."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/In_the_eyes_of_God%2C_down_in_5th_ave..jpg",
+      "imageAttribution": "Andrew Sanchez-Kane / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Sams father dies in an earthquake at the beginning of the film A Cinderella Story, but before he does, he gives Sam some advice on how to deal with the pressures of life. What was his motto?",
+      "options": [
+        "Never let the fear of striking out keep you from playing the game.",
+        "Keep your friends close and your enemies closer.",
+        "Live life to the fullest.",
+        "Dont give up, even when the going gets tough."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Sams sister Ginny is having menstrual cramps right before her wedding in Sixteen Candles. What does she take to relieve the pain?",
+      "options": [
+        "Vodka",
+        "muscle relaxants",
+        "Midol",
+        "a bunch of aspirin"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/PIA23882-MarsHelicopterIngenuity-20200429_%28trsp%29.png",
+      "imageAttribution": "NASA/JPL-Caltech / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Sanaa Lathan starred in all the three movies from the Blade trilogy.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Saruman the White is an enemy of Sauron, the main villain of The Lord of the Rings trilogy.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Sean Connery and two 007 enemies participated in The Longest Day.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Selena Gomez, the star of Another Cinderella Story, also appeared in this TV show.",
+      "options": [
+        "The Suite Life of Zack  Cody",
+        "Hannah Montana",
+        "all of these",
+        "Wizards of Waverly Place"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Selena_Gomez_at_White_House.jpg",
+      "imageAttribution": "The White House / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Seth Rogen and Evan Goldberg wrote the movie Superbad and named the two main characters Seth and Evan.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Several actors were considered for the part of Roul Duke in Fear and Loathing in Las Vegas before Johnny Depp. Which of these is not among them?",
+      "options": [
+        "Ed Harris",
+        "Jack Nicholson",
+        "Dan Aykroyd",
+        "John Malkovich"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Ed_Harris_by_Gage_Skidmore.jpg",
+      "imageAttribution": "\"Ed Harris by Gage Skidmore\" by Gage Skidmore is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Several scenes were cut from this drama directed by Adrian Lyne because the studio deemed them psychologically damaging.",
+      "options": [
+        "9½ Weeks",
+        "Blue Velvet",
+        "Platoon",
+        "Sid and Nancy"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1085/548063929_d087ee4a1f_b.jpg",
+      "imageAttribution": "\"9-Week Human Embryo from Ectopic Pregnancy\" by euthman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Several westerns have been made about this famous family of brothers that rode into history on both sides of the law.",
+      "options": [
+        "James",
+        "Dalton",
+        "Earp",
+        "Kidd"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Mary_Earps_Man_Utd.jpg",
+      "imageAttribution": "\"Mary Earps Man Utd\" by James Boyes from UK is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "She directed Desperately Seeking Susan as well as  some episodes of Sex and The City and Now and Again. Her mother wrote The Boynton Beach Bereavement Club.",
+      "options": [
+        "Nora Ephron",
+        "Susan Seidelman",
+        "Ida Lupino",
+        "Lee Grant"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Susan_Seidelman_%28Moody_College_of_Communication%29_7.jpg",
+      "imageAttribution": "Moody College of Communication / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "She played Bea Arthurs mother on Golden Girls.",
+      "options": [
+        "Betty White",
+        "Ellen Corby",
+        "Dorothy Zbornak",
+        "Estelle Getty"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/69/211191617_ebb53b644a_b.jpg",
+      "imageAttribution": "\"Estelle Getty\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "She was often called The female Ed Wood.",
+      "options": [
+        "Doris Wishman",
+        "Nora Ephron",
+        "Susan Seidelman",
+        "Nikki Leder"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Nude_on_the_moon_poster_01_Crisco_Edit.jpg",
+      "imageAttribution": "Nude_on_the_moon_poster_01.jpg: Employee(s) of \tJ.E.R. Pictures Inc.\nderivative work: Crisco 1492 (talk) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Shears approaches through the water with a knife in hand, preparing to kill his overly idealistic ally. Both utter the word “You!” . . . one from surprised recognition, the other with disdain. The scene is from this movie.",
+      "options": [
+        "The Bridge Over the River Kwai",
+        "Ben Hur",
+        "Patton",
+        "Sunset Boulevard"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Bridge_on_the_River_Kwai_-_tourist_plaza.JPG",
+      "imageAttribution": "PumpkinSky / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Sheen levels the AK-47 at the wounded Barnes, whom he knows is responsible for the death of Elias.  Barnes tells him in disgust to just “Do it!”, so he does, shooting Barnes three times in the chest. Name the movie this climactic scene is from.",
+      "options": [
+        "Apocalypse Now",
+        "The Deer Hunter",
+        "Platoon",
+        "Coming Home"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8161/7693505778_34118d3927_b.jpg",
+      "imageAttribution": "\"Australian soldiers train Afghan Heavy Weapons Platoon on mortar course [Image 9 of 25]\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Shelley Duvall won the Best Actress Award at the Cannes Festival, for her performance in what film, written and directed by Robert Altman?",
+      "options": [
+        "3 Women",
+        "Nashville",
+        "Thieves Like Us",
+        "McCabe  Mrs. Miller"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2124/5779076356_4d97e5e15f_b.jpg",
+      "imageAttribution": "\"Details of traditional hair style from the land of Punt (Eritrea), 3 women watching the Eritrean flag being raised in Volunteer Park, wearing traditional garments, Capitol Hill, Seattle, Washington, USA\" by Wonderlane is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Shes one of the FBIs most promising rookies and she is very good at solving anagrams.  But she can be vulnerable.  Who is the character that says the following,  I didnt have any food, any water and it was very.... very cold.  I thought if I could save just one....he was so very heavy.",
+      "options": [
+        "Clarice Starling",
+        "Matty Walker",
+        "Amelia Sachs",
+        "Amelia Donaghy"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2813/12135645993_4259b66bc3_b.jpg",
+      "imageAttribution": "\"Spiky Tailed Death's-head Hawkmoth Caterpillar\" by giovzaid85 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Silas the Monk , the loyal servant of the Lord, repeated what phrase in the movie The Da Vinci Code?",
+      "options": [
+        "I am nobody",
+        "I am holy",
+        "I am Silas",
+        "I am a ghost"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/646/20482031249_ccea0b50ec_b.jpg",
+      "imageAttribution": "\"Sur-14w - I am a ghost, yeah. So what?\" by 1% busy; 99% lazy ... is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Since so much of this film has to do with transport (Mules to move money, car chases), it only seems to be appropriate to have a song dealing with trains on the soundtrack.  Which of these songs was featured as background music on the Soundtrack?",
+      "options": [
+        "LAs Just a Whistle Stop for Me!",
+        "The Conductor Wore Black",
+        "Gandy Dancers on the New Railroad",
+        "Slow Train Comin"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/The_Black_Cat_v01no02_%281895-11%29.pdf",
+      "imageAttribution": "many authors / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Singer Johnny Cash was very close to his older brother Jack, who died in an accident involving what?",
+      "options": [
+        "Shotgun",
+        "Tractor",
+        "Table Saw",
+        "Wagon"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4114/4954993723_da308b56c1_b.jpg",
+      "imageAttribution": "\"hand held table saw\" by fishermansdaughter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Sir Laurence Olivier won a Razzie.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Slow motion is is a technique in filmmaking most commonly referred to as what?",
+      "options": [
+        "Undercranking",
+        "Overcranking",
+        "Reversedcranking",
+        "Fastcranking"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5588/14472705987_10f03a2cc3_b.jpg",
+      "imageAttribution": "\"Overcranked Half-Exposure...\" by AlveezyBueno is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Smokey and the Bandit, the characters from the self-titled movie, had to take beer from Texarkana, Texas and to deliver it to which city?",
+      "options": [
+        "Atlanta, GA",
+        "None of these",
+        "Mobile, AL",
+        "Conyers, GA"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/398/32727241345_dd96a58587_b.jpg",
+      "imageAttribution": "\"NASA Satellite Captures Super Bowl Cities - Atlanta, GA\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Some of the fake names used by the narrator in the film Fight Club are names of the characters in Planet of the Apes, as well as characters played by which actor?",
+      "options": [
+        "Al Pacino",
+        "Cary Grant",
+        "Robert De Niro",
+        "Tom Cruise"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Robert_De_Niro_KVIFF_portrait.jpg",
+      "imageAttribution": "che (Please credit as \"Petr Novák, Wikipedia\" in case you use this outside Wikimedia projects.) / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "Some students discover that they have a Wax Museum in their home town. Being drawn to it, they visit the place and get intrigued by the display of works that they find. One by one they get pulled into a different dimension once they take a closer look at the live like statues. What is the name of this horror movie?",
+      "options": [
+        "Wax Works",
+        "House of 1000 Corpses",
+        "Succubus",
+        "House of Wax"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8151/28741621040_53c907c546.jpg",
+      "imageAttribution": "\"Wax Works\" by Coconut-Cove is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Sonnys partner was killed by  the police at the end of the movie Dog Day Afternoon?",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Special Agent Johnny Utah, played by Keanu Reeves in Point Break, is a former quarterback for what university?",
+      "options": [
+        "Michigan State",
+        "Ohio State",
+        "Notre Dame",
+        "Michigan"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52454258533_9197ebd464_b.jpg",
+      "imageAttribution": "\"Ohio State Highway Patrol Chevrolet Tahoe\" by Seluryar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Stallone has been awarded the Lifetime Achievement Award by the USA Academy of Science Fiction, Horror and Fantasy Films.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Stallone studied drama at this University, but dropped out and returned to New York, where he made appearances in a few small off-Broadway plays.",
+      "options": [
+        "The University of Charleston",
+        "The University of Alabama",
+        "The University of Miami",
+        "The University of the Arts"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/31/41030496_53aa8bbc79_b.jpg",
+      "imageAttribution": "\"Wallpaper University of Miami Florida\" by jcsizmadi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Star Wars character Chewie is never seen without his bandolier.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Star Wars character Darth Sidious was an apprentice of this Sith Lord.",
+      "options": [
+        "Darth Zanarkin",
+        "Darth Shalalagamagataga",
+        "Darth Plagueis",
+        "Darth Maul"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Star Wars character General Grievous is always accompanied by 2 magna guards.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Stella Adler broke her teaching relationship with Lee Strasberg because of differing teaching  philosophies. Which best describes Adlers teaching philosophy?",
+      "options": [
+        "The actor must  know the audience and make the scene a real and believable set of actions and events.",
+        "The actor is really an attractor.",
+        "The actor must live the moment with his acting partner(s) to make the scene real and believable.",
+        "The actor must substitute his or her personal life experience and use that to make the characters actions real and believable."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1559/24666856000_772651cb67_b.jpg",
+      "imageAttribution": "\"Life beats down and crushes the soul and art reminds you that you have one. ~Stella Adler\" by mripp is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

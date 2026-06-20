@@ -1,0 +1,698 @@
+{
+  "id": "otq-movies-064",
+  "title": "Movies — Pack 64",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "What burger joint did The Dude, Walter, and Donny stop at on the way back from Larry Sellers house?",
+      "options": [
+        "Sonic",
+        "White Castle",
+        "Jack in the Box",
+        "In-N-Out Burger"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7378/15823512434_b1af0bd5fd_b.jpg",
+      "imageAttribution": "\"IN-N-OUT BURGER 001\" by furmania83 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What car is Robbie saving for in the popular movie Dirty Dancing?",
+      "options": [
+        "Cadillac",
+        "Limo",
+        "Mercedes",
+        "Alpha Romeo"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3394/3614641689_381bf59780_b.jpg",
+      "imageAttribution": "\"Alpha Romeo 8C Competizione\" by exfordy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What causes Indys scar above his chin in the movie The Last Crusade?",
+      "options": [
+        "A Snake",
+        "A Lion",
+        "A Whip",
+        "A Knife"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Young_Cossack_Ivan_Kudryavtsev.jpg",
+      "imageAttribution": "Аркадий Зарубин / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What causes the death of MI6 agent, Paula Kaplan, in the motion picture, Thunderball?",
+      "options": [
+        "Cyanide capsule",
+        "Radiation sickness",
+        "Venomous snake",
+        "Laser beam"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/WW2_Military_decorations_medals_badges_Civil_pins_Eva_Braun_purse_Hitler_hand_lens_Nazi_Germany_UK-GB_Norway_France_Soviet_Wehrmact_Bible_etc_Lofoten_krigsminnemuseum_Norway_00147_Cropped_adjusted-distorted_perspective.jpg",
+      "imageAttribution": "\"WW2 Military decorations medals badges Civil pins Eva Braun purse Hitler hand lens Nazi Germany UK-GB Norway France Soviet Wehrmact Bible etc Lofoten krigsminnemuseum Norway 00147 Cropped adjusted-distorted perspective\" by Wolfmann is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What celebrated action movie made actor Bruce Willis world famous?",
+      "options": [
+        "The Last Boy Scout",
+        "In Country",
+        "Pulp Fiction",
+        "Die Hard"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2201/2237949922_2e86d57ea6_b.jpg",
+      "imageAttribution": "\"Netflix: Live Free or Die Hard\" by someToast is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What celebrated movie director created the character Indiana Jones, voted the second greatest movie hero by the American Film Institute?",
+      "options": [
+        "Quentin Tarantino",
+        "George Lucas",
+        "Oliver Stone",
+        "Steven Spielberg"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7408/10477815425_30fc851030_b.jpg",
+      "imageAttribution": "\"George Lucas\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What character did Bruce Willis portray in the popular TV sitcom Friends?",
+      "options": [
+        "Monicas first love",
+        "Chandlers old buddy",
+        "The flame of Rachels sister",
+        "The father of Ross girlfriend"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What character did Dax Shepard play in the movie Cheaper by the Dozen?",
+      "options": [
+        "Tom Baker",
+        "Jake Baker",
+        "Reporter",
+        "Camera Crew Member"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8144/7544159752_39a0a2c55f_b.jpg",
+      "imageAttribution": "\"The Making of Harry Potter 29-05-2012\" by Karen Roe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What character from The Goonies said Scared Mikey?",
+      "options": [
+        "Andy",
+        "Mouth",
+        "Chunk",
+        "Brand"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Fire_inside_an_abandoned_convent_in_Massueville%2C_Quebec%2C_Canada.jpg",
+      "imageAttribution": "Sylvain Pedneault / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What character from the movie The Goonies said Here, grab the rock?",
+      "options": [
+        "Brand",
+        "Mouth",
+        "Chunk",
+        "Mikey"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Fire_inside_an_abandoned_convent_in_Massueville%2C_Quebec%2C_Canada.jpg",
+      "imageAttribution": "Sylvain Pedneault / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What character from the movie Wedding Crashers said, Death, you are my bitch lover?",
+      "options": [
+        "Todd Cleary",
+        "Jon Ryan",
+        "William Cleary",
+        "Zach Lodge"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Design%2C_construction%2C_and_operation_of_the_Naval_Postgraduate_School%27s_Ultraviolet_Imaging_Spectrometer_%28NUVIS%29_%28IA_designconstructi00hook%29.pdf",
+      "imageAttribution": "Hooks, Todd A. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What character from the movie Wedding Crashers said,You shut your mouth when your talking to me?",
+      "options": [
+        "Mrs. Kroeger",
+        "Mrs. Davis",
+        "Mrs. Jones",
+        "Mrs. Cleary"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What character in the movie Another Cinderella Story is based on the stepmother from the classic Cinderella story?",
+      "options": [
+        "Dominique",
+        "Natalia",
+        "Bree",
+        "Britt"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Dominique_chickens_at_Kisak%27s_Cinnamon_Hill.jpg",
+      "imageAttribution": "Paul F. Kisak / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What character in the movie Dirty Dancing said, You just put your pickle on everybodys plate college boy, and leave the hard stuff to me.",
+      "options": [
+        "Billy",
+        "Max Kellerman",
+        "Neil Kellerman",
+        "Johnny"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7299/9051552933_0d11bdee2b_b.jpg",
+      "imageAttribution": "\"Johnny Cash\" by dancingtarot is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What character is the adoptive father of Princess Leia?",
+      "options": [
+        "Obi Wan Kenobi",
+        "Bail Organa",
+        "Shmei Skywalker",
+        "Yoda"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Star_Wars_and_the_Power_of_Costume_July_2018_40_%28Bail_Organa%27s_Senate_robes_from_Episode_III%29.jpg",
+      "imageAttribution": "\"Star Wars and the Power of Costume July 2018 40 (Bail Organa's Senate robes from Episode III)\" by Michael Barera is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What characteristic sound does Darth Vader from the Star Wars movie series produce?",
+      "options": [
+        "Buzzing",
+        "Screeching",
+        "Heavy breathing",
+        "Hissing"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/47970104596_a8b4296a4c_b.jpg",
+      "imageAttribution": "\"Heavy Breathing\" by Mike J Maguire is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What cinematic parent-child combination has had the most visible screen success in the Top 100 List?",
+      "options": [
+        "The Fondas- Henry, Jane and Peter",
+        "The Hustons - Walter, John, and Angelica",
+        "The Tracys - Spencer  Dick",
+        "The Barrymores - all of em!"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/A_selection_of_cases_on_the_law_of_bills_and_notes_and_other_negotiable_paper_%28IA_cu31924018854202%29.pdf",
+      "imageAttribution": "Ames, James Barr, 1846-1910 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What city is the movie My Big Fat Greek Wedding set in?",
+      "options": [
+        "Montreal",
+        "Philidelphia",
+        "Chicago",
+        "New York"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3177/3013235262_8f75c04656_b.jpg",
+      "imageAttribution": "\"Chicago Skyline\" by Nimesh M is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What city was movie character Forrest Gump born and raised in?",
+      "options": [
+        "Greenbow, Alabama",
+        "Jackson, Mississippi",
+        "Greenville, Alabama",
+        "Cleveland, Alabama"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Greenbow_County%2C_Alabama_Cities_and_Townships_%28Labeled%29_%28From_the_Forrest_Gump_Movie%29.svg",
+      "imageAttribution": "\"Greenbow County, Alabama Cities and Townships (Labeled) (From the Forrest Gump Movie)\" by XimenaSeaborn is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What classic song does Willie sing during the opening credits to the movie Indiana Jones and the Temple of Doom?",
+      "options": [
+        "Oklahoma!",
+        "Anything Goes!",
+        "White Christmas",
+        "Thats Amore!"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4067/4388535379_8cf4ae9529_b.jpg",
+      "imageAttribution": "\"Anything Goes\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What college is Baby planning to attend in the movie Dirty Dancing?",
+      "options": [
+        "Yale",
+        "Harvard",
+        "Mt. Holyoke",
+        "Notre Dame"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4692/39106507652_192332bd15_b.jpg",
+      "imageAttribution": "\"Mt. Holyoke Summit House and the Moon\" by Tristan Chambers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What color did Tommy paint Oliver Wendell Holmes in Johnny Dangerously?",
+      "options": [
+        "Black",
+        "Purple",
+        "Green",
+        "Red"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What color dress was Rosie wearing when her crown was shot off her head in the movie Princess Protection Program?",
+      "options": [
+        "red",
+        "yellow",
+        "lavender",
+        "lime green"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7406/11958796586_b197b3439f_b.jpg",
+      "imageAttribution": "\"Rosie Girl to Start off 2014\" by Photography by Brian Lauer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What color is Carters prom dress in the movie Princess Protection Program?",
+      "options": [
+        "yellow",
+        "blue",
+        "pink",
+        "green"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Beyonc%C3%A9_Jay_Z_Seattle_5.jpg",
+      "imageAttribution": "Miss Erica / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What color is the nightgown worn by The Big Bad Wolf in the Shrek movies?",
+      "options": [
+        "Blue",
+        "Pink",
+        "Yellow",
+        "Green"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4068/4398321372_cf6841b555_b.jpg",
+      "imageAttribution": "\"Pink Car - Nissan Figaro\" by Flottesen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What color lightsaber does Anakin Skywalker have?",
+      "options": [
+        "Yellow",
+        "Purple",
+        "Blue",
+        "Green"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2775/4177103525_865a276fb7.jpg",
+      "imageAttribution": "\"blue water texture\" by ErrorTribune is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What color was Leroys Glow at the end of the movie The Last Dragon?",
+      "options": [
+        "blue",
+        "purple",
+        "gold",
+        "red"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4146/5002611270_a5edb1d644_b.jpg",
+      "imageAttribution": "\"1952 Oldsmobile\" by dok1 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What color was the tape on the arrow that Leroy caught in The Last Dragon?",
+      "options": [
+        "blue",
+        "red",
+        "yellow",
+        "green"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Leroy_Saskatchewan_Aspen_Street.jpg",
+      "imageAttribution": "Canadian2006 / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What comedian played Danny Vermin, a character form the comedy Johnny Dangerously?",
+      "options": [
+        "George Carlin",
+        "Eddie Murphy",
+        "Lenny Bruce",
+        "Joe Piscopo"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/73/165890027_e0fff6ca97_b.jpg",
+      "imageAttribution": "\"Joe Piscopo at the Addys\" by eschipul is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What comic book does the young man read every day next to the magazine vendor in the movie Watchmen?",
+      "options": [
+        "V for Vendetta",
+        "Batman the Long Halloween",
+        "Tales of the Black Freighter",
+        "The Adventures of Crispy"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3649/3500475184_186cbb7fcf.jpg",
+      "imageAttribution": "\"Tales of the Black Freighter\" by NaturaMundi.blogspot.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What composer provided the musical score for all the Man With No Name movies?",
+      "options": [
+        "Victor Borga",
+        "Bob Fosse",
+        "Ennio Morricone",
+        "Irving Berlin"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Ennio_Morricone_Cannes_2007.jpg",
+      "imageAttribution": "\"Ennio Morricone Cannes 2007\" by Olivier Strecker is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What computer-animated feature film is this quote taken from: Superladies? Theyre always trying to tell you their secret identity... think itll strengthen the relationship or something like that. I say, Girl, I dont wanna know about your mild-mannered alter ego or anything like that. I mean, you tell me youre, uh... S-Super, Mega, Ultra Lightning Babe, thats alright with me. Im good... Im good.?",
+      "options": [
+        "Cars",
+        "The Great Mouse Detective",
+        "Toy Story 2",
+        "The Incredibles"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/891/42040642825_572a5b616f.jpg",
+      "imageAttribution": "\"LEGO® The Incredibles The Bubble\" by Umm, Who? is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What computer-animated film is this line taken from: One minute youre defending the whole galaxy, and, suddenly, you find yourself sucking down Darjeeling with... Marie Antoinette and her little sister.?",
+      "options": [
+        "DuckTales the Movie: Treasure of the Lost Lamp",
+        "Toy Story",
+        "Enchanted",
+        "Hercules"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7003/6680960387_c747d9712d_b.jpg",
+      "imageAttribution": "\"Toy Story : The End\" by Dita *is Catching Up* Actor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What country are Butch Cassidy and the Sundance Kid trying to get to throughout the self-titled movie?",
+      "options": [
+        "Mexico",
+        "Australia",
+        "Bolivia",
+        "Brazil"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Lama_glama_Laguna_Colorada_2.jpg",
+      "imageAttribution": "kallerna / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What country banned the movie Bruce Almighty due to pressure from religious groups?",
+      "options": [
+        "Israel",
+        "Libya",
+        "Iran",
+        "Egypt"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4098/5396682516_4c2c538def_b.jpg",
+      "imageAttribution": "\"Photo Diary of #Egypt Revolution on 28 Jan 2011 by @SultanAlQassemi #Jan25\" by kentbye is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What country did Tony escape from at the beginning of the movie Scarface?",
+      "options": [
+        "Cuba",
+        "Spain",
+        "Puerto Rico",
+        "Dominican Republic"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3730/32451193790_d807e943b1_b.jpg",
+      "imageAttribution": "\"Cuba\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What country did the hot dog vendor in the movie Sleepers come from?",
+      "options": [
+        "Italy",
+        "Ireland",
+        "France",
+        "Greece"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Thira_%28Santorini%29_-_Ia-01.jpg",
+      "imageAttribution": "Taxiarchos228 / Wikimedia Commons (FAL)"
+    },
+    {
+      "question": "What couple gets married at the end of the movie Clueless?",
+      "options": [
+        "Miss Geist and Mr. Hall",
+        "Cher and Josh",
+        "Dionne and Murray",
+        "Tai and Travis"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Drey_newe_relationes._Erste%2C_auss_Japo%C3%B1%2C_was_sich_darinn%2C_so_wol_in_geist-als_weltlichen_sachen_im_jahr_Christi_1606._denkw%C3%BCrdigs_zugetragen._Andere%2C_von_missionibus_oder_reisen_%28IA_dreynewerelation00jesu%29.pdf",
+      "imageAttribution": "Jesuits\nBanetus, Emmanuel\nValignano, Alessandro, 1538-1606\nRodrigues, João, 1558-1633 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What creature attacks Qui Gons and Obi Wans bongo in Episode 1 of Star Wars?",
+      "options": [
+        "Giant Snake",
+        "Hssisi",
+        "Giant Goober Fish",
+        "Sando Aqua Monster"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What creature is sent to kill James Bond in Dr. No?",
+      "options": [
+        "Crocodile",
+        "Tarantula",
+        "Gorilla",
+        "Snake"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3336/3333600362_3fe1ca07b2.jpg",
+      "imageAttribution": "\"Tarantula Discovery\" by moonjazz is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What crime is Randall Bragg, played by Jeremy Irons in Appaloosa, accused of?",
+      "options": [
+        "Armed Bank Robbery",
+        "Murder",
+        "Stealing horses",
+        "Rape"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7007/6838036701_aff23649fb_b.jpg",
+      "imageAttribution": "\"One Crow Left of a Murder (#9217)\" by mark sebastian is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What culinary miracle does Bruce Nolan perform in the cafeteria in the comedy ‘Bruce Almighty’?",
+      "options": [
+        "He fries an egg with a single look.",
+        "He turns the snowfall into marshmallows.",
+        "He splits his tomato soup in half.",
+        "He transforms a chair into a chocolate cake."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What day did Rocky choose to fight Drago in Rocky IV?",
+      "options": [
+        "Thanksgiving",
+        "Good Friday",
+        "Christmas Day",
+        "New Years Day"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7550/15923706239_1df057a0b4_b.jpg",
+      "imageAttribution": "\"Night of the Christmas Day, London\" by Dimitry B is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What decade was Andy Dufresne sent to the Shawshank prison in the movie The Shawshank Redemption?",
+      "options": [
+        "1940s",
+        "1920s",
+        "1930s",
+        "1950s"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3112/2608926775_3f2dc79216.jpg",
+      "imageAttribution": "\"Ultra Violet by David Shankbone\" by david_shankbone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What degree did actor Dax Shepard receive from UCLA?",
+      "options": [
+        "in philosophy",
+        "in history",
+        "in anthropology",
+        "in sociology"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Dax_Shepard_Paleyfest_2013.jpg",
+      "imageAttribution": "\"Dax Shepard Paleyfest 2013\" by Genevieve is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What device ignited the bomb that killed sir Robert King in The World Is Not Enough?",
+      "options": [
+        "Mobile phone",
+        "Collar pin",
+        "Reading glasses",
+        "Wristwatch"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Collar_pin_04.jpg",
+      "imageAttribution": "\"Collar pin 04\" by Toxophilus is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What device is used to spy on Istanbuls Soviet Embassy, in James Bonds From Russia With Love?",
+      "options": [
+        "Tape recorder",
+        "Hidden camera",
+        "Hidden microphone",
+        "Periscope"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3146/2619242841_9da5130ed8_b.jpg",
+      "imageAttribution": "\"Torpedoed Japanese destroyer photographed through periscope\" by Marion Doss is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What did Andy say was pretty gross in the movie The Breakfast Club?",
+      "options": [
+        "Benders feet",
+        "Allisons hand-eating",
+        "Brian crying",
+        "Claire dehydrating"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8391/8682374349_0b63a9fe04_b.jpg",
+      "imageAttribution": "\"Preparing the dehydrated food for cooking\" by Doug Beckers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What did Bernhard Zondek and Selmar Ascheim have to do with the movie Rabbit Test?",
+      "options": [
+        "They were the doctors who invented the rabbit test.",
+        "They did the rewriting.",
+        "They wrote the songs.",
+        "They put up the financing."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What did Chuck Noland use to paint the face of the volleyball in the drama Cast Away?",
+      "options": [
+        "Coal",
+        "Blood",
+        "Leaf juice",
+        "Ink"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7295/16342762789_06856ef16b_b.jpg",
+      "imageAttribution": "\"The Blood Stone\" by Mitah Val Karem is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

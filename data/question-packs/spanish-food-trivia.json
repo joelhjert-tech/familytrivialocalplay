@@ -1,0 +1,746 @@
+{
+  "id": "spanish-food-trivia",
+  "title": "Spanish Food",
+  "description": "50 questions about Spanish cuisine, from tapas and paella to regional specialties. Images: CC-licensed photos via Wikimedia Commons/Openverse where available.",
+  "category": "Hobbies & Lifestyle",
+  "subcategory": "Food & Drink",
+  "theme": "Spanish Food",
+  "questions": [
+    {
+      "question": "What rice dish, originating from Valencia, is one of Spain's most iconic foods?",
+      "options": [
+        "Tortilla española",
+        "Gazpacho",
+        "Fabada",
+        "Paella"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Spanish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/8082/8418480180_9e6d78a7d6_b.jpg",
+      "imageAttribution": "\"El domingo paella\" by jacilluch is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Gazpacho' is a cold soup traditionally made primarily from what vegetable?",
+      "options": [
+        "Pepper only",
+        "Tomato",
+        "Carrot",
+        "Cucumber only"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Spanish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/3160/2962762666_93a2027078_b.jpg",
+      "imageAttribution": "\"Tomatoes\" by The Ewan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'tortilla española'?",
+      "options": [
+        "A corn flatbread",
+        "A rice pudding",
+        "A meat stew",
+        "A potato and egg omelette"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Spanish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/65535/51793300972_72603c38d3_b.jpg",
+      "imageAttribution": "This work by MattCC716 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Jamón ibérico' is a type of cured what?",
+      "options": [
+        "Ham",
+        "Sausage",
+        "Fish",
+        "Cheese"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Ham_the_chimp_%28cropped%29.jpg",
+      "imageAttribution": "NASA / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What are small savory or sweet dishes typically served with drinks in Spanish bars called?",
+      "options": [
+        "Raciones",
+        "Pinchos",
+        "Tapas",
+        "Bocadillos"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Spanish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/2075/2060945607_3982bf5f95_b.jpg",
+      "imageAttribution": "\"tapas\" by stephenrwalli is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Patatas bravas' are fried potatoes served with what type of sauce?",
+      "options": [
+        "A spicy tomato-based sauce",
+        "A garlic yogurt sauce only",
+        "A vinegar-based sauce",
+        "A sweet chocolate sauce"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/196/506336160_120031383b_b.jpg",
+      "imageAttribution": "\"Aubergine & Potato curry\" by rovingI is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What cold soup, similar to gazpacho but made with almonds and garlic, is associated with Málaga?",
+      "options": [
+        "Sopa de ajo",
+        "Ajoblanco",
+        "Salmorejo",
+        "Caldo verde"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Spanish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/5257/5482216625_8f33f87092_b.jpg",
+      "imageAttribution": "\"Sardinas Marinadas rellenas de huevas de arenque con ajoblanco y helado con aceite de oliva\" by Silverman68 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Salmorejo' is a cold soup from Córdoba made with tomato, bread, garlic, and what?",
+      "options": [
+        "Olive oil",
+        "Yogurt",
+        "Coconut milk",
+        "Cream"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8508/8483070413_5212d4822d_b.jpg",
+      "imageAttribution": "\"Olive Oil\" by DeSegura89 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'churros' traditionally served with for dipping?",
+      "options": [
+        "Whipped cream",
+        "Honey",
+        "Thick hot chocolate",
+        "Caramel sauce"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Spanish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/4119/4804266317_22048ab588_b.jpg",
+      "imageAttribution": "\"European style thick hot chocolate - Demitri's Feast AUD3.80\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What cured pork sausage, seasoned with smoked paprika, gives Spanish dishes a distinct red color?",
+      "options": [
+        "Chorizo",
+        "Lomo",
+        "Jamón",
+        "Morcilla"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/3251/2684889882_d5a2602762_b.jpg",
+      "imageAttribution": "\"Chorizo Pizza - Abbotsford Slow Food Convent Cafe\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Morcilla' is a type of what?",
+      "options": [
+        "Soft cheese",
+        "Blood sausage",
+        "Cured ham",
+        "Smoked fish"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Blood_Hmong_sausage.jpg",
+      "imageAttribution": "Pingnova / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What seafood dish features rice cooked in squid ink, giving it a black color?",
+      "options": [
+        "Zarzuela",
+        "Fideuà",
+        "Arroz negro",
+        "Paella valenciana"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Spanish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Arr%C3%B2s_Negre_i_Paella.jpg",
+      "imageAttribution": "Francesc Fort / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "'Fideuà' is similar to paella but uses what main ingredient instead of rice?",
+      "options": [
+        "Quinoa",
+        "Barley",
+        "Couscous",
+        "Noodles"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Soba-Noodles-Deliveryman-Tokyo-1935.png",
+      "imageAttribution": "Mainichi Shimbun / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is 'pan con tomate', a simple Spanish breakfast dish?",
+      "options": [
+        "A tomato soup",
+        "A baked tomato tart",
+        "Bread rubbed with tomato and olive oil",
+        "A tomato and cheese sandwich"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Spanish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ripe_and_canned_tomato_recipes_%28IA_CAT31039120%29.pdf",
+      "imageAttribution": "United States. Bureau of Home Economics / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of the garlic-infused mayonnaise sauce popular in Catalonia?",
+      "options": [
+        "Allioli",
+        "Mojo",
+        "Sofrito",
+        "Romesco"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Allioli-ajoaceite%2C_gastronom%C3%ADa_rural%2C_comarca_Maestrazgo.jpg",
+      "imageAttribution": "Juan Emilio Prades Bel / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "'Romesco sauce', from Catalonia, is traditionally made with roasted tomatoes, garlic, and what?",
+      "options": [
+        "Olives only",
+        "Nuts (almonds or hazelnuts)",
+        "Capers only",
+        "Coconut"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Spanish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/4024/4415406430_d8433ae034_b.jpg",
+      "imageAttribution": "\"STOP & SHOP Deluxe Mixed Nuts\" by s58y is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'cocido madrileño'?",
+      "options": [
+        "A chickpea and meat stew",
+        "A seafood soup",
+        "A cold salad",
+        "A rice dish"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3597/3697198543_7be1180b72_b.jpg",
+      "imageAttribution": "\"Lamb shoulder tagine with chickpeas - Cafe Mint AUD22.90\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Fabada asturiana' is a hearty bean stew from which region, made with large white beans and pork?",
+      "options": [
+        "Andalusia",
+        "Basque Country",
+        "Galicia",
+        "Asturias"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Spanish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/65535/51393704112_070f5595bb_b.jpg",
+      "imageAttribution": "\"Os Teixóis (Taramundi, Asturias, Sp) – Memoria etnográfica\" by caminanteK is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "question": "What pickled small green fruit is commonly used in Spanish tapas and martinis?",
+      "options": [
+        "Olives",
+        "Pickled garlic",
+        "Pickled grapes",
+        "Capers"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/7027/6469863455_6f0c7cd45c_b.jpg",
+      "imageAttribution": "\"Olive Oil at the olive mill-002\" by Flavio~ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'pulpo a la gallega', a Galician specialty?",
+      "options": [
+        "Octopus with paprika and olive oil",
+        "Fried sardines",
+        "Grilled squid",
+        "Mussel stew"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51089371101_9d483f6136_b.jpg",
+      "imageAttribution": "\"Pulpo á feira\" by We Like Sharing is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Croquetas' are typically made with a creamy filling, often ham or chicken, coated in what before frying?",
+      "options": [
+        "Batter only",
+        "Cheese rind",
+        "Breadcrumbs",
+        "Rice flour"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Spanish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/231/470482123_27bf888478.jpg",
+      "imageAttribution": "\"cssedit > live preview > breadcrumbs\" by Gustavo da Cunha Pimenta is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'tortilla de patatas' often served as in tapas bars?",
+      "options": [
+        "Small wedges/slices",
+        "A whole loaf",
+        "A soup",
+        "A drink"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/4024/4452204871_20bc6c622c_b.jpg",
+      "imageAttribution": "\"Mongolian Beef\" by crd! is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What sweet, deep-fried dough pastry, often twisted, is popular at Spanish festivals alongside churros?",
+      "options": [
+        "Magdalenas",
+        "Polvorones",
+        "Buñuelos",
+        "Tortas"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/38/83584367_b6419d02da_b.jpg",
+      "imageAttribution": "\"Buñuelos cocinándose\" by Cirofono is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Turrón' is a traditional Spanish Christmas sweet made primarily from what?",
+      "options": [
+        "Almonds and honey",
+        "Chocolate and rice",
+        "Dates and walnuts",
+        "Coconut and sugar"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6151/6168820297_36cdf71b29.jpg",
+      "imageAttribution": "\"Almond and Honey Tart\" by rosemilkinabottle is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'crema catalana', a dessert similar to crème brûlée?",
+      "options": [
+        "A whipped cream cake",
+        "A flan with chocolate",
+        "A rice pudding",
+        "A custard with a caramelized sugar topping"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/181/481045627_71fc48f652_b.jpg",
+      "imageAttribution": "\"Impossible Rice Pudding\" by RBerteig is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Horchata' in Spain is traditionally made from what ingredient?",
+      "options": [
+        "Almonds only",
+        "Rice only",
+        "Oats",
+        "Tiger nuts (chufa)"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Spanish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/1656/24518185011_c78624fa7b_b.jpg",
+      "imageAttribution": "\"Сыть бурая (Сыть чёрнобурая) / Cyperus fuscus / Brown galingale (Brown flatsedge) / Кафяв циперус / Braune Zypergras\" by katunchik is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'sangria' traditionally made from?",
+      "options": [
+        "Beer and lemon",
+        "Coffee and rum",
+        "Cider and spices",
+        "Wine, fruit, and sometimes brandy/soda"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Spanish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15
+    },
+    {
+      "question": "What sparkling wine, made using the traditional method, originates from Catalonia?",
+      "options": [
+        "Cava",
+        "Rioja",
+        "Txakoli",
+        "Sherry"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Lophoranina_mariestiana%2C_mole_crab%2C_Eocene%2C_Cava_Main%2C_Arezignano%2C_Italy_-_Houston_Museum_of_Natural_Science_-_DSC01974.JPG",
+      "imageAttribution": "\"Lophoranina mariestiana, mole crab, Eocene, Cava Main, Arezignano, Italy - Houston Museum of Natural Science - DSC01974\" by Daderot is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/."
+    },
+    {
+      "question": "'Sherry' (jerez) is a fortified wine that originates from which Spanish region?",
+      "options": [
+        "Andalusia (Jerez)",
+        "Catalonia",
+        "Galicia",
+        "Basque Country"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3557/3349161560_bcfa6b1200_b.jpg",
+      "imageAttribution": "\"Feria del Caballo - Jerez Horse Fair\" by Dominic's pics is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'gambas al ajillo'?",
+      "options": [
+        "A shrimp paella",
+        "A shrimp soup",
+        "A shrimp salad",
+        "Shrimp sautéed in garlic and olive oil"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Spanish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15
+    },
+    {
+      "question": "'Zarzuela de pescado' is a type of what dish?",
+      "options": [
+        "A mixed seafood stew",
+        "A rice pilaf",
+        "A vegetable soup",
+        "A meat casserole"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/6035/6227863069_ce82c8a0b9_b.jpg",
+      "imageAttribution": "\"Okra seafood stew\" by secretlondon123 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is the famous saffron-flavored ingredient that gives paella its yellow color?",
+      "options": [
+        "Saffron",
+        "Turmeric",
+        "Paprika",
+        "Curry powder"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3004/2864626449_0b0ae21312_b.jpg",
+      "imageAttribution": "\"Crab Spaghettini with Saffron and Chilli - Tea Rooms of Yarck\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Pintxos' are a type of tapas particularly associated with which Spanish region?",
+      "options": [
+        "Andalusia",
+        "Galicia",
+        "Extremadura",
+        "Basque Country"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Flag_of_the_Basque_Country_by_Sabino_Arana.svg",
+      "imageAttribution": "\"Flag of the Basque Country by Sabino Arana\" by Daniele Schirmo aka Frankie688 is licensed under CC BY-SA 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.5/."
+    },
+    {
+      "question": "What dish, popular in the Basque Country, consists of salt cod cooked in a garlic and olive oil emulsion sauce?",
+      "options": [
+        "Bacalao al pil-pil",
+        "Kokotxas",
+        "Txangurro",
+        "Marmitako"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/43/83415675_786a822223_b.jpg",
+      "imageAttribution": "\"Bacalao al pil pil\" by BocaDorada is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Marmitako' is a traditional Basque stew made with what fish?",
+      "options": [
+        "Anchovies",
+        "Sardines",
+        "Tuna",
+        "Cod"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Spanish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/7807/32245781307_9eb048c850_b.jpg",
+      "imageAttribution": "\"7e3_2230351-sfx-tuna\" by Wolfgang Lonien is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What small fish, often fried whole and eaten with the bones, is common in Andalusian tapas?",
+      "options": [
+        "Boquerones (anchovies)",
+        "Trout",
+        "Tuna",
+        "Salmon"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3692/10883280024_f6ca62a68b_b.jpg",
+      "imageAttribution": "\"to catch a mackerel\" by jenny downing is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'manchego', a famous Spanish cheese, made from?",
+      "options": [
+        "Buffalo milk",
+        "Sheep's milk",
+        "Goat's milk",
+        "Cow's milk"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3324/3665811521_3734f20d61_b.jpg",
+      "imageAttribution": "\"Lamb roasted at 70°C, served with a butternut pumpkin cream and sheep milk foam\" by tpholland is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'leche frita', a traditional Spanish dessert?",
+      "options": [
+        "A milk-soaked cake",
+        "Fried milk custard squares",
+        "A milk-based drink",
+        "A milk soup"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Spanish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    },
+    {
+      "question": "'Migas' is a traditional Spanish breakfast dish made from leftover what?",
+      "options": [
+        "Rice",
+        "Pasta",
+        "Bread",
+        "Potatoes"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2180/2146342694_524b9199ae_b.jpg",
+      "imageAttribution": "\"Oatmeal Soda Bread\" by Bods is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "True or False: 'Empanadas' are stuffed pastries popular in Galician cuisine.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Easy",
+      "timeLimit": 10
+    },
+    {
+      "question": "What is 'caldo verde', though more associated with Portugal, also found in Galician-influenced Spanish cuisine, made from?",
+      "options": [
+        "Potato and kale soup",
+        "Tomato soup",
+        "Fish broth",
+        "Bean stew"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/2865/11120085684_c048fe51dd_b.jpg",
+      "imageAttribution": "\"Sweet potato, kale and sausage soup\" by Ruth and Dave is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'arroz con leche', a traditional Spanish dessert?",
+      "options": [
+        "Rice pudding",
+        "Rice soup",
+        "Fried rice balls",
+        "Rice cake"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/49/178127173_fd748f3e2a_b.jpg",
+      "imageAttribution": "\"rice pudding\" by stu_spivack is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is the name of the sweet, ring-shaped pastry traditionally eaten on Epiphany (January 6th) in Spain?",
+      "options": [
+        "Polvorones",
+        "Mantecados",
+        "Roscón de Reyes",
+        "Torrijas"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7029/6642866499_6ea8da1967_b.jpg",
+      "imageAttribution": "\"El Roscón de Reyes\" by El Coleccionista de Instantes is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Torrijas' is a Spanish Easter treat similar to what dish in other cuisines?",
+      "options": [
+        "Doughnuts",
+        "French toast",
+        "Pancakes",
+        "Crepes"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/French_toast_001.jpg",
+      "imageAttribution": "Ocdp / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What spicy sausage and bean stew is a traditional dish in Spain, often using chorizo?",
+      "options": [
+        "Callos",
+        "Fabada asturiana (already covered, alt)",
+        "Cocido (already covered, alt)",
+        "Chorizo a la sidra (cooked in cider)"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Spanish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/4052/4536649449_3f15d04de2_b.jpg",
+      "imageAttribution": "\"Chorizo a la sidra\" by chispita_666 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Callos a la madrileña' is a stew made primarily from what ingredient?",
+      "options": [
+        "Lamb",
+        "Beef shank",
+        "Chicken",
+        "Tripe"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Spanish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/3164/2952383851_3b361dd191_b.jpg",
+      "imageAttribution": "\"千辰肚 Tripe with Dipping Sauce - Tooraking\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'queso manchego' traditionally served with?",
+      "options": [
+        "Membrillo (quince paste)",
+        "Strawberry jam",
+        "Maple syrup",
+        "Chocolate sauce"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Dulce_de_membrillo.jpg",
+      "imageAttribution": "Asturnut at English Wikipedia) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is 'esqueixada', a Catalan dish?",
+      "options": [
+        "A rice casserole",
+        "A hot fish stew",
+        "A cold salted cod salad",
+        "A meat pie"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Spanish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Salad_for_the_solitary_and_the_social-_%28IA_saladforsolitary02saun%29.pdf",
+      "imageAttribution": "Saunders, Frederick, 1807-1902 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "True or False: Olive oil is a fundamental ingredient in most traditional Spanish cooking.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Spanish Food",
+      "difficulty": "Easy",
+      "timeLimit": 10
+    },
+    {
+      "question": "What is the name for the small, round, often anise-flavored Spanish shortbread cookies eaten at Christmas?",
+      "options": [
+        "Turrón (already covered, alt)",
+        "Roscón (already covered, alt)",
+        "Magdalenas",
+        "Polvorones"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Spanish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Polvorones-2009.jpg",
+      "imageAttribution": "Tamorlan / Wikimedia Commons (CC BY 3.0)"
+    }
+  ]
+}

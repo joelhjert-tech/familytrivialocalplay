@@ -1,0 +1,708 @@
+{
+  "id": "otq-general-057",
+  "title": "General Knowledge — Pack 57",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Which is the most volcanically active body in the Solar System?",
+      "options": [
+        "Jupiter",
+        "Jupiters Moon Io",
+        "Earth",
+        "Jupiters Moon Europa"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Io_highest_resolution_true_color.jpg",
+      "imageAttribution": "NASA / JPL / University of Arizona / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which is the only UN member not allowed to be on the Security Council?",
+      "options": [
+        "The Congo",
+        "Israel",
+        "Vietnam",
+        "Sudan"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Gaza_envelope_after_coordinated_surprise_offensive_on_Israel%2C_October_2023_%28KBG_GPO05%29.jpg",
+      "imageAttribution": "Kobi Gideon / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which is the only US state famous for producing limburger cheese in the Chalet Cheese Co-op factory?",
+      "options": [
+        "Minnessota",
+        "Wisconsin",
+        "New York",
+        "Ohio"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49066851898_917e050e57_b.jpg",
+      "imageAttribution": "\"20171002 20 Beloit, Wisconsin\" by davidwilson1949 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which is the only US state to have two Ivy League colleges in it ?",
+      "options": [
+        "Connecticut",
+        "New Jersey",
+        "Massachusetts",
+        "New York"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/149/424710073_18f6701cea_b.jpg",
+      "imageAttribution": "\"New York City Public Library front\" by melanzane1013 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which is the only food that never spoils?",
+      "options": [
+        "Honey",
+        "Potatoes",
+        "Pasta",
+        "Peanut butter"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49506511142_dbfdbb4545_b.jpg",
+      "imageAttribution": "\"H is for Honey bees, Hive, Honey [Explored]\" by Carol (vanhookc) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which is the only state whose legal system is not based upon English Common Law?",
+      "options": [
+        "Hawaii",
+        "Alaska",
+        "Texas",
+        "Louisiana"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48746486783_73fbce534c_b.jpg",
+      "imageAttribution": "\"20190224 80 Lake Charles, Louisiana\" by davidwilson1949 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which is the word this definition from Ambrose Bierce’s book The Devils Dictionary refers to: “A man whose qualities, prepared for display like a box of berries in a market -- the fine ones on top -- have been opened on the wrong side. An inverted gentleman”?",
+      "options": [
+        "Blackguard",
+        "Evildoer",
+        "Villain",
+        "Rogue"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51320837095_6613870c7d_b.jpg",
+      "imageAttribution": "\"Just look at these heinous blackguards\" by Graham Ó Síodhacháin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which lake is NOT one of the Great Lakes?",
+      "options": [
+        "Great Salt Lake",
+        "Lake Huron",
+        "Lake Michigan",
+        "Lake Ontario"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Great_Salt_Lake_UT1.jpg",
+      "imageAttribution": "Acroterion / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which late-night television host is famous for his amusing Top Ten lists?",
+      "options": [
+        "Conan OBrien",
+        "Craig Ferguson",
+        "Jay Leno",
+        "David Letterman"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/86/210403909_311bcd27e1_b.jpg",
+      "imageAttribution": "\"David Letterman\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which line of the palm is traditionally examined first by palm readers?",
+      "options": [
+        "Heart line",
+        "Life line",
+        "Sun line",
+        "Mercury line"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2610/3926068801_dfca7ff81d_b.jpg",
+      "imageAttribution": "\"Life line, head line, heart line ...\" by college.library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which list contains four of the five basic ballet moves?",
+      "options": [
+        "Cabriole, Arabesque, Pirouettem, Atimitudes",
+        "Pirouette, Arabesque, Pas des deux, Grande cabriole",
+        "Cabriole, Pirouette, Arabesque , Atimitudes",
+        "Fouette, Attitude, Pirouette, Arabesque"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/The_dance%3B_%28IA_dance01kinn%29.pdf",
+      "imageAttribution": "Kinney, Troy, 1871-1938\nKinney, Margaret West, 1872- / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which list contains the three species of Zebras?",
+      "options": [
+        "gray zebra, red zebra, plains zebra",
+        "mountain zebra, savannah zebra, southern zebra",
+        "Garveys zebra, Darwins zebra, gray zebra",
+        "Grevys zebra, plains zebra, mountain zebra"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Grevy%27s_Zebra_%28Equus_grevyi%29_%285530121871%29.jpg",
+      "imageAttribution": "Sergei ~ 5of7 / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Which list is in increasing order regarding size?",
+      "options": [
+        "Squad, Platoon, Company, Brigade",
+        "Squad, Platoon, Battalion, Company",
+        "Platoon, Company, Regiment , Battalion",
+        "Platoon, Squad, Company, Regiment"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/1-38IN_decides_best_company%2C_platoon%2C_squad_141217-A-FE868-628.jpg",
+      "imageAttribution": "Sgt. William Howard / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which list of ranks is in proper order for the US Army?",
+      "options": [
+        "private-corporal-sergeant-major-captain-colonel",
+        "private-corporal-sergeant-lieutenant-major-colonel-general",
+        "private-corporal-lieutenant-sergeant-captain-major-general",
+        "private-corporal-sergeant-captain-colonel-major"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3535/4006427988_9df934436f_b.jpg",
+      "imageAttribution": "\"First Natural Fire 10 flights arrive in Uganda - US Army Africa - 091011\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which man originated the sentence Go west young man?",
+      "options": [
+        "Horace Greley",
+        "Stephen Austin",
+        "John Soule",
+        "Buffalo Bill Cody"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Man%2C_probably_John_Soule%2C_on_steps_of_Soule_home%2C_1353_32nd_Ave_S%2C_Seattle%2C_1899-1900_%28SEATTLE_3231%29.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which mass murderer was the inspiration for the movie character Norman Bates in Psycho and  for Buffalo Bill in Silence of the Lambs?",
+      "options": [
+        "Ed Gein",
+        "Ted Bundy",
+        "Rickie Sperko",
+        "Jeffrey Dahmer"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Monster_The_Ed_Gein_Story.png",
+      "imageAttribution": "\"Monster The Ed Gein Story\" by Orsf is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which medal depicts three naked men with their hands on each others shoulders?",
+      "options": [
+        "The NAMBY Award",
+        "The Horatio Alger Prize",
+        "The Clio Award",
+        "The Nobel Peace Prize"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7495/16027032971_ef05a3a996_b.jpg",
+      "imageAttribution": "\"Malala Yousafzai and Kailash Satyarthi - Joint Nobel Peace Prize Winners 2014\" by DFID - UK Department for International Development is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which month is United States Aquarium Month, Candy Month, Dairy Month and Turkey Lovers Month?",
+      "options": [
+        "June",
+        "November",
+        "August",
+        "October"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1765/27955272657_8e9d4dff3a_b.jpg",
+      "imageAttribution": "\"Powder Pack Catwa June 2018 Edition\" by Izzie Button (Izzie's) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which month is celebrated as Black History Month?",
+      "options": [
+        "January",
+        "April",
+        "March",
+        "February"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Breviarium_Grimani_-_February.jpg",
+      "imageAttribution": "Gerard Horenbout, Alexander &amp; Simon Bening / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which movie, directed by Academy Award-winning director, Robert Zemeckis, includes the often quoted line Life was like a box of chocolates. You never know what youre gonna get.?",
+      "options": [
+        "The Polar Express",
+        "Forrest Gump",
+        "What Lies Beneath",
+        "Back to the Future"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4074/4759823839_4d315f9754_b.jpg",
+      "imageAttribution": "\"from Forrest Gump Movie\" by Prayitno / Thank you for (12 millions +) view is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which novel by Scottish writer Robert Louis Stevenson is set during the War of the Roses?",
+      "options": [
+        "The Master of Ballantrae",
+        "The Black Arrow",
+        "Strange Case of Dr Jekyll and Mr Hyde",
+        "Treasure Island"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Black_Arrow.jpg",
+      "imageAttribution": "\"Black Arrow\" by artq55 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which number is the odd one out?",
+      "options": [
+        "11780",
+        "13491",
+        "17462",
+        "15183"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of Henry VIII’s wives outlived him?",
+      "options": [
+        "Catharine of Aragon",
+        "Anne Boleyn",
+        "Catharine Parr",
+        "Jane Seymour"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Catharine_Parr_Traill.jpg",
+      "imageAttribution": "BiblioArchives / LibraryArchives / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Which of Jim Hensons Muppets was the first one to be a regular on The Jimmy Dean Show?",
+      "options": [
+        "Rowlf  the Dog",
+        "Kermit the Frog",
+        "Big Bird",
+        "Oscar the Grouch"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Rowlf_the_Dog.png",
+      "imageAttribution": "\"Rowlf the Dog\" by The Muppets Studio is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Which of Johann Strauss Is sons became known as The Waltz King and was instrumental in popularizing the waltz in Vienna during the 19th century?",
+      "options": [
+        "Josef Strauss",
+        "Eduard Strauss",
+        "Johan Strauss II",
+        "Ferdinand Strauss"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Johan_Strauss_II_-_Demolirer-Polka.jpg",
+      "imageAttribution": "\"Johan Strauss II - Demolirer-Polka\" by Cart Haslinger is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Which of the American states below does not have part of the Yellow Stone National Park in it?",
+      "options": [
+        "Wyoming",
+        "Montana",
+        "Idaho",
+        "Utah"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Utah_Dunes_Landscape_-_West_Desert_District.jpg",
+      "imageAttribution": "Bureau of Land Management - Utah/Bob Wick / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the Bronte sisters wrote only one novel, which was published under the pseudonym Ellis Bell?",
+      "options": [
+        "Charlotte and Emily",
+        "Charlotte",
+        "Anne",
+        "Emily"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5482/14525030512_dd2a809a4c_b.jpg",
+      "imageAttribution": "\"Emily\" by robanhk is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the Bronte sisters wrote the famous novel Jane Eyre?",
+      "options": [
+        "Anne Bronte",
+        "Elizabeth Bronte",
+        "Charlotte Bronte",
+        "Emily Bronte"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7397/13335042853_5c5e0e97fc_b.jpg",
+      "imageAttribution": "\"Charlotte Bronte & Freedom - The Bold Writers\" by juliejordanscott is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the animals listed below has the longest gestation period?",
+      "options": [
+        "Rhinoceros",
+        "Tiger",
+        "Elephant",
+        "Boar"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8362/8316352776_f1b5186b00_b.jpg",
+      "imageAttribution": "\"Elephant\" by Noveltyy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following Steven Spielberg movies broke box office records at its release becoming the highest-grossing movie at the time?",
+      "options": [
+        "All of these",
+        "Jurassic Park",
+        "Jaws",
+        "E.T. the Extra-Terrestrial"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following actors has NOT portrayed the Frankenstein monster?",
+      "options": [
+        "Randy Quaid",
+        "Christopher Lee",
+        "Robert DeNiro",
+        "Michael Landon"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/95/210420911_74e9d771ed_b.jpg",
+      "imageAttribution": "\"Michael Landon\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following animals is the odd one?",
+      "options": [
+        "Ram",
+        "Hen",
+        "Doe",
+        "Vixen"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3897/14555706759_fd0670b042.jpg",
+      "imageAttribution": "\"Modified Diamond-Plate Aluminum Truck Bed Cover on Ram Pickup\" by DiamondBack Truck Covers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following animals transmits the most diseases?",
+      "options": [
+        "wasp",
+        "bee",
+        "housefly",
+        "ant"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Copulating_flies.jpg",
+      "imageAttribution": "Tomascastelazo / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which of the following are among the top female comedy writers in British television?",
+      "options": [
+        "Edie and Patsy",
+        "Judi Dench and Patricia Rutledge",
+        "Saunders and French",
+        "Stephanie and Holly Blue"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Tom_Saunders_bass_saxophone_-_French_Quarter_Festival_1993.jpg",
+      "imageAttribution": "Infrogmation of New Orleans / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of the following are old time cartoon characters?",
+      "options": [
+        "Fibber McGee and Molly",
+        "Amos and Andy",
+        "Mutt and Jeff",
+        "All of these"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8388/8466886234_3d44f02be3_b.jpg",
+      "imageAttribution": "\"13-0032-002 Mutt and Jeff by Al Smith NNMC News 197111\" by mgrhode1 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following are usually part of every restaurant table setting?",
+      "options": [
+        "Salt and pepper",
+        "Bread and butter",
+        "Ketchup and mustard",
+        "Olive oil and vinegar"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4095/4893190524_30fa1c25e0_b.jpg",
+      "imageAttribution": "\"Vintage Milk Glass Salt and Pepper Shakers with Flower Power 70s Silkscreen\" by GranniesKitchen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following are well known English puppets?",
+      "options": [
+        "Kukla Fran and Ollie",
+        "Chip and Dale",
+        "Thomas and Gerald",
+        "Punch and Judy"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/21/31767926_56b0d1d019.jpg",
+      "imageAttribution": "\"Punch and Judy's Carribean Vacation\" by _william is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following artists does not produce trance music?",
+      "options": [
+        "Van Morrison",
+        "Delirium",
+        "Paul van Dyk",
+        "Tito"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Van_morrison%2C_slieve_donard_2015.jpg",
+      "imageAttribution": "\"Van morrison, slieve donard 2015\" by ArtSiegel is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following astronauts was not among the first human beings to orbit the moon?",
+      "options": [
+        "James Lovell",
+        "John Young",
+        "Frank Borman",
+        "William Anders"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2359/5798784176_c399750f7d_b.jpg",
+      "imageAttribution": "\"John Young’s Gemini Badge\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following battles was not fought during World War Two?",
+      "options": [
+        "Battle of Guadalcanal",
+        "Battle of Kursk",
+        "Battle of Jutland",
+        "Battle of Tobruk"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Map_of_the_Battle_of_Jutland%2C_1916.svg",
+      "imageAttribution": "\"File:Map of the Battle of Jutland, 1916.svg\" by Grandiose is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0. (BY-SA)"
+    },
+    {
+      "question": "Which of the following best describes heavy water?",
+      "options": [
+        "Water with several isotopes of hydrogen",
+        "Polluted water",
+        "Water carrying silt down a river",
+        "Water loaded with fluorides"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/HemolithinTimeLine-McGeochJEM-20200322.jpg",
+      "imageAttribution": "\"HemolithinTimeLine-McGeochJEM-20200322\" by McGeoch, J.E.M.[1] - also - see User talk:Drbogdan#'Hemolithin' - History section..mw-parser-output .reflist-talk{margin:auto 2em;border:1px dashed #AAAAAA;padding:4px;padding-left:1em}.mw-parser-output .reflist-talk-title{font-weight:bold} References ↑ a b c d (21 July 2014). 'Polymer Amide as an Early Topology'. PLOS One 9 (7). DOI:10.1371/journal.pone.0103036. Retrieved on 22 March 2020. ↑ (11 September 2007). 'Entrapment of water by subunit c of ATP synthase'. Journal of the Royal Society Interface 5: 311-318. DOI:10.1098/rsif.2007.1146. Retrieved on 22 March 2020. ↑ (22 February 2020). 'Hemolithin: a Meteoritic Protein containing Iron and Lithium'. arxiv. ↑ (2015). 'Polymer amide in the Allende and Murchison meteorites.'. Meteoritics & Planetary Science 50: 1971–1983. DOI:10.1111/maps.12558. ↑ (28 July 2017). 'A 4641Da polymer of amino acids in Acfer-086 and Allende meteorites'. arxiv. ↑ (28 July 2017). 'Polymer amide as a carrier of 15N in Allende and Acfer 086 meteorites'. arxiv. is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following characters made their debut in Old Possums Book of Practical Cats?",
+      "options": [
+        "Rumpleteazer",
+        "Old Deuteronomy",
+        "All of these",
+        "The Rum Tum Tiger"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following composers wrote the Moonlight Sonata  for piano?",
+      "options": [
+        "Ludwig von Beethoven",
+        "Claude DeBussey",
+        "Wolfgang Amadeus Mozart",
+        "Igor Stravinsky"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Jacques_De_Braekeleer%2C_De_componist_Ludwig_von_Beethoven-_Le_compositeur_Ludwig_von_Beethoven%2C_KBS-FRB.jpg",
+      "imageAttribution": "\"The composer Ludwig von Beethoven\" by Jacques De Braekeleer is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following countries has the highest population?",
+      "options": [
+        "Uruguay",
+        "Uganda",
+        "Ukraine",
+        "Uzbekistan"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/%D0%9D%D0%B0%D0%B9%D0%BA%D1%80%D0%B0%D1%89%D1%96_%D0%BC%D0%B8%D1%82%D1%96_%D0%B6%D0%B8%D1%82%D1%82%D1%8F.jpg",
+      "imageAttribution": "Misha Reme / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of the following did Henry Ford not put into his first cars?",
+      "options": [
+        "Steering wheel",
+        "A place for a second person to sit in front",
+        "Reverse gear",
+        "Rear seats"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51294003569_83bf41d094_b.jpg",
+      "imageAttribution": "\"ITM3580069 LOCO BEYER GARRATT No 1002 RH SIDE OF BOILER UNIT SHOWING POWER REVERSE GEAR-3 Dept No.QSA0611 X1759 no 1620\" by Queensland State Archives is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Which of the following fears is not of a color?",
+      "options": [
+        "Leukophobia",
+        "Mageirocophobia",
+        "Xanthophobia",
+        "Porphyrophobia"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3788/33646056765_e029dfe1d3_b.jpg",
+      "imageAttribution": "\"Northern harrier\" by Andrew Weitzel is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following groups of mammals lay eggs?",
+      "options": [
+        "Rodentia",
+        "Monotremes",
+        "Marsupials",
+        "Chiroptera"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Monotreme_collage.jpg",
+      "imageAttribution": "\"Monotreme collage\" by Ypna is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following henchmen was the only one to appear in more than one James Bond movie?",
+      "options": [
+        "Oddjob",
+        "Jaws",
+        "Pusssy Galore",
+        "Goldfinger"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7339/14183230803_2e7e881926_b.jpg",
+      "imageAttribution": "\"JAWS\" by Georgie Pauwels is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following is a major US airline and a subsidiary of Delta Air Lines?",
+      "options": [
+        "Southwest Airlines",
+        "Northeast Airlines",
+        "Southeast Airlines",
+        "Northwest Airlines"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Northwest_Airlines_Ticket.png",
+      "imageAttribution": "Justin417 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of the following is an eponym meaning a traitor to his country?",
+      "options": [
+        "A quisling",
+        "A McCarthy",
+        "A cyrano",
+        "A ruy lopez"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Bundesarchiv_Bild_101III-Moebius-029-12%2C_Norwegen%2C_Besuch_Himmler%2C_Terboven_und_Quisling.jpg",
+      "imageAttribution": "\"<div class='fn'> <b><span class='language de'>Norwegen, Besuch Himmler; Terboven und Quisling</span></b> <abbr class='BArchtooltips' title='Short title assigned by the archive'><span typeof='mw:File'><span><img src='https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Info_non-talk.svg/15px-Info_non-talk.svg.png' decoding='async' width='15' height='15' class='mw-file-element' srcset='https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Info_non-talk.svg/23px-Info_non-talk.svg.png 1.5x, https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Info_non-talk.svg/30px-Info_non-talk.svg.png 2x' data-file-width='62' data-file-height='62'></span></span></abbr></div>\" by Helmut Möbius is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/de/deed.en/. (BY-SA)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

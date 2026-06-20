@@ -1,0 +1,666 @@
+{
+  "id": "otq-hobbies-002",
+  "title": "Hobbies — Pack 2",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Hobbies & Lifestyle",
+  "questions": [
+    {
+      "question": "Chocolate syrup was used as fake blood in the famous shower scene in the 1960 movie Psycho.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The first soft drinks that were sold in all-aluminum cans in 1964 were products of the Royal Crown Cola company.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The first TV commercial for cheese was aired in 1968 for which sort of French cheese?",
+      "options": [
+        "Boursin",
+        "La Vache Qui Rit",
+        "Fromage de Montagne de Savoie",
+        "Roquefort"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Blason_ville_fr_Boursin.svg",
+      "imageAttribution": "\"Blason ville fr Boursin\" by Chatsam is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This undergarment was originally introduced in 1968 by Gossard, with the byline “makes 34 look 36, makes 36 look pow…”.",
+      "options": [
+        "Lingerie",
+        "Wonderbra",
+        "Briefs",
+        "Camisole"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3038/2756095662_53358516bb_b.jpg",
+      "imageAttribution": "\"Wonderbra - Alemania\" by Arturo de Albornoz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What toy did Apollo 8 astronauts carry into space in 1968?",
+      "options": [
+        "Yo-Yo",
+        "Rubiks Cube",
+        "Lincoln Logs",
+        "Silly Putty"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2268/5822821483_a14202a630_b.jpg",
+      "imageAttribution": "\"salt and pepper silly putty\" by jetheriot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This cocktail was reportedly the first drink the American astronauts had when they returned to Earth in 1969.",
+      "options": [
+        "Daiquiri",
+        "Bloody Mary",
+        "Pina Colada",
+        "Moonwalk"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3108/2329507744_be7127f70c_b.jpg",
+      "imageAttribution": "\"MICHAEL JACKSON MOONWALKER DANCE\" by tipoyock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1970, Elio Fiorucci showed designer jeans for the first time in which city?",
+      "options": [
+        "Rome",
+        "Paris",
+        "New York",
+        "Milan"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/View_west_along_Duomo_roof%2C_Milan.jpg",
+      "imageAttribution": "Daniel Case / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This was the original title of a song, produced by Billy Davis and sung by The New Seekers, and featured in a 1971 TV commercial of Coca Cola.",
+      "options": [
+        "In Perfect Harmony",
+        "Id Like to Teach the World to Sing",
+        "Id Like to Buy the World a Coke",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/I%27d_Like_to_Teach_the_World_to_Sing_%2815004946511%29.jpg",
+      "imageAttribution": "halfrain / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What was Vivienne Westwoods profession until 1971 when she started working as a designer?",
+      "options": [
+        "Teacher",
+        "Beautician",
+        "Attorney",
+        "Singer"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4019/4577861695_56d99c9f9d_b.jpg",
+      "imageAttribution": "\"teacher.001\" by Mike Sansone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "If you were born in 1972, with the current year being 2008, the next time your year in the Chinese Zodiac will come around, is 2020.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In what year was the first Popeyes restaurant opened?",
+      "options": [
+        "1973",
+        "1971",
+        "1970",
+        "1972"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Calvin Klein won the Coty Award, the most prestigious award in fashion, in what three consecutive years?",
+      "options": [
+        "1970, 1971, 1972",
+        "1972, 1973, 1974",
+        "1973, 1974, 1975",
+        "1974, 1975, 1976"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "If you were born in the year 1976, 1988 or 2000, what would your lunar sign be?",
+      "options": [
+        "horse",
+        "snake",
+        "rabbit",
+        "dragon"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6223/6218984449_a457d6bf46_b.jpg",
+      "imageAttribution": "\"dragon\" by minicooper93402 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Popeyes franchising began in 1976.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Elvis Presley, who was keen on Peanut Butter and Banana sandwiches, passed away in what year?",
+      "options": [
+        "1979",
+        "1977",
+        "1976",
+        "1978"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Since 1977, there has been an annual world championship of this game, which requires a strategy of much planning and looking further ahead in your opponent’s possible moves.  Goro Hasegawa popularized the game in Japan in 1975.",
+      "options": [
+        "Othello",
+        "Go",
+        "Sorry!",
+        "Backgammon"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6146/5933641610_a3d0b42653_b.jpg",
+      "imageAttribution": "\"Rose Othello バラ オセロ\" by T.Kiya is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "If you were born in 1978, 1990 or 2002, what would your lunar sign be?",
+      "options": [
+        "snake",
+        "sheep",
+        "rat",
+        "horse"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Biandintz_eta_zaldiak_-_modified2.jpg",
+      "imageAttribution": "Mikel Ortega from Errenteria, Basque Country, Spain, with a retouche by Richard Bartz. See the original file here. / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What version of Monopoly was produced in 1978 by retailer Neiman Marcus?",
+      "options": [
+        "Deluxe Edition Monopoly",
+        "Chocolate Monopoly",
+        "Golden Monopoly",
+        "Glass Monopoly"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7539/16080438106_c46ab46f8e.jpg",
+      "imageAttribution": "\"Playing chocolate Monopoly and eating chilaquiles thanks to @lerichardc :)\" by adamdachis is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The popular number placement puzzle Sudoku was invented in 1979 in which country?",
+      "options": [
+        "USA",
+        "Japan",
+        "China",
+        "Sweden"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3705/11371664213_6f7e9c1329_b.jpg",
+      "imageAttribution": "\"San Fransico, USA\" by Emmanuel Dyan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "If you were born in 1980, 1992 or 2004, what would your lunar sign be?",
+      "options": [
+        "ox",
+        "dog",
+        "ram",
+        "monkey"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7015/6812851017_bd397380eb_b.jpg",
+      "imageAttribution": "\"Monkey\" by Ravi Jandhyala is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "If you were born in 1981, 1993 or 2005, what would your lunar sign be?",
+      "options": [
+        "rooster",
+        "rabbit",
+        "monkey",
+        "dragon"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5220/5522629195_ae35b56137_b.jpg",
+      "imageAttribution": "\"Rooster\" by bagsgroove is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In March 1981, Vivienne Westwood presented her first runway show in London, introducing which famous collection?",
+      "options": [
+        "The Situationists Collection",
+        "The Pirate Collection",
+        "The Seditionary Collection",
+        "The Boudoir Collection"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/The_Pirate_Castle_-_geograph.org.uk_-_7980301.jpg",
+      "imageAttribution": "N Chadwick / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "If you were born in 1982, 1994 or 2006, what would your lunar sign be?",
+      "options": [
+        "dog",
+        "rabbit",
+        "snake",
+        "ram"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6198/6114260088_20a2cc5ae5_b.jpg",
+      "imageAttribution": "\"Dog\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year did Popeyes go global?",
+      "options": [
+        "1980",
+        "1974",
+        "1984",
+        "1994"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1985, Shasta  was acquired by the Royal Crown Cola Corp., which also owned the Faygo line of soft drinks.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "What candy bar was used in the 1985 movie The Goonies?",
+      "options": [
+        "babyruth",
+        "twix",
+        "milkyway",
+        "snickers"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2704/4132370915_962026c96c_b.jpg",
+      "imageAttribution": "\"U Goonie... (vanity plate)\" by anarchosyn is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these four Calvin Klein fragrances was created first in 1985?",
+      "options": [
+        "Truth",
+        "Obsession",
+        "Euphoria",
+        "cK be"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Pornographic_actress_Obsession.jpg",
+      "imageAttribution": "Lukeisback.com (permissions link) / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "In 1987, this designer received an Oscar for Best Foreign Designer from the Council of Fashion Designers of America, and later the same year, he opened his own couture house in Paris.",
+      "options": [
+        "Chanel",
+        "Valentino",
+        "Lacroix",
+        "Dior"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The ‘Scotch Whisky Act 1988’ legally defines Scotch whisky. Which of these is the standard that whisky must meet in order to be called, Scotch Whisky?",
+      "options": [
+        "It must be distilled at a Scottish distillery.",
+        "All of these",
+        "It must have an alcoholic strength of less than 94.8% by volume.",
+        "It must be matured in Scotland in oak casks for not less than three years."
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Did Popeyes merge with KFC in 1989?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what two years did Vivienne Westwood receive the British Designer of the Year award?",
+      "options": [
+        "2001 and 2002",
+        "1996 and 1997",
+        "1994 and 1995",
+        "1990 and 1991"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vivienne_Westwood_by_Mattia_Passeri.jpg",
+      "imageAttribution": "Mattia Passeri / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "For her services to fashion, Vivienne Westwood was awarded what order of chivalry in 1992?",
+      "options": [
+        "Order of the Holy Sepulchre",
+        "Officer of the Order of the British Empire",
+        "Dame Grand Cross of the British Empire",
+        "Dame Commander of the British Empire"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8031/8043309325_9bdef40b4c_b.jpg",
+      "imageAttribution": "\"Member of the Order of the British Empire MBE\" by Defence Images is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "During a Vivienne Westwood catwalk show in 1993, which supermodel fell because she was wearing extremely high blue shoes?",
+      "options": [
+        "Naomi Campbell",
+        "Vanessa Paradis",
+        "Heidi Klum",
+        "Kate Moss"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Naomi_Campbell_Cannes_cropped.jpg",
+      "imageAttribution": "\"Naomi Campbell Cannes cropped\" by Naomi_Campbell_Cannes.jpg: Georges Biard derivative work: Born Slippy (talk) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1994 Calgene introduced this genetically modified tomato cultivar which could be vine ripened without shortening the shelf life of the tomatoes.",
+      "options": [
+        "Ruby Ruth",
+        "Oxheart",
+        "FlavrSavr",
+        "The Hardy Jerry"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/10yrs-oldbazaar-skopje-mk.png",
+      "imageAttribution": "\"10yrs-oldbazaar-skopje-mk\" by 10yrs-contributing_mk.svg: *10yrs-contributing_k.svg: David Peters, uploaded by JayWalsh for Wikimedia Foundation derivative work: FlavrSavr (talk) Old_Bazaar2.jpg: Sanja Nikolic derivative work: FlavrSavr (talk) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the 1994 movie, directed by Robert Zemeckis, in which the main character compared life to a box of chocolates.",
+      "options": [
+        "What Lies Beneath",
+        "Charlie and the Chocolate Factory",
+        "‘Forrest Gump’",
+        "Cast Away"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4074/4759823839_4d315f9754_b.jpg",
+      "imageAttribution": "\"from Forrest Gump Movie\" by Prayitno / Thank you for (12 millions +) view is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which company created the worlds largest doughnut in 1998?",
+      "options": [
+        "Dunkin Doughnuts",
+        "Grannys Doughnuts",
+        "Krispy Kreme",
+        "Winchells House of Doughnuts"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "According to the Chinese Zodiac, the year of the cat occurred in 2000.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Broccoli originated in this country about 2000 years ago.",
+      "options": [
+        "Belgium",
+        "Spain",
+        "Greece",
+        "Italy"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8443/7851642002_0645cb6328_b.jpg",
+      "imageAttribution": "\"Italy, Florence, Duomo, Basilica of Saint Mary of the Flower (2) August 2012\" by Smo_Q is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "One of the characters in this 2000 movie, Vianne, opens a chocolaterie in a small, old-fashioned French village and sells confections, which inspire the conservative inhabitants of the village and revive their passions.  Name the movie.",
+      "options": [
+        "Charlie and the Chocolate Factory",
+        "Like Water for Chocolate",
+        "Chocolat",
+        "Consuming Passions"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7144/6802627875_2f10d210b5_b.jpg",
+      "imageAttribution": "\"Gâteau au chocolat et à la betterave rouge / Chocolate and beet cake\" by balise42 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This game, which requires complexity of strategy and a great deal of concentration, was initially created by ancient Chinese warlords and generals more than 2000 years ago to map out possible attacking positions.",
+      "options": [
+        "Hex",
+        "Go",
+        "Othello",
+        "Chess"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3720/12197608754_cc03af44d5_b.jpg",
+      "imageAttribution": "\"Logo Go in Style By Alang7™\" by Alang7™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In December 2002, Calvin Klein sold his company to which fashion corporation?",
+      "options": [
+        "Holding di Partecipazioni",
+        "Abercrombie  Fitch",
+        "Phillips Van Heusen Corp.",
+        "Tommy Hilfiger Corp."
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "On a Gap Jeans commercial in 2003, Madonna appeared together with which famous American rapper?",
+      "options": [
+        "Missy Elliott",
+        "Notorious B.I.G.",
+        "Eminem",
+        "2Pac"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Missy_Elliott_2006.jpg",
+      "imageAttribution": "\"Missy Elliott 2006\" by Romana Pierzga is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What did Vivienne Westwood design for the Wedgwood pottery company in 2003?",
+      "options": [
+        "Ash-trays",
+        "Tea sets",
+        "Vases",
+        "Plant pots"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Liotard%2C_Jean-%C3%89tienne_-_Still_Life-_Tea_Set_-_Google_Art_Project.jpg",
+      "imageAttribution": "Jean-Étienne Liotard / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "On February 12, 2004 Barbie and Ken did this.",
+      "options": [
+        "Had their first child",
+        "Got married",
+        "Committed suicide",
+        "Broke up"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Breakup-908714_1280.jpg",
+      "imageAttribution": "Tumisu / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Which country had the highest production of carrots in 2005?",
+      "options": [
+        "Egypt",
+        "China",
+        "Russia",
+        "USA"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3275/2930064710_9b521bc06d.jpg",
+      "imageAttribution": "\"China - Great Wall\" by iNathan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "2006 is the year of this sign, described as a noble and honest creature.",
+      "options": [
+        "Ox",
+        "Pig",
+        "Horse",
+        "Dog"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6198/6114260088_20a2cc5ae5_b.jpg",
+      "imageAttribution": "\"Dog\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What year was 7 Up first marketed as 100% Natural?",
+      "options": [
+        "2006",
+        "2003",
+        "2005",
+        "2004"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In April 2007 a new version of Blackjack was approved for playing in the U.S. state of Washington. What is it called?",
+      "options": [
+        "Three Card Blackjack",
+        "Pantoon",
+        "Chinese Blackjack",
+        "Multiple Action Blackjack"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3126/5857298757_bd61bc182e_b.jpg",
+      "imageAttribution": "\"Casino Chips with houses on top\" by Images_of_Money is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This is the largest mall in the world, as of 2007.",
+      "options": [
+        "The Bejing Mall",
+        "The South China Mall",
+        "The West Edmonton Mall",
+        "The Raja Mall at Mombai"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4033/4678293739_3e6486ba32_b.jpg",
+      "imageAttribution": "\"Dongguan/ New South China Mall\" by macchi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What country is the largest producer of strawberries in the world according to 2007 data?",
+      "options": [
+        "Spain",
+        "Russia",
+        "Turkey",
+        "the USA"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3705/11371664213_6f7e9c1329_b.jpg",
+      "imageAttribution": "\"San Fransico, USA\" by Emmanuel Dyan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Hobbies",
+  "theme": "Hobbies"
+}

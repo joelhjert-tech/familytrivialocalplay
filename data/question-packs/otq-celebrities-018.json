@@ -1,0 +1,656 @@
+{
+  "id": "otq-celebrities-018",
+  "title": "Celebrities — Pack 18",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "In 2003, William Macy participated in Seabiscuit. What was his part in the movie?",
+      "options": [
+        "Tick Tock  McGlaughlin",
+        "Johnny  Red Cochran",
+        "Tommy  The Voice Coyle",
+        "Tom Tom Edwards"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what 2003 movie did Johnny Depp portray CIA agent Sheldon Sands?",
+      "options": [
+        "Once Upon a Time in Mexico",
+        "Lost in La Mancha",
+        "Happily Ever After",
+        "The Ninth Gate"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3454/3404335117_3beefd8f3d_b.jpg",
+      "imageAttribution": "\"once upon a time in Mexico\" by mdanys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Michael Douglas has been married 3 times prior to 2003.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Prior to her winning the Academy Award for Best Supporting Actress in 2003, how many nominations did Renée Zellweger have in the category of Best Actress?",
+      "options": [
+        "one",
+        "two",
+        "none",
+        "three"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Christoph_Waltz_and_Judith_Holste_100309-A-6452C-029.jpg",
+      "imageAttribution": "Sgt. Michael Connors  (302nd Mobile Public Affairs Detachment) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Rachael Ray posed  for a mens magazine in 2003.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Schwarzenegger has been a Republican ever since he came to the US. In 2003 he became the Governor of California, serving the remainder of this mans term.",
+      "options": [
+        "Peter Pilz",
+        "Gray Davis",
+        "Pete Wilson",
+        "Cruz Bustamante"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Gray_Davis.jpg",
+      "imageAttribution": "Neon Tommy / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "This 2003 movie stars Nicole Kidman and Jude Law as lovers torn apart by the Civil War and Renee Zelweger as a helping hand.",
+      "options": [
+        "Dead Calm",
+        "Cold Mountain",
+        "The Peacemaker",
+        "The Interpreter"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6055/6335746903_4ab15f62e2_b.jpg",
+      "imageAttribution": "\"cold mountain\" by paul bica is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Was actor Kiefer Sutherland arrested for driving while intoxicated in 2003?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What 2003 animated Disney film did Joaquin Phoenix lend his voice to?",
+      "options": [
+        "Tarzan",
+        "Aladdin",
+        "Brother Bear",
+        "Nemo"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3573/3659671879_2a0ccb03d4.jpg",
+      "imageAttribution": "\"Brother Bear (Rex) 2\" by j_arred is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actor did Demi Moore start dating in 2003?",
+      "options": [
+        "Ashton Kutcher",
+        "Mel Gibson",
+        "Bruce Willis",
+        "Freddy Moore"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Ashton_Kutcher_-_2023_-_P060603-652701_%28cropped%29.jpg",
+      "imageAttribution": "Photographer: Jennifer Jacquemart / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What actress won the 2003 Oscar for her portrayal of Aileen Wuornos, a former prostitute and serial killer?",
+      "options": [
+        "Hallie Berry",
+        "Christina Ricci",
+        "Charlize Theron",
+        "Kate Blanchett"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7055/7119328959_b239e5fc9c.jpg",
+      "imageAttribution": "\"Charlize Theron\" by http://dirtywhorelebrity.com/ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What character did Mike Myers portray in the 2003 comedy movie The Cat in the Hat?",
+      "options": [
+        "Nevins the Dog",
+        "The Cat",
+        "Lawrence Larry Quinn",
+        "Thing One"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3415/4615217885_0bf565318f_b.jpg",
+      "imageAttribution": "\"cat\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What condition was Robert De Niro diagnosed with in 2003?",
+      "options": [
+        "lung cancer",
+        "none of these",
+        "heart disease",
+        "prostate cancer"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Robert_De_Niro_KVIFF_portrait.jpg",
+      "imageAttribution": "che (Please credit as \"Petr Novák, Wikipedia\" in case you use this outside Wikimedia projects.) / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "What controversial artist appears in the 2003 movie Party Monster alongside Macaulay Culkin?",
+      "options": [
+        "RuPaul",
+        "Bjork",
+        "Marilyn Manson",
+        "Dita Von Teese"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Marilyn_Manson_Cannes.jpg",
+      "imageAttribution": "\"Marilyn Manson Cannes\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What disease did singer and songwriter Anastacia survive, after being diagnosed with it in 2003?",
+      "options": [
+        "Avian influenza",
+        "Meningitis",
+        "Malaria",
+        "Breast Cancer"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Breast_cancer_spheroids_with_aptamers.png",
+      "imageAttribution": "Frank H. T. Nelissen, Wenny J. M. Peeters, Timo P. Roelofs, Anika Nagelkerke, Paul N. Span, and Hans A. Heus / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What do James Brown, Carol Burnett, Itzak Perlman, Loretta Lynn, and Mike Nichols have in common?",
+      "options": [
+        "They received a Kennedy Center Honor in 2003.",
+        "They received an Ammy  Award in 2004.",
+        "They were born on the same day.",
+        "Thy were born in the same year."
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What funny character did actress Ellen DeGeneres voice in the 2003 animated movie Finding Nemo?",
+      "options": [
+        "Dory",
+        "Flo",
+        "Peach",
+        "Deb"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Dory_con_los_rasgos_estirados%2C_Jerome_Ranft.jpg",
+      "imageAttribution": "Jl FilpoC / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What interesting name was given to actress and musician Shannyn Sossamons son, born in 2003?",
+      "options": [
+        "Computer Science",
+        "Video Science",
+        "Film Science",
+        "Audio Science"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7427/9739794202_e0c70d2e9a.jpg",
+      "imageAttribution": "\"今日はヤン富田さんと一緒に演奏する事になります、ンギャー！！『LIQUIDROOM - AUDIO SCIENCE LABORATORY - YANN TOMITA CONCERT』http://t.co/1KDGgCY27S\" by DJ Quietstorm is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is Angelina Jolies character Lara Croft looking for in the 2003 action movie Lara Croft Tomb Raider: The Cradle of Life?",
+      "options": [
+        "Pandoras Box",
+        "The Dead Mans Chest",
+        "The Fountain of Youth",
+        "The Holy Grail"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Pandora_opening_her_box_by_James_Gillray.jpg",
+      "imageAttribution": "James Gillray / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the title of the 2003 movie in which Tom Cruise starred as war veteran Captain Nathan Algren?",
+      "options": [
+        "The Last Warrior",
+        "The Last Soldier",
+        "The Last Ninja",
+        "The Last Samurai"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Thelastsamurai-logo.svg",
+      "imageAttribution": "the last samurai film / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What member of N Sync did Cameron Diaz start dating in 2003?",
+      "options": [
+        "Chris Kirkpatrick",
+        "Justin Timberlake",
+        "JC Chasez",
+        "Joey Fatone"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1329/591624935_28a13936a3_b.jpg",
+      "imageAttribution": "\"Justin Timberlake Live in Lyon 2007\" by Mr Azed is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When Adam Sandler got married in 2003, his beloved bulldog was at the wedding.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Which 2003 movie, written and directed by Chris Rock, starred Bernie Mac as Chris Rocks brother?",
+      "options": [
+        "Friday",
+        "Colors",
+        "Get on the Bus",
+        "Head of State"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Domesticated_goose_head%2C_Chaguaramal%2C_Venezuela.jpg",
+      "imageAttribution": "Wilfredor / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Who joined Justin Timberlake on his Justified/Stripped Tour in 2003?",
+      "options": [
+        "Nelly Furtado",
+        "Britney Spears",
+        "Scarlett Johansson",
+        "Christina Aguilera"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Christina_Aguilera_%282006%29.jpg",
+      "imageAttribution": "Rafael Amado Deras / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Did Sharon Stone play the role of Catwoman in the 2004 movie of the same name?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Hilary Duff star in the teen romance film, A Cinderella Story (2004) together with Chad Michael Murray?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Farrah Fawcetts last major movie appearance was in this 2004 film where she played the wife of Danny Glovers character.",
+      "options": [
+        "Barbershop 2",
+        "Undead",
+        "The Cookout",
+        "50 First Dates"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3872/14581834758_f49a369d9a_b.jpg",
+      "imageAttribution": "\"Governor and Judge O'Malley Host Buy Local Cookout\" by MDGovpics is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How is the movie Casablanca linked to the end of the Curse of the Bambino and the Boston Red Sox World Series victory in 2004?",
+      "options": [
+        "Much of  Casablanca was originally shot in Florida, spring home of  the Red Sox.",
+        "The brothers who wrote Casablanca are related to the general manager of the Red Sox.",
+        "The director of  Casablanca also directed Field of Dreams with Kevin Costner.",
+        "David Papi Ortiz, the Red Sox slugger, who grew up in the Dominican Republic, learned to speak English by watching the movie on tape."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5460/6919835830_576c46c97b_b.jpg",
+      "imageAttribution": "\"Community Management à Casablanca\" by luc legay is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 2004 Don Cheadle was in this movie that won the Best Picture Oscar.",
+      "options": [
+        "Crash",
+        "Colors",
+        "Swordfish",
+        "Traffic"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/2003_Thunderbirds_Mountain_Home_airshow_crash_ejection.jpg",
+      "imageAttribution": "U.S. Air Force photo by Staff Sgt. Bennie J. Davis III / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 2004 Jay Leno wrote this book based on his childhood.",
+      "options": [
+        "If Mushrooms Could Calculate",
+        "If Roast Beef Could Fly",
+        "If Pillows Could Speak",
+        "If Cats Could Bark"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 2004 Lindsay Lohan dated the actor Wilmer Valderrama.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "In 2004 Peter Riegert directed, starred in, produced and wrote the adaptation for the movie King of the Corner. It starred Eli Wallach, Dominic Chianese, Peter Friedman, Rita Moreno, Harris Yullin and this star of Law and Order: Criminal Intent.",
+      "options": [
+        "Judy Reyes",
+        "Eric Bogosian",
+        "Beverly DAngelo",
+        "Vincent DOnofrio"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Eric_Bogosian_by_David_Shankbone.jpg",
+      "imageAttribution": "\"Eric Bogosian by David Shankbone\" by David Shankbone is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In 2004, Aerosmith released Honkin on Bobo, a blues-influenced album with many covers. Baby, Please Dont Go and You Gotta Move are perhaps the most well known. Which track on this album has Joe Perry on the vocals and Steven Tyler playing the harmonica?",
+      "options": [
+        "The Grind",
+        "Stop Messin Around",
+        "Road Runner",
+        "You Gotta Move"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1304/589363482_59fd86373b_b.jpg",
+      "imageAttribution": "\"Will You Stop messin Around And Hurry Up....\" by RLJ Photography NYC is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 2004, Al Pacino became the 18th performer to win the Triple Crown of Acting, which includes which three acting awards?",
+      "options": [
+        "Oscar, Tony and Golden Globe",
+        "Oscar, Tony and Obie",
+        "Oscar, Tony and Clio",
+        "Oscar, Tony and Emmy"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2183/1556668687_dcd7f3c208.jpg",
+      "imageAttribution": "\"Ingrid Bergman\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In a 2004 movie, Lindsay Lohan played a girl who lived in Africa for her first 15 years. Suddenly, she has to learn what high school in the U.S. means and how to survive it (this is true). The movie was a Disney production.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "In this 2004 movie, Bernie Mac portrayed a baseball player who had to return to the game to get his 3000th hit.",
+      "options": [
+        "Mr. 3000",
+        "The Last Season",
+        "Its All in the Game",
+        "Major League"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/1963_ATS_3000_GT.jpg",
+      "imageAttribution": "MrWalkr / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In what popular American TV sitcom did Macaulay Culkin make a guest appearance in 2004?",
+      "options": [
+        "Yes, Dear",
+        "Everybody Loves Raymond",
+        "Friends",
+        "Will  Grace"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2295/1539768580_ef44051903_b.jpg",
+      "imageAttribution": "\"Grace Kelly\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what year did Emmy Award-winning actress Debra Messing gave birth to her first child?",
+      "options": [
+        "2001",
+        "2002",
+        "2004",
+        "1998"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "In which of these movies has Nicolas Cage not appeared?",
+      "options": [
+        "Face Off",
+        "Crash (2004)",
+        "Con Air",
+        "The Family Man"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Crashed_2004_Ford_Crown_Victoria_PI.jpg",
+      "imageAttribution": "\"Crashed 2004 Ford Crown Victoria PI\" by Mister Falcon is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Is it true that in 2004 David Carradine won a Golden Globe for Best Supporting Actor for the film Kill Bill Volume II?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Lohan signed a recording contract with Casablanca Records in 2004, and her debut album was released on 7th of December of the same year.  What was the name of the album?",
+      "options": [
+        "Speak",
+        "Over",
+        "First",
+        "Rumors"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7184/6820796178_9d187e6f12_b.jpg",
+      "imageAttribution": "\"Taylor Swift Speak Now Tour\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "My Heart Will Always Be the B-Side to My Tongue is an acoustic EP released by Fall Out Boy in 2004.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "On October 5, 2004, actor and comedian Rodney Dangerfield, 82, passed away at the UCLA Medical Center in Los Angeles, California. His death was the result of which of these?",
+      "options": [
+        "Lung cancer",
+        "Drug overdose",
+        "Heart valve-replacement surgery",
+        "Brain surgery"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Heart_valve_replacement_operations.jpg",
+      "imageAttribution": "Lena Gulenko / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Rosanna Arquette starred in the 2004 film Crash with Terrence Howard.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Singer Jennifer Lopez married this famous singer in 2004.",
+      "options": [
+        "Dave Grohl",
+        "Enrique Iglesias",
+        "Gavin Rossdale",
+        "Mark Anthony"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/CINvLOU_2017-05-31_-_Mark-Anthony_Kaye_%2834925913031%29_%28cropped%29.jpg",
+      "imageAttribution": "Hayden Schiff from Cincinnati, USA / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "These lyrics are from which 2004 song by My Chemical Romance: Youll never make me leave I wear this on my sleeve Give me a reason to believe?",
+      "options": [
+        "Cemetery Gates",
+        "Girlfriend in a Coma",
+        "Thank You for the Venom",
+        "Skylines and Turnstiles"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Preying_dangerously_-_black_widow_spider_venom_resistance_in_sympatric_lizards.pdf",
+      "imageAttribution": "Thill, Vicki L.; Moniz, Haley A.; Teglas, Mike B.; Wasley, McKenzie J.; Feldman, Chris R. / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "This 2004 film stars Nicole Kidman as a young widow, who believes her dead husband has been reincarnated into a young boy, who has intimate knowledge of the past she shared with her deceased husband.",
+      "options": [
+        "Eyes Wide Shut",
+        "My Life",
+        "Birth",
+        "Human Stain"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4038/4407971477_27a9103b97_b.jpg",
+      "imageAttribution": "\"Lilith's Birth\" by rabble is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What Academy Award-winning actress starred alongside Johnny Depp in the 2004 movie Finding Neverland?",
+      "options": [
+        "Nicole Kidman",
+        "Kate Winslet",
+        "Charlize Theron",
+        "Reese Witherspoon"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3006/2546671772_1373493d07_b.jpg",
+      "imageAttribution": "\"The Heart of the Ocean diamond necklace, as worn by Kate Winslet in Titanic\" by Ben Sutherland is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What animal name did soul singer Erykah Badu give to her daughter born in 2004?",
+      "options": [
+        "Cheetah",
+        "Tigress",
+        "Lion",
+        "Puma"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8365/8427737748_4bcbc939a9_b.jpg",
+      "imageAttribution": "\"Final Flight of RAF Puma HC1 Helicopters\" by Defence Images is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What character made their debut in the 2004 movie Shrek 2, featuring the voices of Mike Myers, Eddie Murphy and Cameron Diaz?",
+      "options": [
+        "Big Bad Wolf",
+        "Gingerbread Man",
+        "Pinocchio",
+        "Puss in Boots"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

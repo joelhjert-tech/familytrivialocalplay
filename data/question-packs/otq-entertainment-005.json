@@ -1,0 +1,702 @@
+{
+  "id": "otq-entertainment-005",
+  "title": "Entertainment — Pack 5",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "What was Alfred the butlers original family name?",
+      "options": [
+        "Chatsworth",
+        "Chapman",
+        "Beagle",
+        "Windham"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3381/3501206397_620460fd72_b.jpg",
+      "imageAttribution": "\"Fly like a Beagle!\" by Bukowsky18 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was Bat-hounds name?",
+      "options": [
+        "Lucky",
+        "Champ",
+        "Ace",
+        "Burt"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ace_playing_cards.jpg",
+      "imageAttribution": "Enoch Lau / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What was the first looping roller coaster?",
+      "options": [
+        "Corkscrew, Knotts Berry Farm, Buena Park, California.",
+        "Centrifugal Railway, Frascati Garden, Paris",
+        "Carolina Cyclone, Carowinds, North Carolina",
+        "Revolution, Six Flags Magic Mountain, Valencia, California"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the first roller coaster to reach a height of 100 ft?",
+      "options": [
+        "Cyclone, Revere Beach, Revere, Massachusetts, United States",
+        "Drop-The-Dips, Coney Island",
+        "Centrifugal Railway, Frascati Garden, Paris",
+        "Gravity Pleasure, Coney Island, Brooklyn, New York"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the name of Aquamans girlfriend and eventual wife?",
+      "options": [
+        "Mera",
+        "Sea Queen",
+        "Aquatica",
+        "Madeline"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8622/15551506393_4c3826fb32_b.jpg",
+      "imageAttribution": "\"haunted Mera\" by greyloch is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of Emmett Kellys son, who also played a character named Weary Willie?",
+      "options": [
+        "William Kelly",
+        "Red Skelton",
+        "Emmett Kelly Jr.",
+        "Red Kelly"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the name of Judge Dredds clone-brother, who he turned in to the authorities when he began to break the law?",
+      "options": [
+        "Nico",
+        "Tubbs",
+        "Rico",
+        "Tibbs"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2664/3897994191_87034348d8_b.jpg",
+      "imageAttribution": "\"Rincon Beach Resort Puerto Rico\" by fortherock is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the feminist school teacher in Bloom County?",
+      "options": [
+        "Bobbie Simmons",
+        "Bobbie Harlowe",
+        "Bobbie Jo",
+        "Bobbie Smith"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/50053353071_109c2700b1_b.jpg",
+      "imageAttribution": "This work by Peeano Photography - ピアーノ写真 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the hard rock band formed by lawyer Steve Dallas in the Bloom County comic strip?",
+      "options": [
+        "The Raiders",
+        "Deathtongue",
+        "Opus and the Orangeheads",
+        "Billy and the Boingers"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/232/455931646_0ea59d027d_b.jpg",
+      "imageAttribution": "\"deathtongue\" by garann is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the penguin in Bloom County?",
+      "options": [
+        "Sandoval",
+        "Opus",
+        "Big Bertha",
+        "Salmoneus"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8083/8436766330_d2242f9c5b.jpg",
+      "imageAttribution": "\"OPUS IX 1999 2003 la Demeure du Chaos Abode of Chaos par thierry Ehrmann\" by Abode of Chaos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the original shape of Captain Americas shield?",
+      "options": [
+        "Star-shaped",
+        "Circular",
+        "Badge-shaped",
+        "Square"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8119/8640658585_9f79d191b3_b.jpg",
+      "imageAttribution": "\"Little Orphan Annie: Vintage 1936 Badge-Shaped Decoder Pinbadge with a Secret Compartment on the Back\" by France1978 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was typical for the Cirque nouveau or the New Circus that developed in the 1970s in France, Australia, the USA.and the UK?",
+      "options": [
+        "all of these",
+        "It consisted mainly of dangerous stunts.",
+        "No animals were used.",
+        "It used multimedia and laser shows."
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2913/14765131371_027eb3dd14_b.jpg",
+      "imageAttribution": "\"sad cat diary\" by greyloch is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What were the names of Bruce Waynes parents?",
+      "options": [
+        "Thomas  Martha",
+        "James  Elizabeth",
+        "Wayne  Alice",
+        "George  Elaine"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/20241006-Martha_Thomas_%28cropped%29.jpg",
+      "imageAttribution": "Katie Chan / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "When Captain Americas original sidekick was wounded in combat, who replaced him?",
+      "options": [
+        "The Human Torch",
+        "Spitfire",
+        "Miss America",
+        "Golden Girl"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2864/11719533205_cbea1a771c_b.jpg",
+      "imageAttribution": "\"Photo a Day Challenge, January, 2 - It starts with G - Golden Girl.\" by Sunshine Lady ! is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where did the first Miss America pageant take place?",
+      "options": [
+        "Las Vegas, Nevada",
+        "Miami, Florida",
+        "St. Louis, Missouri",
+        "Atlantic City, New Jersey"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2306/2191993360_cee95bc78c_b.jpg",
+      "imageAttribution": "\"'Mr. Warmth' himself, the legendary Don Rickles, performs live on stage at the Tropicana Hotel and Casino, Atlantic City, New Jersey, 01/12/08\" by Gary Dunaier is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Junkies ersatz nickname is The Latin Donkey?",
+      "options": [
+        "JP",
+        "EB",
+        "Lurch",
+        "Cakes"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Taos_County%2C_New_Mexico._Justice_of_the_Peace_Montoyo_hears_a_minor_case._-_NARA_-_522002.jpg",
+      "imageAttribution": "Irving Rusinow / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which Marvel Comics character became a ruthless vigilante, after witnessing his familys violent murder?",
+      "options": [
+        "The Crow",
+        "The Punisher",
+        "Judge Dredd",
+        "The Scourge"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4055/4362886799_f965f5ae9f.jpg",
+      "imageAttribution": "\"seo punishment\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which WWE champion has two signature moves called the Swanton Bomb and the Twist of Fate?",
+      "options": [
+        "Chris Jericho",
+        "Matt Hardy",
+        "Jeff Hardy",
+        "CM Punk"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Jeff_Hardy_July_2019.jpg",
+      "imageAttribution": "Super Festivals / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Which antagonist of the X-Men is responsible for the death of Wolverine in the comic books?",
+      "options": [
+        "Juggarnaut",
+        "Sabretooth",
+        "Magneto",
+        "Lady Deathstrike"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3276/2933535649_753a7aed8f_b.jpg",
+      "imageAttribution": "\"Lego X-Men - Magneto\" by Rob Young is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which fictional member ot the Teen Titans started out as Batmans sidekick?",
+      "options": [
+        "Beast Boy",
+        "Cyborg",
+        "Raven",
+        "Nightwing"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5592/15054767067_0d9cd08d4d_b.jpg",
+      "imageAttribution": "\"Wonder Woman and Nightwing\" by greyloch is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which finishing move is most notably performed by Shawn Michaels?",
+      "options": [
+        "Sweet Chin Music",
+        "Swing Chin Music",
+        "Warming up the Band",
+        "Sweet Cheyenne Music"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Ryback_Thesz_Pess.jpg",
+      "imageAttribution": "Miguel Discart / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Which former WWE champion uses a move called Codebreakerr?",
+      "options": [
+        "Chris Jericho",
+        "Randy Orton",
+        "CM Punk",
+        "Santino Morales"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Chris_Jericho_Wrestlemania_28.jpg",
+      "imageAttribution": "\"Chris Jericho Wrestlemania 28\" by Simon from United Kingdom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which movie is this Warcraft 3 quote from? Bandit: -What we have here is a failure to communicate.",
+      "options": [
+        "Cool Hand Luke",
+        "For a Fistful of Dollars",
+        "Metal Man",
+        "Dirty Sanchez"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/126/336259170_9ed6915fba_b.jpg",
+      "imageAttribution": "\"Cool Hand Luke\" by Jan Tik is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following best describes Andy and Roger’s youngest child in the comics FoxTrot?",
+      "options": [
+        "A jock",
+        "A nerd",
+        "A sports addict",
+        "A TV addict"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6/68971173_34cd22a810_b.jpg",
+      "imageAttribution": "\"Nerds\" by avatar-1 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following fictional heroes is a World War II veteran?",
+      "options": [
+        "Batman",
+        "Captain America",
+        "Captain Commando",
+        "Thor"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7008/14003140906_a61ca85870_b.jpg",
+      "imageAttribution": "\"Custom Lego Captain America (Winter Soldier Varient)\" by AntMan3001 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following has Judge Dredd not battled against?",
+      "options": [
+        "Lobo from Omega Men comics",
+        "Predators from Predator films",
+        "Daleks from the TV series Dr Who",
+        "Xenomorphs from the Alien films"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following is NOT one of the four Junkies?",
+      "options": [
+        "John Auville",
+        "Eric Bickel",
+        "JP Flaim",
+        "Bruce The Hugger"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Sylvester_Stallone_%26_Bruce_Willis_%284840662146%29.jpg",
+      "imageAttribution": "Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Which of the following is not a lodging option at Indiana Beach?",
+      "options": [
+        "Cottages",
+        "Time-shares",
+        "Camping",
+        "Motel"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4016/4623062831_e34e44b6f1_b.jpg",
+      "imageAttribution": "\"Time Share\" by Prayitno / Thank you for (12 millions +) view is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following is not a word/term created by Scott Adams for the comic strip Dilbert?",
+      "options": [
+        "synergy",
+        "splendsmartful",
+        "Induhvidual",
+        "frooglepoopillion"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Scott_Adams_2017.png",
+      "imageAttribution": "\"Scott Adams 2017\" by Art of Charm is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Which of the following is not one of the characters that live in Dilberts house in the comic strip Dilbert?",
+      "options": [
+        "Ratbert",
+        "Dogbert",
+        "Catbert",
+        "Bob the Dinosaur"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2295/2311345424_ff390ab72b_m.jpg",
+      "imageAttribution": "\"Catbert Family Values\" by AndWat is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following statements is a true fact about Disney World?",
+      "options": [
+        "There is a tree farm on the Disney property, so that when a tree in one of the parks dies, it can be replaced by another mature tree.",
+        "All of the above.",
+        "The streets of Disney are steam cleaned every night after the parks close.",
+        "Gold leaf paint is used to paint the carousel horses."
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4190/34487302255_59de51b2bc_b.jpg",
+      "imageAttribution": "\"“Or, if you wanted to be cheeky about it: No gods, no masters; no bosses, no landlords. It’s an enticing idea: After all, we’ve rightfully lost faith in all of the above.” ―Molly Osberg 🎨\" by anokarina is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following words is not part of the title of Calvins favorite book in the Calvin and Hobbes comic strip?",
+      "options": [
+        "Hamster",
+        "Kablooie",
+        "Huey",
+        "Louis"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Louis_Pasteur%2C_foto_av_Paul_Nadar%2C_Crisco_edit.jpg",
+      "imageAttribution": "Paul Nadar / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the four parks is the largest single Disney theme park in the world?",
+      "options": [
+        "Epcot",
+        "Magic Kingdom",
+        "Animal Kingdom",
+        "Hollywood Studios"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Poster_-_Animal_Kingdom%2C_The_01.jpg",
+      "imageAttribution": "Employee(s) of RKO Radio Pictures / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these Bat-villains was introduced first?",
+      "options": [
+        "The Riddler",
+        "Mr. Freeze",
+        "The Penguin",
+        "Catwoman"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7145/6500927451_478507c7d0.jpg",
+      "imageAttribution": "\"Catwoman's Lair\" by Masked Builder is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these X-Men characters is not a member of the Summers family line?",
+      "options": [
+        "Cyclops",
+        "Mister Sinister",
+        "Havoc",
+        "Cable"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8325/8447193323_984d88df55.jpg",
+      "imageAttribution": "\"Today, Mister Sinister's tough uncle.\" by BrentOzar is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these X-men characters is not a mutant?",
+      "options": [
+        "Charles Xavier",
+        "Gambit",
+        "Juggernaut",
+        "Storm"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5535/12180777883_7595d6c6b7_b.jpg",
+      "imageAttribution": "\"Custom Lego Juggernaut\" by AntMan3001 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these actors has Hulk Hogan not co-starred with?",
+      "options": [
+        "Christopher Lloyd",
+        "John Ritter",
+        "Sherman Hemsley",
+        "Ed Begley Jr."
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/John_Ritter_at_the_1988_Emmy_Awards.jpg",
+      "imageAttribution": "\"John Ritter at the 1988 Emmy Awards\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these creatures is not featured in the exhibit of the world famous SeaWorld attraction Wild Arctic?",
+      "options": [
+        "Beluga Whale",
+        "Polar Bear",
+        "Walrus",
+        "Penguin"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Sander-pinguins.jpg",
+      "imageAttribution": "Sander Spek / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these has not been used as a ring name by Hulk Hogan?",
+      "options": [
+        "Mr. America",
+        "Sterling Golden",
+        "The Super Destroyer",
+        "The Bronze Bomb"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8284/7556033640_f871c715b7_b.jpg",
+      "imageAttribution": "\"Two Women 'The Hags With The Bags'\" by infomatique is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these is NOT one of Andy Capps hobbies?",
+      "options": [
+        "Pigeon Racing",
+        "Gambling",
+        "Hunting",
+        "Drinking"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4326/35280958593_208a31d6d6_b.jpg",
+      "imageAttribution": "\"A hunting girl\" by svklimkin is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which of these is NOT the name of one of the Calvin and Hobbes books?",
+      "options": [
+        "The Authoritative Calvin and Hobbes",
+        "The Indispensable Calvin and Hobbes",
+        "The Conclusive Calvin and Hobbes",
+        "The Essential Calvin and Hobbes"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/The_history_of_the_supernatural_in_all_ages_and_nations_-_and_in_all_churches%2C_Christian_and_pagan-_demonstrating_a_universal_faith_%28IA_historyofsuperna001howi%29.pdf",
+      "imageAttribution": "Howitt, William, 1792-1879 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these is the name of an old British circus dynasty that toured Europe and the Far East with their shows?",
+      "options": [
+        "Forepaugh",
+        "Ashton",
+        "Chipperfield",
+        "Barnum"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51653151517_dd7ee6c1de_b.jpg",
+      "imageAttribution": "\"GOC Chipperfield to Boxmoor 065: Roughdown Common, Hemel Hempstead\" by Peter O'Connor aka anemoneprojectors is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these was not one of Aquamans amazing powers?",
+      "options": [
+        "Communicating with all forms of sea life.",
+        "Breathing under water",
+        "Having complete control over water",
+        "Super High Speed Swimming"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/129/388221237_015dd31a91_b.jpg",
+      "imageAttribution": "\"winter\" by shioshvili is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which one of these comics was the first comic Jim Davis created?",
+      "options": [
+        "The Life of Jon Arbuckle",
+        "Gnorm Gnat",
+        "Farm Life",
+        "Garfield"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Gnorm_Gnat_%28character%29.png",
+      "imageAttribution": "Jim Davis / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which one of these pairs roller coaster- theme park is wrong?",
+      "options": [
+        "Megafobia- Oakwood Leisure Park",
+        "Superman - Ride of Steel- Six Flags Darien Lake",
+        "Avalanche- Holiday World",
+        "Dania Beach Hurricane- Boomers"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4818/46407462711_e2490b5748_b.jpg",
+      "imageAttribution": "\"Happy Christmas and Holidays\" by Stefans02 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which roller coaster was Indiana Beachs first?",
+      "options": [
+        "Cornball Express",
+        "Tigrr",
+        "Galaxy",
+        "Steel Hawg"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5529/10870358595_20c89cbbf1_b.jpg",
+      "imageAttribution": "\"Tracing the growth of Milky Way-like galaxies\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which traveling circus of the early 20th century, based in Peru, Indiana, was the inspiration for Cathy Days novel The Circus in Winter?",
+      "options": [
+        "Shrine Circus",
+        "Cirque dhiver",
+        "The Bertram Mills Circus",
+        "The Hagenbeck-Wallace Circus"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2886/11070587666_144752f8af_b.jpg",
+      "imageAttribution": "\"Sarasota - The Ringling Estate - Circus Museum - Hagenbeck-Wallace Circus Elephant Ad\" by jared422_80 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which video game are the following quotes from? A: Come on, comrades! Up to the rooftop! Go! B: Get that flag up! Berlin is ours!",
+      "options": [
+        "Medal of Honor",
+        "Hidden and Dangerous 2",
+        "Battlefield 1942",
+        "Call of Duty"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3655/3415666405_050b9b4be0_b.jpg",
+      "imageAttribution": "\"Call of Duty: Modern Warfare 2 Wallpaper [01:1024x768]\" by willvbcfc is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which video game is the following quote from? Ive got muscles in places youve never even heard of.",
+      "options": [
+        "Grim Fandango",
+        "Escape from Monkey Island",
+        "Monkey Island 2: LeChucks Revenge",
+        "Simon the Sorcerer 3D"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3630/3290154447_d6acabab13_b.jpg",
+      "imageAttribution": "\"plotting their escape from monkey island\" by bradleygee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which wrestler is famous for using a move called the Pedigree?",
+      "options": [
+        "John Cena",
+        "Triple H",
+        "Edge",
+        "Randy Orton"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/60/159946489_b452f9fa9f.jpg",
+      "imageAttribution": "\"Triple H & John Cena\" by Snerkie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Entertainment",
+  "theme": "Entertainment"
+}

@@ -1,0 +1,634 @@
+{
+  "id": "otq-general-022",
+  "title": "General Knowledge — Pack 22",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "How large is one micron?",
+      "options": [
+        "one million meters",
+        "one millionth of a kilometer",
+        "one million kilometers",
+        "one millionth of a meter"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7117/8164225579_99aa3f5003_b.jpg",
+      "imageAttribution": "\"Cleaning Webb Primary, Secondary Mirror Canisters\" by James Webb Space Telescope is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How long does it take for moonlight to reach the Earth?",
+      "options": [
+        "About 8 minutes",
+        "About 3 minutes",
+        "Less than 3 seconds",
+        "About 30 seconds"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3719/12607020895_d5dcbb8741_b.jpg",
+      "imageAttribution": "\"Cyclo-Stretch-Running (CSR)\" by timtak is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How long is a fortnight?",
+      "options": [
+        "3 months",
+        "2 weeks",
+        "4 nights",
+        "100 days"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Baby_Hamster_-_2_Weeks_Old.jpg",
+      "imageAttribution": "Augustus Binu : flickr : Instagram / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "How many Earth years add up to a galactic year?",
+      "options": [
+        "180 Million",
+        "250 Million",
+        "350 Million",
+        "400 Million"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3085/2694368964_da77204809_b.jpg",
+      "imageAttribution": "\"250 Million Dollars\" by ZeroOne is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How many Emmy Awards did reporter John Donvan win in the 1990s?",
+      "options": [
+        "5",
+        "he is not a reporter",
+        "none",
+        "2"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many English words (not proper nouns) begin with dw?",
+      "options": [
+        "3",
+        "6",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many North American Great Lakes are there?",
+      "options": [
+        "8",
+        "4",
+        "6",
+        "5"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many are in a Bakers Dozen?",
+      "options": [
+        "10",
+        "12",
+        "13",
+        "5"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many arms does the octopus have?",
+      "options": [
+        "8",
+        "14",
+        "12",
+        "10"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many balls are on the snooker table at the beginning of the game?",
+      "options": [
+        "20",
+        "15",
+        "19",
+        "22"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many bones does a shark have?",
+      "options": [
+        "0",
+        "103",
+        "206",
+        "100"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many bones does the human spine have?",
+      "options": [
+        "16",
+        "12",
+        "48",
+        "33"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many bones make up the backbone of a human baby?",
+      "options": [
+        "36",
+        "33",
+        "24",
+        "26"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many books are in the Jewish Torah?",
+      "options": [
+        "5",
+        "7",
+        "2",
+        "3"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many compartments are in a cows stomach?",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "3"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many continents are owned by only one nation?",
+      "options": [
+        "0",
+        "2",
+        "3",
+        "1"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many directions does the compass have?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many engines does a B-52 Bomber have?",
+      "options": [
+        "2",
+        "8",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many eyelids do camels have on each of their eyes?",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "3"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many feet are in a mile?",
+      "options": [
+        "1770",
+        "1000",
+        "1665",
+        "5280"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many items are there in a a Bakers Dozen?",
+      "options": [
+        "15",
+        "12",
+        "None of these",
+        "13"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many keys are on a piano?",
+      "options": [
+        "56",
+        "80",
+        "98",
+        "88"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many legs does a dragonfly have?",
+      "options": [
+        "8",
+        "0",
+        "4",
+        "6"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many legs does a spider have?",
+      "options": [
+        "8",
+        "6",
+        "4",
+        "10"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many pecks are there in a bushel?",
+      "options": [
+        "5",
+        "10",
+        "2",
+        "4"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many people die in the final scene of Shakespeares Hamlet?",
+      "options": [
+        "5",
+        "0",
+        "6",
+        "4"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many planets are in the Solar System?",
+      "options": [
+        "10",
+        "15",
+        "8",
+        "12"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many prime numbers are smaller than 23?",
+      "options": [
+        "8",
+        "0",
+        "11",
+        "12"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many red balls are in a game of snooker?",
+      "options": [
+        "3",
+        "1",
+        "15",
+        "8"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many square yards are there in an acre of land?",
+      "options": [
+        "4,350",
+        "4,520",
+        "4,840",
+        "4,130"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many stanzas is The Philippine National Anthem composed of?",
+      "options": [
+        "4",
+        "6",
+        "7",
+        "5"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many stars are there on the flag of New Zealand?",
+      "options": [
+        "22",
+        "6",
+        "0",
+        "4"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many stories does the Empire State Building have?",
+      "options": [
+        "102",
+        "100",
+        "150",
+        "109"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many stripes are on the American Flag?",
+      "options": [
+        "11",
+        "13",
+        "15",
+        "12"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many teams in the National Football League (NFL) are named for animals?",
+      "options": [
+        "16",
+        "14",
+        "12",
+        "9"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many teeth do slugs have?",
+      "options": [
+        "3,000",
+        "2,000",
+        "1,000",
+        "None"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many teeth does and adult have?",
+      "options": [
+        "28",
+        "30",
+        "32",
+        "26"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How much air do apples contain?",
+      "options": [
+        "1/25",
+        "1/50",
+        "1/10",
+        "1/75"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3751/12781066414_801a668f85_b.jpg",
+      "imageAttribution": "\"Ayuda Escolar - Carga WEB 1/25\" by ANSESGOB is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How much did the USA pay Russia for Alaska?",
+      "options": [
+        "$72 million",
+        "$720 million",
+        "$720,000",
+        "$7.2 million"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3705/11371664213_6f7e9c1329_b.jpg",
+      "imageAttribution": "\"San Fransico, USA\" by Emmanuel Dyan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How often can a healthy adult donate blood?",
+      "options": [
+        "every 6 weeks",
+        "every 8 weeks",
+        "every 3 months",
+        "every 6 months"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3874/14832947948_c28788acac_b.jpg",
+      "imageAttribution": "\"Rikki's Refuge Staff/Volunteer of the Week!\" by rikkis_refuge is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How often should a woman change her bra?",
+      "options": [
+        "every 9 months",
+        "every 6 months",
+        "every 5 weeks",
+        "once a 1year"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5172/5474089138_d746cd4b8b.jpg",
+      "imageAttribution": "\"Lew and I cause trouble in NY every 6 months\" by martakat83 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How old was Cio-Cio-San, a character in Giacomo Puccinis opera, Madame Butterfly ?",
+      "options": [
+        "15",
+        "20",
+        "19",
+        "21"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How were the dimensions of American battleships determined?",
+      "options": [
+        "They had to be lower than the Golden Gates bridge and small enough to go through the Panama Canal.",
+        "They had to be large enough to carry the minimum of 278 people but small enough to go through the Suez Canal.",
+        "They had to be less than 111 feet tall and less than 11 feet wide.",
+        "They had to be lower than the Brooklyn Bridge and small enough to go through the Panama  Canal."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/American_bison_k5680-1.jpg",
+      "imageAttribution": "Jack Dykinga / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Humans are the only species that make love face-to-face.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Humans have 33 permanent teeth.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "I Love You a Bushel and a Peck was a popular song in the 1950s. How much is a bushel and a peck?",
+      "options": [
+        "ten meters",
+        "ten dry gallons",
+        "thirty-two gallons",
+        "ten tons"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Love_padlocks_on_the_Butchers%27_Bridge_%28Ljubljana%29.jpg",
+      "imageAttribution": "Petar Milošević / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "I am suffering from poliosis. What is my problem?",
+      "options": [
+        "Falling of the teeth",
+        "Graying of the hair",
+        "Shortening due to cartilage deterioration",
+        "Slowing of ones life due to age"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Blond_hair_going_gray_01.jpg",
+      "imageAttribution": "Kritzolina / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "I decided to return home, but when I walked in the front door there was a party in progress and my choreophobia caused me to panic yet again. What was I afraid of?",
+      "options": [
+        "Balloons",
+        "Loud music",
+        "Dancing",
+        "Crowds"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4344/35656986953_624614e6b6_b.jpg",
+      "imageAttribution": "\"Dancing pair\" by be creator is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "I ran from my bathroom into the kitchen where I decided to eat breakfast to calm my nerves. Unfortunately, my aichmophobia was provoked when I opened the silverware drawer. What was I afraid of?",
+      "options": [
+        "Spiders",
+        "Pointed objects",
+        "Rattling sounds",
+        "Crumbs"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49954657621_bf458f7b8d_b.jpg",
+      "imageAttribution": "\"Three Holes Created By Hitting A Window With Pointed Object\" by marcoxu0109 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "I ran into the bathroom and decided to brush my teeth. Upon looking up, I panicked due to my spectrophobia. What was I afraid of?",
+      "options": [
+        "Pimples",
+        "Uncombed hair",
+        "Wearing no make-up",
+        "Mirrors"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6176/6199795333_0a9dbed25c_b.jpg",
+      "imageAttribution": "\"Mirror\" by Grey Rocker is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

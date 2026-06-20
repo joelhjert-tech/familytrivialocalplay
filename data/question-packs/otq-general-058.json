@@ -1,0 +1,700 @@
+{
+  "id": "otq-general-058",
+  "title": "General Knowledge — Pack 58",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Which of the following is generally considered to be the second longest symphony?",
+      "options": [
+        "Mozarts Jupiter Symphony",
+        "Mahlers Symphony No. 3 in D minor",
+        "Shostakovitchs Leningrad Symphony",
+        "Beethovens Symphony Number 9 (the Choral)"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following is not an original member of The Mamas  the Papas?",
+      "options": [
+        "John Phillips",
+        "Jill Gibson",
+        "Denny Doherty",
+        "Cass Elliot"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4074/5416178488_6fc7eeba2d_b.jpg",
+      "imageAttribution": "\"Class of 2011 Post Selection Night\" by West Point - The U.S. Military Academy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following is the Latin word for pink?",
+      "options": [
+        "Pinkueta",
+        "Rosa",
+        "Roseus",
+        "Pinky"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Flamenco_com%C3%BAn_%28Phoenicopterus_roseus%29%2C_Walvis_Bay%2C_Namibia%2C_2018-08-05%2C_DD_30.jpg",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of the following is the correct definition of the word rod?",
+      "options": [
+        "A unit of measure equal to 16.5 feet",
+        "A unit of measure equal to 3 bushels",
+        "A unit of measure equal to 6 feet",
+        "A unit of measure equal to the distance from a persons nose to his/her outstretched arm"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Design_of_a_system_to_measure_r_%28IA_designofsystemto00tadl%29.pdf",
+      "imageAttribution": "Tadlock, James David. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the following is the correct name of an African nation?",
+      "options": [
+        "Republic of North Africa",
+        "Federation of South Africa",
+        "Federation of North Africa",
+        "Republic of South Africa"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Ciudad_del_Cabo_desde_Cabeza_de_Le%C3%B3n%2C_Sud%C3%A1frica%2C_2018-07-22%2C_DD_34.jpg",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of the following is the name of one of The Three Stooges?",
+      "options": [
+        "Moe",
+        "Sep",
+        "Ham",
+        "Lou"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7052/6871801151_c3e6f74c3c_m.jpg",
+      "imageAttribution": "\"Moe Yu San\" by aungthurahein2012 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following is the symbol for Plutonium on the Periodic Table of Elements?",
+      "options": [
+        "Pu",
+        "P",
+        "Pt",
+        "Pm"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Backfill_of_polyurethane_foam.jpg",
+      "imageAttribution": "Hmshare / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of the following is the the odd one?",
+      "options": [
+        "Wooden",
+        "Steel",
+        "Lace",
+        "Silk"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Silk_fibers%2C_Sopura_Silk_Mills_Limited_%2801%29.jpg",
+      "imageAttribution": "Moheen Reeyad / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of the following is the title of one of Aesops most famous fables?",
+      "options": [
+        "The Fox and the Grapes",
+        "The Cat and the Rat",
+        "The Elephant and the Flea",
+        "The Crow and the Scarecrow"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/4232298016_af6722fb80_b.jpg",
+      "imageAttribution": "\"The Fox and the Grapes, circa 1918 - Raphael Tuck and Sons (Francisco Sancha, artist)\" by Shook Photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following languages is not an official language of the United Nations?",
+      "options": [
+        "Chinese",
+        "Spanish",
+        "German",
+        "Russian"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4109/5070963521_a990487699.jpg",
+      "imageAttribution": "\"German nurse\" by timefornurses is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following languages is spoken as primary language by the most people?",
+      "options": [
+        "German",
+        "Italian",
+        "Bengali",
+        "Russian"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3146/2348471173_a939d87a77_b.jpg",
+      "imageAttribution": "\"Gulancha (Bengali: গুলঞ্চ)\" by Dinesh Valke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following materials is the densest?",
+      "options": [
+        "Gold",
+        "Aluminum",
+        "Platinum",
+        "Iridium"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2636/4063119260_b6abe0f68a_b.jpg",
+      "imageAttribution": "\"Iridium Flare over St Peter's Church\" by Dominic's pics is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following months is the odd one?",
+      "options": [
+        "April",
+        "December",
+        "May",
+        "July"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Durbuy_-_L%27Ourthe_et_le_ch%C3%A2teau.jpg",
+      "imageAttribution": "JackyM59 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of the following movies does not star Will Ferrell?",
+      "options": [
+        "Mrs. Doubtfire",
+        "Super star",
+        "Zoolander",
+        "Elf"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mrs_doubtfire%27s_house_from_the_movie_Mrs_Doubtfire_-_panoramio.jpg",
+      "imageAttribution": "Saul0331 / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Which of the following musical artists produces noise music?",
+      "options": [
+        "Xome",
+        "Xmal Deutschland",
+        "X",
+        "XTC"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1127/3173964848_c7db927054_b.jpg",
+      "imageAttribution": "\"Xomed Audiant\" by RichardBowen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following native American groups of people speak a Southern Athabaskan language?",
+      "options": [
+        "Arawaks",
+        "Alaskans",
+        "Arizonans",
+        "Apache"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7114/7444837156_e88f1f145c_b.jpg",
+      "imageAttribution": "\"Apache Top View\" by psiaki is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following people was a big fan of bowling?",
+      "options": [
+        "Luther",
+        "Mozart",
+        "Cromwell",
+        "Napolen"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/117/286477008_9e81cd5681.jpg",
+      "imageAttribution": "\"Public Domain: Dr. Martin Luther King, jr. at 1963 March on Washington by USIA (NARA)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which of the following people was not awarded the Nobel Peace Prize?",
+      "options": [
+        "Marthin Luther King Jr.",
+        "John Paul II",
+        "Nelson Mandela",
+        "Yasser Arafat"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/JPII_29_09_2004_2.JPG",
+      "imageAttribution": "Radomił Binek / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which of the following persons was not a Prime Minister of Israel?",
+      "options": [
+        "Chaim Weizmann",
+        "Benjamin Netanyahu",
+        "Moshe Sharett",
+        "Ehud Barak"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Flickr_-_Government_Press_Office_%28GPO%29_-_President_Chaim_Weizmann.jpg",
+      "imageAttribution": "\"Flickr - Government Press Office (GPO) - President Chaim Weizmann\" by Hugo Mendelson is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following planets is not named after a Roman god?",
+      "options": [
+        "Neptune",
+        "Jupiter",
+        "Uranus",
+        "Mars"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2886/33570800220_c826f1ccb6_b.jpg",
+      "imageAttribution": "\"Alien aurorae spotted on Uranus by Hubble\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following political figures was the first to fight a war as President of the United States?",
+      "options": [
+        "James Monroe",
+        "Thomas Jefferson",
+        "Andrew Jackson",
+        "George Washington"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3059/2812130342_cfd27067ec_b.jpg",
+      "imageAttribution": "\"Biography of Thomas Jefferson (Third President 1801-1809)\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following powers does Hancock, from the self-titled movie, not have?",
+      "options": [
+        "Super sharp nails",
+        "X-Ray vision",
+        "None of the Above",
+        "Super Strength"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52404932634_3590cc7586.jpg",
+      "imageAttribution": "\"NASA's Chandra Adds X-ray Vision to Webb Images - Carina Nebula Composite\" by James Webb Space Telescope is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following starred in the movie Superfly?",
+      "options": [
+        "Ron ONeal",
+        "Louis Gossett",
+        "Richard Roundtree",
+        "Levar Burton"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following statements about ghosts is incorrect?",
+      "options": [
+        "They are always depicted of a human size and shape.",
+        "Ghosts do not have a gross physical body.",
+        "Sometimes they might manifest their presence by moving other objects or producing noises.",
+        "They are usually portrayed as silvery, shadowy and fog-like."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following terms refers to the abnormal fear of walking or standing erect?",
+      "options": [
+        "Basiphobia",
+        "Basistasiphobia",
+        "Stasibasiphobia",
+        "Stasiphobia"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/SAKURAKO_climbs_a_tree_without_fear_of_falling%21_%289224538162%29.jpg",
+      "imageAttribution": "MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Which of the following terms refers to the fear of being buried alive?",
+      "options": [
+        "Gephyrophobia",
+        "Phagophobia",
+        "Taphephobia",
+        "Mysophobia"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following types of music are not generally associated with Jamaica?",
+      "options": [
+        "Mento",
+        "Reggae",
+        "Ska",
+        "Calypso"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5222/5605261740_d6866f21ae.jpg",
+      "imageAttribution": "\"1959 'Calypso' model home\" by SportSuburban is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following volcanoes caused the most deaths?",
+      "options": [
+        "Taal",
+        "Mount Etna",
+        "Mauna Loa",
+        "Mount Tambora"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Mount_Tambora_Volcano%2C_Sumbawa_Island%2C_Indonesia.jpg",
+      "imageAttribution": "This image was taken by the NASA Expedition 20 crew. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the following was invented by a woman?",
+      "options": [
+        "circular saw",
+        "street-cleaning machine",
+        "all of these",
+        "windshield wipers"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following was not a game show host?",
+      "options": [
+        "Steve Allen",
+        "Chuck Barris",
+        "Louie Anderson",
+        "Walter Bradley"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3863/14548645528_01cc204b32_b.jpg",
+      "imageAttribution": "\"p013304\" by PhotosNormandie is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following was not a member of the band Lynryd Skynyrd?",
+      "options": [
+        "Gary Rossington",
+        "Jimmy Farrar",
+        "Allen Collins",
+        "Rickey Medlocke"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/50/116393929_2715795544_b.jpg",
+      "imageAttribution": "\"march 21, 2006 065\" by paparutzi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following was not a result of the War of the Roses?",
+      "options": [
+        "The end of the feudal powers of British nobles",
+        "Henry VII took power in England.",
+        "The defeat of the Spanish Armada",
+        "A strong central government in England"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Defeat_of_the_Spanish_Armada%2C_8_August_1588_RMG_BHC0264.tiff",
+      "imageAttribution": "Philip James de Loutherbourg / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the following were an old-time radio duo?",
+      "options": [
+        "Jack Benny and Dennis Day",
+        "George Burns and Gracie Allen",
+        "Jack Benny and Mary Livingston",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following words is a synonym of paraskevidekatriaphobia (fear of Friday the 13th)?",
+      "options": [
+        "Aphenphosmphobia",
+        "Friggatriskaidekaphobia",
+        "Triskaidekaphobia",
+        "Arachnophobia"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Friday_wikiworld_comic.jpg",
+      "imageAttribution": "Greg Williams / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "Which of the following words is related to phobias?",
+      "options": [
+        "Irrationality",
+        "Strength",
+        "Genetic",
+        "Popularity"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/01_Irrational_behavior%2C_surreal_absurd_street_scene_in_Budapest%2C_Hungary.jpg",
+      "imageAttribution": "Marek Ślusarczyk (Tupungato) Photo portfolio / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Which of the listed words links a World War II destroyer, the band Teenage Fanclub and a murderous clown called Pennywise?",
+      "options": [
+        "Kendo",
+        "Kettle",
+        "King",
+        "Kiki"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Arthur-Pyle_King_Arthur_of_Britain.JPG",
+      "imageAttribution": "Howard Pyle / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the three classical types of columns has its capital ornately decorated to look like acanthus leaves?",
+      "options": [
+        "Ionic",
+        "Tonic",
+        "Corinthian",
+        "Doric"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3418/3309816880_179e420546_b.jpg",
+      "imageAttribution": "\"Bronze helmet of the Corinthian type. Late 6th c. BC. Cycladic Art Museum, Athens, Greece\" by Tilemahos Efthimiadis is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these Biblical characters is known to have the greatest number of children?",
+      "options": [
+        "Jacob",
+        "King Saul",
+        "David",
+        "Joshua"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8086/8450830348_3af9140d1b_b.jpg",
+      "imageAttribution": "\"David Jones AW13 Fashion Launch\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these Disney characters go together?",
+      "options": [
+        "All of these",
+        "Mickey and Minnie",
+        "Cinderella and Charming",
+        "Lady and Tramp"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these US Presidents had the shortest tenure?",
+      "options": [
+        "James Carter",
+        "James Madison",
+        "James A. Garfield",
+        "James K. Polk"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/25/45744993_2cc2b03c98_b.jpg",
+      "imageAttribution": "\"James A. Garfield Statue\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these US states comes in North and South flavours?",
+      "options": [
+        "Dakota",
+        "Virginia",
+        "Washington",
+        "New York"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3132/2878915572_f578ea498b_b.jpg",
+      "imageAttribution": "\"Her Know, Dakota Sioux, by Heyn Photo, 1899\" by trialsanderrors is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these US states is not named after a river?",
+      "options": [
+        "Illinois",
+        "Alabama",
+        "Iowa",
+        "Colorado"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/High_Trestle_Trail_Bridge%2C_Madrid%2C_Iowa%2C_United_States_%28Unsplash_F9o7u-CnDJk%29.jpg",
+      "imageAttribution": "Tony Webster tonywebster / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Which of these actions has remained in history as the first official act of President Abraham Lincolns new administration?",
+      "options": [
+        "Hiring a secretary named Kennedy",
+        "Hiring a secretary named Nicolay",
+        "Giving Winfield Scott command of the US Army",
+        "Abolishing slavery"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Abraham_Lincoln%27s_secretaries_%28IA_abrahamlincolnssseclinc%29.pdf",
+      "imageAttribution": "Lincoln Financial Foundation Collection / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these actors has played both a disruptive student and an inspiring teacher?",
+      "options": [
+        "Richard Harris",
+        "Sidney Poitier",
+        "Sean Connery",
+        "Hugh Grant"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Sidney_Poitier.jpg",
+      "imageAttribution": "\"Sidney Poitier\" by Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these actors made his debut at the age of 5 in a movie written and directed by his father?",
+      "options": [
+        "Robert Duvall",
+        "Robert Redford",
+        "Robert Downey, Jr.",
+        "Robert De Niro"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1004/959073348_8c52642028.jpg",
+      "imageAttribution": "\"Robert Downey Jr.\" by Aly Leibow is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these actors, named James, is not correctly matched with an Oscar-nominated role he played?",
+      "options": [
+        "James Oliver Cromwell - Farmer Arthur Hoggett in Babe",
+        "James Caan - Santino Sonny Corleone in The Godfather.",
+        "James Stewart - Paul Biegler in Anatomy of a Murder",
+        "James Jim Carrey - Truman Burbank in The Truman Show"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these airplane disasters is considered the deadliest in history?",
+      "options": [
+        "The destruction of the World Trade Center",
+        "The Charkhi Dadri mid-air collision",
+        "The Tenerife disaster",
+        "The Hawaiian disaster"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Final_report_on_the_collapse_of_the_World_Trade_Center_towers-_federal_building_and_fire_safety_investigation_of_the_World_Trade_Center_disaster_%28IA_finalreportoncol01sund%29.pdf",
+      "imageAttribution": "Sunder, S. Shyam\nGann, Richard G.\nGrosshandler, William L.\nLew, H.S.\nBukowski, Richard W.\nSadek, Fahim\nGayle, Frank W.\nGross, John L.\nMcAllister, Therese P.\nAverill, Jason D.\nLawson, J. Randall\nNelson, Harold E.\nCauffman, Stephen A. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these animals is considered to have the best immune system?",
+      "options": [
+        "Vulture",
+        "Kangaroo",
+        "Asp",
+        "Hyman"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3122/3160312166_b39eb7b133_b.jpg",
+      "imageAttribution": "\"In search of the Maltese Falcon #13 - White Backed Vulture, Malta Falconry Centre\" by foxypar4 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these best describes the meaning of the word, seiche?",
+      "options": [
+        "Alignment of three or more celestial bodies",
+        "Horizontal mass of rock, intruded between older layers of sedimentary rock",
+        "Standing wave in a body of water",
+        "Change in the Earths magnetic field in and around the source of a tsunami"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1851/30259475568_6dfa2245cf_b.jpg",
+      "imageAttribution": "\"stocks-0703\" by Artem Beliaikin is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Which of these books was not  written by Steve Allen?",
+      "options": [
+        "The Murder Game",
+        "Murder in Manhattan",
+        "The Talk Show Murders",
+        "Murder in the Valley"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8262/8701149466_36a7f23bb6_b.jpg",
+      "imageAttribution": "\"Spooky old tree\" by MattysFlicks is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

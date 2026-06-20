@@ -1,0 +1,700 @@
+{
+  "id": "otq-movies-070",
+  "title": "Movies — Pack 70",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "What is the name of the theme song from High Noon?",
+      "options": [
+        "Day of Reckoning",
+        "Do Not Foresake Me Oh My Darling",
+        "High Noons AWaitin",
+        "Only One Returns"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of the three sacred stones Indiana Jones is searching for in the movie Indiana Jones and the Temple of Doom?",
+      "options": [
+        "The Pankot Stones",
+        "Shankara Stones",
+        "Sri Lanka Stones",
+        "The Temple of Caliph Stones"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1794/43165091105_9132927e18_b.jpg",
+      "imageAttribution": "\"Skipping Shankara Stones with Short Round\" by Marc-Anthony Macon is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the town that Clark Kent calls home in the Superman movies?",
+      "options": [
+        "New York",
+        "Smallville",
+        "Metropolis",
+        "Boston"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2760/4273312612_e166223b75.jpg",
+      "imageAttribution": "\"Smallville iPhone wallpaper\" by xploitme is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the viceroy for the Trade Federation in the Star wars saga?",
+      "options": [
+        "Rune Haako",
+        "Nute Gunray",
+        "passel Argente",
+        "Poggle the Lesser"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7035/6442842575_f82b6b899c.jpg",
+      "imageAttribution": "\"Project 365 336/365: Lego Star Wars Advent Calendar: Day 2. Nute Gunray. A Neimoidian from the planet Neimoidia. Following a stint as Minister for the Trade Federation, he rose in power after the Stark Hyperspace War in 44 BBY, eventually becoming Viceroy\" by AngryJulieMonday is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name on Fogells fake ID in the comedy movie Superbad?",
+      "options": [
+        "Sting",
+        "Prince",
+        "Muhammad",
+        "McLovin"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3229/2956789391_1b308065cf_b.jpg",
+      "imageAttribution": "\"mclovin dog\" by istolethetv is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the nickname of Cheechs cousin, Duane Mendoza, who parties all night with Chong in Cheech and Chongs Next Movie?",
+      "options": [
+        "Fred",
+        "Jose",
+        "Pedro",
+        "Red"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1571/24691508856_f3d86af8e1_b.jpg",
+      "imageAttribution": "\"RED\" by fovallwilliam is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the nickname of burglars Marv and Harry in the movie Home Alone?",
+      "options": [
+        "Barney  Clyde",
+        "The Wet Bandits",
+        "Rob  Stealin",
+        "The James Gang"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/29/103511250_5cecd4f3d7.jpg",
+      "imageAttribution": "\"The Wet Bandits\" by Dick Nivers is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the nickname of the Gingerbread Man from the Shrek movies?",
+      "options": [
+        "Baby",
+        "Gingy",
+        "Sugar",
+        "Candy"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3147/2869387686_973cdb0580.jpg",
+      "imageAttribution": "\"Gingy\" by r e n a t a is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the occupation of Doris, one of Cinderellas ugly stepsisters in the Shrek movies?",
+      "options": [
+        "She is a karate instructor.",
+        "She is a bartender.",
+        "She is a beautician.",
+        "She is a nurse."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8546/8708399379_5dc0c036fd_b.jpg",
+      "imageAttribution": "\"Happy Cinco de Mayo\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the price that Jabba settles on with the Bounty Hunter for Chewbacca?",
+      "options": [
+        "35,000 credits",
+        "40,000 credits",
+        "50,000 credits",
+        "25,000 credits"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5163/5224446327_70a9d16c0e_b.jpg",
+      "imageAttribution": "\"Jabba Sleeping\" by pepemczolz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the real name of the Penguin, one of Batmans greatest enemies?",
+      "options": [
+        "Max Shreck",
+        "james gordon",
+        "danny devito",
+        "Oswald Cobblepot"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5703/21716989458_2ee2d472e8_b.jpg",
+      "imageAttribution": "\"Oswald Cobblepot ans Selina Kyle\" by tr.robinson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the reason for the insane behavior of Merlin the wizard from the Shrek movies?",
+      "options": [
+        "He is under a spell.",
+        "He has suffered a nervous breakdown.",
+        "He is possessed by a spirit.",
+        "All of these"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3121/2729858666_3444c0df8d_b.jpg",
+      "imageAttribution": "\"Practice\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the seventh rule of Fight Club?",
+      "options": [
+        "You dont talk about Fight Club.",
+        "No shirts, no shoes.",
+        "When someone says stop or goes limp, the fight is over.",
+        "Fights go on as long as they have to."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4080/4861032139_6a0ff1c730.jpg",
+      "imageAttribution": "\"ticket from st. francis - no (sit) lie\" by bullittbourbon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the song playing in the Background, when Chance first meets up with his informant Ruth Lanier?",
+      "options": [
+        "Black/Red/Black - Wang Chung",
+        "L.A. - Gil Scott Heron",
+        "Every Other City - author unknown",
+        "Lullaby - Wang Chung"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Catalog_of_Copyright_Entries_1935_Dramatic_Compositions_Motion_Pictures_Vol_8_Pt_1_For_the_Year_1935_%28IA_catalogofcopyrig81libr%29.pdf",
+      "imageAttribution": "U.S. Govt. Print. Off. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the special power of agent Juarez from the 3-D action comedy G-Force?",
+      "options": [
+        "High-tech surveillance",
+        "Cyber intelligence",
+        "Martial arts",
+        "Weapons and transportation"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5266/5622935584_f1cb4ec6d4_b.jpg",
+      "imageAttribution": "\"Top-level Marine instructors use martial arts workshop to renew, re-certify ethical warriors [Image 3 of 3]\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the submarine guiding system, featured in the film For Your Eyes Only?",
+      "options": [
+        "AVAS",
+        "ALAP",
+        "AZAG",
+        "ATAC"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8643/29905825244_eb9037f51d_b.jpg",
+      "imageAttribution": "\"Largo di Torre Argentina - ATAC - Roma - Italia\" by altotemi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the tagline for the movie Over Her Dead Body?",
+      "options": [
+        "She may be lying eight feet below, but her ghost has got other plans....",
+        "Just because shes dead doesnt mean shes gone......",
+        "WATCH THIS MOVIE!!!",
+        "Just because shes passed on... Doesnt mean shes moving on...."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the third Aladdin movie made by Disney?",
+      "options": [
+        "The Return of Jafar",
+        "None of these",
+        "Aladdin and the King of Thieves",
+        "Aladdin"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/712/22491101580_dd59fc0322_b.jpg",
+      "imageAttribution": "\"Cassim\" by michael.faccas is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What is the title of the fourth installment in the Die Hard series?",
+      "options": [
+        "Die Hard with a Vengeance",
+        "None of these",
+        "Die Hard with a Revenge",
+        "Live Free or Die Hard"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2201/2237949922_2e86d57ea6_b.jpg",
+      "imageAttribution": "\"Netflix: Live Free or Die Hard\" by someToast is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the title of the oldest existing full length animated movie?",
+      "options": [
+        "The Beautiful Lukanida",
+        "Pseudolpolis",
+        "Peludopolis",
+        "The Adventures of Prince Achmed"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Lotte_Reiniger_Prinz_Achmed_003.jpg",
+      "imageAttribution": "Lotte Reiniger/Primrose Productions / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the title of the short story on which the movie Memento is based?",
+      "options": [
+        "Learn to Forget",
+        "Lost Memories",
+        "Remember Death",
+        "Memento Mori"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8014/7241109780_262089bc4c_b.jpg",
+      "imageAttribution": "\"Memento Mori\" by North Charleston is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the unusual name of the character played by actress Gina Gershon in the movie Cocktail?",
+      "options": [
+        "Ruby",
+        "Coral",
+        "Opal",
+        "Jade"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Coral_Outcrop_Flynn_Reef.jpg",
+      "imageAttribution": "Toby Hudson / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the villains evil goal in the motion picture, Goldfinger?",
+      "options": [
+        "Make Fort Knoxs gold reserve radioactive",
+        "Kill James Bond",
+        "Steal the plans of a new weapons system",
+        "Brainwash the head of the Secret Service"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is written on Chad Danforths shirt in the movie High School Musical?",
+      "options": [
+        "I make my own background music",
+        "I make cool background music",
+        "I come with my own background music",
+        "I come with cool background music"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What job did movie character Joe Dirt get to earn money to hire a sketch artist?",
+      "options": [
+        "in a diamond mine",
+        "in a fast food restaurant",
+        "at an oil rig",
+        "at a cattle ranch"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7638/16758765521_43c6a00ee6_b.jpg",
+      "imageAttribution": "\"Joe Dirte on the Lower Deck\" by Mike Babiarz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What job does Jake LaMotta take on after he retires from boxing?",
+      "options": [
+        "usher at a movie theatre",
+        "stand up comedian and night club owner",
+        "bus driver",
+        "boxing trainer"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Lorenzo_Tartamella_and_Jake_LaMotta.jpg",
+      "imageAttribution": "\"Lorenzo Tartamella and Jake LaMotta\" by Joeyjojo86 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What job was Butterfly McQueens first goal?",
+      "options": [
+        "nursing",
+        "political scientist",
+        "ballet dancing",
+        "acting"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/I_dine_with_my_mother_-_A_comedietta%2C_in_one_act_%28IA_idinewithmymothe00mcla%29.pdf",
+      "imageAttribution": "McLachlan, Charles\nDecourcelle, Adrien, 1824-1892. Je dîne chez ma mère / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What kind of animal character does Ray Romano voice in the Ice Age 3 movie?",
+      "options": [
+        "Mammoth",
+        "Tiger",
+        "Squirrel",
+        "Dinosaur"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8667/16520928718_b1ed7a9547_b.jpg",
+      "imageAttribution": "\"Mammoth Hot Springs Campground\" by YellowstoneNPS is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What kind of animal is King Harold, Fionas father in the Shrek movies?",
+      "options": [
+        "Frog",
+        "Bear",
+        "Fox",
+        "Chameleon"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Golden-eyed_tree_frog_%28Agalychnis_annae%29.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What kind of animals does the G-force team primarily consist of?",
+      "options": [
+        "Moles",
+        "Rats",
+        "Guinea pigs",
+        "Hamsters"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Cochon_d%27Inde_%28Cavia_porcellus%29_%282%29.jpg",
+      "imageAttribution": "Gzen92 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What kind of car does Jake Ryan drive in the classic flick Sixteen Candles?",
+      "options": [
+        "Porsche",
+        "Rolls Royce",
+        "69 Mustang",
+        "Trans Am"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7387/27460777763_48062d49f9_b.jpg",
+      "imageAttribution": "\"Porsche\" by enneafive is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of car is Richard Geres character driving in the movie Pretty Woman?",
+      "options": [
+        "Lotus Esprit",
+        "Porsche Carrera",
+        "Lamborghini Gallardo",
+        "Lamborghini Murcilago"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3076/2798402256_0b0627e488_b.jpg",
+      "imageAttribution": "\"Lotus Esprit\" by pyntofmyld is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of dinosaur is Mama Dino, who appears in the movie Ice Age: Dawn of the Dinosaurs?",
+      "options": [
+        "Diplodocus",
+        "Iguanodon",
+        "Tyrannosaurus",
+        "Brontosaurus"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Tyrannosaurus-rex-Profile-steveoc86.png",
+      "imageAttribution": "\"Tyrannosaurus-rex-Profile-steveoc86\" by Steveoc 86 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What kind of doctor is the doctor in the movie 3:10 to Yuma?",
+      "options": [
+        "a dentist",
+        "A baby doctor",
+        "A veterinarian",
+        "a coroner"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2298/1872451736_41ad917800.jpg",
+      "imageAttribution": "\"Champi Dog Veterinarian Advice\" by Champi NL is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What kind of float did The Joker ride on for Gothams parade in the movie Batman?",
+      "options": [
+        "a horse",
+        "a clown",
+        "a cake",
+        "a fire truck"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8508/8455500301_9a7c1fe18f_b.jpg",
+      "imageAttribution": "\"The Joker\" by Annoying Noises is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of lunch meat did Allison fling onto the statue in The Breakfast Club, before making her Capn Crunch and pixy stick sandwich?",
+      "options": [
+        "bologna",
+        "ham",
+        "pimiento loaf",
+        "salami"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/48/145290267_04b3746d40.jpg",
+      "imageAttribution": "\"Diana: Allison\" by Matt Callow is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What kind of machine does Kip hook Napoleon up to in the comedy hit movie Napoleon Dynamite?",
+      "options": [
+        "microwave",
+        "exercise machine",
+        "time machine",
+        "clothes dryer"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Kip_S._Thorne%2C_1972.jpg",
+      "imageAttribution": "A. T. Service / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What kind of pet does Napoleons grandmother own and what is its name?",
+      "options": [
+        "a llama named Tina",
+        "a dog named Boo",
+        "a turtle named Michael",
+        "a parrot named Crackers"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What kind of words does Rosie never use in the movie Princess Protection Program?",
+      "options": [
+        "four-letter word",
+        "compounds",
+        "proper nouns",
+        "contractions"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7406/11958796586_b197b3439f_b.jpg",
+      "imageAttribution": "\"Rosie Girl to Start off 2014\" by Photography by Brian Lauer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What magazine does James Bond take away from Bern lawyer Gumbolds office in On Her Majestys Secret Service?",
+      "options": [
+        "Playboy",
+        "Time",
+        "Der Spiegel",
+        "Life"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/205/493933478_39b165308b_b.jpg",
+      "imageAttribution": "\"Latin Playboys - Dose\" by Marco Raaphorst is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What make and model car does Garth own in the Waynes World movie?",
+      "options": [
+        "Buick Park Ave.",
+        "AMC Pacer",
+        "Lincoln Continental",
+        "Ford Escort"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49111775876_1c074e57f1_b.jpg",
+      "imageAttribution": "\"1975 AMC Pacer Ad Pg. 1\" by aldenjewell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What makes time travel possible according to fictional character Doc Brown?",
+      "options": [
+        "The Flux Capacitor",
+        "Reaching speeds of 100mph",
+        "Plutonium",
+        "Electricity"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8683/16135249990_fd0f9703de_b.jpg",
+      "imageAttribution": "\"We found it, the mother lode, the Flux Capacitor back from the Future\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What member of  the classic Our Gang comedies had a bit part in the movie Its a Wonderful Life?",
+      "options": [
+        "Darla",
+        "Spanky",
+        "Buckwheat",
+        "Alfalfa"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7256/7020835611_6c3170c120_b.jpg",
+      "imageAttribution": "\"Quinoa and alfalfa salad - Ensalada de quinoa y alfalfa germinada\" by Lablascovegmenu is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What movie brought Kate Winslet her first Academy Award for Best Actress?",
+      "options": [
+        "Titanic",
+        "Eternal Sunshine of the Spotless Mind",
+        "The Reader",
+        "Little Children"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/150/419284703_3ffefe022f_b.jpg",
+      "imageAttribution": "\"Google Reader Oops\" by Kpjas is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What movie directed by Alfred Hitchcock tells the story of an actress who has been wrongly accused of the murder of her colleague?",
+      "options": [
+        "The Skin Game",
+        "Murder!",
+        "Sabotage",
+        "Stage Fright"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7007/6838036701_aff23649fb_b.jpg",
+      "imageAttribution": "\"One Crow Left of a Murder (#9217)\" by mark sebastian is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What movie directed by Tim Burton was filmed completely in black-and-white?",
+      "options": [
+        "Mars Attacks!",
+        "Big Fish",
+        "Frankenweenie",
+        "Ed Wood"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3295/2962870865_ac0e8035cd.jpg",
+      "imageAttribution": "\"Ed Wood's 12 cylinder 1,710 cid Allison powered '64 Chevy Malibu\" by ATOMIC Hot Links is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What movie does this phrase come from: You are part of a Rebel Alliance, and a traitor, take her away!?",
+      "options": [
+        "Space",
+        "Star Trek",
+        "Space Invaders",
+        "Star Wars"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7145/6820693745_0ce83fbece_b.jpg",
+      "imageAttribution": "\"Star Wars Episode 1\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What movie earned Sean Penn his first Academy Award for Best Actor?",
+      "options": [
+        "Mystic River",
+        "Dead Man Walking",
+        "Sweet and Lowdown",
+        "I Am Sam"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2171/1928463280_36534f923b_b.jpg",
+      "imageAttribution": "\"Mystic River\" by peasap is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What movie is Friday character Mr. Jones watching when he asks Craig to bring him some water?",
+      "options": [
+        "All Dogs Go to Heaven",
+        "Mr. Post Man",
+        "Mans Best Friend",
+        "Help Me Please!"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Gravestones_to_%27Mans_Best_Friend%27_-_geograph.org.uk_-_4108600.jpg",
+      "imageAttribution": "Debbie J / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What movie is this quote from: “Calm down everybody. Were just here to negotiate General Sarris surrender.?",
+      "options": [
+        "Galaxy Quest",
+        "Mad Labs",
+        "Alcatraz Escape",
+        "Star Wars"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Galaxy_Quest_%2834906530421%29.jpg",
+      "imageAttribution": "Jason Jacobs from Honolulu, USA / Wikimedia Commons (CC BY 2.0)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

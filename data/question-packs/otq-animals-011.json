@@ -1,0 +1,594 @@
+{
+  "id": "otq-animals-011",
+  "title": "Animals — Pack 11",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "Rich soil may contain up to 100,000 earthworms per square acre.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Right and gray whales have been over-fished almost to extinction. Which of the following is a gray or right whale?",
+      "options": [
+        "Bowhead whale",
+        "Blue whale",
+        "Sperm whale",
+        "Narwhal"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Bowheads42.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Salix vitellina is the scientific name of this essence usually given to a horse that appears to sulk, goes into moods and refuses any sort of attention.",
+      "options": [
+        "Wild Rose",
+        "Wild Oat",
+        "Willow",
+        "Water Violet"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/Salix_caprea_Male.jpg",
+      "imageAttribution": "Didier Descouens / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Salt water crocodiles belong to the amphibian group.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Scorpion venom is regarded as a potential source of chemicals that can be used in the treatment of this disease.",
+      "options": [
+        "Autoimmune disorders",
+        "Cancer",
+        "Multiple sclerosis",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Scorpions are active at night in order to avoid which of their predators?",
+      "options": [
+        "Mice",
+        "Lizards",
+        "All of these",
+        "Centipedes"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Scorpions are known to glow when exposed to this type of light.",
+      "options": [
+        "All of these",
+        "Infrared light",
+        "Laser light",
+        "Blacklight"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1590/24596549943_922fc2ccb6_b.jpg",
+      "imageAttribution": "\"BodyPaint BlackLight Bodypainting\" by gaudiramone is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Scorpions are not found naturally in this geographical area.",
+      "options": [
+        "Australia",
+        "Europe",
+        "New Zealand",
+        "All of these"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Lake_Clearwater%2C_Canterbury%2C_New_Zealand_02.jpg",
+      "imageAttribution": "Michal Klajban / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Sea turtles have glands near their eyes that filter the salt out of sea water.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Sharks are immune to cancer.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Sharks can have up to nine gills on each side of their body.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Sharks can only be found in salt water.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Sharks have no bones.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Sharks have poor vision.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Sharks must eat continually in order to survive.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Sheep are similar to cows in that they have a stomach which contains four chambers.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Should you feed a small dog, such as a miniature poodle, the same amount of food you should a large dog, for example a great dane?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Siberians  use reindeer to ride on.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Skunks, which are omnivorous mammals, are one of the primary predators of these animals.",
+      "options": [
+        "Moles",
+        "Termites",
+        "Honeybees",
+        "Salamanders"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3302/3496929132_6be350bdcd_b.jpg",
+      "imageAttribution": "\"Honeybees with a nice juicy drone\" by dni777 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Sloths have this number of toes and fingers depending on the family they belong to.",
+      "options": [
+        "Two or three",
+        "Sloths do not have toes.",
+        "Four or five",
+        "One or two"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2400/2143596660_facc4789bd.jpg",
+      "imageAttribution": "\"Diary of J.C.Thompson, Gallipoli 1915. Page two and three\" by thompsoe is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Snake skin is covered in scales.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Snakes are deaf.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Snakes are this kind of animals.",
+      "options": [
+        "Herbivorous",
+        "Omnivorous",
+        "Carnivorous",
+        "Vegetarian"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/2010-kodiak-bear-1.jpg",
+      "imageAttribution": "Yathin S Krishnappa / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Snakes are very likely to attack us, regardless of whether they feel threatened or not.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Snakes belong to the following category.",
+      "options": [
+        "Invertebrates",
+        "Lizards",
+        "Reptiles",
+        "Mammals"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/AgamaSinaita01_ST_10.jpg",
+      "imageAttribution": "This file is a work by Ester Inbar (user:ST or he:user:ST).\nMore of my work can be found in Category:Files by User:ST.\n\nIf you use my work outside Wikimedia I would appreciate being notified and referred to site where used here. / Wikimedia Commons (Attribution)"
+    },
+    {
+      "question": "Snakes consume their food by means of this process.",
+      "options": [
+        "Breathing",
+        "Absorption",
+        "Swallowing",
+        "Chewing"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Landsvale.jpg",
+      "imageAttribution": "Malene Thyssen / Wikimedia Commons (CC BY 2.5)"
+    },
+    {
+      "question": "Snakes reproduce only by laying eggs.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Some animals have an inborn instinct to swallow gastroliths in order to improve the breaking down of food inside their stomachs. What kind of objects are gastroliths?",
+      "options": [
+        "Rocks",
+        "Plants that are rich in digestive enzymes",
+        "Insects",
+        "Excrements"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3108/4557155821_c7c794bc5e_b.jpg",
+      "imageAttribution": "\"Rock\" by ThrasherDave is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Some dinosaurs swam in the oceans.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Some mammals are able to glide and parachute, but bats are the only ones capable of flying.  What is the name of the membrane that forms the surface of their wings?",
+      "options": [
+        "Reticulum",
+        "Patagium",
+        "Corticulum",
+        "Flagellum"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/923/43148387042_4ba205b389.jpg",
+      "imageAttribution": "\"Colugo Momma and baby. These gliding mammals did just that into my heart. They rely on their patagium, a membrane that stretches out like a parachute and helps them achieve their glide. They are also called flying lemurs but they don’t fly and they aren’t\" by danielle.brigida is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Some sharks hardly ever stop swimming during their whole existence. What is the reason for this?",
+      "options": [
+        "Some sharks are very desirable hosts for small parasitic creatures. Those sharks are constantly trying to escape from them by incessant swimming.",
+        "Sharks are highly anxious and easily agitated animals. They cannot stay in the same place for more than a few seconds.",
+        "Sharks are cold-blooded animals. If they stop moving their body temperature will decrease too much and will cause hypothermia, which can be lethal.",
+        "Some sharks have lost the ability to pump water through their gills, so they need to keep moving in order to stay alive"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4038/4548610892_1b8c629494_b.jpg",
+      "imageAttribution": "\"What I got to do to make you love me?\" by VanessaO is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Some small spider species, as well as the young of larger species, are known for floating in the wind. What is this activity commonly known as?",
+      "options": [
+        "Skydiving",
+        "Jetting",
+        "Drifting",
+        "Ballooning"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Ballooning_over_Namibia_with_Namib_Sky.jpg",
+      "imageAttribution": "Mary Madigan / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Sometimes called the “hooked-finned” porpoise, this animal has a barely noticeable beak. It lives in the deep waters of the northern latitudes between North America and Asia, and is a very fast swimmer (up to 20 mph / 32 km/h). What is its name?",
+      "options": [
+        "Dusky dolphin",
+        "Dall’s porpoise",
+        "Pacific white-sided dolphin",
+        "Pantropical dolphin"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7282/8738198414_951602db74_b.jpg",
+      "imageAttribution": "\"Pacific white-sided dolphin - close-up\" by greyloch is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Sometimes skunks kill domestic animals.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Squid and octopus are mollusks.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Starfish are capable of both asexual and sexual reproduction.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Starfish are fast moving creatures.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Stegosaurus had a brain about the size of an orange.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Stegosaurus had back legs that were twice as long as its front legs.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Stegosaurus had the strongest front legs in the dinosaur world.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Studies of raccoons intelligence have shown that raccoons are capable of performing this activity.",
+      "options": [
+        "Opening locks",
+        "Understanding spoken words",
+        "Painting",
+        "Differentiating sounds"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Olmsted_Locks_and_Dam_Opening_Dedication_Ceremony_%2843568138715%29.jpg",
+      "imageAttribution": "LouisvilleUSACE / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Surprisingly, the number one killer among animals with about 2-3 million human fatalities a year is a tiny insect. Which is it?",
+      "options": [
+        "Bee",
+        "Mosquito",
+        "Tsetse fly",
+        "Wasp"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/160/356043378_8115572570_b.jpg",
+      "imageAttribution": "\"Mosquito\" by edans is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Tapeti is a nocturnal cottontail rabbit that is indigenous to these areas.",
+      "options": [
+        "Central and South America",
+        "Australia and Tasmania",
+        "South Asia",
+        "South Africa and Madagascar"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3877/14869707558_198b45bcdd_b.jpg",
+      "imageAttribution": "\"Fiery Spike. Aphelandra aurantiaca Brilliant orange-red flowers with yellow highlights. Handsome, deeply veined leaves. Native to Central and South America. Edwards's Botanical Register v.31 (1845)\" by Swallowtail Garden Seeds is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Termites are not actually ants.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The African Bullfrog is the largest frog.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Asian Elephant, the only living species of the genus Elephas, is the bigger relative of the African Elephant.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The BBC series Walking with Dinosaurs, which won three Emmy Awards, consisted of how many parts?",
+      "options": [
+        "12",
+        "3",
+        "6",
+        "2"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "The Barn Owl likes to sleep all day long.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Black wolf is actually a color variant of which wolf species?",
+      "options": [
+        "White wolf",
+        "None of these",
+        "Brown wolf",
+        "Grey wolf"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "The Capybara is the largest rodent in the world. What is the meaning of its name, derived from a word of the Guaraní language?",
+      "options": [
+        "Master of the grasses",
+        "River keeper",
+        "Rabbit pig",
+        "Water squirrel"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/1941_Chevrolet_Master_Deluxe_Coupe.jpg",
+      "imageAttribution": "Sicnag / Wikimedia Commons (CC BY 2.0)"
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

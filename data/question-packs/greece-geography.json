@@ -1,0 +1,290 @@
+{
+  "id": "greece-geography",
+  "title": "Greece Geography",
+  "description": "From the Acropolis to the Aegean, Delphi to the Dodecanese — 20 questions spanning the geography, history, landmarks, and mythology of ancient and modern Greece. Images via Wikimedia Commons (freely licensed).",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "What is the capital city of Greece, home to the ancient Acropolis and the seat of the world's oldest democracy?",
+      "options": [
+        "Thessaloniki",
+        "Heraklion",
+        "Athens",
+        "Corfu"
+      ],
+      "correctIndex": 2,
+      "category": "Modern Greece",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/The_Acropolis_of_Athens.jpg"
+    },
+    {
+      "question": "Athens is the capital of Greece. According to myth, the city was named after a goddess who won a contest by gifting the people an olive tree. Which goddess is Athens named after?",
+      "options": [
+        "Goddess of love",
+        "Goddess of the hunt",
+        "Goddess of the harvest",
+        "Goddess of wisdom"
+      ],
+      "correctIndex": 3,
+      "category": "Mythology",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Statue_Athena_Vatican_Museum.jpg"
+    },
+    {
+      "question": "The Greek national flag is one of the most recognisable in the world. Which two colours appear on it?",
+      "options": [
+        "Red and white",
+        "Blue and yellow",
+        "Green and white",
+        "Blue and white"
+      ],
+      "correctIndex": 3,
+      "category": "Modern Greece",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_Greece.svg"
+    },
+    {
+      "question": "The Cyclades island of Santorini (Thira) is famous for a catastrophic ancient volcanic eruption that devastated the region and may have inspired the Atlantis legend. When did this eruption approximately occur?",
+      "options": [
+        "Around 500 BC",
+        "Around 1000 BC",
+        "Around 1640 BC",
+        "Around 3000 BC"
+      ],
+      "correctIndex": 2,
+      "category": "Islands",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Santorini_caldera.jpg"
+    },
+    {
+      "question": "Which ancient Greek sanctuary, dedicated to the god Apollo and perched on the slopes of Mount Parnassus, was regarded throughout the ancient world as the most important oracle in Greece?",
+      "options": [
+        "Olympia",
+        "Delphi",
+        "Epidaurus",
+        "Dodona"
+      ],
+      "correctIndex": 1,
+      "category": "Ancient Greece",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Temple_of_Apollo_Delphi.jpg"
+    },
+    {
+      "question": "The clifftop Acropolis of Lindos is one of the most dramatic archaeological sites in the Aegean. On which Greek island would you find it?",
+      "options": [
+        "Kos",
+        "Crete",
+        "Cyprus",
+        "Rhodes"
+      ],
+      "correctIndex": 3,
+      "category": "Islands",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Acropolis_of_Lindos.jpg"
+    },
+    {
+      "question": "Greece is a coastal country with extensive shoreline. Which three seas border the country?",
+      "options": [
+        "Mediterranean, Aegean and Black seas",
+        "Adriatic, Ionian and Tyrrhenian seas",
+        "Mediterranean, Aegean and Ionian seas",
+        "Aegean, Black and Adriatic seas"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/GreeceSilhouette.png"
+    },
+    {
+      "question": "The Parthenon, one of the most celebrated buildings in the world, stands atop the Acropolis in Athens. To which ancient Greek goddess is it dedicated?",
+      "options": [
+        "Hera",
+        "Artemis",
+        "Aphrodite",
+        "Athena"
+      ],
+      "correctIndex": 3,
+      "category": "Ancient Greece",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Parthenon_from_west.jpg"
+    },
+    {
+      "question": "The Cyclades island group takes its name from the Greek word for 'circle'. Which sacred central island do the Cyclades form a ring around?",
+      "options": [
+        "Mykonos",
+        "Paros",
+        "Delos",
+        "Naxos"
+      ],
+      "correctIndex": 2,
+      "category": "Islands",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Ancient_Delos.jpg"
+    },
+    {
+      "question": "The Tower of the Winds, also called the Horologion of Andronikos Kyrrhestes, stands in the Roman Agora in Athens. It features sundials, a water clock, and wind vanes. What type of structure is it?",
+      "options": [
+        "Lighthouse",
+        "Prison tower",
+        "Clocktower",
+        "Water tower"
+      ],
+      "correctIndex": 2,
+      "category": "Ancient Greece",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Tower_of_the_Winds.jpg"
+    },
+    {
+      "question": "The Isthmus of Corinth is a narrow strip of land in southern Greece, now cut by the famous 1893 canal. To which peninsula does the isthmus connect the Greek mainland?",
+      "options": [
+        "Chalcidice",
+        "Attica",
+        "Thrace",
+        "Peloponnesus"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Corinth_Canal.jpg"
+    },
+    {
+      "question": "The second-largest Ionian island is referred to in Homer's epic poem the 'Odyssey' as 'Scheria', the land of the seafaring Phaeacians. What is this island called today?",
+      "options": [
+        "Ithaca",
+        "Zakynthos",
+        "Lefkada",
+        "Corfu"
+      ],
+      "correctIndex": 3,
+      "category": "Islands",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Corfu_town.jpg"
+    },
+    {
+      "question": "Greece has a long agricultural tradition tied to a particular fruit. After Spain and Italy, Greece is considered the world's third-largest producer of which fruit?",
+      "options": [
+        "Lemon",
+        "Fig",
+        "Grape",
+        "Olive"
+      ],
+      "correctIndex": 3,
+      "category": "Modern Greece",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Olive_trees.jpg"
+    },
+    {
+      "question": "The ancient settlement of Akrotiri is one of the most important Bronze Age sites in Europe, buried under volcanic ash for millennia and only excavated from 1967 onwards. On which island is Akrotiri located?",
+      "options": [
+        "Naxos",
+        "Paros",
+        "Tinos",
+        "Thera (Santorini)"
+      ],
+      "correctIndex": 3,
+      "category": "Ancient Greece",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Archaeological_site_of_Akrotiri_-_Santorini_-_July_12th_2012_-_98.jpg"
+    },
+    {
+      "question": "The majority of ferries serving the Cyclades islands depart from which two mainland Greek ports?",
+      "options": [
+        "Iraklion and Chania",
+        "Patras and Igoumenitsa",
+        "Piraeus and Rafina",
+        "Volos and Thessaloniki"
+      ],
+      "correctIndex": 2,
+      "category": "Modern Greece",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Port_of_Piraeus.jpg"
+    },
+    {
+      "question": "The ancient citadel of Mycenae gave its name to the Mycenaean civilisation, one of the earliest on European soil. In which region of Greece is Mycenae located?",
+      "options": [
+        "Thessaly",
+        "Attica",
+        "Boeotia",
+        "Peloponnesus"
+      ],
+      "correctIndex": 3,
+      "category": "Ancient Greece",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Lion_gate_in_Mycenae_CCASA_3_0_img_by_Rokaszil_edited_by_K_Vail_w_border.jpg"
+    },
+    {
+      "question": "The Aliakmon is the longest river that flows entirely within the borders of modern Greece. Into which gulf does it empty at its mouth?",
+      "options": [
+        "Gulf of Corinth",
+        "Saronic Gulf",
+        "Thermaic Gulf",
+        "Argolic Gulf"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Aliakmon_river.jpg"
+    },
+    {
+      "question": "The ancient region of Laconia in the southern Peloponnesus was the home territory of which famous warrior society, whose very name gave us the English word 'laconic' (brief in speech)?",
+      "options": [
+        "Athenians",
+        "Macedonians",
+        "Spartans",
+        "Thebans"
+      ],
+      "correctIndex": 2,
+      "category": "Ancient Greece",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Helmed_Hoplite_Sparta_2.png"
+    },
+    {
+      "question": "Thessaloniki's iconic waterfront tower is known as the White Tower. It was built by which power that controlled the city, originally to house their elite soldiers called Janissaries?",
+      "options": [
+        "The Byzantine Empire",
+        "The Ottoman Empire",
+        "The Venetian Republic",
+        "The Roman Empire"
+      ],
+      "correctIndex": 1,
+      "category": "Modern Greece",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/White_Tower_of_Thessaloniki.jpg"
+    },
+    {
+      "question": "The magnificent ancient Theatre of Epidaurus, celebrated for its extraordinary acoustics — a whisper on stage can be heard in the back row — was built as part of a sanctuary dedicated to which Greek deity?",
+      "options": [
+        "Zeus, king of the gods",
+        "Apollo, god of light",
+        "Asclepius, god of medicine",
+        "Dionysus, god of theatre"
+      ],
+      "correctIndex": 2,
+      "category": "Ancient Greece",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Epidaurus_theatre.jpg"
+    }
+  ],
+  "subcategory": "Geography",
+  "theme": "Greece"
+}

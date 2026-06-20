@@ -1,0 +1,704 @@
+{
+  "id": "otq-general-047",
+  "title": "General Knowledge — Pack 47",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "What is a doula?",
+      "options": [
+        "A non-professional person who assists a woman during the time of  giving birth and during the postpartum period",
+        "A summer home in Russia.",
+        "A ballet movement",
+        "A highly -trained computer technician who advises web designers in the silicon-valley  of France"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is a fluid?",
+      "options": [
+        "A gas",
+        "A gas or a liquid",
+        "A liquid",
+        "Anything that can produce energy"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Left_-_gas_chromatograph_Right_-_liquid_chromatograph%2C_in_CAFIA_laboratory%2C_Czech_Republic.png",
+      "imageAttribution": "\"Left - gas chromatograph Right - liquid chromatograph, in CAFIA laboratory, Czech Republic\" by Sarka Na kopci is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What is a formicary?",
+      "options": [
+        "The place where scorpions live",
+        "A list of prescribable medicines",
+        "A nest of ants",
+        "A device to mix chemicals"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7232/13224946873_f49b131287_b.jpg",
+      "imageAttribution": "\"Nest of ants\" by auimeesri is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is a gadwall?",
+      "options": [
+        "A submarine",
+        "A duck",
+        "A cannon",
+        "A firewall"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1704/25135524522_d4d26c108a_b.jpg",
+      "imageAttribution": "\"Sitting Duck\" by Charles Patrick Ewing is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is a group of bears called?",
+      "options": [
+        "a family",
+        "a tribe",
+        "a sleuth",
+        "a band"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3060/2374291793_a8f973f603_b.jpg",
+      "imageAttribution": "\"Amateur Sleuths Name Anonymous Dead\" by Renegade98 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is a moirologist?",
+      "options": [
+        "A well-dressed woman",
+        "A stutterer or stammerer",
+        "Someone paid to mourn at a funeral",
+        "A trademark used as a generic term"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is a tort?",
+      "options": [
+        "A kind of pie",
+        "A type of computer",
+        "A law",
+        "A type of car"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7199/6862528530_d3f00a7e21_b.jpg",
+      "imageAttribution": "\"Widener Law Library - Delaware\" by j3net is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is a tuque?",
+      "options": [
+        "A type of bikini that became very popular around 2004.",
+        "A type of winter snow that falls horizontally in very high latitudes.",
+        "A type of fruit that used to be called a winter peach",
+        "A winter hat typically worn in Canada."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Victoria_Daily_Times_%281910-09-28%29_%28IA_victoriadailytimes19100928%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is a young eel called?",
+      "options": [
+        "Elver",
+        "Eeling",
+        "Eelet",
+        "Elvis"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2901/14216789521_1f3ca7f46a.jpg",
+      "imageAttribution": "\"Elveric (Steamship) in South Wharf\" by City of PAE Libraries’ local historical photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is an ordinal number?",
+      "options": [
+        "A number that shows order",
+        "A number involving i",
+        "A number that shows the number of elements in a set",
+        "A number that is less than zero"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8029/7994149144_5dc601fd85_b.jpg",
+      "imageAttribution": "\"Numbers in a City: New Haven / 1997 / SML\" by See-ming Lee (SML) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is another name for Ursa Major?",
+      "options": [
+        "The Great Bear",
+        "The Great Tiger",
+        "The Great Lion",
+        "The Great Boar"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3513/3752810682_2cd72fa83b_b.jpg",
+      "imageAttribution": "\"Route of the Land Arctic Expedition under the Command of Captn. J Franklin, R. N. from Great Slave Lake to Great Bear Lake River (1825)\" by Manitoba Historical Maps is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is black color, or kuro, associated with in Japanese tradition?",
+      "options": [
+        "Experience",
+        "Age",
+        "All of these",
+        "Nobility"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is chemophobia?",
+      "options": [
+        "fear of chemicals",
+        "fear of trees",
+        "fear of amphibians",
+        "fear of angina or choking"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3625/3393630828_46ccfd30d3_b.jpg",
+      "imageAttribution": "\"Don't Suspect A Friend, Report Him!\" by BinaryApe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is covered by the 19th amendment to the US constitution?",
+      "options": [
+        "Voting rights for citizens of Washington, D.C.",
+        "Repeal of Prohibition",
+        "Voting rights for women",
+        "Voting rights for people of Guam"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Voting_Rights_for_Women.jpg",
+      "imageAttribution": "\"Voting Rights for Women\" by ʟᴏᴠᴇigloo Uploaded by Dominic Alves Walk for Women 2013 - Brighton is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is entomophobia a fear of?",
+      "options": [
+        "Dust",
+        "Cows",
+        "Insects",
+        "Birds"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3474/3360049018_857e5d92cb_b.jpg",
+      "imageAttribution": "\"The Insects' World\" by williamcho is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is found in plant cells, but not in animal cells?",
+      "options": [
+        "Mitochondria",
+        "Cytoplasm",
+        "Chloroplast",
+        "Ribosomes"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Chloroplast.svg",
+      "imageAttribution": "\"Chloroplast\" by SuperManu is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What is known as the Vienna Hour in a traditional Sicilian wedding reception?",
+      "options": [
+        "Desert course",
+        "Giving toasts",
+        "Giving wedding gifts",
+        "Cocktail serving"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7108/7854448964_5a44abf6db_b.jpg",
+      "imageAttribution": "\"Smiles with Desert Course\" by cybrgrl is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is known as the fear of electricity?",
+      "options": [
+        "Eleutherophobia",
+        "Electrophobia",
+        "Emetophobia",
+        "Enetophobia"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52460948410_bfe2de9394_b.jpg",
+      "imageAttribution": "\"The fear for holes and electricity come together\" by mededeler is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is lethologica?",
+      "options": [
+        "Any  word used incorrectly in a sentence.",
+        "A physical disease in which the patient does not have enough energy to speak",
+        "A psychological disease first identified as a serious condition by Carl Jung",
+        "A religious practice involving saying certain Biblical names to counter a sin."
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/The_belief_in_God_and_immortality%2C_a_psychological%2C_anthropological_and_statistical_study_%28IA_beliefingodimmor00leubrich%29.pdf",
+      "imageAttribution": "Leuba, James Henry, 1868-1946 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is methyphobia?",
+      "options": [
+        "A fear of explosions",
+        "A fear of gases",
+        "A fear of pleasure",
+        "A fear of alcohol"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8676/29796352776_a7e899b173_b.jpg",
+      "imageAttribution": "\"So be strong and courageous! Do not be afraid and do not panic before them. For the Lord your God will personally go ahead of you. He will neither fail you nor abandon you\" by J316 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What is referred to as the fourth dimension?",
+      "options": [
+        "weight",
+        "length",
+        "time",
+        "height"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/380/18634815839_dd09ca1c8f_b.jpg",
+      "imageAttribution": "\"Time shift\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is referred to by the term fourth world (in contrast to the better-known terms first world, second world and third world?",
+      "options": [
+        "interplanetary societies",
+        "disenfranchised societies",
+        "undiscovered societies",
+        "global societies"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/160/386242527_26c3a6674a_b.jpg",
+      "imageAttribution": "\"In Plain Sight: Reflections on life in Downtown Eastside Vancouver\" by Renegade98 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is rock singer Ozzy Osbournes real name?",
+      "options": [
+        "Oscilius Osbroune",
+        "Octavius Osbourne",
+        "John Osbourne",
+        "James Osbourne"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Final_resting_place_of_John_Osbourn_and_Ethel_Kate_Williams_Port_Hope_Simpson_Off_The_Beaten_Path_Llewelyn_Pritchard.JPG",
+      "imageAttribution": "\"Final resting place of John Osbourn and Ethel Kate Williams Port Hope Simpson Off The Beaten Path Llewelyn Pritchard\" by Llewelyn Pritchard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What is telesophobia?",
+      "options": [
+        "Fear of being last",
+        "Fear of religious ceremonies",
+        "Fear of being ignored",
+        "Fear of being first"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Symbolic_representation_of_Fear%2C_from_a_group_of_the_Four_Last_Things%2C_Southern_Germany%2C_mid_1700s%2C_linden_wood_-_Bode-Museum_-_DSC02915.JPG",
+      "imageAttribution": "Daderot / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the Central Processing Unit (aka CPU) responsible for?",
+      "options": [
+        "Advising US governments on internal matters",
+        "Executing computer programs",
+        "Turning crude oil into gasoline",
+        "Crime Prevention"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Structure_and_Interpretation_of_Computer_Programs_%28Second_Edition%29.pdf",
+      "imageAttribution": "Massachusetts Institute of Technology, Harold Abelson and Gerald Jay Sussman with Julie Sussman / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the Choking Doberman from the popular urban legend choking on?",
+      "options": [
+        "A human ear",
+        "Human fingers",
+        "A hairball",
+        "A dolls head"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Name_of_human_fingers_ko.jpg",
+      "imageAttribution": "\"Name of human fingers ko\" by 아흔 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the English name for the first book of the Bible?",
+      "options": [
+        "Genesis",
+        "Exodus",
+        "Mathew",
+        "Luke"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Genesis_on_egg_cropped.jpg",
+      "imageAttribution": "Sputnikcccp, edited by MPF / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the English translation of the name of the most famous book written by Nostradamus?",
+      "options": [
+        "The Future",
+        "Prophecies Gleaned from the Bible",
+        "Centuries",
+        "The Next Coming"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8023/7511883600_0645531454_b.jpg",
+      "imageAttribution": "\"Face of Lord Buddha, head of curly hair, lips, almond shaped eyes, Pakistan or Afghanistan, Gandharan region, 4th/6th century, stucco with traces of pigment, Art Institute of Chicago, Illinois, USA\" by Wonderlane is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What is the Jewish New Year called?",
+      "options": [
+        "Rosh Ha-Shanah",
+        "Yom Kippur",
+        "Shabbat",
+        "Hanukkah"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4853/46218008271_47391807bf_b.jpg",
+      "imageAttribution": "\"Penn Libraries BM506.R7 H68 1695: Inscription\" by Provenance Online Project is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the Papstiche Schweizergarde?",
+      "options": [
+        "The formal name for the Alps",
+        "A 500 year-old brewery in Basel, Switzerland",
+        "A garden in Switzerland dedicated to peace",
+        "A 500 year-old organization of Swiss guards"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Pen_pictures_of_St._Paul%2C_Minnesota%2C_and_biographical_sketches_of_old_settlers_-_from_the_earliest_settlement_of_the_city%2C_up_to_and_including_the_year_1857_%28IA_cu31924028913312%29.pdf",
+      "imageAttribution": "Newson, T. M. (Thomas McLean), 1827-1893 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the Scottish Gaelic name of the Loch Ness Monster?",
+      "options": [
+        "Monstru",
+        "Nillie",
+        "Neska",
+        "Niseag"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Loch_Ness_monster_views.svg",
+      "imageAttribution": "Shalom / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the Sun line of the human palm associated with in palmistry?",
+      "options": [
+        "Relationships",
+        "Future",
+        "Fame",
+        "Children"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3838/14642142974_fb9c54fcf2_b.jpg",
+      "imageAttribution": "\"Expo 2015 - La fame nel Pianeta\" by Ferruccio Zanone is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the actual name of the hotel where parts of the above mentioned film was shot?",
+      "options": [
+        "Indian Springs Inn",
+        "Baghdad Inn",
+        "Longstreet Hotel, Resort and Casino",
+        "Amargosa Hotel and Opera House"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5759/23702302910_d59b3a2cfd_b.jpg",
+      "imageAttribution": "\"The Early Show\" by MarcCooper_1950 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What is the approximate distance between the Moon and the Earth?",
+      "options": [
+        "384,000 miles",
+        "93,000,000 miles",
+        "384,000 kilometers",
+        "384,000 meters"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FullMoon2010.jpg",
+      "imageAttribution": "Gregory H. Revera / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the basic chemical compound that table salt is composed of?",
+      "options": [
+        "Sodium chloride",
+        "Sodium bicarbonate",
+        "Calcium carbonate",
+        "Potassium iodide"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5168/5348013999_a0152a2def_b.jpg",
+      "imageAttribution": "\"Sodium chloride crystallization at Devil's Golf Course\" by M▲TTHOFFM▲N is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the birth name of Academy Award-winning actress Jane Fonda?",
+      "options": [
+        "Lady Jayne Seymour Fonda",
+        "Mary Jayne Seymour Fonda",
+        "Lady Mary Jane Fonda",
+        "Baby Jane Fonda"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the brown aura associated with in parapsychology?",
+      "options": [
+        "Spite",
+        "Disease",
+        "Greed",
+        "Serenity"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Roman_de_la_Rose_f._3r.b_%28Greed%29.jpg",
+      "imageAttribution": "Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What is the capital and largest city of Austria?",
+      "options": [
+        "Canberra",
+        "Sydney",
+        "Stockholm",
+        "Vienna"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7025/6412522009_d3e348deac_b.jpg",
+      "imageAttribution": "\"Vienna\" by luca.sartoni is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the capital city of Bahrain?",
+      "options": [
+        "Niamey",
+        "Bahrain City",
+        "Manama",
+        "Muscat"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/57/157291232_aaaf5ac71d_b.jpg",
+      "imageAttribution": "\"Manama Fog\" by Ahmed Rabea is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the capital city of Iceland?",
+      "options": [
+        "Neyjavicik",
+        "Leykjastick",
+        "Lolymyestic",
+        "Reykjavik"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5765/23198557643_8858fe1ab1_b.jpg",
+      "imageAttribution": "\"Hallgrimskirkja - Reykjavik, Iceland - Architecture photography\" by Giuseppe Milo (www.pixael.com) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the capital of Finland?",
+      "options": [
+        "Prague",
+        "Suva",
+        "Malabo",
+        "Helsinki"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/11-07-29-helsinki-by-RalfR-007.jpg",
+      "imageAttribution": "Ralf Roletschek / Wikimedia Commons (FAL)"
+    },
+    {
+      "question": "What is the color of pure gold, which it maintains without oxidizing in air and water?",
+      "options": [
+        "Bright yellow",
+        "Pale yellow",
+        "Pale orange-yellow",
+        "Ivory"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8569/16453849545_9f6191ca60_b.jpg",
+      "imageAttribution": "\"Bright yellow slime mould, probably Fuligo septica\" by Ruth and Dave is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the color of the Dont Walk pedestrian crossing signal in Canada and the United States?",
+      "options": [
+        "Puce",
+        "Coral red",
+        "Scarlet",
+        "Portland Orange"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8557/29208766585_cf9ca904f6_b.jpg",
+      "imageAttribution": "\"Crime scene - who kidnapped the bikes?\" by docoverachiever is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the correct formal name of the country known as the UK?",
+      "options": [
+        "United Kingdom of Great Britain and Northern Ireland",
+        "Great Britain",
+        "United Kingdom of England, Scotland, Wales and Northern Ireland",
+        "Union of Kingdoms of England and Scotland"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51971781020_5e679ccd84_b.jpg",
+      "imageAttribution": "\"First Minister meeting with High Commissioner for Canada in the United Kingdom of Great Britain and Northern Ireland\" by Scottish Government is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the correct plural form of Attorney General?",
+      "options": [
+        "Attorneys General",
+        "Attorney Generals",
+        "Attorneyes Generales",
+        "Attorneys Generals"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Dennis_Vacco_%28New_York_Attorney_General%29.jpg",
+      "imageAttribution": "UB Law Forum: Vol. 8 : No. 1 , Article 44. \"Brought to you for free and open access by the Alumni Publications at Digital Commons @ University at Buffalo School of Law. It has been accepted for inclusion in UB Law Forum by an authorized editor of Digital Commons @ University at Buffalo School of Law.\" / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What is the daily salt intake recommended by the Scientific Advisory Committee on Nutrition for the United Kingdom?",
+      "options": [
+        "4 grams",
+        "6 grams",
+        "1 gram",
+        "2.5 grams"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/697/32354907721_303e0ba819_b.jpg",
+      "imageAttribution": "\"Scientific Advisory Committee (SAC)2017\" by NTNU, Faculty of Natural Sciences is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the deepest lake in the world?",
+      "options": [
+        "Caspian Sea",
+        "Baikal",
+        "Issyk-Kul",
+        "Tanganyika"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52422838597_e29ae63ed4_b.jpg",
+      "imageAttribution": "\"Baikal Electronics@16nmTSMC@ARMv8_A57@Baikal_BE-S1000___DSC08722-DSC08874\" by FritzchensFritz is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What is the deepest spot in the oceans?",
+      "options": [
+        "Kuril-Kamchatka Trench",
+        "Philippine Trench",
+        "Mariana Trench",
+        "Tonga Trench"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cross_section_of_mariana_trench.svg",
+      "imageAttribution": "\"Cross section of mariana trench\" by Hussong, Fryer (1981), US government supplied image, redrawn into SVG by Vanessa Ezekowitz is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the fastest bird of prey?",
+      "options": [
+        "Harris Hawk",
+        "Bald Eagle",
+        "Osprey",
+        "Peregrine Falcon"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Peregrine_falcon_%28Falco_peregrinus%29_in_flight%2C_Cape_Baily%2C_Kamay_Botany_Bay_NSW_Jun_2022.jpg",
+      "imageAttribution": "Kytabu / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the fastest ocean animal?",
+      "options": [
+        "Swordfish",
+        "Sailfish",
+        "Marlin",
+        "Wahoo"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3897/33333300462_4437000e82_b.jpg",
+      "imageAttribution": "\"Sailfish (Marlin) at our fishing boat between Racha Noi and Racha Yai islands, Phuket, Thailand\" by Phuketian.S is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

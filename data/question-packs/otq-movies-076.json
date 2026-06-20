@@ -1,0 +1,694 @@
+{
+  "id": "otq-movies-076",
+  "title": "Movies — Pack 76",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Where was  the Transformers 2 movie filmed?",
+      "options": [
+        "California",
+        "All of these",
+        "France",
+        "Egypt"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where was Billy from the movie St. Elmos Fire working, when Jules locked herself in her apartment?",
+      "options": [
+        "a hair salon",
+        "a gas station",
+        "a car wash",
+        "a fast food restaurant"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7171/6835311861_7565912d8d_b.jpg",
+      "imageAttribution": "\"Billy Ocean\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where was Leroys master going to visit his mother in the movie The Last Dragon?",
+      "options": [
+        "New york",
+        "Miami",
+        "Seattle",
+        "San Diego"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3930/15441862455_df813a45ef_b.jpg",
+      "imageAttribution": "\"Bayfront Park Miami- Free Yoga Classes\" by Rafael Montilla SEO Latino is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where was Roman Maronie deported in the movie Johnny Dangerously?",
+      "options": [
+        "Greece",
+        "Mexico",
+        "Italy",
+        "Sweden"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7420/14008959744_71c8ab757a_b.jpg",
+      "imageAttribution": "\"Sweden Flags By Alang7™\" by Alang7™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where was actor Thomas Lennon born?",
+      "options": [
+        "Virgina",
+        "Florida",
+        "Chicago",
+        "New York"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3177/3013235262_8f75c04656_b.jpg",
+      "imageAttribution": "\"Chicago Skyline\" by Nimesh M is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where was daredevil performer Steve-O from Jackass: The Movie born?",
+      "options": [
+        "Wimbledon, London",
+        "Los Angeles, California",
+        "Conway, Arkansas",
+        "Ontario, Canada"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4070/34969240253_88fb43e984_b.jpg",
+      "imageAttribution": "\"postcard-wimbledon-london-1901\" by ashley.rebeccah316 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Where was the local shooting done for the movie Jaws?",
+      "options": [
+        "Brooklyn, New York",
+        "Marthas Vineyard, Massachusetts",
+        "New Jersey",
+        "Junction City, Kansas"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7258/7815356846_c2315fef23_b.jpg",
+      "imageAttribution": "\"Martha's Vineyard - Massachusetts\" by David Berkowitz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where was the movie Appaloosa set?",
+      "options": [
+        "Arizona",
+        "California",
+        "New Mexico",
+        "Texas"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/108/282872818_c34af93dd0_b.jpg",
+      "imageAttribution": "\"New Mexico Desert\" by a4gpa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where was the movie Over Her Dead Body filmed?",
+      "options": [
+        "New York",
+        "Sydney",
+        "San Francisco",
+        "Los Angeles"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1930/45620529611_910ce1234c_b.jpg",
+      "imageAttribution": "\"Los Angeles on early morning\" by Söki is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which Academy Award-winning actress voiced the dragon in the film Eragon?",
+      "options": [
+        "Gweneth Paltrow",
+        "Julia Roberts",
+        "Rachel Weisz",
+        "Dame Judi Dench"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3053/2844068664_e161f1dfb2.jpg",
+      "imageAttribution": "\"Rachel Weisz Signs Autographs outside of the Tiff '08 Press Conference for The Brothers Bloom\" by christopherharte is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which Admiral in the Imperial fleet takes control shortly after the beginning of the movie Star Wars Episode V: The Empire Strikes Back?",
+      "options": [
+        "Ozzel",
+        "Ackbar",
+        "Daala",
+        "Piett"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4835/45427865095_769e6a18c4_b.jpg",
+      "imageAttribution": "\"In Loving Memory of Admiral Piett\" by Brick.Ninja is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which Alien film was not nominated for an Oscar in any category?",
+      "options": [
+        "Aliens",
+        "Alien",
+        "Alien Resurrection",
+        "Alien 3"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/54/115963049_3dc7ecb061_b.jpg",
+      "imageAttribution": "\"Alien: Resurrection\" by Cláudio Franco is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which American Rock and Roller played a US Ranger in The Longest Day?",
+      "options": [
+        "Bobby Rydell",
+        "Fabian Forte",
+        "Frankie Valli",
+        "James Darren"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1/127193624_62d77e6220_b.jpg",
+      "imageAttribution": "\"Fabian Jimenez\" by mwlguide is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which American soul singer sang Living in America prior to Apollo Creeds fight with Ivan Drago in Rocky IV?",
+      "options": [
+        "Bobby Brown",
+        "James Black",
+        "Marvin Gaye",
+        "James Brown"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6044/6290832649_c9da06a2ed_b.jpg",
+      "imageAttribution": "\"James Brown Stencil in Namur\" by Alexandre Dulaunoy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which Batman movie does this quote come from? Mayor: What do we got? Lt. James Gordon: Nothing. No matches on prints, DNA, dental. Clothing is custom, no labels. Nothing in his pockets but knives and lint. No name, no other alias.",
+      "options": [
+        "Batman Beyond",
+        "The Dark Knight",
+        "Batman Forever",
+        "Batman Begins"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5156/7055546205_3c50300479_b.jpg",
+      "imageAttribution": "\"dark knight bat signal\" by brdonovan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which British movie won 8 Oscars?",
+      "options": [
+        "Mrs. Miniver",
+        "Gandhi",
+        "A Room With A View",
+        "Oliver!"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Mahatma_Gandhi_leaves_Presidency_Jail_in_Calcutta.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which Clint Eastwood movie is a fictionalized account of the making of the movie, The African Queen?",
+      "options": [
+        "The Dark Continent",
+        "Eighty Days in The Wild",
+        "A Single Rifle Shot",
+        "White Hunter, Black Heart"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48768262161_68ca6ee5eb_b.jpg",
+      "imageAttribution": "\"Killer\" by Debarshi Ray is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which Mel Brooks film is not on the American Film Institutes list of 100 funniest American films?",
+      "options": [
+        "The Producers",
+        "Young Frankenstein",
+        "Blazing Saddles",
+        "High Anxiety"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8159/7658824292_1d29ec0c73_b.jpg",
+      "imageAttribution": "\"High Anxiety 2\" by Son of Groucho is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Nazi from the movie Shindlers List was ranked #15 on the American Film Institutions list of the top movie villains?",
+      "options": [
+        "Adolph Hitler",
+        "Amon Goeth",
+        "Wilhelm List",
+        "Josef Gobbels"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2863/10900170715_02981675e7_b.jpg",
+      "imageAttribution": "\"Amon Goeth's house is for sale\" by Jason M Ramos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Oscar-winning actor portrayed Michael Corleone in The Godfather trilogy?",
+      "options": [
+        "Al Pacino",
+        "Joe Pesci",
+        "Ashton Cutcher",
+        "Russel Crowe"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Al_Pacino.jpg",
+      "imageAttribution": "\"Al Pacino\" by Kindly granted by Thomas Schulz from Vienna, Austria is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which President of the United States did Ben Stiller voice in the animated television series Libertys Kids?",
+      "options": [
+        "None of these",
+        "John Adams",
+        "Abraham Lincoln",
+        "Thomas Jefferson"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3059/2812130342_cfd27067ec_b.jpg",
+      "imageAttribution": "\"Biography of Thomas Jefferson (Third President 1801-1809)\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Radiohead song did Christopher Nolan want to use in Memento, but couldnt due to insufficient budget?",
+      "options": [
+        "Kid A",
+        "Karma Polcie",
+        "Paranoid Android",
+        "Fake Plastic Trees"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7157/6396208999_b1043d0da3_b.jpg",
+      "imageAttribution": "\"Bexleyheath, The Red House - Nov 2011 - Marvin the Paranoid Android as Scarecrow\" by Gareth1953 All Right Now is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Scary Movie film spoofed Scream, The 6th Sense, I Know What You Did Last Summer and Halloween?",
+      "options": [
+        "Scary Movie 2",
+        "Scary Movie 4",
+        "Scary Movie 3",
+        "Scary Movie"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Scary_Movie_6_Logo.jpg",
+      "imageAttribution": "Paramount Pictures / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which Scary Movie spoofed Airplane, The Ring, 8 Mile, Signs and American Idol?",
+      "options": [
+        "Scary Movie",
+        "Scary Movie 4",
+        "Scary Movie 2",
+        "Scary Movie 3"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Scary_movie_2026_logo.png",
+      "imageAttribution": "Waltortue1234 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which Southern rock musical group originally sang the song Sweet Home Alabama, which is also the theme song to the movie of the same name?",
+      "options": [
+        "Molly Hatchet",
+        "Chalie Daniels Band",
+        "Lynyrd Skynyrd",
+        "Alabama"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Gary_Rossington_of_Lynyrd_Skynyrd_-_Simpleman_2011.png",
+      "imageAttribution": "\"Gary Rossington of Lynyrd Skynyrd - Simpleman 2011\" by Jon Callas is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Star Wars character asked the question, Are you an angel??",
+      "options": [
+        "Queen Amidala",
+        "Obi Wan Kenobi",
+        "Anakin Skywalker",
+        "Jar Jar Binks"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Smooth-billed_ani_%28Crotophaga_ani%29_GC.JPG",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which Star Wars character commanded the first Death Star?",
+      "options": [
+        "Grand Moff Tarkin",
+        "Darth Vader",
+        "Colonel Veers",
+        "The Emperor"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/319/31181306953_51da2efc62_b.jpg",
+      "imageAttribution": "\"Giant Grand Moff Tarkin\" by tj013579 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Star Wars character ordered Wipe them out. . . all of them.?",
+      "options": [
+        "General Grievous",
+        "Emperor Palpatine",
+        "Darth Maul",
+        "Jango Fett"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4031/4665422152_864395878a_b.jpg",
+      "imageAttribution": "\"Emperor Palpatine vs. Apocalypse (153/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Star Wars character said, Luke, I am your father.?",
+      "options": [
+        "The Emperor",
+        "Darth Vader",
+        "Count Dooku",
+        "Darth Maul"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4131/5046468772_c01b3f7ece_b.jpg",
+      "imageAttribution": "\"Doctor Doom vs. Darth Vader (275/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Star Wars character said, She lied, she lied to us.?",
+      "options": [
+        "Darth Vader",
+        "Emperor Palpatine",
+        "General Moff Tarkin",
+        "Han Solo"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which Star Wars character said, You have interfered with our affairs for the last time?",
+      "options": [
+        "Count Dukoo",
+        "Mace Windu",
+        "Yoda",
+        "Darth Maul"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Dooku.jpg",
+      "imageAttribution": "Vertmueller / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which Star Wars character stated, The Dark side I sense in you?",
+      "options": [
+        "Obi-Wan",
+        "Mace Windu",
+        "Yoda",
+        "Anakin"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5204/5281085864_614284bbd0.jpg",
+      "imageAttribution": "\"yoda facebook No Profile Picture\" by charlesfettinger is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Star Wars villain has green and blue lightsabers?",
+      "options": [
+        "Emperor Palpatien",
+        "Darth Maul",
+        "General Grievous",
+        "Jango Fett"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4063/5153067726_780663b766_b.jpg",
+      "imageAttribution": "\"[68/365] General Grievous\" by pasukaru76 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Which Star wars character delivered the words, I cant. Its too big.?",
+      "options": [
+        "Han Solo",
+        "Luke Skywalker",
+        "Leia",
+        "Yoda"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4081/4785006489_048df39171_b.jpg",
+      "imageAttribution": "\"Spider-Man vs. Luke Skywalker (192/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Star wars character said, I killed them. I killed them all. Theyre dead, every single one of them.?",
+      "options": [
+        "Jango Fett",
+        "Count Dooku",
+        "Anakin Skywalker",
+        "Emperor Palpetine"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Smooth-billed_ani_%28Crotophaga_ani%29_GC.JPG",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which U.S. president did Forrest NOT get to meet in person in the movie Forrest Gump?",
+      "options": [
+        "Gerald Ford",
+        "Lyndon B. Johnson",
+        "John F. Kennedy",
+        "Richard M. Nixon"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Gerald_Ford_hearing2.jpg",
+      "imageAttribution": "Thomas J. O'Halloran, photographer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which Wayans duo created the television series In Living Color?",
+      "options": [
+        "Damon and Dwayne",
+        "Keenen and Damon",
+        "Shawn and Marlon",
+        "Kim and Nadia"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which actor delivered the following movie line: I reckon Im looking at a tin star with a drunk pinned on it!?",
+      "options": [
+        "John Wayne to Robert Mitchum",
+        "Clint Eastwood to Eli Wallach",
+        "John Wayne to Eli Wallach",
+        "Will Geer to John Wayne"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2293/1543783780_8bb3539c1e_b.jpg",
+      "imageAttribution": "\"Laraine Day\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which actor delivered the line All right. I’ll respect your traditions. Ill go to the headmaster and Ill lie!?",
+      "options": [
+        "Matt Damon in School Ties",
+        "Andrew McCarthy in Class",
+        "Rob Lowe in Oxford Blues",
+        "Brendon Frasier in School Ties"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which actor made the following remark: Wheres my manners? Its 11 oclock; you must be parched.?",
+      "options": [
+        "Jean Smart in Protocol",
+        "Tom Hanks in The Money Pit",
+        "Robin Williams in Good Morning, Vietnam",
+        "Bette Midler in Down and Out in Beverly Hills"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Money_pit_Captiva_island_house.jpg",
+      "imageAttribution": "\"Money pit Captiva island house\" by Willie Lunchmeat is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which actor played the young man who was Juror #5 in the movie 12 Angry Men?",
+      "options": [
+        "Jack Klugman",
+        "Martin Balsam",
+        "E.G. Marshall",
+        "Joseph Sweeney"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8020/7314422548_43780b1fdb_m.jpg",
+      "imageAttribution": "\"Jack Klugman By Phil Konstantin\" by Officer Phil is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which actor plays Richard Hoover in the film Little Miss Sunshine?",
+      "options": [
+        "Alan Arkin",
+        "Steven  Colbert",
+        "Greg Kinnear",
+        "Paul Dano"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/50/143465051_6f962644a3.jpg",
+      "imageAttribution": "\"Greg Kinnear\" by Glamour Schatz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which actor said Youre a very funny guy, Solly. I like you. Thats why I’m going to kill you last.?",
+      "options": [
+        "Carl Weathers in Predator",
+        "Tom Berenger in Sniper",
+        "Sean Connery in The Rock",
+        "Arnold Schwartzenagger in Commando"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which actor said the following words: One must go to a bowling alley to meet a woman of your stature.?",
+      "options": [
+        "Robin Williams to Sally Field",
+        "William Shatner to Candice Bergen",
+        "John Gielgud to Liza Minelli",
+        "Burt Reynolds to Sally Field"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which actor said the line Lets do it for Johnny!?",
+      "options": [
+        "Ed Harris in Radio",
+        "Uma Thurman in Johnny Be Good",
+        "Matt Dillon in The Outsiders",
+        "Gene Hackman in Hoosiers"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which actor said the line That’s ok, I don’t shop here?",
+      "options": [
+        "Nicholas Cage in Raising Arizona",
+        "Sylvester Stallone in Cobra",
+        "Bruce Willis in Hudson Hawk",
+        "Warren Beatty in Bonnie and Clyde"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which actor was not among the nominees for best actor in a supporting role at the 76th Academy Awards?",
+      "options": [
+        "Benicio Del Torro",
+        "Tim Robbins",
+        "Sean Penn",
+        "Alec Baldwin"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Sean_Penn_Cannes.jpg",
+      "imageAttribution": "\"Sean Penn Cannes\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which actress delivered this movie line: You break my heart. Then again you break everyones heart.?",
+      "options": [
+        "Demi Moore to Rob Lowe",
+        "Jennifer Gray to Patrick Swayze",
+        "Ally Sheedy to Judd Nelson",
+        "Molly Ringwald to Judd Nelson"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which actress played young soprano Christine in the movie The Phantom of the Opera?",
+      "options": [
+        "Sarah Brightman",
+        "Judy Garland",
+        "Lindsay Lohan",
+        "Emmy Rossum"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Emmy_Rossum_cropped_headshot.jpg",
+      "imageAttribution": "\"Emmy Rossum cropped headshot\" by User:RanZag is licensed under CC BY 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.5/. (BY)"
+    },
+    {
+      "question": "Which actress plays the prostitute in St. Elmos Fire, who propositions Kevin outside of the apartment he shares with Kirby?",
+      "options": [
+        "Janet DuBois",
+        "Marla Gibbs",
+        "Anna Maria Horsford",
+        "Alaina Reed Hall"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Anna_Maria%27s_house-keeping_%28IA_annamariashousek00powe%29.pdf",
+      "imageAttribution": "Power, S. D. (Susan Dunning) / Wikimedia Commons (Public domain)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

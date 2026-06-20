@@ -1,0 +1,604 @@
+{
+  "id": "otq-animals-014",
+  "title": "Animals — Pack 14",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "The nutria is a herbivorous animal.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The nutria is native to which continent?",
+      "options": [
+        "Europe",
+        "South America",
+        "Africa",
+        "North America"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/South_america_tr.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The octopus is considered the smartest invertebrate.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The origin of the Chinese Crested dog is unknown, but according to some sources it may have come from which of these places?",
+      "options": [
+        "Canada and USA",
+        "Thailand and Egypt",
+        "Mexico and Africa",
+        "Japan and China"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4072/4719153848_38ba2f0106_b.jpg",
+      "imageAttribution": "\"Mexico - South Africa Match at Soccer City\" by Celso Flores is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The panda has an enlarged wristbone that works as an opposable thumb.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The platypus needs to eat around 10% of its own weight every day.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The praying mantis lives only up to one year.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The pregnancy of this animal lasts from 2 to 3 years depending on the altitude it inhabits.",
+      "options": [
+        "Spanish Imperial Eagle",
+        "Asian Elephant",
+        "All of these",
+        "Alpine Salamander"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Alpine_salamander_-_Salamandra_atra_%2843897218874%29.jpg",
+      "imageAttribution": "\"Alpine salamander - Salamandra atra (43897218874)\" by Björn S... is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The proper spelling of this insect’s name is preying mantis even though it is commonly referred to as praying mantis.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The puggle is a mix between a beagle and what dog?",
+      "options": [
+        "papillion",
+        "puli",
+        "poodle",
+        "pug"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/SRB_PUG.jpeg",
+      "imageAttribution": "Alexander Krüger / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The pygidium refers to what section of a trilobites body?",
+      "options": [
+        "The head",
+        "None of these",
+        "The thorax",
+        "The tail"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2/3894005_2f3e64fa6f_b.jpg",
+      "imageAttribution": "\"question mark tail - cupcake cat\" by bnilsen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The red kangaroo appears on the Coat of Arms of Australia together with what other endemic Australian animal?",
+      "options": [
+        "Emu",
+        "Platypus",
+        "Dingo",
+        "Koala"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3778/12446503405_a58c46d02b_b.jpg",
+      "imageAttribution": "\"Emu in the Megalong Valley\" by Blue Mountains Library, Local Studies is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The representatives of the Old Danish Pointer breed are white, with markings of this other color on their coat.",
+      "options": [
+        "Grey",
+        "Brown",
+        "All of these",
+        "Black"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7223/7082349019_61c778ba0b_b.jpg",
+      "imageAttribution": "\"Chris Brown\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The representatives of this dog breed are small, have long white silky fur and are also known as Roman Ladies Dogs.",
+      "options": [
+        "Maltese",
+        "Norrbottenspets",
+        "Phalene",
+        "Mudi"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/158/436895183_04b7e17430_b.jpg",
+      "imageAttribution": "\"Maltese puppy/ Cachorrito Maltes\" by yasmapaz & ace_heart is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The representatives of this type of dolphins have very small eyes, making them virtually blind. They rely on echolocation to find food and swim in turbid waters. They include the baiji and boto. What are they called?",
+      "options": [
+        "Oceanic dolphins",
+        "River dolphins",
+        "Muddy dolphins",
+        "Blind dolphins"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5541/11704132746_07905d65ee_b.jpg",
+      "imageAttribution": "\"River Dolphin Brahmaputra (2)\" by travelling slacker is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The representatives of what guinea pig breed have extremely long hair that never stops growing all over their bodies?",
+      "options": [
+        "Teddy",
+        "Texel",
+        "Abyssinian",
+        "Peruvian"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2745/4328599645_1691364547_b.jpg",
+      "imageAttribution": "\"Peruvian presidential limousines 1\" by 1970_Lincoln_Continental is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The ruler of the Mughal Empire Akbar the Great was very enamored with cheetahs and it is said he kept a stable of how many of these cats?",
+      "options": [
+        "5,000",
+        "750",
+        "1,000",
+        "500"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "The scarab, a sacred beetle to Ancient Egyptians, is commonly known as what?",
+      "options": [
+        "Dung Beetle",
+        "Stag Beetle",
+        "June Bug",
+        "Noble Chafer"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7089/7236316916_32d1f37547_b.jpg",
+      "imageAttribution": "\"Dung Beetle Rolling\" by Lennart Tange is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The smallest dinosaur known to science was the size of a chicken.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The smallest species of shark in the world is the Dwarf Lanternfish.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The smallest turtle in the world, the Speckled Padloper Tortoise, inhabits which of these areas?",
+      "options": [
+        "South Asia",
+        "North Australia",
+        "South America",
+        "South Africa"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7326/10346101216_f55a3fbd70_b.jpg",
+      "imageAttribution": "\"Great White Shark in South Africa\" by travelbagltd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The sound of what musical instrument does the call of the Macaroni Penguin resemble?",
+      "options": [
+        "Trumpet",
+        "Saxophone",
+        "Flute",
+        "Ocarina"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Trompette_-_corps.JPG",
+      "imageAttribution": "Eusebius / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "The species Tyrannosaurus Rex  was herbivorous.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The species name White Rhinoceros is the result of mis-translation of the word white.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The spikes on the tail of a Stegosaurus are called “thagomizers” and are a reference to the Gary Larsons comic strip Far Side.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The state of Indiana has strict laws against collecting and capturing box turtles from the wild.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The stonefish is an extremely venomous type of fish that lives in the coastal regions of Indo-Pacific oceans. How does it inject its venom?",
+      "options": [
+        "With its sharp teeth",
+        "With its tail fin",
+        "With its pectoral fin",
+        "With its dorsal fin"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/53/152738778_2478343445_b.jpg",
+      "imageAttribution": "\"Tatra\" by extranoise is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The tiger shark is considered highly dangerous to humans.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The tiger shark reaches a length of 10 ft to 20 ft.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The tongue of a pangolin is so long that it is anchored to its pelvis.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The turtle-dove is closely related to the raven.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The tusks of mature elephants stop growing when the animal reaches a certain age.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The two types of Chinese Crested dogs are born in separate litters, they cannot come from the same litter.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The usage of raw sugars, including brown sugar, is not recommended when preparing artificial nectar for Hummingbirds. Why?",
+      "options": [
+        "All of these",
+        "Raw sugars contain iron.",
+        "Raw sugars contain zinc.",
+        "They contain harmful heavy metals."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "The venomous lizard Gila monster was named after what?",
+      "options": [
+        "The Gila River basin",
+        "The Gila Expedition 1857",
+        "Alberto Gilardino",
+        "Gilligans Island"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Gilarivermap.png",
+      "imageAttribution": "\"File:Gilarivermap.png\" by Kmusser is licensed under CC BY-SA 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.5/. (BY-SA)"
+    },
+    {
+      "question": "The vicuna, a South American animal, is a close relative of this other animal.",
+      "options": [
+        "Iguana",
+        "Llama",
+        "Tarantula",
+        "Chinchilla"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5224/5615095787_1466ff456e_b.jpg",
+      "imageAttribution": "\"Baby Llama\" by Ben124. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The word dinosaur is a combination of two Greek words. One word  means lizard. What does the other word mean?",
+      "options": [
+        "Terrifying",
+        "Herbivorous",
+        "Godlike",
+        "Beautiful"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Rains_of_Terror_FINAL_10_15_HERO.png",
+      "imageAttribution": "NASA/JPL-CalTech / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The world record for the oldest goldfish is 49 years.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The zebra shark is very small and gentle and can be kept close to other fish.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The zebrafish (Girella zebra), which can be recognised by its pale body and yellow fins, is endemic to which region?",
+      "options": [
+        "Amazon River Basin",
+        "Australian waters",
+        "The Caribbean",
+        "Japan waters"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1617/26151133470_ae738654c6_b.jpg",
+      "imageAttribution": "\"Australian Water Dragon - Intellegama lesueurii\" by JC Merriman is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "There are frogs that can fly (or make fly-like movements)",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "There are just 2 species of turkey in the world.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "There are more males then females in a pride.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "There are two classes of starfish. Name them.",
+      "options": [
+        "Salt Stars and Fresh Stars",
+        "Soft Stars and Hard Stars",
+        "Sea Star and Brittle Stars",
+        "Common Stars and Rare Stars"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Brittle_stars_on_a_sea_brittle.png",
+      "imageAttribution": "NOAA Office of Ocean Exploration and Research / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "There are various theories for the origin of the word penguin, such the Latin word pinguis, which means what?",
+      "options": [
+        "Diver",
+        "Upright",
+        "Swimmer",
+        "Fat"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/41/122530953_a0c0c2b50b.jpg",
+      "imageAttribution": "\"fat cat\" by Yukari* is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "There is a separate species of scorpions which have two tails, with a venomous sting on each tail.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "There is an intact dodo egg specimen housed in the East London museum in South Africa.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "These animals are usually monogamous and both parents take care of their young.",
+      "options": [
+        "Hedgehogs",
+        "Swans",
+        "All of these",
+        "Wolves"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5495/10190186943_0abbdb610e_b.jpg",
+      "imageAttribution": "\"Funny birds 2 - Angry Swan\" by Infomastern is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "These are typical Australian animals except one.",
+      "options": [
+        "Platypus",
+        "Dingo",
+        "Echidna",
+        "Sloth"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bradypus.jpg",
+      "imageAttribution": "Stefan Laube (Tauchgurke) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "These cetaceans live off the southern coast of South America and can be found up to 150 miles (240 km) up the Amazon River. They are colored pale blue with a white underside. What is their name?",
+      "options": [
+        "Tuxici",
+        "Amazon dolphin",
+        "South American dolphin",
+        "Franciscana"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

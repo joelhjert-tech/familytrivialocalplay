@@ -1,0 +1,626 @@
+{
+  "id": "otq-movies-057",
+  "title": "Movies — Pack 57",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "The actors playing Terry Malloy and Edie Doyle in this movie won Best Actor and Best Supporting actress Oscars.",
+      "options": [
+        "My Fair Lady",
+        "On the Waterfront",
+        "A Man for All Seasons",
+        "The Greatest Show on Earth"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Darwin_%28AU%29%2C_Darwin_Waterfront_--_2019_--_4423-5.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The actors playing the supporting roles of Angelo Maggio and Alma Burke in this movie received Academy Awards.",
+      "options": [
+        "The Bridge on the RIve Kwai",
+        "Around the world in 80 Days",
+        "From Here to Eternity",
+        "An American in Paris"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3041/2948939929_b9e0fda876.jpg",
+      "imageAttribution": "\"From Here to Eternity (1953)\" by Susanlenox is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "The actress who played Toula, Nia Vardalos, cast her husband in the movie My Big Fat Greek Wedding.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The actress, who plays Rudy on The Cosby Show, plays Leroys little sister in The Last Dragon.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The author of the book that inspired A Christmas Story, Jean Shepherd, narrated the film.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The backgrounds in Bambi are often in soft focus. Which statement explains why?",
+      "options": [
+        "It helped put the focus on the main characters.",
+        "Disney wanted a serene feel to all the scenes.",
+        "It was a style developed by the Disney studios in the 1920s",
+        "The technology at the time would not allow for great resolution."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The blade or pyramid is a symbol used heavily throughout the movie The Da Vinci Code. Which of these does it NOT represent ?",
+      "options": [
+        "Fire",
+        "Royalty",
+        "Masculinity",
+        "The Christian Trinity"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2520/4046282179_3bfa93eb23_b.jpg",
+      "imageAttribution": "\"DanoSongs.com Royalty Free Music\" by DanoSongs.com Royalty Free Music is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The budget for the film The Blair Witch Project was only $50,000.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The cat family featured in The Aristocats stay the night in a house containing a band of cats. What is the name of the lead cat in the group?",
+      "options": [
+        "Hit Cat",
+        "Top Cat",
+        "Billy Bass",
+        "Scat Cat"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2575/5840159552_5df8f9c33d_b.jpg",
+      "imageAttribution": "\"The Trouble with Regicide\" by Giles Watson's poetry and prose is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The cats meet a pair of geese, Abigail and Amelia, on their journey in the movie The Aristocats. What is the name of the pairs uncle?",
+      "options": [
+        "Arthur",
+        "Gander",
+        "Magoose",
+        "Waldo"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/48/141488566_8246ad8fec.jpg",
+      "imageAttribution": "\"Ralph Waldo Emerson - Success\" by mmc154 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The character in the original Grease movie, known affectionately as Craterface, also appears in Grease 2 as the head of the bad guy motorcycle gang. In Grease 2 , they also refer to him as Craterface, but more often he is called by this name.",
+      "options": [
+        "Balmudo",
+        "Rusty",
+        "Tony",
+        "Spike"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The character of Dennis Nedry gets killed when he stumbles onto a group of this type of dinosaur which spit toxic saliva.",
+      "options": [
+        "Carnotaur",
+        "Gallimimus",
+        "Dilophosaur",
+        "Velociraptor"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The character, portrayed by Didi Conn in the movie Grease, was nicknamed Frenchie for what reason?",
+      "options": [
+        "She has seen the Eiffel Tower",
+        "She was born in Paris",
+        "She can french-inhale",
+        "She studies French"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The classic comedy baseball movie Bull Durham includes the infamous shower room tirade by the Bulls skipper in which he calls the players lollygaggers.  He announces the teams poor overall record at the time. What was the Bulls record?",
+      "options": [
+        "16-24",
+        "8-16",
+        "0-8",
+        "4-12"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2297/2171935929_1096ee86ba_b.jpg",
+      "imageAttribution": "\"Annapolis, MD Bull Durham Painted Sign 1936\" by army.arch is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The clothes that Ice Cube wears in the first scene of the movie Friday are exactly the same as the ones that his character wore in the final scene of Boyz N The Hood.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The concept of spinning animation, the drawing of still pictures on an object that show motion when the object is revolved, dates back to at least this  many years ago.",
+      "options": [
+        "10,000 years",
+        "250 years",
+        "5,000 years",
+        "500 years"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52682285709_cc982e6654_b.jpg",
+      "imageAttribution": "\"5,000 year old cupmarks\" by jkiscycling is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The cruise liner capsizes in the disaster classic The Poseidon Adventure.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The daughter of what famous Italian singer and actor plays Satan in The Passion of the Christ?",
+      "options": [
+        "Raffaele Riefoli",
+        "Franco Battiato",
+        "Albano Carrisi",
+        "Adriano Celentano"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Adriano_Celentano_crop.jpg",
+      "imageAttribution": "\"Adriano Celentano crop\" by Nikita Kozyrev, Mara, Margarita Ulianova is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The dinosaur in the movie Meet the Robinsons said this famous line: I have little head and big arms.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The director, writer and star of the movie Facing the Giants is an associate pastor.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The dog, that appeared as Toto in the movie The Wizard of Oz, belonged to actress Judy Garland in real life as well as in the film.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The entomologist inspects the rare cocoon carefully and informs Starling that, “Somebody grew this guy. Fed him honey and nightshade, kept him warm. Somebody loved him.” Name the movie this scene is from.",
+      "options": [
+        "A Beautiful Mind",
+        "Out of Africa",
+        "Silence of the Lambs",
+        "The English Patient"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1092/1120961779_035df9092b.jpg",
+      "imageAttribution": "\"Anthony Hopkins in Silence of the Lambs\" by scriptingnews is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The family Kriticos unexpectedly inherits a house form their eccentric uncle Cyrus. When they arrive, they find that the house is entirely constructed from steel and glass. It doesnt take long before they are confronted with evil beings that dwell the place. The family discovers the house itself is one big riddle and in order to get away alive they need to find the key to solve it. What is the name of this horror movie?",
+      "options": [
+        "The House on Haunted Hill",
+        "Last House on the Left",
+        "13 Ghosts",
+        "House"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Lake_of_Ghosts_2018.jpg",
+      "imageAttribution": "In fact / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The famous car chase sequence takes place on what L.A. freeway, and where did the minor traffic tie-up mentioned by the female traffic reporter occur?",
+      "options": [
+        "710 Northbound, just past Henry Ford",
+        "118 Westbound, near the San Fernando Rd Exit",
+        "405 Southbound,  just beyond the Century Blvd East Ramp",
+        "101 westbound,  near the 23 Freeway Off Ramp"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The famous fictional character Forrest Gump wins the Congressional Medal of Honor by saving most of the men in his squad. Forrest himself is wounded during his heroic rescue. Where is Forrest wounded?",
+      "options": [
+        "in the stomach",
+        "in the arm",
+        "in the leg",
+        "in the buttocks"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4074/4759823839_4d315f9754_b.jpg",
+      "imageAttribution": "\"from Forrest Gump Movie\" by Prayitno / Thank you for (12 millions +) view is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The famous line Ill be back, or a variation of it, was used in which Terminator movie?",
+      "options": [
+        "All of these",
+        "Terminator Salvation",
+        "Terminator 2: Judgment Day",
+        "The Terminator"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The film Team America: World Police starts in what country?",
+      "options": [
+        "Italy",
+        "France",
+        "Germany",
+        "Russia"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4855/45813049321_c56f3c6661_b.jpg",
+      "imageAttribution": "\"President Trump and First Lady Melania Trump's Visit to France\" by The White House is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "The film Young Frankenstein is a parody of the various film adaptations of the Frankenstein novel written by this novelist.",
+      "options": [
+        "Mary Shelley",
+        "R.L. Stine",
+        "Stephen King",
+        "Robin Cook"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1403/859641836_94f5b09abf_b.jpg",
+      "imageAttribution": "\"Mary Shelley's Grave, St Peter's Church, Bournemouth, Dorset, England\" by Jim Linwood is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The first African-American man to get an Academy Award was an actor in a Disney animated movie.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The first Ewok you see in Star Wars is called Wicket W Warrick.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The first Hollywood movie in which Alan Rickman appeared was Die Hard.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The first attempts at showing motion using still pictures can be traced to this time period.",
+      "options": [
+        "Classical Greece",
+        "The Paleolithic era",
+        "17th century France",
+        "The Chu Dynasty (China)"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6060/6238617046_2a06588134_b.jpg",
+      "imageAttribution": "\"Samarkand, Bibi-Khanym Mosque\" by Arian Zwegers is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The first draft of Alien 3 is the one that was filmed.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The first full length animated movie was made and released in this country.",
+      "options": [
+        "Argentina",
+        "Italy",
+        "China",
+        "Germany"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Flag_map_of_the_Argentine_Republic_%28From_his_own_perspective%29.svg",
+      "imageAttribution": "Henrykez / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The first rule of eye make-up is that you can never wear enough blue eyeshadow is a quote from which film?",
+      "options": [
+        "My Girl",
+        "High School Musical 2",
+        "Hair Spray",
+        "High School Musical"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3751/11657354443_c893b12f0d_b.jpg",
+      "imageAttribution": "\"My girl swaping sneakers\" by Tnisamante is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The first rule of the fictional Fight Club is you do not talk about Fight Club. What is the second rule of Fight Club?",
+      "options": [
+        "Only two guys to a fight",
+        "One fight at a time",
+        "If its your first night at Fight Club, you have to fight.",
+        "You DO NOT talk about Fight Club"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6176/6162834410_95fe067754.jpg",
+      "imageAttribution": "\"Welcome to Fight Club. The first rule of Fight Club is: you do not talk about Fight Club.\" by Trish Hamme is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The following dialogue is from the movie Star Trek IV - The Voyage Home. Kirk: Oh, him? (referring to Spock ) I think he did a little too much LDS.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The following line belongs to which character from The Crow: Our friend T-bird wont be joining us this evening on account of a slight case of death.?",
+      "options": [
+        "Funboy",
+        "Top Dollar",
+        "Tin Tin",
+        "Eric Draven"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3096/2825886255_9f4f001607_b.jpg",
+      "imageAttribution": "\"Top Dollar Pawn Guns Gorillas\" by Infrogmation is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The following movie line was said by which actress: Why dont you just say This is the police! and it will open right up!?",
+      "options": [
+        "Eddie Murphy to Nick Nolte",
+        "Stella Stevens to Ernest Borgnine",
+        "Charles Durning to Burt Reynolds",
+        "Eddie Murphy to Judge Reinhold"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The following quote is from the movie Clockwork Orange. Alex: There was me, that is Alex, and my three droogs, that is Pete, Georgie, and Dim, and we sat in the Korova Milkbar trying to make up our rassoodocks what to do with the evening. The Korova milkbar sold milk-plus, milk plus vellocet or synthemesc or drencrom, which is what we were drinking. This would sharpen you up and make you ready for a bit of the old ultra-violence.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The following quote is from which hit movie? You can be too old for a lot of things, but youre never too old to be afraid.",
+      "options": [
+        "Memento",
+        "Home Alone",
+        "The Little Rascals",
+        "Fat Albert"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2270/2071303135_06321d0bcb.jpg",
+      "imageAttribution": "\"home alone\" by s_herman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The following words belong to which Star Wars character: Then our worst fears have been realized. We must move quickly if the Jedi Order is to survive.?",
+      "options": [
+        "Supreme Chancellor",
+        "Mace Windu",
+        "Anakin Skywalker",
+        "Obi Wan Kenobi"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2734/4480282713_aebd06e7b9_b.jpg",
+      "imageAttribution": "\"Mace Windu vs. Nick Fury (90/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The following words were spoken by Leo, referring to Jin, in which movie? I sacrificed three years for you. How could you love him after only three days?",
+      "options": [
+        "Tempting Heart",
+        "House of Flying Daggers",
+        "Returner",
+        "Kiss of the Dragon"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/A_house_of_pomegranates_%28IA_houseofpomegrana00wild%29.pdf",
+      "imageAttribution": "Wilde, Oscar, 1854-1900\nRicketts, Charles S., 1866-1931\nShannon, Charles, 1863-1937 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The four main characters in the movie American Pie vowed to lose their virginity before what major event in their lives?",
+      "options": [
+        "High School Graduation",
+        "Start of College",
+        "Getting Married",
+        "Senior Prom"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3632/3474839951_ff5854d3a7_b.jpg",
+      "imageAttribution": "\"Nicole’s Senior Prom\" by merfam is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The highly successful movie Schindlers List, directed by Steven Spielberg, is based on this historical novel by Australian author Thomas Keneally.",
+      "options": [
+        "The Unlikely Hero",
+        "Noahs Ark",
+        "Schindlers Ark",
+        "The Lost Ark"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4086/5066323523_73485ed5eb.jpg",
+      "imageAttribution": "\"Joanna Penn with Tom Keneally, author of 'Schindler's Ark'\" by TheCreativePenn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The hit movie Anchorman was co-written and directed by this former Saturday Night Live writer.",
+      "options": [
+        "Conan OBrien",
+        "Tina Fey",
+        "Adam McKay",
+        "Tim Herlihy"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Adam_McKay-7784_%28cropped%29.jpg",
+      "imageAttribution": "\"Adam McKay-7784 (cropped)\" by Harald Krichel is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "The horror/comedy movie The Toxic Avenger was produced by Troma Studios.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The item that  the villain sent M in the film The Man With The Golden Gun was made where?",
+      "options": [
+        "Jakarta",
+        "Rangoon",
+        "Kuala Lumpur",
+        "Macau"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8260/8674240517_dfa93bbd5c_b.jpg",
+      "imageAttribution": "\"Macau\" by Andrey Stekachev is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The lines Wildcats everywhere, raise your hands up in the air are from the song Were All in This Together.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The main character in the movie My Big Fat Greek Wedding, Toula, has a father named Gus. He thinks Pine Sol will cure any illness and carries it around all the time, spraying it on wounds.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

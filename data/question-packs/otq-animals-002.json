@@ -1,0 +1,588 @@
+{
+  "id": "otq-animals-002",
+  "title": "Animals — Pack 2",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "A bat is featured on the coat of arms of this Spanish city.",
+      "options": [
+        "Palma de Mallorca",
+        "Fraga",
+        "Valencia",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "A beaver will build a dam even in dried up waterways if a recording of rushing water is played.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "A cats front paws have 5 toes and their back paws have 4.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "A cats memory is about half as retentive as a dogs.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "A cats sense of hearing is much more sensitive than that of a human or a dog.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "A crocodile bite strength is up to how many pounds psi (per square inch)?",
+      "options": [
+        "3000 psi",
+        "5000 psi",
+        "700 psi",
+        "1500 psi"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "A dog should never be left with a child under this age because the child may injure the dog or him/herself.",
+      "options": [
+        "ten",
+        "seven",
+        "three",
+        "five"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Five_%281951_film%29_trailer_1.jpg",
+      "imageAttribution": "film trailer screenshot (Columbia Pictures) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "A flamingo’s feathers can change color depending on its diet.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "A goldfish can reach a weight of almost 10 lbs (4.5 kg)",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "A hairless Chinese Crested dog needs to be protected from which of the following?",
+      "options": [
+        "Sunburn",
+        "Winter Wind",
+        "Dry Skin",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "A large mantis can feed on birds or small mammals.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "A polar bear has white fur.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "A polar bear is used as the marketing icon for which of these popular products?",
+      "options": [
+        "Maytag Freezers",
+        "Hoods Ice Cream",
+        "Popsicles",
+        "Klondike Bars"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Klondike_bar_Original_with_vanilla_filling.JPG",
+      "imageAttribution": "\"Klondike bar Original with vanilla filling\" by BrokenSphere is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "A sea wasp is a jellyfish.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "A specialist in snakes is called one of these.",
+      "options": [
+        "Pisciculturist",
+        "Ornithologist",
+        "Ophiologist",
+        "Herpetologist"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/North_American_Herpetology_v3_plate_021.jpg",
+      "imageAttribution": "Biodiversity Heritage Library / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "A starfish cannot regenerate a lost arm.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "A starfish is a type of fish.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "A turtles eggs are leathery and soft.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "A turtles lungs quickly break down, becoming less and less efficient over its lifetime.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "A turtles skin is made of scales, just like the skin of other reptiles.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "A turtles upper shell is called the plastron.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "A vampire bat will die if it doesnt find blood for how many nights in a row?",
+      "options": [
+        "2",
+        "5",
+        "1",
+        "7"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "A water bowl should be kept within easy access for your dog at all times.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Aardvark is a word coming from the Afrikaans/Dutch that literally translates as what?",
+      "options": [
+        "Long Nose",
+        "Ant Eater",
+        "Pig Like",
+        "Earth Pig"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7368/14013305577_1e8a6e7e9c_b.jpg",
+      "imageAttribution": "\"Only on Bonsoni!\" by Bonsoni.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Aardvarks have more olfactory nerves than other mammals.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "About 50% of the weight of a well-fed sloth comprises of the food in its stomach.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "About how long have ants been around on Earth?",
+      "options": [
+        "8 million years",
+        "45 milllion years",
+        "60 million years",
+        "25 million years"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2935/32995070824_07e34ccddf_b.jpg",
+      "imageAttribution": "\"Earth\" by kristian fagerström is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "About how many years have beagles been around?",
+      "options": [
+        "2,000",
+        "5,000",
+        "4,000",
+        "3,000"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "According to Chinese mythology, what shape do fox spirits known as huli jing take in the real world?",
+      "options": [
+        "Cats",
+        "Children",
+        "Bushes",
+        "Women"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1403/576608945_d0b717817e_b.jpg",
+      "imageAttribution": "\"Women\" by tangi_bertin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to a survey, what percentage of American cat owners admit to blow drying their feline after giving it a bath?",
+      "options": [
+        "15%",
+        "70%",
+        "25%",
+        "5%"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/American_bison_k5680-1.jpg",
+      "imageAttribution": "Jack Dykinga / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "According to history/science/geology, dinosaurs became extinct approximately how many years ago?",
+      "options": [
+        "10 million",
+        "25 million",
+        "80 million",
+        "65 million"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/21/32700360_a05cb07f09_b.jpg",
+      "imageAttribution": "\"Now there's a shadow we've missed for 65 million years...\" by Eirik Newth is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to statistics from the past 3 decades of the 20th century, there is a significant drop in polar bears’ size.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "According to statistics, how are wolves killed today?",
+      "options": [
+        "By people",
+        "By hunters and poachers",
+        "By poison and areal hunters",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to the Medieval Bestiary hyenas have the ability to change their sex.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Adult Goliath beetles, found in Africas tropical forests, feed on what?",
+      "options": [
+        "Leaves and grasses",
+        "Insects and other invertebrates",
+        "Fruits and tree sap",
+        "Carrion"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5127/5242575674_d321b3a1a4.jpg",
+      "imageAttribution": "\"Schinus molle\" by wallygrom is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "All Bach flower remedies can be used by people.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "All aquatic turtles have flippers instead of feet.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "All birds are descendants of dinosaurs.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "All but one of the following activities are generally untypical for jaguars. Choose the one most natural to them.",
+      "options": [
+        "Starting to eat their prey from the fleshy abdominal area",
+        "Stalking and ambushing their prey",
+        "Chasing their prey",
+        "Attacking humans"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Brazil_Pantanal_Mato_Grosso_Do_Sul_Salobra_River_Caiman_Jacar%C3%A9_Still_Stalk_Yacare_Caiman_%2817086966380%29.jpg",
+      "imageAttribution": "dany13 / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "All but one of the following are true types of bears. Which is the odd one?",
+      "options": [
+        "Moon bear",
+        "Brown bear",
+        "Black bear",
+        "Sun bear"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3739/11061206645_115c3c1eff_b.jpg",
+      "imageAttribution": "\"Moon Bear Portrait\" by Eric Kilby is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "All cats are born with green eyes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "All dinosaurs died out due to a meteor hitting the Earth.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "All dinosaurs were cold-blooded reptiles.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "All dogs, cats and birds are colorblind.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "All domestic chickens can be traced back to which bird?",
+      "options": [
+        "The Wild Turkey",
+        "The Macaw",
+        "The Red Jungle Fowl",
+        "The Amazon Rain Forest Chicken"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Red_Jungle_fowl_at_Pench.jpg",
+      "imageAttribution": "Drashokk / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "All flamingos have 12 black flight feathers at the tips of each wing.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "All of these animals are omnivorous except one.",
+      "options": [
+        "Fox",
+        "Mouse",
+        "Opossum",
+        "Snail"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Scheme_snail_anatomy-numbers.svg",
+      "imageAttribution": "Al2 / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "All of these animals have large ears (relative to their size) except one.",
+      "options": [
+        "Polar bears",
+        "Foxes",
+        "Bats",
+        "Elephants"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Polar_bear_%28Ursus_maritimus%29_in_the_drift_ice_region_north_of_Svalbard.jpg",
+      "imageAttribution": "Andreas Weith / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "All of these substances but one are a safe way to get rid of ants in the house. Which is the odd one?",
+      "options": [
+        "Cider vinegar",
+        "Windex mixed with ivory soap",
+        "Wine",
+        "Whole cloves"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1238/1403787329_39c4a6df14_b.jpg",
+      "imageAttribution": "\"Wine Glass In Focus II\" by willia4 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "All penguins are found exclusively in the Southern Hemisphere.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

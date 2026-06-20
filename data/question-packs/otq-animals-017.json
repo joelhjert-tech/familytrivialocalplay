@@ -1,0 +1,634 @@
+{
+  "id": "otq-animals-017",
+  "title": "Animals — Pack 17",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "Turkeys are named after the country of Turkey.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Turkeys like to roost high in trees at night.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Turkeys were once threatened with extinction in America.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Turtle-doves tend to eat in their nests and high in the trees.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Turtles are cold-blooded, meaning their internal temperature varies according to their outside environment.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Turtles can breathe in water.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Turtles can breathe underwater.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Turtles can stick out their tongues to catch food.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Turtles have poor vision and cannot see in color.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Two thirds of a sharks brain is dedicated to its sense of smell.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Tyrannosaurus Rex means Tyrant Lizard King.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Unfortunately this fictional dog is constantly bullied by his buddy cat.",
+      "options": [
+        "Snoopy",
+        "Lucky",
+        "Goofy",
+        "Odie"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3452/3731688801_4deb0fe07e_b.jpg",
+      "imageAttribution": "\"Garfield & Odie\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Unlike most cats, cheetahs prefer to hunt during the day.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Unlike most sharks, the tiger shark does not grow a replacement tooth every time one is lost.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Unlike other ostriches, this subspecies of ostrich has small feathers on its head.",
+      "options": [
+        "Arabian Ostrich",
+        "Masai Ostrich",
+        "Somali Ostrich",
+        "North African Ostrich"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Avestruz_%28Struthio_camelus%29%2C_parque_nacional_de_Amboseli%2C_Kenia%2C_2024-05-22%2C_DD_62.jpg",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Until what age can the female elephant (called a cow) produce offspring?",
+      "options": [
+        "50 years",
+        "15 years",
+        "75 years",
+        "7 years"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8042/8035724293_ab73a8ce35_b.jpg",
+      "imageAttribution": "\"BOND in MOTION: 50 Vehicles. 50 Years\" by Karen Roe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Up to how many different Bach remedies can you combine?",
+      "options": [
+        "4",
+        "as many as you want to",
+        "1",
+        "7"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Vampire bats blood-sucking does not hurt the bitten animal.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Vampire bats can be quite tame, and even friendly to humans.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Vampire bats have poor eyesight.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Venomous and poisonous are two different terms. What does the term venomous refer to?",
+      "options": [
+        "Animals that inject venom",
+        "Animals that are deadly when eaten",
+        "Plants and animals that secrete venom and are harmful when touched",
+        "All of these"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3001/2615921611_7e84bb64d3_b.jpg",
+      "imageAttribution": "\"Venom\" by Dipanker Dutta is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Venomous mammals do exist, although they are very rare. Which of these mammals is venomous?",
+      "options": [
+        "European Mole",
+        "Cuban Solenodon",
+        "All of these",
+        "Platypus"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Was the male Moa larger than the female?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Were the shells of all ammonites coiled?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "We’ve seen these animals as friendly and approachable but the truth is that they’re unpredictable. What is the average number of fatalities a year elephants cause?",
+      "options": [
+        "150-200",
+        "20-40",
+        "300-500",
+        "1000-1500"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Thomas_Felberg.jpg",
+      "imageAttribution": "Mfiskum\nMarius Fiskum.\n\nwww.fototopia.no / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "What Gorilla is the largest primate on the planet?",
+      "options": [
+        "Mountain Gorilla",
+        "Western Lowland Gorilla",
+        "Eastern Lowland Gorilla",
+        "Cross River Gorilla"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Eastern_Lowland_Gorilla_Infant_in_Kahuzi_Biega_National_Park.jpg",
+      "imageAttribution": "\"Eastern Lowland Gorilla Infant in Kahuzi Biega National Park\" by Joe McKenna from San Diego, California is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What animal does the greater siren, a nocturnal amphibian, resemble externally?",
+      "options": [
+        "An eel",
+        "A lizard",
+        "A gecko",
+        "A frog"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/219/497311484_25edae788d.jpg",
+      "imageAttribution": "\"wolf eel\" by Dan Hershman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What animal is a major predator for wild raccoons?",
+      "options": [
+        "Coyote",
+        "Bald eagle",
+        "Bobcat",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What animal is considered the major enemy of the wolf in the wild, apart from humans?",
+      "options": [
+        "Bear",
+        "Other wolves",
+        "Eagle",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52701485498_cef027d149_b.jpg",
+      "imageAttribution": "\"Ruben Neves and the other Wolves players warm up\" by Bex.Walton is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What animal is considered the smallest mammal in length on the planet?",
+      "options": [
+        "None of these",
+        "Pygmy Jerboa",
+        "Kittis Hog-nosed Bat",
+        "Etruscan Shrew"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Kitti%27s_Hog-nosed_Bat_area.png",
+      "imageAttribution": "\"Kitti's Hog-nosed Bat area\" by Chermundy is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What animal is is the only strictly-marine herbivorous mammal in the world?",
+      "options": [
+        "Dugong",
+        "All of these",
+        "Sea pig",
+        "Sea cow"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What animal is the largest macropod and one of Australias heraldic animals?",
+      "options": [
+        "Pademelon",
+        "Red kangaroo",
+        "Grey kangaroo",
+        "Quokka"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Red_Kangaroos_at_Sturt_National_Park_NSW.jpg",
+      "imageAttribution": "PotMart186 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What animal is the largest nocturnal prosimian on the planet?",
+      "options": [
+        "Gorilla",
+        "Mantled Guereza",
+        "Aye-aye",
+        "Olive Baboon"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2527/3897947810_669f2faab4_b.jpg",
+      "imageAttribution": "\"Aye-aye (Daubentonia madagascariensis), Tsimbazaza Zoo, Madagascar\" by Frank.Vassen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What animal is the number one predator of zebras?",
+      "options": [
+        "Jackal",
+        "Lion",
+        "Hyena",
+        "Crocodile"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Lion_%28Panthera_leo%29_male_6y.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What animal was the number one predator of the Moa?",
+      "options": [
+        "They had no predator they were too large",
+        "An extinct species of eagle",
+        "An extinct species of lion",
+        "An extinct species of wolf"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5241/5332568388_d75cf1c88e_b.jpg",
+      "imageAttribution": "\"Bradypus, Bradypus!\" by Dallas Krentzel is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What animals do wolves generally prefer to feed on?",
+      "options": [
+        "Rodents",
+        "Birds",
+        "Fish",
+        "Ungulates"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Buttonwillow_Tupman_Tule_Elk_Reserve_California_ungulate_guests.JPG",
+      "imageAttribution": "\"Buttonwillow Tupman Tule Elk Reserve California ungulate guests\" by David Jordan is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "What are cheetahs that have mutated patterning that creates blotches instead of spots called?",
+      "options": [
+        "King Cheetahs",
+        "Smudge Cheetahs",
+        "Black Cheetahs",
+        "Striped Cheetahs"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/King_cheetah.jpg",
+      "imageAttribution": "Photo by:  Steve Jurvetson / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What are rabbits associated with in Aztec mythology?",
+      "options": [
+        "Drunkenness",
+        "Parties",
+        "All of these",
+        "Fertility"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What are the anatomical differences between African elephants and Asian elephants?",
+      "options": [
+        "All of these",
+        "In the tusks",
+        "In the ears",
+        "In the body size"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What are the main colors of turtle-doves?",
+      "options": [
+        "Dark orange and gray",
+        "Brown and gray",
+        "Pale yellow and some black",
+        "blue and red"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Gray_blazer_brown_shirt_black_split_skirt_sheer_tights_and_strappy_heels_-_modeled_by_Marina_Daschner.jpg",
+      "imageAttribution": "Tobias ToMar Maier / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What are the three basic parts of an ants body?",
+      "options": [
+        "Antennae, abdomen, thoraces",
+        "Head, mesosoma, metasoma",
+        "Head, abdomen, metasoma",
+        "Head, thorax, somatomy"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Dicopomorpha_echmepterygis.jpg",
+      "imageAttribution": "\"Dicopomorpha echmepterygis\" by John T. Huber, John S. Noyes, J. Read is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "What bacterium is believed to be the smallest living organism that is capable to grow and reproduce independently?",
+      "options": [
+        "Staphylococcus aureus",
+        "Escherichia coli",
+        "Carsonella ruddii",
+        "Mycoplasma genitalium"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Mycoplasma_genitalium.gif",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What bat species is considered the largest in the world?",
+      "options": [
+        "Livingstone’s Fruit Bat",
+        "Fijian Monkey-faced Bat",
+        "Hammer-headed bat",
+        "Golden-capped fruit bat"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/30278456/original.jpg",
+      "imageAttribution": "\"golden-capped flying fox, golden-capped fruit bat\" by Karim Haddad is licensed under CC BY 4.0. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "What behavior is typical of the Argentine horned frog, also known as Argentine wide-mouthed frog?",
+      "options": [
+        "It never stops moving.",
+        "It sings almost incessantly.",
+        "It would eat up anything that comes in its eyesight.",
+        "All of these"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Veterinary_homoeopathy_in_its_application_to_the_horse%3B_including_a_code_of_common_suggestive_symptoms_%28IA_veterinaryhomoeo00hurn%29.pdf",
+      "imageAttribution": "Hurndall, John Sutcliffe / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What belief about the European hornet, the largest European eusocial wasp, is widespread among the people who are afraid of it?",
+      "options": [
+        "If it stings you, youll never have children.",
+        "If it stings you on the arm or leg, that limb has to be amputated.",
+        "Three stings can kill an adult human, and seven can kill a horse.",
+        "Stinging results in deep sleep that you may never wake up from."
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "What bizarre food would pigs occasionally eat, being omnivores?",
+      "options": [
+        "Tree bark",
+        "Their young",
+        "Rotting carcasses",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What body part of the giraffe can indicate its gender?",
+      "options": [
+        "Tongue",
+        "Teeth",
+        "Horns",
+        "Eyes"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/912/40906848305_752c051b99_b.jpg",
+      "imageAttribution": "\"Cow Horns\" by biernackip is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What breed is known as the favourite breed of Queen Elizabeth II?",
+      "options": [
+        "Border Collie",
+        "Old English Sheepdog",
+        "Welsh Corgi",
+        "Australian Cattle Dog"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Pembroke_Welsh_Corgi_600.jpg",
+      "imageAttribution": "\"Pembroke Welsh Corgi 600\" is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What cat breed has very thick short fur, large round eyes, round head and chubby cheeks?",
+      "options": [
+        "Colorpoint Shorthair",
+        "British Shorthair",
+        "Selkirk Rex",
+        "European Shorthair"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3918/14825637417_0cb297db8e_b.jpg",
+      "imageAttribution": "\"British shorthair\" by kishjar? is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What cat breed, also called the Greyhound of the cats, has no hair except for down?",
+      "options": [
+        "Don Sphynx",
+        "Oriental Bicolour",
+        "Cornish Rex",
+        "Sokoke"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7141/6462471175_7dfc0f82c5_b.jpg",
+      "imageAttribution": "\"Cornish Rex 02\" by Korona Lacasse is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

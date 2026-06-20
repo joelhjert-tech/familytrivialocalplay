@@ -1,0 +1,674 @@
+{
+  "id": "otq-movies-008",
+  "title": "Movies — Pack 8",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Which of the characters from Steven Spielbergs 1975 movie Jaws was inspired by Captain Ahab from Herman Melvilles novel Moby-Dick?",
+      "options": [
+        "Mayor Larry Vaughn",
+        "Martin Brody",
+        "Quint",
+        "Matt Hooper"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Blason_Quint-Fonsegrives.svg",
+      "imageAttribution": "\"Blason Quint-Fonsegrives\" by Chatsam is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who plays Jonathan E in the 1975 science fiction film Rollerball?",
+      "options": [
+        "Paul Newman",
+        "Sylvester Stallone",
+        "James Caan",
+        "Arnold Schwarzenegger"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/James_Caan_%281976%29.jpg",
+      "imageAttribution": "\"James Caan (1976)\" by Hans Peters / Anefo is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en/. (BY-SA)"
+    },
+    {
+      "question": "Who was the director of the 1975 movie One Flew Over the Cuckoos Nest?",
+      "options": [
+        "Martin Scorsese",
+        "Stanley Kubrick",
+        "Quentin Tarantino",
+        "Milos Forman"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Milos_Forman.jpg",
+      "imageAttribution": "che (Please credit as \"Petr Novák, Wikipedia\" in case you use this outside Wikimedia projects.) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Youre gonna need a bigger boat is a quote from this 1975 movie.",
+      "options": [
+        "Free Willy",
+        "Moby Dick",
+        "Titanic",
+        "Jaws"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7339/14183230803_2e7e881926_b.jpg",
+      "imageAttribution": "\"JAWS\" by Georgie Pauwels is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Four Emmys!  Four Grammys! Three Oscars! But most people know him best for his one Tony - the 1976’s Tony for Best Musical Score for A Chorus Line. Who is this American composer?",
+      "options": [
+        "Marvin Hamlisch",
+        "Oscar Hammerstein III",
+        "Cole Porter",
+        "Oscar Hammerstein IV"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2124/2072251000_e3ee717498_b.jpg",
+      "imageAttribution": "\"Marvin Hamlisch\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what type of plant does Rockys buddy, Paulie, work in the 1976 movie Rocky?",
+      "options": [
+        "Diapers plant",
+        "Weaponry plant",
+        "Candy plant",
+        "Meat-packing plant"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7066/6968507935_d4107c9423_b.jpg",
+      "imageAttribution": "\"Frye & Company meat packing plant, Seattle c1920s\" by crackdog is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The 1976 movie Carrie was based on a 1952 movie of the same name starring Laurence Olivier.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "This 1976 film was honored with the Oscar for Best Picture at the 49th Academy Awards ceremony in 1977.",
+      "options": [
+        "Taxi Driver",
+        "Network",
+        "Rocky",
+        "Bound for Glory"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1360/1218772992_81cc8d017d.jpg",
+      "imageAttribution": "\"Fenceline to the Rockies\" by joiseyshowaa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This slasher movie, released in 1976, contains the following quote: I heard everyone leave. Its all over, huh? Well, you die and they put you in the ground. Such a shame. Such a pretty girl too. Too bad she was the one to end up in the box.",
+      "options": [
+        "Carrie",
+        "The Exorcist",
+        "Alice, Sweet Alice",
+        "Halloween"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/The_Mask_Murders_%28Alice%2C_Sweet_Alice%29_newspaper_advertisement.jpg",
+      "imageAttribution": "Pensacola News Journal / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is Rocky Balboas daytime occupation in the 1976 movie Rocky?",
+      "options": [
+        "Taxi driver",
+        "Salesman",
+        "Debt collector",
+        "Electrician"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/222/492810329_c4327a3be2_b.jpg",
+      "imageAttribution": "\"Waiting for debt collector\" by zhaffsky is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the destiny (not goal) of Damien Thorn in the 1976 movie The Omen?",
+      "options": [
+        "To find the fountain of youth",
+        "To invent a medicine that prolongs human life",
+        "To become President of the united States",
+        "To become the Antichrist"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51703534477_58a6f62a9c_b.jpg",
+      "imageAttribution": "\"Mind Control Frequencies\" by ₡ґǘșϯγ Ɗᶏ Ⱪᶅṏⱳդ is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What is the nickname of Dustin Hoffmans character in the 1976 thriller movie Marathon Man?",
+      "options": [
+        "Flash",
+        "Babe",
+        "Sugar",
+        "Twister"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3054/3012586430_ef750daaf5_b.jpg",
+      "imageAttribution": "\"EA booth-babes of Igromir 2008\" by Sergey Galyonkin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What legendary Hollywood actress portrayed Lady Marian in the 1976 movie Robin and Marian, starring Sean Connery as Robin Hood?",
+      "options": [
+        "Audrey Hepburn",
+        "Katharine Hepburn",
+        "Greta Garbo",
+        "Grace Kelly"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2630/3677047191_119fe97bae.jpg",
+      "imageAttribution": "\"Audrey Hepburn\" by ElizaPeyton is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What movie, released in 1976, is Alfred Hitchcocks final completed movie?",
+      "options": [
+        "Topaz",
+        "Family Plot",
+        "Frenzy",
+        "Torn Curtain"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4062/4433349332_5a0f2461ff_b.jpg",
+      "imageAttribution": "\"Family Plot with Snowdrops\" by D H Wright is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of character did director Martin Scorsese play in his 1976 movie Taxi Driver?",
+      "options": [
+        "Waiter",
+        "Salesman",
+        "Police officer",
+        "Passenger in the taxi"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Disability_passenger_loading_zone_and_wheelchair_accessible_taxi_Platform_10_Roma_Street_Station_Brisbane_P1110420.jpg",
+      "imageAttribution": "John Robert McPherson / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What year did the horror film “Carrie” first hit the movie theatres?",
+      "options": [
+        "1976",
+        "1973",
+        "1979",
+        "1977"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these nominated movies was the winner of the Oscar for Best Picture at the 48th Academy Award ceremony in 1976?",
+      "options": [
+        "Jaws",
+        "Dog Day Afternoon",
+        "One Flew Over the Cuckoos Nest",
+        "Barry Lyndon"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/One_Flew_Over_the_Cuckoo%27s_Nest_Logo.png",
+      "imageAttribution": "Warner Bros. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "With its vivid references to death, It would be hard to find a song more dark and haunting than the tune featured in the audio clip.  Which group recorded this hit back in 1976?",
+      "options": [
+        "Santana",
+        "Blue Öyster Cult",
+        "Steely Dan",
+        "Foghat"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Buck_Dharma_-_Blue_%C3%96yster_Cult_-_Wacken_Open_Air_2016.jpg",
+      "imageAttribution": "\"Buck Dharma - Blue Öyster Cult - Wacken Open Air 2016\" by Frank Schwichtenberg is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Actor Dax Shepard was born in 1977.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In 1977 William Friedkin released this remake of the 1953 French film Le Salaire de la Peur. Steve McQueen was the directors first choice for the film.",
+      "options": [
+        "Network",
+        "All the Presidents Men",
+        "Sorcerer",
+        "Cruising"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/111/288170952_ccaa29ecce_b.jpg",
+      "imageAttribution": "\"Sorcerer II\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1977, this beautiful French movie directed by Moshé Mizrahi won an Oscar.",
+      "options": [
+        "King of Hearts",
+        "The Bicycle Thief",
+        "Madame Rosa",
+        "All About My Mother"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7438/16276188847_04f1b3158f.jpg",
+      "imageAttribution": "\"'Madame Rosa' van Het Nationale Toneel #decorvandedag\" by e.coers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the 1977 movie Smokie and the Bandit, Burt Reynolds drove a black Ford Taurus.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Saturday Night Fever, a movie about the troubled Brooklyn youth, Toni Manero, helped to popularize disco music. In what year did the movie come out?",
+      "options": [
+        "1979",
+        "1978",
+        "1977",
+        "1976"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The actor who played the street performing mime in the movie The Conversation had his own TV show in 1977.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "What celebrated film director worked on the 1977 romantic comedy movie Annie Hall?",
+      "options": [
+        "Tim Burton",
+        "Martin Scorsese",
+        "Oliver Stone",
+        "Woody Allen"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Woody_Allen_at_the_Tribeca_Film_Festival.jpg",
+      "imageAttribution": "\"Woody Allen at the Tribeca Film Festival\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "What directed the 1977 movie Close Encounters of the Third Kind?",
+      "options": [
+        "Steven Spielberg",
+        "Ridley Scott",
+        "Alfred Hitchcock",
+        "Robert Zemeckis"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Steven_Spielberg_Masterclass_Cin%C3%A9math%C3%A8que_Fran%C3%A7aise_2_cropped.jpg",
+      "imageAttribution": "\"Steven Spielberg Masterclass Cinémathèque Française 2 cropped\" by Romain DUBOIS is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the highest rated science-fiction movie on the AFI Top 100 list?",
+      "options": [
+        "Close Encounters of the Third Kind",
+        "E.T. The Extra-Terrestrial",
+        "2001: A Space Odyssey",
+        "Star Wars (1977)"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Texte_Star_Wars.jpg",
+      "imageAttribution": "Céréales Killer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What year was the movie Billy Jack Goes to Washington released?",
+      "options": [
+        "1979",
+        "1976",
+        "1978",
+        "1977"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which actor played Buford T. Justice, the sheriff who was in hot pursuit of the Bandit in the 1977 film Smokey and the Bandit?",
+      "options": [
+        "Paul Newman",
+        "Tom Skerritt",
+        "Jackie Gleason",
+        "Dom DeLouise"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Publicity_photo_young_Jackie_Gleason.jpg",
+      "imageAttribution": "General Amusement Corporation / James Koll, photographer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these actors did not appear in Woody Allens 1977 comedy movie Annie Hall?",
+      "options": [
+        "Diane Keaton",
+        "Woody Allen",
+        "Jack Nicholson",
+        "Sigourney Weaver"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Jack_Nicholson_cropped_2010.jpg",
+      "imageAttribution": "Angela George at https://www.flickr.com/photos/sharongraphics/ (cropped by user:LeeGer) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "William Shatner starred in this 1977 movie about a vet investigating the mysterious deaths of some farm animals.",
+      "options": [
+        "Kingdom of The Spiders",
+        "Ants",
+        "Aberration",
+        "Arachnophobia"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5514/10061277193_d6f8e1bfdb.jpg",
+      "imageAttribution": "\"Kingdom of the Spiders #shatner\" by seamusiv is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Actress Susan Buckner portrayed which character from the 1978 movie Grease?",
+      "options": [
+        "Frenchie",
+        "Jan",
+        "Marty",
+        "Patty"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4033/4267754629_508bc5e742_b.jpg",
+      "imageAttribution": "\"Patti Boulaye Support for Africa event at the House of Commons London Lorraine Chase Nov 2001 018 Suit Lady ok\" by photographer695 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "At the 50th Academy Awards ceremony in 1978, this 1977 movie was the winner in the Best Picture category.",
+      "options": [
+        "The Goodbye Girl",
+        "Julia",
+        "Annie Hall",
+        "Star Wars"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7200/6880110212_0c0ff2a13c.jpg",
+      "imageAttribution": "\"Annie Hall (1977)\" by Susanlenox is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "George Clooney had a role in the 1978 movie Attack of the Killer Tomatoes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In 1978 William Friedkin directed The Brinks Job. The movie was based on the 1950 armed robbery of the Brinks Building in which almost $3 million was stolen. Where did the robbery take place?",
+      "options": [
+        "New York City, NY",
+        "Boston, MA",
+        "Pittsburgh, PA",
+        "Baltimore, MD"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5483/11754974206_0fb3f1f332_b.jpg",
+      "imageAttribution": "\"Cheers - Boston, MA\" by pauljohnson414 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the 1978 film Animal House, the guys from Delta stole the questions to what subject exam out of the trash dumpster?",
+      "options": [
+        "U.S. History",
+        "American Literature",
+        "Psychology",
+        "Calculus"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/165/438462769_5595b8b831_b.jpg",
+      "imageAttribution": "\"Parking space psychology\" by mskogly is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the 1978 movie Animal House, when the Delta boys scam Fawn Lebowitzs friends into going out with them to the Dexter Lake Club, Boon goes to the bar and orders drinks for himself and the other 7. What kind of drink did he order for the other 7 people in the group?",
+      "options": [
+        "Seven Cosmopolitans",
+        "Seven Rob Roys",
+        "Seven, Seven and 7s",
+        "Seven Carlings"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4523/23965599107_7fd794734b_b.jpg",
+      "imageAttribution": "\"Beyond Nashville - The Twisted Heart Of Country Music\" by Brett Jordan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the 1978 movie Grease, Danny Zuko, portrayed by John Travolta, falls in love with an innocent girl from Australia, named Sandy. What was Sandys last name?",
+      "options": [
+        "Mitchell",
+        "Jones",
+        "It was not revealed",
+        "Olsson"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5548/14193050404_e990371381_b.jpg",
+      "imageAttribution": "\"Suzanne Olsson DNA of God Project is an attempt to gather DNA from Biblical graves facing imminent destruction. www.rozabal.com\" by Author-The DNA of God Project is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In this 1978 film, Doctor Sam Loomis is the psychiatrist who takes care of Michael Myers at Smiths Grove-Warren County Sanitarium in Illinois.",
+      "options": [
+        "The Amityville Horror",
+        "Halloween",
+        "Dawn of the Dead",
+        "The Omen"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/21/34516998_1346ee7295_b.jpg",
+      "imageAttribution": "\"Halloween Pumpkin Designs, 1987\" by Joe Crawford (artlung) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year did Hanna-Barbera produce a Godzilla cartoon series?",
+      "options": [
+        "1974",
+        "1964",
+        "1978",
+        "1968"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Oliver Stone received his first Academy Award for Best Writing, Screenplay Based on Material from Another Medium for this 1978 movie.",
+      "options": [
+        "JFK",
+        "Midnight Express",
+        "Platoon",
+        "Wall Street"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7175/6546876563_ccd7f348b4_b.jpg",
+      "imageAttribution": "\"B-52G 59-2584 Midnight Express\" by Clemens Vasters is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The 1978 comedy Animal House was written by Chris Miller, Harold Ramis and Douglas Kenney. Ramis became a well known director. Miller appeared in the movie with a bit part credited as Hardbar.” Kenney; however, had a more prominent role. What character did Kenney portray in the movie?",
+      "options": [
+        "Neidermeyer",
+        "Hoover",
+        "Stork",
+        "Marmalarde"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Black-necked_Stork_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_04.jpg",
+      "imageAttribution": "Tisha Mukherjee / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The 1978 movie Halloween is set in the real town of Haddonfield, NJ.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The majority of filming for the 1978 comedy Animal House was done at what major US university?",
+      "options": [
+        "Faber College",
+        "University of Oregon",
+        "UCLA",
+        "Ohio State University"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1220/1417457829_8f86a8722d_b.jpg",
+      "imageAttribution": "\"University of Oregon/Oregon State University track and field meet, 1966\" by gbaku is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The movie Kramer vs Kramer was released in 1978.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "This artist began his 1978 hit featured in the audio clip with the opening line: I saw a werewolf with a Chinese menu in his hand walking through the streets of Soho in the rain. He was looking for the place called Lee Ho Fooks, going to get a big dish of beef chow mein.",
+      "options": [
+        "Andrew Gold",
+        "Todd Rundgren",
+        "Warren Zevon",
+        "Randy Newman"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3212/2681472499_f6b281fed9_b.jpg",
+      "imageAttribution": "\"Warren Zevon: Warwolves of London Again\" by RiverRatt3 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This quote is from what 1978 cult favorite? Fat, drunk and stupid is no way to go through life son.",
+      "options": [
+        "Animal House",
+        "American Graffiti",
+        "Revenge of the Nerds",
+        "Porkys"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2129/1499314846_f9961501fa_b.jpg",
+      "imageAttribution": "\"Animal House - Poster for the 7th Street Theatre\" by ralphhogaboom is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Tim Matheson, famous for playing Otter in the 1978 comedy Animal House, voiced which one of these cartoon characters?",
+      "options": [
+        "Boo-Boo in Yogi Bear",
+        "Jace in Space Ghost",
+        "Zandor in The Herculoids",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/WonderCon_2012_-_Zan%2C_Gleek%2C_and_Space_Ghost_%286873504792%29.jpg",
+      "imageAttribution": "\"File:WonderCon 2012 - Zan, Gleek, and Space Ghost (6873504792).jpg\" by The Conmunity - Pop Culture Geek from Los Angeles, CA, USA is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1978 movie received the Oscar for Best Picture at the 51st Academy Awards ceremony?",
+      "options": [
+        "Coming Home",
+        "Midnight Express",
+        "Heaven Can Wait",
+        "The Deer Hunter"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7160/6493252359_c3b5000f16_b.jpg",
+      "imageAttribution": "\"deer hunter\" by brdonovan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What actress won the Academy Award for Best Actress for her performance in the 1978 drama movie Coming Home?",
+      "options": [
+        "Maggie Smith",
+        "Barbra Streisand",
+        "Jane Fonda",
+        "Sophia Loren"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2230/2072038764_db7e882887_b.jpg",
+      "imageAttribution": "\"Jane Fonda\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

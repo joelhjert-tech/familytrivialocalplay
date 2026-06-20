@@ -1,0 +1,430 @@
+{
+  "id": "swedish-history",
+  "title": "Swedish History",
+  "description": "Guess famous people, places, symbols, and events from Swedish history.",
+  "category": "History",
+  "questions": [
+    {
+      "question": "Which Viking Age object is shown?",
+      "options": [
+        "Runestone",
+        "Crown",
+        "Longcase clock",
+        "Cannon"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/swedish-history/runestone.svg"
+    },
+    {
+      "question": "Which Swedish king is shown?",
+      "options": [
+        "Gustav Vasa",
+        "Karl XII",
+        "Gustav III",
+        "Olof Skötkonung"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/swedish-history/gustav-vasa.svg"
+    },
+    {
+      "question": "Which historic Swedish ship is shown?",
+      "options": [
+        "Götheborg",
+        "Vasa",
+        "Tre Kronor",
+        "HMS Gotland"
+      ],
+      "correctIndex": 1,
+      "category": "Swedish History",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/swedish-history/vasa-ship.svg"
+    },
+    {
+      "question": "Which Swedish queen is shown?",
+      "options": [
+        "Queen Kristina",
+        "Queen Silvia",
+        "Queen Ulrika Eleonora",
+        "Queen Margareta"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/swedish-history/queen-kristina.svg"
+    },
+    {
+      "question": "Which Swedish castle is shown?",
+      "options": [
+        "Gripsholm Castle",
+        "Kalmar Castle",
+        "Drottningholm Palace",
+        "Örebro Castle"
+      ],
+      "correctIndex": 1,
+      "category": "Swedish History",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/swedish-history/kalmar-castle.svg"
+    },
+    {
+      "question": "Which historical Swedish crown symbol is shown?",
+      "options": [
+        "The Three Crowns",
+        "The Lion of Göta",
+        "The Northern Star",
+        "The Vasa Sheaf"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/swedish-history/three-crowns.svg"
+    },
+    {
+      "question": "Which Swedish warship disaster is shown?",
+      "options": [
+        "The sinking of Vasa",
+        "The Battle of Narva",
+        "The Battle of Poltava",
+        "The Stockholm Bloodbath"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/swedish-history/vasa-sinking.svg"
+    },
+    {
+      "question": "Which Swedish king is shown?",
+      "options": [
+        "Gustav Vasa",
+        "Karl XII",
+        "Erik XIV",
+        "Magnus Ladulås"
+      ],
+      "correctIndex": 1,
+      "category": "Swedish History",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/swedish-history/karl-xii.svg"
+    },
+    {
+      "question": "Which Swedish historical event is shown?",
+      "options": [
+        "The Stockholm Bloodbath",
+        "The Midsummer Crisis",
+        "The March Across the Belts",
+        "The Battle of Lund"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/swedish-history/stockholm-bloodbath.svg"
+    },
+    {
+      "question": "Which medieval Swedish figure is shown?",
+      "options": [
+        "Heliga Birgitta",
+        "Queen Kristina",
+        "Karin Månsdotter",
+        "Ebba Brahe"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/swedish-history/heliga-birgitta.svg"
+    },
+    {
+      "question": "Which Swedish invention is shown?",
+      "options": [
+        "The safety match",
+        "The zipper",
+        "The dynamite stick",
+        "The Celsius thermometer"
+      ],
+      "correctIndex": 2,
+      "category": "Swedish History",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/swedish-history/dynamite.svg"
+    },
+    {
+      "question": "Which Swedish scientist is shown?",
+      "options": [
+        "Carl Linnaeus",
+        "Alfred Nobel",
+        "Anders Celsius",
+        "Gustaf Dalén"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/swedish-history/carl-linnaeus.svg"
+    },
+    {
+      "question": "Which Swedish inventor is shown?",
+      "options": [
+        "Alfred Nobel",
+        "Christopher Polhem",
+        "Gustaf Dalén",
+        "Sven Wingquist"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/swedish-history/alfred-nobel.svg"
+    },
+    {
+      "question": "Which Swedish historical building is shown?",
+      "options": [
+        "Stockholm City Hall",
+        "Uppsala Cathedral",
+        "Riddarholmen Church",
+        "Lund Cathedral"
+      ],
+      "correctIndex": 1,
+      "category": "Swedish History",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/swedish-history/uppsala-cathedral.svg"
+    },
+    {
+      "question": "Which Swedish historical city is shown?",
+      "options": [
+        "Visby",
+        "Uppsala",
+        "Sigtuna",
+        "Lund"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/swedish-history/visby-wall.svg"
+    },
+    {
+      "question": "Which Swedish era is shown?",
+      "options": [
+        "The Viking Age",
+        "The Age of Liberty",
+        "The Great Power Era",
+        "The Industrial Age"
+      ],
+      "correctIndex": 2,
+      "category": "Swedish History",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/swedish-history/great-power-era.svg"
+    },
+    {
+      "question": "Which Swedish king is shown?",
+      "options": [
+        "Gustav II Adolf",
+        "Gustav III",
+        "Karl XI",
+        "Fredrik I"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/swedish-history/gustav-ii-adolf.svg"
+    },
+    {
+      "question": "Which Swedish royal palace is shown?",
+      "options": [
+        "Drottningholm Palace",
+        "Gripsholm Castle",
+        "Rosersberg Palace",
+        "Tullgarn Palace"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/swedish-history/drottningholm-palace.svg"
+    },
+    {
+      "question": "Which Swedish historical mining place is shown?",
+      "options": [
+        "Falun Copper Mine",
+        "Kiruna Mine",
+        "Sala Silver Mine",
+        "Bergslagen Ironworks"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/swedish-history/falun-copper-mine.svg"
+    },
+    {
+      "question": "Which Swedish historical document is shown?",
+      "options": [
+        "The Instrument of Government",
+        "The Treaty of Roskilde",
+        "The Västgöta Law",
+        "The Kalmar Union Charter"
+      ],
+      "correctIndex": 2,
+      "category": "Swedish History",
+      "difficulty": "Hard",
+      "timeLimit": 30,
+      "image": "/assets/questions/swedish-history/vastgota-law.svg"
+    },
+    {
+      "question": "Which historical union is shown?",
+      "options": [
+        "The Kalmar Union",
+        "The Hanseatic League",
+        "The Nordic Council",
+        "The Swedish Empire"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/swedish-history/kalmar-union.svg"
+    },
+    {
+      "question": "Which Swedish king is shown?",
+      "options": [
+        "Gustav III",
+        "Karl XII",
+        "Gustav Vasa",
+        "Oscar II"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/swedish-history/gustav-iii.svg"
+    },
+    {
+      "question": "Which Swedish historical event is shown?",
+      "options": [
+        "The assassination of Gustav III",
+        "The Battle of Narva",
+        "The founding of Stockholm",
+        "The Dacke War"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Hard",
+      "timeLimit": 30,
+      "image": "/assets/questions/swedish-history/gustav-iii-opera.svg"
+    },
+    {
+      "question": "Which Swedish rebellion is shown?",
+      "options": [
+        "The Dacke War",
+        "The Engelbrekt Rebellion",
+        "The Dalecarlian Rebellion",
+        "The Scanian War"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Hard",
+      "timeLimit": 30,
+      "image": "/assets/questions/swedish-history/dacke-war.svg"
+    },
+    {
+      "question": "Which Swedish city founder is shown?",
+      "options": [
+        "Birger Jarl",
+        "Gustav Vasa",
+        "Magnus Ladulås",
+        "Olof Skötkonung"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/swedish-history/birger-jarl.svg"
+    },
+    {
+      "question": "Which Swedish historical battle is shown?",
+      "options": [
+        "The Battle of Narva",
+        "The Battle of Poltava",
+        "The Battle of Lund",
+        "The Battle of Breitenfeld"
+      ],
+      "correctIndex": 1,
+      "category": "Swedish History",
+      "difficulty": "Hard",
+      "timeLimit": 30,
+      "image": "/assets/questions/swedish-history/battle-of-poltava.svg"
+    },
+    {
+      "question": "Which Swedish historical battle is shown?",
+      "options": [
+        "The Battle of Lund",
+        "The Battle of Narva",
+        "The Battle of Lützen",
+        "The Battle of Svensksund"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Hard",
+      "timeLimit": 30,
+      "image": "/assets/questions/swedish-history/battle-of-lund.svg"
+    },
+    {
+      "question": "Which Swedish historical period is shown?",
+      "options": [
+        "The Age of Liberty",
+        "The Viking Age",
+        "The Great Power Era",
+        "The Romantic Era"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Hard",
+      "timeLimit": 30,
+      "image": "/assets/questions/swedish-history/age-of-liberty.svg"
+    },
+    {
+      "question": "Which Swedish royal dynasty symbol is shown?",
+      "options": [
+        "The Vasa sheaf",
+        "The Bernadotte bridge",
+        "The Sture shield",
+        "The Bjälbo lion"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/swedish-history/vasa-sheaf.svg"
+    },
+    {
+      "question": "Which Swedish historical transition is shown?",
+      "options": [
+        "Sweden changes from left-hand to right-hand traffic",
+        "Sweden joins the Kalmar Union",
+        "Sweden adopts the crown as symbol",
+        "Sweden builds the Vasa ship"
+      ],
+      "correctIndex": 0,
+      "category": "Swedish History",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/swedish-history/right-hand-traffic.svg"
+    }
+  ],
+  "subcategory": "History",
+  "theme": "Sweden"
+}

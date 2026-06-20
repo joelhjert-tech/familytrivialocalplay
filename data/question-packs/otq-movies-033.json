@@ -1,0 +1,622 @@
+{
+  "id": "otq-movies-033",
+  "title": "Movies — Pack 33",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Can you name the movie from which this line is taken? What you have done is a felony for which you could be issued a fine or time in a state correctional facility.",
+      "options": [
+        "Cops",
+        "How High",
+        "Friday",
+        "The Cable Guy"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/483/19742436580_6cccecbdca_b.jpg",
+      "imageAttribution": "\"Cable guy\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Captain Tupolev, played by Stellan Skarsgard in the movie The Hunt for Red October, is commander of what Soviet submarine?",
+      "options": [
+        "Kanavelov",
+        "Andropov",
+        "Gringov",
+        "Grishin"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Carl Cody is captured in what facility at LAX, and what does he claim his profession to be?",
+      "options": [
+        "In a bar at the airport, a bartender",
+        "On nearby Century Blvd., a male temptress",
+        "In a Mens room at the airport, a businessman",
+        "Cargo City section of the airport, a ramp services personnel"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/A_PATHWAY_TO_FREEDOM-_RESCUE_AND_REFUGE_FOR_SEX_TRAFFICKING_VICTIMS_%28IA_gov.gpo.fdsys.CHRG-114hhrg94608%29.pdf",
+      "imageAttribution": "Committee on Foreign Affairs / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Cast adrift with his loyal officers, the corpulent Captain swears vengeance and prophetically promises to see Christian hanged by the neck for his actions. Name this historically inaccurate Oscar winner.",
+      "options": [
+        "All Quiet on the Western Front",
+        "Ben Hur",
+        "Mutiny on the Bounty",
+        "The Sea Wolf"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7514/15933818577_611b641615_b.jpg",
+      "imageAttribution": "\"1962 Mutiny On The Bounty Movie Advertisement Life Magazine December 21 1962\" by SenseiAlan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Catcher Jake Taylor, played by Tom Berenger in Major League, was a former All Star for what Major League team according to team management?",
+      "options": [
+        "Chicago White Sox",
+        "New York Yankees",
+        "Cleveland Indians",
+        "Boston Red Sox"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2018/2349874101_661f711f3e.jpg",
+      "imageAttribution": "\"Boston Red Sox players in Hot Springs, Arkansas, for Spring Training\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Chances boss, played by Robert Downey Sr. , informs Chance that hes decided to let John Vukovich work with him.  Chance seems less than enthusiastic about this proposal, so Downey,Sr., true to his pencil neck form, tells Chance that hes welcome to fill out a:",
+      "options": [
+        "A Form 19, listing all the reasons Chance would rather not work with Vukovich. (input would be kept strictly confidential)",
+        "A Request for Case Reassignment, which would effectively separate Chance and Vukovich, but would also effectively take chance off the case!",
+        "Form23-A subpart 119-c, and request a transfer to the West Valley Branch office",
+        "A witness of non-disclosure form, submitted in triplicate to Headquarters."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Robert_Downey_Sr._in_2016_%28cropped%29.png",
+      "imageAttribution": "Wdixon / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Charlton Heston, who starred in Ben Hur and the Ten Commandments, also appeared in a war film about a Norman knight who falls for a village girl. What was the film?",
+      "options": [
+        "The Dark Tower",
+        "De Le Creux",
+        "The Warlord",
+        "The Vikings"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/The_Warlord_2016.jpg",
+      "imageAttribution": "Brandon Oliver / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Chet Ripley",
+      "options": [
+        "Weird Science",
+        "Nate and Hayes",
+        "The Great Outdoors",
+        "Uncle Buck"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/John_Candy_and_Dan_Aykroyd_during_production_of_The_Great_Outdoors.jpg",
+      "imageAttribution": "Guywelch2000 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Chris Tucker makes a cameo appearance in the film Next Friday.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Chris friend Brenda threatens to spike her stepmother’s drink with what toxin in the comedy Adventures in Babysitting?",
+      "options": [
+        "Windex",
+        "Pine Sol",
+        "Clorox",
+        "Drano"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4147/5014914349_696896c067_b.jpg",
+      "imageAttribution": "\"Drano Lake Salmon Fishing\" by USFWS Headquarters is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Clark Wilhelm Griswold, Jr.",
+      "options": [
+        "Mr. Mom",
+        "Vacation",
+        "The Great Outdoors",
+        "Ferris Buellers Day Off"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/58/200700360_2a589c88ab_b.jpg",
+      "imageAttribution": "\"Vacation\" by Яick Harris is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Clint Eastwood considered this director his teacher and  dedicated his movie Unforgiven to him.",
+      "options": [
+        "Don Siegel",
+        "Sam Peckinpah",
+        "Gore Verbinski",
+        "Michael Gondry"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Tri-City_Drive-In_Ad_-_29_February_1956%2C_Loma_Linda%2C_CA.jpg",
+      "imageAttribution": "Allied Artists Pictures / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Coach Herb Brooks tragically lost his life after the filming of the movie Miracle, in which he was a consultant.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Colin Farrell turned down the role of Hannibal King in Blade Trinity.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Complete the following dialogue from Blazing Saddles: Harriet Johnson, town school teacher, is preparing to read a public letter she wrote on behalf of the townspeople to Governor LePetomaine to complain about his choice of sheriff. [Harriet Johnson reads her letter to the Governor] Harriet Johnson: [quietly] To the honorable William J. LePetomaine, Governor... Townspeople: Louder! We cant hear you! Harriet Johnson: Forgive me. _______________________________.",
+      "options": [
+        "Im terribly upset.",
+        "Im not used to public speaking.",
+        "Im not very good with speeches.",
+        "I have a cold."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Sources_of_effectiveness_in_public_speaking%3B_psychological_principles_practically_used_in_developing_ability_to_speak_%28IA_cu31924027188147%29.pdf",
+      "imageAttribution": "Neil, Charles Edmund, 1871-1930 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Complete the following dialogue from the film Blazing Saddles which takes place when Bart and Jim make a quick getaway from Hedley Lamarrs villain talent search once it is discovered that Bart is black: Taggart: [shouting] Well head them off at the pass! Hedley Lamarr: Head them off at the pass? ___________. [Lamarr shoots his foot]",
+      "options": [
+        "What are you talking about?",
+        "I hate that cliche!",
+        "Be still Taggart! Be still!",
+        "What pass?"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2748/5728108255_69f513c34a_b.jpg",
+      "imageAttribution": "\"day 015.\" by H o l l y. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Complete the following dialogue from the movie Stripes: Sergeant Hulka: We got a full day ahead of us. Were gonna start out with a five-mile run. [Soldiers groan] John Winger: I know that Im speaking for the entire platoon when I say this run should be postponed until this platoon is better rested. Sergeant Hulka: Well, Ill tell you what, soldier. Lets make it ____ miles.",
+      "options": [
+        "15",
+        "10",
+        "50",
+        "20"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Complete the following line delivered by Winger when his girlfriend walks out the door after breaking up with him in the movie Stripes: John Winger: You cant go! _________________!",
+      "options": [
+        "What am I gonna do with all your shoes!",
+        "I love you!",
+        "Wholl pay the rent?",
+        "All the plants are gonna die!"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Argosy_All-Story_Weekly_1924-05-17.pdf",
+      "imageAttribution": "Various authors / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Complete the following line from the film Stripes: Captain Stillman: [talking to himself; looking through binoculars, spying on female soldiers taking showers] Oh, God, I wish I was a ______.",
+      "options": [
+        "loofah",
+        "fly on the wall",
+        "scrub brush",
+        "woman"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3834/12561460075_b00c406d77_b.jpg",
+      "imageAttribution": "\"Custom Stripes (2) By Alang7™\" by Alang7™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Complete the following quote from Blazing Saddles: [Taggart spots Bart and Charlie sinking into quicksand] Taggart: Oh, s**t. Quicksand! Goddang, now we are in trouble. Lyle, get your ropes.... [Lyle lassos (item(s) in question) out of the quicksand] Taggart: Dang, that was lucky. Doggone near lost _________________.",
+      "options": [
+        "a full days work.",
+        "two track-layers.",
+        "a four hundred dollar handcar.",
+        "a team of horses."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Side_Kick2.JPG",
+      "imageAttribution": "Druyts.t / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Complete the lyrics of the theme song of the TV show The Rebel: ______________________Was a rebel, he roamed through the west.   He got fighting mad, this rebel lad.  He was panther quick, and leather tough and he knew when hed been pushed enough.",
+      "options": [
+        "Pahoo Cockiewah",
+        "Sundance",
+        "Johnny Yuma",
+        "Jock Mahoney"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51389560752_671f9ded10_b.jpg",
+      "imageAttribution": "\"Johnny Cash Express\" by A Guy Named Nyal is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Complete the name of Ron Whites first solo one-hour comedy special: They Call Me _____ _____.",
+      "options": [
+        "Tater Salad",
+        "Your Excellency",
+        "Mr. White",
+        "Johnnie Walker"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4099/4761266549_391f25104f_b.jpg",
+      "imageAttribution": "\"Mmm...grilled burger and tater salad\" by jeffreyw is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Complete the note the kids leave with the babysitters body in the movie Dont Tell Mom the Babysitters Dead: ____________________ inside. Died of natural causes.",
+      "options": [
+        "The babysitter is",
+        "Our mother is",
+        "We dont know who is",
+        "Nice old lady"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3487/3186289752_a23bda7d99_b.jpg",
+      "imageAttribution": "\"Save-the-Dates: Nice Old Lady Handwriting\" by LizSullivan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Complete the words, delivered by Kenickie in the movie Grease: I was lugging boxes at .............. .",
+      "options": [
+        "Frosty Palace",
+        "Franks garage",
+        "Five and dime store",
+        "Bargain City"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1544/23842625104_39bf6da54d_b.jpg",
+      "imageAttribution": "\"Bargain City Resale Shop\" by pasa47 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Complete the words, said by nurse Wilkins in the movie Grease: Its the first day of school and already my ........................ is missing.",
+      "options": [
+        "thermometer",
+        "castor oil",
+        "band aids",
+        "cigarettes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/92/246302724_711cf811fe_b.jpg",
+      "imageAttribution": "\"University College London, by William Wilkins\" by stevecadman is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Complete these lyrics from the song Summer Nights, featured on the soundtrack of the movie Grease: Took her bowling in the arcade, We went strolling, drank lemonade, We made out, under the dock, We stayed out until ..................",
+      "options": [
+        "9 oclock",
+        "it was dawn",
+        "10 oclock",
+        "midnight"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Corruption scandals and false allegations affect a New York City policeman and his family in Pride and Glory. It stars Edward Norton, Colin Farrell and this great actor from Seinfeld.”",
+      "options": [
+        "Reni Santoni",
+        "Jon Voight",
+        "Gene Hackman",
+        "Wayne Knight"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Cute little Gertie from E. T.  was no where in evidence when this actress played a evil Lolita who seduces her friends dad, kills the mother and tries to frame her  friend  for murder.  What actress is  Poison Ivy?",
+      "options": [
+        "Tatum ONeil",
+        "Sara Gilbert",
+        "Brooke Shields",
+        "Drew Barrymore"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Drew_Barrymore_Berlin_2014.jpg",
+      "imageAttribution": "\"Drew Barrymore Berlin 2014\" by www.GlynLowe.com from Hamburg, Germany is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Daniel Radcliffe was offered the lead role in Eragon.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Danny Zuko, one of the main characters in the movie Grease, received a lettermans sweater  for which sport?",
+      "options": [
+        "Basketball",
+        "Baseball",
+        "Wrestling",
+        "Track"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8464/8138936582_0361e02d84_b.jpg",
+      "imageAttribution": "\"Flooding on the tracks north of MNR's Garrison Station - different direction\" by MTAPhotos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Darth Vader dies in Star Wars: Episode VI - Return of the Jedi.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Darth Vader has children.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Darth Vader is Luke Skywalkers father.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Darth Vader only had one child.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "David Letterman screen tested for the role of Ted Striker in the movie Airplane!, ultimately played by Robert Hays.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Dax Shepard was a child actor.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Dead Mans Party was a modest hit for this new wave band, known for their Halloween concerts and horror genre image which tended to be more off-beat than scary.",
+      "options": [
+        "Wall of Voodoo",
+        "Oingo Boingo",
+        "Talking Heads",
+        "Bow Wow Wow"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Danny_Elfman_%28Oingo_Boingo%29_Hagstr%C3%B6m_Kent_II_guitar%2C_HRC_Montr%C3%A9al.jpg",
+      "imageAttribution": "\"Danny Elfman (Oingo Boingo) Hagström Kent II guitar, HRC Montréal\" by Doug Tammany is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Del Griffith",
+      "options": [
+        "Class Reunion",
+        "Uncle Buck",
+        "Ferris Buellers Day Off",
+        "Planes, Trains  Automobiles"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6116/6351577842_047c1bcee8_b.jpg",
+      "imageAttribution": "\"Planes, Trains & Automobiles\" by anarchosyn is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Denzel Washington and LL Cool J were considered for the role of Blade in the movie trilogy of the same name.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Denzel Washington has a son who signed to play with the New Orleans Saints.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Denzel Washington is named after his father who was in turn named after the doctor who had delivered him.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Denzel Washington turned down both the roles of Detective David Mills in Se7en and Cinque in Amistad.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Denzel Washington was banned from watching movies as a child.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Denzel Washingtons parents divorced when he was five years old.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Despite all their knowledge about vampires, the Frog Brothers have never staked a vampire before meeting Sam and Michael. What is the name of the first vampire the Frog Brothers kill in the film The Lost Boys?",
+      "options": [
+        "Dwayne",
+        "Marko",
+        "David",
+        "Paul"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Prilep_from_Towers_of_Marko.jpg",
+      "imageAttribution": "\"Prilep from Towers of Marko\" by Prince Roy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Despite its name, the movie Sweet Home Alabama was actually filmed in many small towns in Louisiana.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Destry Rides Again was a comedy/western/love story that featured Marlene Dietrich, Mischa Auer, Brian Donleavy, and Billy Gilbert. Who played the title character?",
+      "options": [
+        "Henry Fonda",
+        "Humphrey Bogart",
+        "Jack Carson",
+        "James Stewart"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2323/1539482344_3f9919b4bd_b.jpg",
+      "imageAttribution": "\"James Stewart\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Did Colonel Billy Mitchell appear in a Walt Disney full length animated film?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did Dom DeLuise have a role in the movie Blazing Saddles?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did Godzilla ever appear in a film with another famous Japanese movie monster called Gamera?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

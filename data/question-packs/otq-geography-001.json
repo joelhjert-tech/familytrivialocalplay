@@ -1,0 +1,676 @@
+{
+  "id": "otq-geography-001",
+  "title": "Geography — Pack 1",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "New Guinea is the most linguistically diverse area in the world. Approximately how many separate languages are spoken there?",
+      "options": [
+        "80",
+        "20",
+        "650",
+        "1000"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "The Jewel Tower, built in 1366, is physically separated from the Palace of Westminster in London.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "In 1643, a Native American uprising killed this unauthorized Puritan preacher of a dissident church discussion group, and pioneer in Rhode Island and the Bronx.",
+      "options": [
+        "Peter Cooper",
+        "Richard Morris",
+        "Anne Hutchinson",
+        "Roger Williams"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Ann-Hutchinson-Guest-2009-May-29-no5.jpg",
+      "imageAttribution": "\"Ann-Hutchinson-Guest-2009-May-29-no5\" by Jeffrey Scott Longstaff is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The Old Royal Observatory, which is a part of the National Maritime Museum in London, was built in what year?",
+      "options": [
+        "1675",
+        "1765",
+        "1567",
+        "1657"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which was the seat of colonial government in Maryland until 1708?",
+      "options": [
+        "Annapolis",
+        "Port Tobacco",
+        "Baltimore",
+        "St. Mary’s City"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52185073207_c712eb9ed8_b.jpg",
+      "imageAttribution": "\"st marys city walk\" by scott1346 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1728, he became the first person to sail into the Arctic Ocean and proved that Asia and North America are not joined by land.",
+      "options": [
+        "Cook",
+        "Bering",
+        "Scott",
+        "Peary"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Vitus_Bering_Reconstruction_%28cropped%29.jpg",
+      "imageAttribution": "Институт Археологии РАН (Institute of Archaeology in Russian Academy of Sciences) / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This oldest house in The Bronx, build in 1748, is New York Citys first house museum, operated since 1897 as a public museum by The National Society of Colonial Dames in the State of New York.",
+      "options": [
+        "Valerian House",
+        "Van Cortlandt House",
+        "Throgs Neck",
+        "Fordam Arms"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Van-cortland-house-bronx.JPG",
+      "imageAttribution": "Dmadeo / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "The Mason Dixon Line is a demarcation line surveyed between 1763 and 1767 by Charles Mason and Jeremiah Dixon to determine what?",
+      "options": [
+        "The boundary between the confederacy and the union",
+        "The boundary between the slave states and free states",
+        "The boundary between Maryland and Pennsylvania",
+        "The boundary between southern colonies and northern colonies"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8016/7511184082_5b05dc150c.jpg",
+      "imageAttribution": "\"The Beaver map (1715)\" by Toronto Public Library Special Collections is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What sea captain claimed British possession of the eastern part of Australia in 1770 naming it New South Wales?",
+      "options": [
+        "James Cook",
+        "Horatio Nelson",
+        "Cuthbert Collingwood",
+        "Arthur Phillip"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3689/9725249403_bac1a1b9b6_b.jpg",
+      "imageAttribution": "\"Capitan James Cook\" by MEDIODESCOCIDO is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Did the 13 colonies declare their independence in 1776?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1776, 400 British and Hessian troops land in The Bronx.  A group of 400 American troops held them off while Washington got the main army away safely.  What was this battle called ?",
+      "options": [
+        "The Battle of Pells Point",
+        "The Battle of Throgs Neck",
+        "The Battle of Eastchester",
+        "The Battle of The Bronx"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Pell%27s_point2.JPG",
+      "imageAttribution": "Samuel Lewis / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What river encountered during the Lewis and Clark expedition (1804-1806) flows directly into the Pacific Ocean between Washington and Oregon?",
+      "options": [
+        "Missouri",
+        "Snake",
+        "Columbia",
+        "Colorado"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/50188969498_4c97ab16af_b.jpg",
+      "imageAttribution": "\"Sunrise Columbia River, Oregon\" by Bonnie Moreland (free images) is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This volcano, located on the island of Sumbawa, erupted in 1815, generally regarded as the largest volcanic eruption in recorded history. The eruption killed thousands, and changed global climatic patterns.",
+      "options": [
+        "Merapi",
+        "Krakatau",
+        "Mandiri",
+        "Tambora"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Mount_Tambora_Volcano%2C_Sumbawa_Island%2C_Indonesia.jpg",
+      "imageAttribution": "This image was taken by the NASA Expedition 20 crew. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 1838 the Federal Indian Removal Policy was forced into effect by The Treaty of New Echota. Twenty Cherokee Indians, none elected officials of the Cherokee Nation, signed over all Cherokee Territory east of the Mississippi for five million dollars. The Cherokee Indians were then forced to march from their home in the mountain of North Carolina to Okalahoma. This journey became know by what name?",
+      "options": [
+        "Journey of No Return",
+        "Trail of Tears",
+        "Cherokee Death March",
+        "March of Sorrow"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Trail_of_tears_o-r_coopertown_TN.jpg",
+      "imageAttribution": "Volunteer Politics / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Edgar Allen Poe wrote this famous poem in The Bronx in 1846.",
+      "options": [
+        "Call Me Ishmal",
+        "Our American War",
+        "Annabel Lee",
+        "Hiawatha"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Annabel_Lee_fair_copy_Poe_1849.jpg",
+      "imageAttribution": "Edgar Allan  Poe, \"Annabel Lee\", 1849 fair copy. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What event related to the Niagara Falls occurred on March 29th 1848?",
+      "options": [
+        "The flow of water over both falls stopped to the point where people could walk around the riverbed.",
+        "The flow of water was stopped completely over the American Falls.",
+        "The waterfalls were named",
+        "A third, much smaller waterfall was discovered."
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Niagara_watervallen_canada.jpg",
+      "imageAttribution": "Quistnix / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Victoria Falls is one of the most spectacular waterfalls in the world. The falls are named after Queen Victoria by David Livingstone, the explorer who visited them in 1855. The falls are 128 m (420 ft) high and are situated on this river.",
+      "options": [
+        "Zambezi",
+        "Congo",
+        "Gambia",
+        "Orange"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/2_locals_in_a_canoe_in_the_Zambezi_river.jpg",
+      "imageAttribution": "Someone35 / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Around the year 1859, Jean-François Blondin crossed the gorge below Niagara Falls on a tightrope 1100 feet (335 m) long, 160 feet (50 m) above the water. He made this accomplishment several times including which of the following theatrical variations?",
+      "options": [
+        "All of these",
+        "He carried his manager on his back.",
+        "He sat down midway while he cooked and ate an omelette.",
+        "He was blindfolded."
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1860 South Carolina became the first state to secede from the Union.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "Who was Shinsengumi Commander from 1863 to 1868?",
+      "options": [
+        "Nagakura Shinpachi",
+        "Harada Sanosuke",
+        "Tōdō Heisuke",
+        "Kondō Isami"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4135/4913535412_7dec260478_b.jpg",
+      "imageAttribution": "\"A statue of Kondō Isami 近藤勇像\" by Urawa Zero is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What year did Colorado become a state?",
+      "options": [
+        "1876",
+        "1796",
+        "1896",
+        "1776"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these describes best the location of the volcanic island of Krakatau (sometimes erroneously called Krakatoa), which had a well-known and devastating eruption on August 23, 1883?",
+      "options": [
+        "West of New Guinea",
+        "East of Java",
+        "Between Java and Sumatra",
+        "Off the coast of Borneo"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/1801_Cary_Map_of_the_East_Indies_and_Southeast_Asia_%28_Singapore%2C_Borneo%2C_Sumatra%2C_Java%2C_Philippines%29_-_Geographicus_-_EastIndies-cary-1801.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The first college in The Bronx, known as this today, was built in 1884.",
+      "options": [
+        "Mercy College",
+        "Manhattan College",
+        "Fordham University",
+        "Lehman College"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Fordham_University_Keating_Hall.JPG",
+      "imageAttribution": "Chriscobar / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "From 1888-1889, American traders Simon and Thomas Metcalfe brought some men from Manila to the Western Hemisphere. Which state did they bring them to?",
+      "options": [
+        "California",
+        "Mexico",
+        "Oregon",
+        "Alaska"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Parque_estatal_Chugach%2C_Alaska%2C_Estados_Unidos%2C_2017-08-22%2C_DD_94.jpg",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This countrys national holidays include: - Independence Day, 10 December (date of independence from Spain, 1898) - 20 May (independence from US administration, 1902) - Rebellion Day 26 July (1953)",
+      "options": [
+        "Chile",
+        "Cuba",
+        "Mexico",
+        "Palestine"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3730/32451193790_d807e943b1_b.jpg",
+      "imageAttribution": "\"Cuba\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1899, this  world famous institution was opened in The Bronx.",
+      "options": [
+        "Columbia University",
+        "The U.S. Olympic Hall of Fame",
+        "The Bronx Zoo",
+        "The American Hall of Fame"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Stavenn_Bronx_Zoo_00.jpg",
+      "imageAttribution": "Stavenn / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "On October 24, 1901, Annie Edson Taylor became the first person to go over the Niagara Falls in a barrel as a publicity stunt. How old was she at the time?",
+      "options": [
+        "63",
+        "23",
+        "43",
+        "33"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "The self-governed region of the Holy Mountain is considered part of the Greek state according to a decree passed in what year?",
+      "options": [
+        "1910",
+        "1913",
+        "1925",
+        "1999"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "On May 5, 1920 two Italian-Americans, Nicola Sacco and Bartolomeo Vanzetti, were arrested, tried, and executed for the April 15, 1920 murders of a South Braintree paymaster and security guard and theft of the payroll. What did Sacco give as his alibi?",
+      "options": [
+        "He was in Plymouth peddling fish at the time.",
+        "He was visiting friends in West Bridgewater.",
+        "He was at the Italian consulate in Boston.",
+        "He was at work and had a time-card to prove it."
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Passages_from_the_French_and_Italian_note-books_of_Nathaniel_Hawthorne_%28IA_passagesfrit00hawtrich%29.pdf",
+      "imageAttribution": "Hawthorne, Nathaniel, 1804-1864 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This world famous building opened in The Bronx in 1923.",
+      "options": [
+        "The Top of the Sixes",
+        "Yankee Stadium",
+        "The Louis Morris Building",
+        "The Shlump Towers"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/184/452702546_c8acf1bcf8.jpg",
+      "imageAttribution": "\"Yankee Stadium 2\" by Yankees Fans is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Will Rogers World Airport and the Wiley Post Airport were named after people who died in 1935. How did they meet their demise?",
+      "options": [
+        "in a plane crash",
+        "by murder",
+        "in a car crash",
+        "as a result of a boat accident"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8288/7601606328_c4159f84db_b.jpg",
+      "imageAttribution": "\"Oklahoma - Will Rogers World Airport - My mother arrives - 13 November 1971\" by Ladycliff is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "On December 7, 1941 the Japanese launched a sneak attack on Pearl Harbor. On that day they also launched a similar attack on this American airbase in the Philippines.",
+      "options": [
+        "Subic Bay, Luzon, Philippines",
+        "Capas Air Base,Tarlac, Philippines",
+        "Angeles, Pampanga, Philippines",
+        "Clark Air Force Base, Pampanga, Philippines"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Angeles%2C_Pampanga%2C_Philippines_-_panoramio.jpg",
+      "imageAttribution": "\"Angeles, Pampanga, Philippines - panoramio\" by Hansjoerg Eberle is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "The city of Casablanca, which is the setting of the classic 1942 movie, starring Humphrey Bogart and Ingrid Bergman, is located in what African country?",
+      "options": [
+        "Egypt",
+        "Morocco",
+        "Tunisia",
+        "Algeria"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Morocco_Africa_Flickr_Rosino_December_2005_84514010_edited_by_Buchling.jpg",
+      "imageAttribution": "Rosa Cabecinhas and Alcino Cunha / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "In 1945 Borneo was the site of horrific acts of brutality. The Japanese forced over 6,000 POWs and island civilians to march to a new camp some 160 miles away. This became known as the Sandakan Death March, as only 200 marchers survived to the end of the war.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The establishment of the Democratic Peoples Republic of Korea in this year set the official beginning of North Koreas history.",
+      "options": [
+        "1940",
+        "1950",
+        "1948",
+        "1945"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "What country gained independence from the British Mandate for Palestine in 1948?",
+      "options": [
+        "Syria",
+        "Sierra Leone",
+        "Jordan",
+        "Israel"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Gaza_envelope_after_coordinated_surprise_offensive_on_Israel%2C_October_2023_%28KBG_GPO05%29.jpg",
+      "imageAttribution": "Kobi Gideon / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "When was the city of Eilat founded?",
+      "options": [
+        "1951",
+        "1939",
+        "1941",
+        "1929"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which country, Slovakia or Slovenia, borders a country that did not join the European Union in the period 1951-2007?",
+      "options": [
+        "Only Slovakia borders a country that did not join the EU during this period.",
+        "Both share borders only with countries that became EU members during this period.",
+        "Both share borders with countries that did not became EU members during this period.",
+        "Only Slovenia borders a country that did not join the EU during this period."
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/512/31445866234_534a8f860e_b.jpg",
+      "imageAttribution": "\"Slovakia-03155 - Praying for USA\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The highest mountain peak on our planet is Mount Everest. It was first climbed by Edmund Hillary and Tenzing Norgay on May 29, 1953. What is the home country of Sir Edmund Hillary?",
+      "options": [
+        "United Kingdom",
+        "The United States",
+        "France",
+        "New Zealand"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Lake_Clearwater%2C_Canterbury%2C_New_Zealand_02.jpg",
+      "imageAttribution": "Michal Klajban / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the location of the worlds largest particle physics laboratory, established in 1954?",
+      "options": [
+        "In the EU",
+        "Both have laboratories of equal size.",
+        "In the US",
+        "In neither of them"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Neither_of_Them_%2852880430019%29.jpg",
+      "imageAttribution": "Alisdare Hickson from Woolwich, United Kingdom / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "The history of EU began on 25th of March 1957 when the European Economic Community was formed. What is the founding act called?",
+      "options": [
+        "Treaty of Paris",
+        "Schengen Agreement",
+        "Schuman Declaration",
+        "Treaty of Rome"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Treaty_of_Rome_anniversary_group_photograph_2017-03-25_03.jpg",
+      "imageAttribution": "\"Treaty of Rome anniversary group photograph 2017-03-25 03\" by Italian G7 Presidency 2017 is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/it/deed.en/. (BY)"
+    },
+    {
+      "question": "The first recorded Euroregion, Gronau, was founded in 1958. What countries established it?",
+      "options": [
+        "Austria and Switzerland",
+        "Germany and Austria",
+        "Germany and Netherlands",
+        "Switzerland and Germany"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5275/7073561273_71e28e8ba7.jpg",
+      "imageAttribution": "\"Gerbera #squaready #flower #flowers #flowerlover #plant #spring #color #yellow #orange #natur #nature #nature_josefharald #nofilter #macro #macromonthly #macro_power_hour #tamron #igersgermany #germany #nederland #netherlands #keukenhof\" by Gytha69 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What are the colors on the national flag of Madagascar, adopted on October 14, 1958?",
+      "options": [
+        "Red, yellow and blue",
+        "Yellow and green",
+        "Blue, green and yellow",
+        "White, red and green"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ASC_Leiden_-_Rietveld_Collection_-_Nigeria_1970_-_1973_-_01_-_069_Sallah_festivities_in_Bauchi._Group_outside_in_white%2C_red_and_green._Riders_on_camel_and_horse%2C_red-white_parasol_for_the_ceremonial_ruler_of_Bauchi.jpg",
+      "imageAttribution": "\"ASC Leiden - Rietveld Collection - Nigeria 1970 - 1973 - 01 - 069 Sallah festivities in Bauchi. Group outside in white, red and green. Riders on camel and horse, red-white parasol for the ceremonial ruler of Bauchi\" by Aart Rietveld is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What happened at the North Pole on August 3, 1958?",
+      "options": [
+        "The northernmost US city, Naavetau, was founded.",
+        "The first airport in the Arctic was built.",
+        "A submarine travelled underwater under the Pole.",
+        "The last Arctic Moa was killed."
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/The_Grog%2C_Issue_44_%28IA_TheGrogIssue44%29.pdf",
+      "imageAttribution": "U.S. Navy. Bureau of Medicine and Surgery / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How many of the astronauts who have flown in space between 1959 and 2009 were from Oklahoma?",
+      "options": [
+        "6",
+        "20",
+        "0",
+        "3"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1967, Egypt effectively blockaded Eilat by closing this area to Israel.",
+      "options": [
+        "The Golan Heights",
+        "The Sinai Peninsula",
+        "The Straits of Tiran",
+        "The Suez Canal"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/46/136008846_60b469a4a3_b.jpg",
+      "imageAttribution": "\"Shipwreck in the Strait of Tiran\" by Lars Plougmann is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The flow of the water over the American Falls was completely blocked from June to November in what year?",
+      "options": [
+        "1942",
+        "1969",
+        "1983",
+        "1936"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Carl Albert High School was named after Carl Bert Albert, who was the Speaker of the House of Representatives from 1971 to 1977. What small Oklahoma town did he hail from?",
+      "options": [
+        "Enid",
+        "Bushyhead",
+        "Slaughterville",
+        "Bugtussle"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Bugtussle-General-Store-ky1.jpg",
+      "imageAttribution": "\"File:Bugtussle-General-Store-ky1.jpg\" by Brian Stansberry is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "The citizens of which country rejected the idea of joining the EU in 1972 and again in 1994?",
+      "options": [
+        "Norway",
+        "Denmark",
+        "Iceland",
+        "Finland"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6240/6340766344_56e8cae039_b.jpg",
+      "imageAttribution": "\"Norway\" by Nouhailler is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Rokko island, constructed between 1973 and 1992, is an artificial island situated in which country?",
+      "options": [
+        "France",
+        "China",
+        "The Netherlands",
+        "Japan"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7428/11509008454_6f3d7f000b_b.jpg",
+      "imageAttribution": "\"Tokyo, Japan\" by Atif Johari is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Geography",
+  "theme": "Geography"
+}

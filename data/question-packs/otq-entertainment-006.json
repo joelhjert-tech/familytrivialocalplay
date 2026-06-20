@@ -1,0 +1,410 @@
+{
+  "id": "otq-entertainment-006",
+  "title": "Entertainment — Pack 6",
+  "description": "29 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Who are Andy Capps best friends and neighbors?",
+      "options": [
+        "The Smiths",
+        "The Ritsons",
+        "The Blacks",
+        "The Whites"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4017/4497035077_9448e2843a_b.jpg",
+      "imageAttribution": "\"White lions\" by monkeywing is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who became the first African American woman to win the title of Miss America?",
+      "options": [
+        "Halle Berry",
+        "Naomi Campbelle",
+        "Tyra Banks",
+        "Vanessa Williams"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Vanessa_Williams_homezfoo.jpg",
+      "imageAttribution": "\"Vanessa Williams homezfoo\" by Vanessa_Williams.jpg: motfemme derivative work: Tabercil (talk) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who created Captain America?",
+      "options": [
+        "Joe Simon  Jack Schuster",
+        "Stan Lee  Jack Kirby",
+        "Joe Simon  Jack Kirby",
+        "Jack Kirby  Bob Kane"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3378/3275101616_cb86d0257c_b.jpg",
+      "imageAttribution": "\"The Artist Within at The Art Institute of Portland\" by Art Institute of Portland is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who created Popeye, Olive Oyl and Bluto?",
+      "options": [
+        "Elzie C. Segar",
+        "Edgar C.  Segar",
+        "Max Flescher",
+        "Chester Gould"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/E._C._Segar.png",
+      "imageAttribution": "New York Evening Journal / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who did Opus marry in the comic strip Bloom County?",
+      "options": [
+        "Nola Spinuzzi",
+        "Lola Granola",
+        "Rona Amonia",
+        "Ima Petunia"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who did WWE wrestler Matt Hardy lose his love interest Lita to?",
+      "options": [
+        "John Cena",
+        "John Morrison",
+        "Edge",
+        "Batista"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3673/13797009414_22aa569351_b.jpg",
+      "imageAttribution": "\"Living on the edge.\" by Simon Matzinger is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is Garfields on and off girlfriend?",
+      "options": [
+        "Nermal",
+        "Arlene",
+        "Liz",
+        "Irma"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Candy_Jones_2.jpg",
+      "imageAttribution": "U.S. Army / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who is Tyrande Whisperwind in love with?",
+      "options": [
+        "Malfurion Stormrage",
+        "Cenarius Stormage",
+        "Prince Arthas",
+        "Illidan Stormrage"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/18/24094300_78f6c557ed_b.jpg",
+      "imageAttribution": "\"DSC00221\" by Jemimus is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is credited with creating Batman?",
+      "options": [
+        "Joe Shuster",
+        "Bob Kane",
+        "Jack Kirby",
+        "Jerry Siegel"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Bob_Kane_1966_photo.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who is the Garfields owner on the popular comic strip?",
+      "options": [
+        "Dr. Liz Wilson",
+        "Jon Arbuckle",
+        "Clive",
+        "Jim Davis"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/NicholasHoultTolkien2.jpg",
+      "imageAttribution": "Fred Trauerts / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Who is the brother of the pointed-haired boss in the comic strip Dilbert?",
+      "options": [
+        "Ted, the Generic guy",
+        "Phil, Prince of Insufficient Light",
+        "Yuri, the Elbonian",
+        "Techno Bill"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2697/4486122143_295125df79_b.jpg",
+      "imageAttribution": "\"Phil, prince of insufficient light, cosplayer, Norwescon,Seattle, WA, USA\" by gruntzooki is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the fictional dog that gets pushed around by Garfield?",
+      "options": [
+        "Odie",
+        "Jon",
+        "Fido",
+        "Irma"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3452/3731688801_4deb0fe07e_b.jpg",
+      "imageAttribution": "\"Garfield & Odie\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the head of the X-Men in the Age of Apocalypse timeline?",
+      "options": [
+        "Magneto",
+        "Apocalypse",
+        "Charles Xavier",
+        "Cyclops"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3276/2933535649_753a7aed8f_b.jpg",
+      "imageAttribution": "\"Lego X-Men - Magneto\" by Rob Young is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the last boss in the music video game Guitar Hero 3?",
+      "options": [
+        "Lou",
+        "Slash",
+        "Billy",
+        "Bob"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2930/14274992203_342db0008f_b.jpg",
+      "imageAttribution": "\"Mary Lou Fulton Teachers College Graduation 2014\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the leader of the Burning Legion?",
+      "options": [
+        "Archimond",
+        "Death Prince Arthas",
+        "Tichondrius",
+        "Varimathras"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3026/2554525245_64c0c827a0_b.jpg",
+      "imageAttribution": "\"Archimonde down!\" by aigarius is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the mascot for Indiana Beach?",
+      "options": [
+        "IB Crow",
+        "Beach Bird",
+        "Indiana Jones",
+        "Hoosier Hawk"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2372/1573973633_c5ea3981b7_b.jpg",
+      "imageAttribution": "\"J.O.\" by hoosierillusion is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who provided the voice for Olive Oyl in the cartoons?",
+      "options": [
+        "Carol Lynnley",
+        "Dora Paskal",
+        "Shelley Duvall",
+        "Mae Questel"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3010/2742057931_b180a4c725.jpg",
+      "imageAttribution": "\"Betty Boop fans\" by Helgi Halldórsson/Freddi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who sidelined WWE wrestler John Cena for 4 months, because of a torn pectoral muscle?",
+      "options": [
+        "Randy Orton",
+        "HHH",
+        "Umaga",
+        "Mr. Kennedy"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2013/2201371731_bc7e7aa7cf_m.jpg",
+      "imageAttribution": "\"Randy Orton as World Heavyweight champion\" by seanrefer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was Captain Americas sidekick during World War II?",
+      "options": [
+        "Miss America",
+        "Union Jack",
+        "Bucky",
+        "Flag Boy,"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5302/5567502203_d317215d4f_b.jpg",
+      "imageAttribution": "\"Deconstructing Bucky Balls\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was Olive Oyls niece?",
+      "options": [
+        "Vega Oyl",
+        "Kamon Oyl",
+        "Sutra Oyl",
+        "Diesel Oyl"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who was Sweet Pea?",
+      "options": [
+        "Popeyes ward",
+        "Olive Oyls adopted son",
+        "It is never revealed.",
+        "Olive Oyls own baby"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8012/7528794942_9b16de8d52_b.jpg",
+      "imageAttribution": "\"The Making of Harry Potter 29-05-2012\" by Karen Roe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the creator of the French circus, who is also thought to be one of the creators of modern circus?",
+      "options": [
+        "Paul Fratellini",
+        "Antonio Franconi",
+        "Pierrot Bidon",
+        "Arthur Vercoe Pedlar"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Antonio_Franconi_tombe.jpg",
+      "imageAttribution": "\"Antonio Franconi tombe\" by ManoSolo13241324 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Who was the first Jewish Miss America?",
+      "options": [
+        "Marion Bergeron",
+        "Norma Smallwood",
+        "Bess Myerson",
+        "Marilyn Buferd"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Bess_Myerson_1957.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who was the first deaf Miss America?",
+      "options": [
+        "Rebecca Ann King",
+        "Phyllis Ann George",
+        "Cheryl Prewitt",
+        "Heather Whitestone"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Miss_America_1995_Heather_Whitestone.jpg",
+      "imageAttribution": "\"Miss America 1995 Heather Whitestone\" by Ballerina224 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the very first woman to win the Miss America competition?",
+      "options": [
+        "Phyllis McDonald",
+        "Anne Washington",
+        "Margaret Gorman",
+        "Lee Meriwether"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Margaret_Gorman_4.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who was the woman who was the basis for the character Olive Oyl?",
+      "options": [
+        "Dora Paskel",
+        "Mae Questel",
+        "Carol Lynnley",
+        "Barbara London"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Istorija_%C5%BEemaiti%C5%A1ka._T._1_%28IA_daukantas-istorija-zemaitiska-t.-1-1995%29.pdf",
+      "imageAttribution": "Daukantas, Simonas (1793-1864) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who were the creators of comics superhero Aquaman?",
+      "options": [
+        "Steven Crane and Walt Ambroli",
+        "Paul Norris and Mort Weisinger",
+        "John Hopkins and Mort Weisinger",
+        "Paul Norris and Steven Crane"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "With the introduction of cheap and relatively powerful processors such as Intel 386, Intel 486 and Motorola 68000 3D-graphics became fashionable. It was used in FPS games like the legendary Wolfenstein 3D and Doom. Do you know what FPS stands for in this context?",
+      "options": [
+        "Frames Per Second",
+        "File Protocol System",
+        "Firing Per Second",
+        "First Person Shooter"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/S.T.A.L.K.E.R.-_Call_of_Pripyat.jpg",
+      "imageAttribution": "GSC Game World / Wikimedia Commons (GFDL)"
+    },
+    {
+      "question": "World Showcase is a part of Epcot that highlights different countries and cultures.  Which of the following countries is not in the Showcase?",
+      "options": [
+        "Morocco",
+        "Mexico",
+        "France",
+        "Spain"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Palacio_Real_de_Olite%2C_Navarra%2C_Espa%C3%B1a%2C_2015-01-06%2C_DD_07-09_HDR.JPG",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
+    }
+  ],
+  "subcategory": "Entertainment",
+  "theme": "Entertainment"
+}

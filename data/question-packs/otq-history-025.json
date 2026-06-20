@@ -1,0 +1,710 @@
+{
+  "id": "otq-history-025",
+  "title": "History — Pack 25",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "History",
+  "questions": [
+    {
+      "question": "This Renaissance typographer established the Aldine Press, famous for the introduction of the Italics?",
+      "options": [
+        "Cipriano de Rore",
+        "Aldus Manutius",
+        "Henrich Isaac",
+        "Christopher Tye"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Aldus_Manutius_-_Imagines_philologorum.jpg",
+      "imageAttribution": "Augustin de Saint-Aubin / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This Silk Road  dynasty succeeded the Qin Dynasty.",
+      "options": [
+        "Zhou Dynasty",
+        "Ming Dynasty",
+        "Sui Dynasty",
+        "Han Dynasty"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Model_Si_Nan_of_Han_Dynasty.jpg",
+      "imageAttribution": "\"Model Si Nan of Han Dynasty\" is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This Spanish conquistador, the founder of the City of Lima, conquered the Inca Empire.",
+      "options": [
+        "Gonzalo Pizarro",
+        "Hernan Cortes",
+        "Francisco Pizarro",
+        "Alonso de Ojeda"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Flag_of_Francisco_Pizarro-Salahonda_%28Nari%C3%B1o%29.svg",
+      "imageAttribution": "\"Flag of Francisco Pizarro-Salahonda (Nariño)\" by BrCaLeTo is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This TV game show is regarded as one of the biggest flops in the history of television. It lasted for one episode. One of its titles was The Jackie Gleason Show. It featured Jackie Gleason, Art Carney, Arthur Treacher, Bobby Darin, Pat Carrol and Mickey Rooney. What was the premise of the show?",
+      "options": [
+        "Three guest stars tried to figure out what a series of paintings was about .",
+        "Four guest stars tried to decipher the name of a famous person from a series of  doodles.",
+        "Three guest stars tried to determine a contestants job from a series of photos.",
+        "Four guests stuck their heads into holes in a large piece of cardboard. The guest stars tried  to guess what the picture was about."
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5226/5679536888_9617738bc1_b.jpg",
+      "imageAttribution": "\"TV WEEK LOGIES 2011\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This US President introduced his policy of ‘vietnamization’- enabling the South Vietnamese to take more responsibility for fighting the war on their own.",
+      "options": [
+        "Lyndon Johnson",
+        "Richard Nixon",
+        "Harry Truman",
+        "John Kennedy"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8220/8364913772_7115e876af_b.jpg",
+      "imageAttribution": "\"Richard Nixon and Lemuel Shepherd, 10 November 1954\" by Archives Branch, USMC History Division is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Union general earned the nickname The Rock of Chickamauga.",
+      "options": [
+        "Smith",
+        "Thomas",
+        "Sherman",
+        "Rosecrans"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2346/2202475270_20f1ce78bb_m.jpg",
+      "imageAttribution": "\"Teen today as Thomas Edison apprentice\" by judy_breck is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This Union general was killed by a sniper on the first day of the Battle of Gettysburg.",
+      "options": [
+        "Abner Doubleday",
+        "Joshua Chamberlain",
+        "John Reynolds",
+        "John Sedgwick"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3439/3828225309_aa16cd86ce_b.jpg",
+      "imageAttribution": "\"C_12A College Hill - The John Reynolds House (1783-92) - aka The Sarah Helen Whitman House - 88 Benefit Street (at Church Street) - Looking North-West\" by CthulhuWho1 (Will Hart) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Victorian politician, best remembered as the originator of the modern police force, sought to repeal the Corn Laws as a measure to fight the Irish potato famine.",
+      "options": [
+        "George Anning",
+        "Sir Robert Peel",
+        "Sir Arthur Wellesly",
+        "Lord Goderich"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7210/6841805766_6f5545aa29_b.jpg",
+      "imageAttribution": "\"Town Hall - Market Street, Tamworth - statue of Sir Robert Peel\" by ell brown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This actor, who starred in the movie Good Morning, Vietnam, also acted in the TV series Walker: Texas Ranger.",
+      "options": [
+        "Chuck Norris",
+        "Noble Willingham",
+        "R. Lee Ermey",
+        "John McGinty"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Long_Stanton_-_geograph-1817276-by-Rob-Noble.jpg",
+      "imageAttribution": "\"Long Stanton - geograph-1817276-by-Rob-Noble\" by Rob Noble is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This aircraft was proposed by Boeing in the 80s, but never entered production due to excessive noise from its unducted fan engines and high production costs.",
+      "options": [
+        "Spruce Goose flying boat",
+        "Boeing 7J7",
+        "Boeing Business Jet",
+        "Boeing 737"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Boeing_7J7_CONCEPTO.jpg",
+      "imageAttribution": "EduarpSap / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This ancient Greek construction, regarded as one the Seven Wonders of the World, was carved by the famed classical sculptor Phidias.",
+      "options": [
+        "The Statue of Zeus at Olympia",
+        "Hagia Sophia",
+        "The Mausoleum of Maussollos at Halicarnassus",
+        "The Lighthouse of Alexandria"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/684/22386429652_00e2eeb4c2_b.jpg",
+      "imageAttribution": "\"Statue of Zeus at Olympia\" by History Maps is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This ancient Greek philosopher, a teacher of  Aristotle, was the founder of the Academy in Athens.",
+      "options": [
+        "Parmenides",
+        "Democritus",
+        "Plato",
+        "Socrates"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+      "imageAttribution": "Raphael / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This ancient Greek playwright was the earliest of the three classical Greek tragedians, the other two being Sophocles and Euripides.",
+      "options": [
+        "Phrynicus",
+        "Aeschylus",
+        "Choerilus",
+        "Aristeas"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/The_Death_of_Aeschylus_MET_DP801842.jpg",
+      "imageAttribution": "Tobias Verhaecht / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "This ancient Greek wrote The Histories, a document considered the first work of history in Western literature.",
+      "options": [
+        "Herodotus",
+        "Diodorus",
+        "Xenophon",
+        "Thucydides"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Marble_bust_of_Herodotos_MET_DT11742_%28cropped%29.jpg",
+      "imageAttribution": "Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "This ancient Greek, despite having a speech impediment, was one of the greatest orators in his time.",
+      "options": [
+        "Aristonikos",
+        "Didymos",
+        "Aristarchos",
+        "Demosthenes"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Demosthenes_orator_Louvre.jpg",
+      "imageAttribution": "Copy of Polyeuktos / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "This animal, which lived during the early Cambrian period, is possibly one of the first fish to evolve.",
+      "options": [
+        "Haikouichthys",
+        "Coccosteus",
+        "Kimberella",
+        "Cephalaspis"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Haikouichthys_NT.jpg",
+      "imageAttribution": "\"Haikouichthys NT\" by Nobu Tamura email:nobu.tamura@yahoo.com www.palaeocritti.com is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This cavalry officer commanded the Union cavalry at Gettysburg.",
+      "options": [
+        "George Custer",
+        "John Buford",
+        "Judson Kilpatrick",
+        "Wesley Merritt"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTAzL2ZsNTEyODE1NDQzOTktaW1hZ2UuanBn.jpg",
+      "imageAttribution": "\"statue Maj. Gen. John Buford\" by Sergeant Matt Hecht is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "This century saw the discovery of the Americas and of a sea route along Cape of Good Hope to India.",
+      "options": [
+        "9th century AD",
+        "17th century AD",
+        "13th century AD",
+        "15th century AD"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4562/26699948389_4f0a789436_b.jpg",
+      "imageAttribution": "\"Chimu silver bird, Peru, 12th–15th century AD\" by Pete Tillman is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "This civilization arose in Central Mexico and its members spoke the Nahuatl language .",
+      "options": [
+        "Olmec",
+        "Norte Chico",
+        "Toltec",
+        "Aztec"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Weathered_growth_rings_at_Aztec_Ruins_National_Monument.jpg",
+      "imageAttribution": "Michael Gäbler / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "This criminal was active during the Gold Rush. He was famous for leaving poems in the place of the gold that he had stolen. He never robbed valuables from the passengers of the stagecoaches, he preferred treasure boxes.",
+      "options": [
+        "Henry Clay White",
+        "Cyrus Skinner",
+        "Bob Younger",
+        "Black Bart"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Charles_Bowles_aka_Black_Bart.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This decade saw the end of the Napoleonic Wars in Europe and the Year Without a Summer.",
+      "options": [
+        "1780s",
+        "1870s",
+        "1810s",
+        "1900s"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Napoleonic_Wars_%28revision%29.jpg",
+      "imageAttribution": "Ruedi33a / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This decade saw the first postage stamp, the first electrical telegraph and the first use of general anesthesia in an operation.",
+      "options": [
+        "1890s",
+        "1780s",
+        "1860s",
+        "1840s"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/1840s_montage.jpg",
+      "imageAttribution": "A compilation compiled by user Azurevanilla ash, from which its sources are credited above. / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This device was commonly used on witches who were believed to be carrying the Satan’s child.",
+      "options": [
+        "The pear",
+        "The sword",
+        "The blade",
+        "The saw"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8210/8204532943_dda0706e3b.jpg",
+      "imageAttribution": "\"Sawing Logs, Aksum\" by Rod Waddington is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This engineer, architect and industrialist invented the rotary lathe, used in plywood manufacturing.",
+      "options": [
+        "Thomas Edison",
+        "Alfred Nobel",
+        "Henry Ford",
+        "Immanuel Nobel"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/ImmanuelNobel.gif",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This famous outlaw was very friendly and most of his shooting was done in self defense. He became an outlaw after someone murdered his employer, Tunstall, whom he loved as a father. At Tunstalls funeral, this outlaw swore that he would kill every man who had been involved in the Tunstalls murder.",
+      "options": [
+        "Jesse James",
+        "Billy the Kid",
+        "Juan Flores",
+        "Frank Jackson"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8028/7190317086_a1b90dece1_b.jpg",
+      "imageAttribution": "\"Billy the kid\" by jasminejennyjen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This fashionable head accessory was hip from the very beginning of the 80s until their end.",
+      "options": [
+        "Hairpins",
+        "Artificial braids",
+        "Headband",
+        "Artificial comb"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8106/8540084965_7dc39fc86e.jpg",
+      "imageAttribution": "\"flapper headband, 1920s hair accessory, black velvet head piece - imogen\" by Bellafaye Garden is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This hair color was very fashionable in medieval times. Women applied special mixtures to their hair and stayed in the sunlight for hours to achieve it.",
+      "options": [
+        "Chocolate Brown",
+        "Platinum blonde",
+        "Deep red",
+        "Venetian blonde"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Strawberry_Blond_Girl.jpg",
+      "imageAttribution": "Glen Bledsoe / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "This independent horror film tells the story of 3 student filmmakers who get lost in the woods and are tormented by a legend witch.",
+      "options": [
+        "The Amityville Curse",
+        "Bad Moon",
+        "Army of Darkness",
+        "The Blair Witch Project"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Blair_Witch_Logo_Fr.svg",
+      "imageAttribution": "Haxan Films / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This instrument of torture was thrust into the victims’ chin and sternum rendering them motionless.",
+      "options": [
+        "The Princes Prod",
+        "The Sorcerers Staff",
+        "The Kings Spear",
+        "The Heretics Fork"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8373/8516940915_a4f98dbbc0_b.jpg",
+      "imageAttribution": "\"049 Inquisition Heretics Fork Cartagena Colombia\" by david_shankbone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This invention (named by Edward Jenner) is not an object, but a process of administering live, albeit weakened, microbes to people.",
+      "options": [
+        "Mastectomy",
+        "Decompression",
+        "Ophthalmoscopy",
+        "Vaccination"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48545418417_40bbd1489c_b.jpg",
+      "imageAttribution": "\"Closeup of woman's arm about to receive vaccine\" by SELF Magazine is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This is a kind of body adornment that Indian women use. It became popular in many countries after Madonna adopted it.",
+      "options": [
+        "Bindi",
+        "Tattoo",
+        "Eyebrow shaping",
+        "Skin jeweller"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8047/8407296195_4c3c8ce893_b.jpg",
+      "imageAttribution": "\"Bindy - the sniffer dog\" by UK Home Office is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This island was Englands first overseas colony.",
+      "options": [
+        "Rhodes",
+        "Newfoundland",
+        "Iceland",
+        "Greenland"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6127/5974587546_656f5d282f_b.jpg",
+      "imageAttribution": "\"Iceberg PII-A off the coast of Newfoundland\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This largest Christian military order was established in the aftermath of the First Crusade and is widely known as this.",
+      "options": [
+        "The Knights of St. John",
+        "The Knights Templar",
+        "The Order of Aviz",
+        "Ordo Draconis"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Flag_of_the_Knights_Templar.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "imageAttribution": "\"Flag of the Knights Templar\" by Lexicon at English Wikipedia is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This major battle that the Germans failed during WW II became the largest armored engagement of all time, and included the most costly single day of aerial warfare in history.",
+      "options": [
+        "The battle in Berlin",
+        "Operation Bagration in Belarus",
+        "The battle of Kursk",
+        "The battle of Normandy"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2495/3774259862_2274ec575e_b.jpg",
+      "imageAttribution": "\"Sparrow in Gun Barrel of Tank - Prokhorovka (Battle of Kursk) - Russia\" by Adam Jones, Ph.D. - Global Photo Archive is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This man became U.S. Secretary of State after the Second World War. He developed a reconstruction plan, later named after him, to help the European countries recover after the war.",
+      "options": [
+        "F. D. Roosevelt",
+        "George Marshall",
+        "Dwight Eisenhower",
+        "Karl Donitz"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/George_Marshall_1921.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This man became the leader of his country at the age of 20.",
+      "options": [
+        "Julius Caesar",
+        "Neither",
+        "Alexander the Great",
+        "Both"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3632/3462528237_3e01e8c2d0_b.jpg",
+      "imageAttribution": "\"'I am not afraid of an army of lions led by a sheep; I am afraid of an army of sheep led by a lion.' - Alexander the Great\" by Kjunstorm is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This man conquered modern day Afghanistan and modern day France.",
+      "options": [
+        "Julius Caesar",
+        "Both",
+        "Alexander the Great",
+        "Neither"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8676/29796352776_a7e899b173_b.jpg",
+      "imageAttribution": "\"So be strong and courageous! Do not be afraid and do not panic before them. For the Lord your God will personally go ahead of you. He will neither fail you nor abandon you\" by J316 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This man holds a patent for a special Jacuzzi-type of spa bath for women that includes a chair, a circulation valve, and a device for eliminating the dirty water.",
+      "options": [
+        "Joseph Abrahams",
+        "Jerry Lewis",
+        "Marcel Marceau",
+        "Penn Jillette"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Penn_Jillette_%2828681616966%29.jpg",
+      "imageAttribution": "Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "This man invaded modern day Great Britain.",
+      "options": [
+        "Julius Caesar",
+        "Alexander the Great",
+        "Neither",
+        "Both"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Lionel_Royer_-_Vercingetorix_Throwing_down_His_Weapons_at_the_feet_of_Julius_Caesar.jpg",
+      "imageAttribution": "Lionel Royer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This man is famous for the quote, I came, I saw, I conquered.",
+      "options": [
+        "Neither",
+        "Julius Caesar",
+        "Alexander the Great",
+        "Both"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Lionel_Royer_-_Vercingetorix_Throwing_down_His_Weapons_at_the_feet_of_Julius_Caesar.jpg",
+      "imageAttribution": "Lionel Royer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This man killed his first victim at the age of 12. By the time he was 15 he had become an expert shot. As he was almost 6 feet tall, strong and quick in shooting, people were afraid of him. However, the $1,300 reward made some ordinary citizens work out an elaborate plan to capture him.",
+      "options": [
+        "Dutch Charley",
+        "Billy the Kid",
+        "Butch Cassidy",
+        "Cherokee Bill"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1522/24472590029_015e2088c6_b.jpg",
+      "imageAttribution": "\"Crawford Goldsby - Alias, Cherokee Bill\" by FortSmithNPS is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This man visited the other mans tomb.",
+      "options": [
+        "Alexander the Great",
+        "Neither",
+        "Both",
+        "Julius Caesar"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Lionel_Royer_-_Vercingetorix_Throwing_down_His_Weapons_at_the_feet_of_Julius_Caesar.jpg",
+      "imageAttribution": "Lionel Royer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This man was known as the Mexican Robin Hood. He set up a band of 5 members, all with the same first name. His band is credited with stealing more than $100,000 in gold and over 100 horses.",
+      "options": [
+        "Belle Star",
+        "Nathaniel Reed Texas Jack",
+        "George Newcomb Bitter Creek",
+        "Joaquin Murietta"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/The_head_of_Joaquin_Murietta_not_taken_-_A_strange_Story_-_Daily_Alta_California%2C_Volume_4%2C_Number_223%2C_23_August_1853.jpg",
+      "imageAttribution": "Daily Alta California, Volume 4, Number 223, 23 August 1853 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This man was portrayed by British actor Rex Harrison in the1963 movie Cleopatra.",
+      "options": [
+        "Alexander the Great",
+        "Both",
+        "Julius Caesar",
+        "Neither"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Lionel_Royer_-_Vercingetorix_Throwing_down_His_Weapons_at_the_feet_of_Julius_Caesar.jpg",
+      "imageAttribution": "Lionel Royer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This man won battles in Greece, Africa, and the Middle East.",
+      "options": [
+        "Alexander the Great",
+        "Neither",
+        "Both",
+        "Julius Caesar"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7452/15738415444_27419bc325_b.jpg",
+      "imageAttribution": "\"Stringing Lights Both Near And Far\" by Ian Sane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This mans biological son became famous after his death.",
+      "options": [
+        "Both",
+        "Julius Caesar",
+        "Neither",
+        "Alexander the Great"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8676/29796352776_a7e899b173_b.jpg",
+      "imageAttribution": "\"So be strong and courageous! Do not be afraid and do not panic before them. For the Lord your God will personally go ahead of you. He will neither fail you nor abandon you\" by J316 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This mans name is linked to a common medical procedure.",
+      "options": [
+        "Neither",
+        "Julius Caesar",
+        "Both",
+        "Alexander the Great"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Lionel_Royer_-_Vercingetorix_Throwing_down_His_Weapons_at_the_feet_of_Julius_Caesar.jpg",
+      "imageAttribution": "Lionel Royer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This mobile chamber was used all over Europe as a final resting place for criminals who survived other torture devices. The victims of this device would often starve to death.",
+      "options": [
+        "The hanging cage",
+        "The death dorm",
+        "The iron cage",
+        "The death chamber"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7599/16399705113_60222a3bcd_b.jpg",
+      "imageAttribution": "\"Gibbet and Hanging Cage, The Ship Inn, Dymchurch, Kent\" by barry.marsh1944 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This official Australian war historian was responsible for creating the Anzac legend of resourcefulness, mateship and courage.",
+      "options": [
+        "C. W. Denton",
+        "C. E. W. Benson",
+        "C.E.W. Bean",
+        "C. W. Thompson"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/C.E.W%2C_Bean_Sydney_Writers_Walk_plaque.jpg",
+      "imageAttribution": "\"C.E.W, Bean Sydney Writers Walk plaque\" by Snapandrattle33 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This once white and now orange part breaks up, as it falls through the intense heat of the Earths atmosphere.  It is the only expendable part of the Shuttle.",
+      "options": [
+        "Top O-ring of the fuel tank",
+        "External Rocket Booster",
+        "External Fuel Tank",
+        "Phase 1 Engine"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7453/11513661785_d4f42e88c7_b.jpg",
+      "imageAttribution": "\"T-34/85 external fuel tank, tow cables. Mr Chris Hughes (Toadman) leading the tour...\" by wbaiv is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "History",
+  "theme": "History"
+}

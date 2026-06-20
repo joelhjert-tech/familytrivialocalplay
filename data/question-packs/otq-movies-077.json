@@ -1,0 +1,696 @@
+{
+  "id": "otq-movies-077",
+  "title": "Movies — Pack 77",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Which actress portrayed Jason Bournes girlfriend in The Bourne Identity?",
+      "options": [
+        "Joan Allen",
+        "Maria Helena Kreutz",
+        "Julia Stiles",
+        "Franke Potente"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Grimoald_III_solidus_74000878.jpg",
+      "imageAttribution": "\"Grimoald III solidus 74000878\" by CNG is licensed under CC BY-SA 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.5/. (BY-SA)"
+    },
+    {
+      "question": "Which animal is NOT heard amongst the jungle noises in the opening Indiana Jones daydream sequence from the movie UHF?",
+      "options": [
+        "Cat",
+        "Horse",
+        "Cow",
+        "Dog"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8340/8183763968_f24959024d_b.jpg",
+      "imageAttribution": "\"Horse\" by mindfrieze is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which character delivered the line, Your mind powers will not work on me boy.?",
+      "options": [
+        "Jabba the Hutt",
+        "The Emperor",
+        "Bib Fortuna",
+        "Darth Vader"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Carrie_Fisher_as_Princess_Leia_Organa_with_Jabba_the_Hutt_and_Salacious_B._Crumb_%2833726767023%29.jpg",
+      "imageAttribution": "\"Carrie Fisher as Princess Leia Organa with Jabba the Hutt and Salacious B. Crumb (33726767023)\" by big-ashb is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which character did Thomas Lennon play in the movie The Hitchhikers Guide to the Galaxy?",
+      "options": [
+        "Marvin",
+        "Questular Rontok",
+        "Eddie the Computer",
+        "The Whale"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2357/2374600706_4f0f3bc019_b.jpg",
+      "imageAttribution": "\"society, you're a crazy breed\" by db Photography | Demi-Brooke is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which character does Luke call for first when hanging below Cloud City in The Empire Strikes Back?",
+      "options": [
+        "C3P0",
+        "Ben Kenobi",
+        "Yoda",
+        "Leia"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Cosplay_Obi_Wan_%22Ben%22_Kenobi.jpg",
+      "imageAttribution": "\"Cosplay Obi Wan 'Ben' Kenobi\" by Krystos079 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which character from Arsenic and Old Lace says the words: right out here in the open with everyone looking?",
+      "options": [
+        "Dr. Einstein",
+        "Aunt Abby",
+        "Elaine",
+        "Jonathan"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5041/5279881110_5c25526eec_b.jpg",
+      "imageAttribution": "\"Midvale Company employee Elaine Regen, Payroll Department, main office, December 1951\" by Kheel Center, Cornell University Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which character from Pirates of the Caribbean said the following words: What do you say to three schillings, and we forget the name??",
+      "options": [
+        "The dock-keeper",
+        "Will Turner",
+        "Jack Sparrow",
+        "Captain Barbossa"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4339/36160192910_a7129f1e36_b.jpg",
+      "imageAttribution": "\"Jack Sparrow & Sonic cosplayers\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which character from The Raven says the line, Dont you ever fuckin die? when he confronts Eric Draven?",
+      "options": [
+        "Top Dollar",
+        "T-Bird",
+        "Funboy",
+        "Gideon"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3116/2866582823_d42a145acc_b.jpg",
+      "imageAttribution": "\"funboy at six acres\" by Uncleweed is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which character from The World Is Not Enough double-crosses Elektra King?",
+      "options": [
+        "Fomashen",
+        "Kyrialevski",
+        "Ubrolin",
+        "Davidov"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5507/14153318709_7904d36abd.jpg",
+      "imageAttribution": "\"Bill-Oberst-Jr-red-carpet-Tatiana Davidov\" by billoberstjr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which character from the Star Wars saga first used the words May the Force be with you?",
+      "options": [
+        "Princess Leia Organa",
+        "Darth Vader",
+        "Obi-Wan Kenobi",
+        "Luke Skywalker"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5550/9305710897_36e5875993_b.jpg",
+      "imageAttribution": "\"Obi-Wan Kenobi / Alec Guinness\" by MEDIODESCOCIDO is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which character from the movie American Pie joins the choir in hopes of meeting a girl?",
+      "options": [
+        "Jim",
+        "Oz",
+        "Kevin",
+        "Finch"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2225/2481261494_3520edfe12_b.jpg",
+      "imageAttribution": "\"1914 Wizard of Oz Kids Book\" by 'Playingwithbrushes' is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which character from the movie Next Friday delivers the following line: Fat bitches need love too, Craig!?",
+      "options": [
+        "Roach",
+        "Joker",
+        "Uncle Elroy",
+        "Day Day"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Antonio%27s_Antiques_during_Orange_Skies_Day_dllu.jpg",
+      "imageAttribution": "Dllu / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which character from the movie Steel Magnolias delivered this memorable line? All gay men have track lightin. And all gay men are named Mark, Rick, or Steve.",
+      "options": [
+        "Clariee",
+        "Truvy",
+        "Annelle",
+        "MLynn"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which character from the movie The Crow delivered the following words: Caw! Caw! Bang! Fuck, Im dead!”?",
+      "options": [
+        "Tin Tin",
+        "T Bird",
+        "Skank",
+        "Top Dollar"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3096/2825886255_9f4f001607_b.jpg",
+      "imageAttribution": "\"Top Dollar Pawn Guns Gorillas\" by Infrogmation is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which character in the comedy film The Benchwarmers works as a video store clerk?",
+      "options": [
+        "Gus",
+        "Clark",
+        "no one",
+        "Ritchie"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Ritchie%2C_Rio_de_Janeiro%2C_15122023.jpg",
+      "imageAttribution": "Fernandobrasilien / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Which character in the film Operation Petticoat uses her girdle to fix part of the machinery?",
+      "options": [
+        "Lt. Dolores Crandall, RN",
+        "Maj. Edna Haywood, RN",
+        "Lt. Barbara Duran, RN",
+        "Lt. Watson"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Flights_And_Landings_-_20_Oct_1918.pdf",
+      "imageAttribution": "Air Service, United States Army / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which character in the movie American Pie started her stories with this one time at band camp?",
+      "options": [
+        "Michele",
+        "Nadia",
+        "Heather",
+        "Vicky"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2860/11704332835_53a2f2a144_b.jpg",
+      "imageAttribution": "\"MICHELLE JENNEKE\" by NAPARAZZI is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which character is frozen in carbonite near the end of Episode V?",
+      "options": [
+        "Han Solo",
+        "Leia Organa",
+        "Chewbacca",
+        "Luke Skywalker"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5007/5281085898_65f815ac08.jpg",
+      "imageAttribution": "\"han solo facebook No Profile Picture\" by charlesfettinger is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which character is related to the victim murdered in the beginning of the film The Da Vinci Code?",
+      "options": [
+        "Robert Langdon",
+        "The victim was not related to anyone.",
+        "Sir Leigh Teabing",
+        "Sophie Neveu"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which character on Star Wars said No blasters! No blasters!?",
+      "options": [
+        "Dr. Evazan",
+        "Bartender",
+        "Greedo",
+        "Stormtrooper"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3927/15554792651_8265c9d32b_b.jpg",
+      "imageAttribution": "\"lonely bartender\" by Georgie Pauwels is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which character, portrayed by Ilse Steppat, is Blofelds henchwoman in On Her Majestys Secret Service?",
+      "options": [
+        "Heidi  Werkmeister",
+        "Kirsten  Klotz",
+        "Lorelei Oberst",
+        "Irma Bunt"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which comic book publisher did King Kong and Godzilla share?",
+      "options": [
+        "DC",
+        "Manga",
+        "Dark Horse",
+        "Marvel"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/DarkHorseHQMilwaukieOR.jpg",
+      "imageAttribution": "Ken Lynn from Cleveland Heights, Ohio, U.S. / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Which countrys diamonds were the first ones banned as conflict (or blood) diamonds by the UN?",
+      "options": [
+        "Angolas",
+        "South Africas",
+        "Mozambiques",
+        "Sierra Leones"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1302/4682460196_5dce13cfbe_b.jpg",
+      "imageAttribution": "\"Exercise Kwanza Angola 06-2010 (30)\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which dictator appeared towards the end of the film Blazing Saddles?",
+      "options": [
+        "Adolph Hitler",
+        "Benito Mussolini",
+        "Francesco Franco",
+        "Nicolae Ceausescu"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Adolph-Hitler_Walhalla_Donaustauf.jpg",
+      "imageAttribution": "Schmid / Wikimedia Commons (CC BY 2.5)"
+    },
+    {
+      "question": "Which director, known as the father of Bond films, directed the motion picture, Dr. No?",
+      "options": [
+        "Richard Fleisher",
+        "Terence Young",
+        "Anthony Mann",
+        "Don Siegel"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Terence_Young_c.2019_%2840876045943%29_%28cropped%29.jpg",
+      "imageAttribution": "\"Terence Young c.2019 (40876045943) (cropped)\" by Andre Forget - Andrew Scheer is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Which dogs die in the movie Eight Below?",
+      "options": [
+        "Dewey and Old Jack",
+        "Old Jack and Shadow",
+        "None die",
+        "Dewey and Maya"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which employee from the movie Office Space was not fired or laid off?",
+      "options": [
+        "Peter",
+        "Milton",
+        "Tom",
+        "Samir"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2068/2279021868_c2751a5fa7_b.jpg",
+      "imageAttribution": "\"Peter, Paul, and Mary\" by Joe Shlabotnik is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which family of performers and musicians contributed the most to the Top 100 AFI films?",
+      "options": [
+        "The Coppolas",
+        "The Fondas",
+        "The Hustons",
+        "The Douglases"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Francis_Ford_Coppola_2007.jpg",
+      "imageAttribution": "\"Francis Ford Coppola 2007\" by photo taken by flickr user squidish is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which famous British group performs the title song in A View to a Kill?",
+      "options": [
+        "Tears For Fears",
+        "ABC",
+        "Duran Duran",
+        "Soft Cell"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Carolus-Duran_-_Mrs._William_Astor_%28Caroline_Webster_Schermerhorn%2C_1831%E2%80%931908%29.jpg",
+      "imageAttribution": "Carolus-Duran / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which famous actor and director began his career on the western series Rawhide?",
+      "options": [
+        "Clint Eastwood",
+        "Rory Calhoun",
+        "Earl Holliman",
+        "John Wayne"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/214/475003437_2f9151659a_b.jpg",
+      "imageAttribution": "\"Clint Eastwood\" by Siebbi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which famous actor said the line This is a weapon; this is for fun.?",
+      "options": [
+        "Sting in Dune",
+        "Max Von Sydow in Flash Gordon",
+        "Tom Berenger in Platoon",
+        "Sean Penn in Casualties of War"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which famous comedian played the role of Miracle Max in the movie The Princess Bride??",
+      "options": [
+        "Danny DeVito",
+        "Billy Crystal",
+        "Rodney Dangerfield",
+        "Steve Martin"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Billy_Crystal_VF_2012_Shankbone.JPG",
+      "imageAttribution": "\"Billy Crystal VF 2012 Shankbone\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Which famous movie contains a spoof  f the volleyball from Cast Away?",
+      "options": [
+        "All of these",
+        "Shark Tale",
+        "Finding Nemo",
+        "Scary Movie 2"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3260/3118266193_27fb52a418_b.jpg",
+      "imageAttribution": "\"Scary Movie 2\" by BdwayDiva1 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which female actress partners with Jet Li in the movie Kiss of the Dragon, directed by Chris Nahon?",
+      "options": [
+        "Julie Dreyfus",
+        "Uma Thurman",
+        "Bridget Fonda",
+        "Winona Ryder"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Bridget_Fonda.jpg",
+      "imageAttribution": "Rita Molnár / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "Which fictional character stated, I dont mind flying, but what youre doing is suicide.?",
+      "options": [
+        "Anakin Skywalker",
+        "Padme",
+        "Obi Wan Kenobi",
+        "Mace Windu"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5550/9305710897_36e5875993_b.jpg",
+      "imageAttribution": "\"Obi-Wan Kenobi / Alec Guinness\" by MEDIODESCOCIDO is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which film can you hear this chilling quote in? Human beings are a disease, a cancer of this planet. You are a plague, and we are the cure.",
+      "options": [
+        "Plan 9 from Outer Space",
+        "The Matrix",
+        "Virus",
+        "Mars Attacks!"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1093/1469686739_fc2d41bd52_m.jpg",
+      "imageAttribution": "\"Weight Matrix\" by Arenamontanus is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which film contains this Caroll-inspired quote? You take the blue pill, the story ends. You wake up in your bed and you believe whatever you want to believe. You take the red pill, you stay in wonderland. And, I show you how deep the rabbit hole goes.",
+      "options": [
+        "Men In Black II",
+        "Twelve Monkeys",
+        "The Matrix",
+        "THX 1138"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1093/1469686739_fc2d41bd52_m.jpg",
+      "imageAttribution": "\"Weight Matrix\" by Arenamontanus is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which film has the following plot? Lester Burnham is having a midlife crisis and decides to re-evaluate his life, after becoming infatuated with one of his daughters friends.",
+      "options": [
+        "The Virgin Suicides",
+        "Dead Poets Society",
+        "American Beauty",
+        "Splendor in the Grass"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Lloyd_Hughes_and_Billie_Dove_in_American_Beauty.jpg",
+      "imageAttribution": "First National Pictures, Inc. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which film is memorable for this quote? Now back up, put the gun down, and get me a pack of Tropical Fruit Bubblicious.",
+      "options": [
+        "Blue Streak",
+        "Bad Boys",
+        "Bad Boys II",
+        "National Security"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3625/3444006054_13610cec13_b.jpg",
+      "imageAttribution": "\"Extremely hot and cute Bad Boy\" by vanes_hud is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which film is the quote from? This was supposed to be my weekend off, but no. You got me out here dragging your heavy ass through the desert, with your dreadlocks sticking out the back of my parachute. You got to come down here with an attitude, acting all big and bad. And, what the Hell is that smell?!",
+      "options": [
+        "Dune",
+        "Mars Attacks!",
+        "Tremors 2",
+        "Independence Day"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8835/28697653420_fdc7684953_b.jpg",
+      "imageAttribution": "\"Mumbai Independence Day\" by Vidur Malhotra is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which former ER star played Chris Gardners wife, Linda in The Pursuit of Happyness?",
+      "options": [
+        "Thandie Moore",
+        "Thandie Newton",
+        "Julianne Marguiles",
+        "Thandie Marguiles"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Thandie_Newton_by_Gage_Skidmore_2.jpg",
+      "imageAttribution": "\"Thandie Newton by Gage Skidmore 2\" by Gage Skidmore is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which former NFL running back played the sheriff  in the Western classic 100 Rifles?",
+      "options": [
+        "Jim Brown",
+        "Alan Ameche",
+        "Jim Taylor",
+        "OJ Simpson"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2847/9977390524_e1b4a52f76_b.jpg",
+      "imageAttribution": "\"Đại học Y Khoa SG - Photo by Jim Brown 1966-67\" by Tommy Japan 79 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which goofy Star Wars character turned into a well spoken senator?",
+      "options": [
+        "Bail Organa",
+        "Nute Gunray",
+        "Jar Jar Binks",
+        "Padme Amidala"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/776/21387027963_3bc3942da9_m.jpg",
+      "imageAttribution": "\"Why I love Jar Jar Binks (Link in the Description)\" by AntMan3001 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which great film director began his career as an underwater camera operator for Jacques-Yves Cousteau?",
+      "options": [
+        "Francois Truffaut",
+        "Louis Malle",
+        "Jean-Luc Godard",
+        "Jean Charles Tacchella"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Plaque_de_la_rue_Louis_Malle_anciennement_Rue_Son-Tay_o%C3%B9_a_d%C3%A9but%C3%A9_l%27insurrection_de_Villeurbanne_le_24_ao%C3%BBt_1944.jpg",
+      "imageAttribution": "\"File:Plaque de la rue Louis Malle anciennement Rue Son-Tay où a débuté l'insurrection de Villeurbanne le 24 août 1944.jpg\" by Benoît Prieur is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0. (BY-SA)"
+    },
+    {
+      "question": "Which is  true about the final scene of Rabbit Test?",
+      "options": [
+        "Gary Shandlings character becomes a stand-up comedian.",
+        "It is staged as a Nativity scene.",
+        "The United Nations declares the films star a World Citizen for saving  the world from starvation.",
+        "The rabbit farmer become President of the United States."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3117/2721371415_f137a33d2a_b.jpg",
+      "imageAttribution": "\"Country Music Festival de Mirande - 14/07/2008\" by Jamiecat * is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which is NOT a course served at the banquet in which Indiana Jones and company take part in Indiana Jones and the Temple of Doom?",
+      "options": [
+        "Eye Ball Soup",
+        "Chilled Monkey Brains",
+        "Snake Suprise",
+        "Elephant tail shish-cabob"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which is a correct statement about the last parts of the movie The Conversation?",
+      "options": [
+        "Anns husband is murdered by the big corporation.",
+        "Anns boyfriend is murdered by the big corporation.",
+        "Harrys girlfriend, Amy, is taken prisoner by the big corporation until he gives them the video tape he has made.",
+        "Harry is murdered by the big corporation."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which is a world landmark that was NOT destroyed by George in his Rambo daydream sequence from the Weird Al Yankovic movie UHF?",
+      "options": [
+        "Hollywood Sign",
+        "Colosseum",
+        "Eiffel tower",
+        "Leaning Tower of Pisa"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3686/10725860133_bcce803c74_b.jpg",
+      "imageAttribution": "\"Leaning Tower of Pisa\" by derekskey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which is the film directed by Martin Campbell, produced by Doug Claybourne and David Foster, with Antonio Banderas as the main character?",
+      "options": [
+        "Amores Perros",
+        "All About My Mother",
+        "The Mask of Zorro",
+        "Y Tu Mama Tambien"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7036/6988557051_2b23bb9ef2_b.jpg",
+      "imageAttribution": "\"Mask of Zorro\" by Rajan Manickavasagam is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which is the first movie produced outside the USA or England to win the Academy Award for Best Picture?",
+      "options": [
+        "The Bridge Over the River Kwai",
+        "Gladiator",
+        "The Last Emperor",
+        "Out of Africa"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1415/5158765497_8292d52c6f.jpg",
+      "imageAttribution": "\"Last Emperor of China\" by tonynetone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

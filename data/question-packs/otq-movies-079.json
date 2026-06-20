@@ -1,0 +1,702 @@
+{
+  "id": "otq-movies-079",
+  "title": "Movies — Pack 79",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Which of the following movies contained more than one set of siblings?",
+      "options": [
+        "Independence Day",
+        "Paper Moon",
+        "Duck Soup",
+        "The Long Riders"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/LI_rough_riders_wordmark.png",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the following movies does this quote come from? Karkaroffs Aide: May I have your arm? Parvati Patil: Arm, leg, Im yours.",
+      "options": [
+        "The Lord of the Rings: The Return of the King",
+        "Harry Potter and the Chamber of Secrets",
+        "Harry Potter and the Goblet of Fire",
+        "The Lord of the Rings: The Two Towers"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Goblet_of_Fire_%28Harry_Potter_movies%29.jpg",
+      "imageAttribution": "Robert Clarke / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Which of the following powers the time machine featured in the movie Back to the Future?",
+      "options": [
+        "Lithium battery",
+        "Regular unleaded gas",
+        "Diesel",
+        "Plutonium"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1357/1004238724_2cc9ad3073_b.jpg",
+      "imageAttribution": "\"Iran Plutonium Enrichment\" by AZRainman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following tracks is not on the soundtrack of Team America: World Police?",
+      "options": [
+        "Freedom Isnt Here",
+        "Everyone Has AIDS",
+        "America F**k Yeah",
+        "Only a Woman"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Mediated_nationalism-_press_freedom%2C_mass_media%2C_and_nationalism_%28IA_mediatednational1094556785%29.pdf",
+      "imageAttribution": "Pomeroy, Brenton K. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the following traps was dubbed the most infamous trap used in the Saw movies and involved the character named Amanda?",
+      "options": [
+        "Rack trap",
+        "Reverse beartrap",
+        "Razor wire maze",
+        "Flammable Jelly"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following was NOT used to kill the snakes in the movie Snakes on a Plane?",
+      "options": [
+        "Axe",
+        "Gun",
+        "Microwave",
+        "Spear Gun"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3615/3346942587_c477aa31a2_b.jpg",
+      "imageAttribution": "\"Guns, guns, guns\" by paljoakim is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following was action star Bruce Lee able to do?",
+      "options": [
+        "All of these",
+        "Do push-ups supporting himself on the thumb and index finger of one hand",
+        "Throw rice into the air and catch the grains in midair with chopsticks",
+        "Thrust his fingers through an unopened soft drink can made from thick steel"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the former Cheers characters is in the movie Benny and Joon as Bennys friend Thomas?",
+      "options": [
+        "George Wendt",
+        "Dan Hedaya",
+        "Ted Danson",
+        "Woody Harrelson"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Dan_Hedaya_2016.png",
+      "imageAttribution": "\"Dan Hedaya 2016\" by thepaparazzigamer is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Which of these Batman movies has raked in the least cash during its theatrical run?",
+      "options": [
+        "Batman Returns",
+        "Batman",
+        "Batman Forever",
+        "Batman and Robin"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4017/4304792081_016851695c.jpg",
+      "imageAttribution": "\"Tiny Titans Batman and Robin Cupcakes\" by clevercupcakes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these Italian actors plays King Herod Antipas in The Passion of the Christ?",
+      "options": [
+        "Toni Bertorelli",
+        "Emilio De Marchi",
+        "Luca De Dominicis",
+        "Sergio Rubini"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Domenico_de_Domenici_-_Lapide_in_Duomo_Vecchio_-_Brescia_%28Foto_Luca_Giarelli%29.jpg",
+      "imageAttribution": "Luca Giarelli / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which of these Robert Altman films was not released in 1970s?",
+      "options": [
+        "Nashville",
+        "3 Women",
+        "M*A*S*H",
+        "Popeye"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1245/1128401985_f006a29a88_b.jpg",
+      "imageAttribution": "\"Popeye Graffiti\" by Dominic's pics is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these Star Wars characters is not part of the Skywalker bloodline?",
+      "options": [
+        "Han Solo",
+        "Darth Vader",
+        "Princess Leia",
+        "Luke"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5007/5281085898_65f815ac08.jpg",
+      "imageAttribution": "\"han solo facebook No Profile Picture\" by charlesfettinger is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these Star Wars characters is the odd one out?",
+      "options": [
+        "Senator Bail Organa",
+        "Chancellor Palpatine",
+        "Darth Sidious",
+        "The Emperor"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Star_Wars_and_the_Power_of_Costume_July_2018_40_%28Bail_Organa%27s_Senate_robes_from_Episode_III%29.jpg",
+      "imageAttribution": "\"Star Wars and the Power of Costume July 2018 40 (Bail Organa's Senate robes from Episode III)\" by Michael Barera is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these Star Wars heroes was a former Imperial Officer?",
+      "options": [
+        "Han Solo",
+        "Greedo",
+        "Chewbacca",
+        "Yoda"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5007/5281085898_65f815ac08.jpg",
+      "imageAttribution": "\"han solo facebook No Profile Picture\" by charlesfettinger is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these Tim Burton movies stars Johnny Depp?",
+      "options": [
+        "Big Fish",
+        "Planet of the Apes",
+        "None of these",
+        "Mars Attacks!"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Piazza_Cavour%2C_urban_square_in_None%2C_Italy.jpg",
+      "imageAttribution": "K.Weise / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which of these Westerns won 7 Academy Awards?",
+      "options": [
+        "Dances with Wolves",
+        "How the West Was Won",
+        "Fort Apache",
+        "The Good, The Bad , and the Ugly"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4110/5034514669_465bc6433d_b.jpg",
+      "imageAttribution": "\"Dances with Wolves\" by Phil Roeder is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these actors has not appeared in three or more Mel Brooks films?",
+      "options": [
+        "Gene Wilder",
+        "Madeline Kahn",
+        "Dom Deluise",
+        "Cleavon Little"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Cleavon_Little_in_Purlie_1970_%28cropped%29.JPG",
+      "imageAttribution": "Zodiac Photographers, New York / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these actors is not in the movie Over Her Dead Body?",
+      "options": [
+        "Kali Rocha",
+        "Eva Longoria",
+        "Jason Biggs",
+        "Sarah Hills"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8447/8011041514_6f7477da8a_b.jpg",
+      "imageAttribution": "\"Sarah Hill google plus week Sept212012\" by CraigShipp.com Photos - Events / People / Places is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these actors said How do you like your ribs??",
+      "options": [
+        "Nick Nolte in Another 48 Hours",
+        "Dolph Lundgren in Rocky IV",
+        "Carl Weathers in Action Jackson",
+        "Mel Gibson in Lethal Weapon II"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these actors set a record for most Best Actor Oscar nominations without winning?",
+      "options": [
+        "Peter OToole",
+        "Paul Newman",
+        "Fredric March",
+        "Spencer Tracy"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5723/21914546569_dd3ea97d63_b.jpg",
+      "imageAttribution": "\"Lawrence of Arabia ( 1962 )\" by Prayitno / Thank you for (12 millions +) view is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these actors turned down the role of Jason Bourne?",
+      "options": [
+        "Charlie Sheen",
+        "Ed Burns",
+        "Brad Pitt",
+        "Ben Affleck"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4124/5072490175_c07741df5d.jpg",
+      "imageAttribution": "\"Brad Pitt\" by Perfect Boys is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these actors voices Diego, the saber-tooth tiger from Ice Age 3?",
+      "options": [
+        "Denis Leary",
+        "Rowan Atkinson",
+        "Mike Myers",
+        "Justin Timberlake"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Denis_Leary_by_Gage_Skidmore.jpg",
+      "imageAttribution": "\"Denis Leary by Gage Skidmore\" by Gage Skidmore is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these actors was not a student of  Stella Adler?",
+      "options": [
+        "Warren Beatty",
+        "Eli Wallach",
+        "Robert DeNiro",
+        "Martin Sheen"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Eli_Wallach_2010_TCM_Classic_Film_Festival_%28cropped%29.jpg",
+      "imageAttribution": "\"Eli Wallach 2010 TCM Classic Film Festival (cropped)\" by Buick Regal is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these actors was not a student of Stella Adler?",
+      "options": [
+        "Michael  Imperioli",
+        "Vincent DOnoffrio",
+        "Richard Dreyfuss",
+        "Mark Ruffalo"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Richard_Dreyfuss_Cannes_2013.jpg",
+      "imageAttribution": "\"Richard Dreyfuss Cannes 2013\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these actors was not considered for the part of Brom the warrior in the movie Eragon?",
+      "options": [
+        "Jeremy Irons",
+        "Ian McKellan",
+        "Patrick Stewart",
+        "Sean Connery"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2120/1544299808_0efa6a3966_b.jpg",
+      "imageAttribution": "\"Sean Connery\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these actresses co-stars with Alan Rickman in the movie Snow Cake?",
+      "options": [
+        "Emma Watson",
+        "Emma Thompson",
+        "Sigourney Weaver",
+        "Maggie Smith"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2072/2071458567_273aba8c21_b.jpg",
+      "imageAttribution": "\"Sigourney Weaver and her father, Pat\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these artists appears in the  Carmen: A Hip Hopera?",
+      "options": [
+        "Bow Wow",
+        "Chris Brown",
+        "Soulja Boy",
+        "Sean Kingston"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2338/3000723045_20c7388d86_b.jpg",
+      "imageAttribution": "\"Bow Wow\" by a hundred visions and revisions is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these bands is featured on the soundtrack of the Transformers 2 movie?",
+      "options": [
+        "Linkin Park",
+        "Evanescence",
+        "Rammstein",
+        "Metallica"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3956/15730622121_e041658a40_b.jpg",
+      "imageAttribution": "\"Man, Linkin Park, Teddy\" by kohlmann.sascha is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these characters gets killed in the movie Romeo Must Die?",
+      "options": [
+        "Colin ODay",
+        "Po Sing",
+        "All of these",
+        "Silk"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these characters was Obi-Wan Kenobis mentor?",
+      "options": [
+        "Mace Windu",
+        "Yoda",
+        "None of these",
+        "Qui Gon Jin"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Le_petit_livre_de_vie_qui_apprend_%C3%A0_bien_vivre_et_%C3%A0_bien_prier_Dieu_%28microforme%29_-_contient_plusieurs_offices%2C_litanies%2C_indulgences_..._%28IA_cihm_36760%29.pdf",
+      "imageAttribution": "Bonnefons, Amable, 1600-1653 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these characters was cut from the film The Crow, after being initially storyboarded?",
+      "options": [
+        "The Devil",
+        "Skull Cowboy",
+        "Grim Reaper",
+        "The band Hang Mans Joke"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6003/5944491902_23541e1885_b.jpg",
+      "imageAttribution": "\"Trail's End\" by Woody H1 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these couples is wed at the end of the movie Journey to the Center of the Earth?",
+      "options": [
+        "Oliver S. Lindenbrook and Claire Burke",
+        "Alec McEwen and Jenny",
+        "The Laird of Glendarach and  Rose Weir",
+        "Guide Hans Belke and Sigrid"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these did the old woman NOT call Princess Buttercup in the film The Princess Bride?",
+      "options": [
+        "Queen of Putrescence",
+        "Filth",
+        "Queen of Refuse",
+        "Garbage"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Garbage-2005-Copenhagen-2.jpg",
+      "imageAttribution": "Stig Nygaard from Copenhagen, Denmark / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Which of these fictional dog characters was included in the American Film Institutess list of the greatest movie heroes of all time?",
+      "options": [
+        "Lassie",
+        "Strongheart",
+        "Rin Tin Tin",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these great movies was not directed by Frederico Fellini?",
+      "options": [
+        "Farinelli",
+        "8 and 1/2",
+        "La Dolce Vita",
+        "La Strada"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Bartolomeo_Nazari_-_Portrait_of_Farinelli_1734_-_Royal_College_of_Music_London.jpg",
+      "imageAttribution": "\"File:Bartolomeo Nazari - Portrait of Farinelli 1734 - Royal College of Music London.jpg\" by Bartolomeo Nazari is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0. (BY-SA)"
+    },
+    {
+      "question": "Which of these human physiological properties does the Terminator from the Terminator movies possess?",
+      "options": [
+        "Bleeding",
+        "All of these",
+        "Sense of smell",
+        "Sweating"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is a name of a location in the Lord of the Rings films that translates Pass of the Spider?",
+      "options": [
+        "Númenor",
+        "Cirith Ungol",
+        "Minas Morgul",
+        "Minas Tirith"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5017/5526896136_9339380a83_b.jpg",
+      "imageAttribution": "\"Cirith Ungol\" by Max F. Williams is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is not among the tattoos the main character of Memento has on his body?",
+      "options": [
+        "find him and kill him",
+        "I loved her very much",
+        "“John G. Raped and Murdered My Wife.”",
+        "Ive done it"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3248/3124804587_a3d8a75077_m.jpg",
+      "imageAttribution": "\"Tell My Wife I Love Her Very Much\" by sflovestory is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is not one of Godzillas varied abilities?",
+      "options": [
+        "Tremendous strength",
+        "Atomic breath",
+        "Breathing underwater",
+        "Laser vision"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/744/23025534000_edc39a2d23_b.jpg",
+      "imageAttribution": "\"Laser Vision\" by European Southern Observatory is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is not one of the nicknames of the characters in the movie American Pie?",
+      "options": [
+        "Oz",
+        "Finch",
+        "Stifler",
+        "Wally"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Wallis_location_map.svg",
+      "imageAttribution": "\"Wallis location map\" by Eric Gaba (Sting - fr:Sting) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these is the first family in movie history that includes three different Oscar winners?",
+      "options": [
+        "Barrymores",
+        "Baldwins",
+        "Garland/Minnellis",
+        "Fondas"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7404/16276096267_bd460d7f81.jpg",
+      "imageAttribution": "\"Garland & Minnelli' met Jelka van...\" by e.coers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these ladies played the role of Shelby Eatenton-Latcherie in the movie Steel Magnolias?",
+      "options": [
+        "Dolly Parton",
+        "Julia Roberts",
+        "Daryl Hannah",
+        "Sally Feild"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Julia_Roberts_2011_Shankbone_3.JPG",
+      "imageAttribution": "\"Julia Roberts 2011 Shankbone 3\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Which of these lines was spoken by Darth Maul, a fictional character in the Star Wars universe?",
+      "options": [
+        "Brave, but, foolish, my old Jedi friend.",
+        "It is obvious that this contest cannot be decided by our knowledge of the Force... but by our skills with a lightsaber.",
+        "Wipe them out, all of them.",
+        "At last we will reveal ourselves to the Jedi. At last we will have revenge."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Analogy_considered_as_a_guide_to_truth_and_applied_as_an_aid_to_faith_%28IA_analogyconsidere00buch%29.pdf",
+      "imageAttribution": "Buchanan, James, 1804-1870 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these lists does NOT contain only primary Batman villains?",
+      "options": [
+        "Mr. Freeze, The Joker, Clayface, Bane, Scarecrow",
+        "Poison Ivy, Bane, The Joker, The Riddler, Ventriloquist",
+        "Catwoman, The Joker, Melody, Two-Face, Mr. Freeze",
+        "Penguin, Poison Ivy, Mad Hatter, Ras Al Ghul, Clayface"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these movie characters based on real people was not portrayed by Robert De Niro?",
+      "options": [
+        "Vito Corleone",
+        "Jimmy Conway",
+        "Don Michael Corleone",
+        "Jake LaMotta"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2095/2493182251_74d387a89c_b.jpg",
+      "imageAttribution": "\"Don Michael Corleone\" by tharso is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these movies did not involve Roberto Benigni?",
+      "options": [
+        "Johnny Stecchino",
+        "Playtime",
+        "The Monster",
+        "Life is Beautiful (Vita è bella, La)"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3867/14649589331_759b4315f2_b.jpg",
+      "imageAttribution": "\"Oh Boy Playtime\" by Scott 97006 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these movies directed by Alfred Hitchcock tells the true story of a man who was wrongly accused of a crime?",
+      "options": [
+        "To Catch a Thief",
+        "The Man Who Knew Too Much",
+        "I Confess",
+        "The Wrong Man"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/The-Wrong-Man-poster.jpg",
+      "imageAttribution": "Copyrighted by Warner Bros., Inc.. Artists(s) not known. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these movies directed by Martin Scorsese was nominated for eleven Academy Awards, winning five of them?",
+      "options": [
+        "The Departed",
+        "Goodfellas",
+        "Raging Bull",
+        "The Aviator"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/CH.VD.Bex_2007-09-01_Airshow_883_Leather-Aviator-Helmet.jpg",
+      "imageAttribution": "Roy Egloff / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of these movies has not won a Razzie?",
+      "options": [
+        "Wyatt Earp",
+        "The Postman",
+        "Tin Cup",
+        "Robin Hood: Prince of Thieves"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3289/3629886743_ab008850b2_b.jpg",
+      "imageAttribution": "\"crunchie needs a little tin cup\" by frankieleon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these movies is an all time favorite about a romance during World War II and stars film legends Humphrey Bogart and Ingrid Bergman?",
+      "options": [
+        "Paths of Glory",
+        "Tokyo Story",
+        "From Here to Eternity",
+        "Casablanca"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5460/6919835830_576c46c97b_b.jpg",
+      "imageAttribution": "\"Community Management à Casablanca\" by luc legay is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

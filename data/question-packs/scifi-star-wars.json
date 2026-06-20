@@ -1,0 +1,708 @@
+{
+  "id": "scifi-star-wars",
+  "title": "Star Wars",
+  "description": "50 questions spanning the Skywalker saga, prequels, sequels and beyond — Jedi, Sith, droids and starships from a galaxy far, far away. Images: CC-licensed photos via Wikimedia Commons/Openverse where available.",
+  "category": "Movies & TV",
+  "subcategory": "Sci-Fi Franchises",
+  "theme": "Star Wars",
+  "questions": [
+    {
+      "question": "Who is Luke Skywalker's father?",
+      "options": [
+        "Han Solo",
+        "Obi-Wan Kenobi",
+        "Yoda",
+        "Darth Vader"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Darth_vader_hot_air_balloon.jpg",
+      "imageAttribution": "Tomas Castelazo / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the name of Han Solo's starship?",
+      "options": [
+        "Millennium Falcon",
+        "Slave I",
+        "Star Destroyer",
+        "X-wing"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Star_Wars_Identities_%288348847356%29.jpg",
+      "imageAttribution": "Mack Male from Edmonton, AB, Canada / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What desert planet is Luke Skywalker's home?",
+      "options": [
+        "Endor",
+        "Hoth",
+        "Tatooine",
+        "Naboo"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Diagram_of_the_fictional_Tatooine_Star_System_%28Star_Wars%29.png",
+      "imageAttribution": "D A R C 12345 / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Who trains Luke Skywalker on the swamp planet Dagobah?",
+      "options": [
+        "Qui-Gon Jinn",
+        "Obi-Wan Kenobi",
+        "Mace Windu",
+        "Yoda"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/En-us-Yoda.oga",
+      "imageAttribution": "Paul2520 / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What species is Chewbacca?",
+      "options": [
+        "Ewok",
+        "Twi'lek",
+        "Gungan",
+        "Wookiee"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Solo-_A_Star_Wars_Story_Japan_Premiere_Red_Carpet-_Chewbacca.jpg",
+      "imageAttribution": "Dick Thomas Johnson from Tokyo, Japan / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What is the title of the Sith Lord who rules the Galactic Empire as Emperor?",
+      "options": [
+        "Darth Tyranus",
+        "Darth Plagueis",
+        "Darth Sidious",
+        "Darth Maul"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4658/26004260238_d937ab4db8_b.jpg",
+      "imageAttribution": "\"Darth Sidious vs Darth Maul on Mandalore\" by Legoswbr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What weapon is the signature tool of the Jedi Order?",
+      "options": [
+        "Bowcaster",
+        "Lightsaber",
+        "Vibroblade",
+        "Blaster"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5575/30900347193_9ca525f130_b.jpg",
+      "imageAttribution": "\"Lightsaber duel at Tamagawa Park\" by Big Ben in Japan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which protocol droid is known for its golden coloring and fluency in many languages?",
+      "options": [
+        "C-3PO",
+        "BB-8",
+        "R2-D2",
+        "K-2SO"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4012/4617759902_d62819c715_b.jpg",
+      "imageAttribution": "\"C-3PO vs. Data (137/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which astromech droid frequently accompanies Luke Skywalker?",
+      "options": [
+        "D-O",
+        "C-3PO",
+        "BB-8",
+        "R2-D2"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5004/5242742037_eeea0048c7_b.jpg",
+      "imageAttribution": "\"R2-D2 vs. RoboCop (341/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Who is Princess Leia's adoptive home planet's royal house?",
+      "options": [
+        "Naberrie",
+        "Organa",
+        "Amidala",
+        "Skywalker"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4015/4294817670_876a460c6a_b.jpg",
+      "imageAttribution": "\"Marion Ravenwood vs. Princess Leia Organa (21/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the home planet of the Wookiees?",
+      "options": [
+        "Endor",
+        "Mustafar",
+        "Kashyyyk",
+        "Naboo"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4553/38049929764_2df352d838_b.jpg",
+      "imageAttribution": "\"Lego Star Wars: MOC battle of Kashyyyk\" by Legoswbr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which bounty hunter captures Han Solo in 'The Empire Strikes Back'?",
+      "options": [
+        "Boba Fett",
+        "IG-88",
+        "Jango Fett",
+        "Greedo"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5046/5280483933_541d568d77.jpg",
+      "imageAttribution": "\"Boba Fett facebook No Profile Picture\" by charlesfettinger is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of the Empire's planet-destroying battle station in the original film?",
+      "options": [
+        "Starkiller Base",
+        "Executor",
+        "Death Star",
+        "Star Destroyer"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/676/22115371114_10991e216b_b.jpg",
+      "imageAttribution": "\"death star engine construction\" by Mario A. P. is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is the name of Rey's home planet in the sequel trilogy?",
+      "options": [
+        "Crait",
+        "Jakku",
+        "Jedha",
+        "Ahch-To"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5659/22053647483_0674ff5635_b.jpg",
+      "imageAttribution": "\"Jakku Spoiler Pic\" by Wookieewarrior is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Who is revealed to be Kylo Ren's father?",
+      "options": [
+        "Han Solo",
+        "Poe Dameron",
+        "Lando Calrissian",
+        "Luke Skywalker"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/825/40359025990_143a22871e_b.jpg",
+      "imageAttribution": "\"Han Solo's Landspeeder\" by seter82 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What planet does Padmé Amidala serve as queen and later senator?",
+      "options": [
+        "Alderaan",
+        "Kamino",
+        "Naboo",
+        "Coruscant"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7181/6978183235_073c58595e_b.jpg",
+      "imageAttribution": "\"Naboo WIP\" by psiaki is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Who is the main Sith villain in 'The Phantom Menace'?",
+      "options": [
+        "Darth Maul",
+        "Darth Tyranus",
+        "Darth Sidious",
+        "Darth Vader"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4658/26004260238_d937ab4db8_b.jpg",
+      "imageAttribution": "\"Darth Sidious vs Darth Maul on Mandalore\" by Legoswbr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Who is Obi-Wan Kenobi's Jedi Master?",
+      "options": [
+        "Mace Windu",
+        "Plo Koon",
+        "Qui-Gon Jinn",
+        "Yoda"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4117/4922363780_6bd72ebc61_b.jpg",
+      "imageAttribution": "\"Qui-Gon Jinn vs. John 'Hannibal' Smith (235/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What color is Mace Windu's lightsaber?",
+      "options": [
+        "Red",
+        "Purple",
+        "Green",
+        "Blue"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20
+    },
+    {
+      "question": "What ice planet hosts the Rebel base in 'The Empire Strikes Back'?",
+      "options": [
+        "Hoth",
+        "Endor",
+        "Bespin",
+        "Tatooine"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7202/13442033023_b072b84d81_b.jpg",
+      "imageAttribution": "\"PS-Hoth Set\" by gordontarpley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What forest moon is home to the Ewoks?",
+      "options": [
+        "Yavin 4",
+        "Kashyyyk",
+        "Endor",
+        "Dagobah"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2593/3901618454_612af0f707_b.jpg",
+      "imageAttribution": "\"Endor Bunker: Back\" by pasukaru76 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "question": "Which bounty hunter served as the genetic template for the Clone Army?",
+      "options": [
+        "Bossk",
+        "Boba Fett",
+        "Cad Bane",
+        "Jango Fett"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1002/1027962530_04afe8b075_b.jpg",
+      "imageAttribution": "\"Boba Fett & Jango Fett\" by Luigi Rosa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Who portrayed Han Solo in the original Star Wars trilogy?",
+      "options": [
+        "Mark Hamill",
+        "Carrie Fisher",
+        "Harrison Ford",
+        "Billy Dee Williams"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2857/33403346161_1766088649_b.jpg",
+      "imageAttribution": "\"Harrison Ford\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Who is the lone Mandalorian bounty hunter protagonist of the Disney+ series 'The Mandalorian'?",
+      "options": [
+        "Din Djarin",
+        "Jango Fett",
+        "Sabine Wren",
+        "Boba Fett"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Din_Djarin_cosplay_at_Disneyland_Park_California.jpg",
+      "imageAttribution": "\"Din Djarin cosplay at Disneyland Park California\" by Dam0812 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+    },
+    {
+      "question": "What affectionate nickname is commonly given to the character Grogu?",
+      "options": [
+        "Ewok",
+        "Wampa",
+        "Baby Yoda",
+        "Porg"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8427/7743499574_b0ace1e21b.jpg",
+      "imageAttribution": "\"Boda - The baby yoda (phub.com.au)\" by Phub. is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "On which planet is the Death Star plans vault located in 'Rogue One'?",
+      "options": [
+        "Jedha",
+        "Eadu",
+        "Scarif",
+        "Lah'mu"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2500/4002768276_398a5f01ce_b.jpg",
+      "imageAttribution": "\"Facial Scarification in Africa in the early 1940s\" by gbaku is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Who provided the voice of Darth Vader?",
+      "options": [
+        "Hayden Christensen",
+        "Frank Oz",
+        "David Prowse",
+        "James Earl Jones"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/James_Earl_Jones_%288516667383%29.jpg",
+      "imageAttribution": "\"James Earl Jones (8516667383)\" by Eva Rinaldi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which astromech droid belongs to Resistance pilot Poe Dameron?",
+      "options": [
+        "C-3PO",
+        "R2-D2",
+        "D-O",
+        "BB-8"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/USS_Alabama_%28BB-8%29.jpg",
+      "imageAttribution": "British Library / Wikimedia Commons (No restrictions)"
+    },
+    {
+      "question": "What designation was given to Finn when he served as a stormtrooper?",
+      "options": [
+        "K-2SO",
+        "CT-7567",
+        "TK-421",
+        "FN-2187"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Star_Wars_and_the_Power_of_Costume_July_2018_26_%28Finn%27s_costume_from_Episode_VII%29.jpg",
+      "imageAttribution": "Michael Barera / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the capital planet of the Galactic Republic and later the Empire?",
+      "options": [
+        "Naboo",
+        "Coruscant",
+        "Alderaan",
+        "Corellia"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Trantor-Coruscant.jpg",
+      "imageAttribution": "Dark Attsios / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Who is Princess Leia's twin brother?",
+      "options": [
+        "Wedge Antilles",
+        "Han Solo",
+        "Kylo Ren",
+        "Luke Skywalker"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Luke_Skywalker_-_Welcome_Banner_%28Cropped%29.jpg",
+      "imageAttribution": "Official Star Wars Flickr / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What type of Imperial starfighter is famous for its twin-ion engines and distinctive whine?",
+      "options": [
+        "X-wing",
+        "A-wing",
+        "TIE Fighter",
+        "Y-wing"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/TIE_Fighter.webp",
+      "imageAttribution": "Wikideas1 / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What is the primary starfighter flown by Rebel Alliance pilots?",
+      "options": [
+        "TIE Fighter",
+        "B-wing",
+        "Slave I",
+        "X-wing"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7020/6657150957_37bff5b4a1_b.jpg",
+      "imageAttribution": "\"X-wing plans\" by psiaki is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which amphibious species native to Naboo includes the character Jar Jar Binks?",
+      "options": [
+        "Jawas",
+        "Gungans",
+        "Twi'leks",
+        "Ewoks"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5111/7050544073_4d4b6daea4_b.jpg",
+      "imageAttribution": "\"Gungan Sub 2\" by psiaki is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the subtitle of the first Star Wars film released in 1977?",
+      "options": [
+        "A New Hope",
+        "Revenge of the Sith",
+        "The Phantom Menace",
+        "Return of the Jedi"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2299/2485216605_78497e0b34.jpg",
+      "imageAttribution": "\"Waterfall - New Hope, Pa\" by joiseyshowaa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Who is the Wookiee bowcaster-wielding co-pilot of the Millennium Falcon?",
+      "options": [
+        "Zeb Orrelios",
+        "Nien Nunb",
+        "Lando Calrissian",
+        "Chewbacca"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5203/5286683951_2fffa60690_b.jpg",
+      "imageAttribution": "\"Tron vs. Chewbacca (357/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which small, scavenging, hooded creatures collect droids and salvage on Tatooine?",
+      "options": [
+        "Sand People",
+        "Tusken Raiders",
+        "Ewoks",
+        "Jawas"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2660/3751353719_ba28c4e758_b.jpg",
+      "imageAttribution": "\"SPEEDWAY MOTORCYCLE. JAWA ENGINE.\" by ronsaunders47 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is the name of Yoda's species commonly referred to within fan discussion, despite being officially unnamed?",
+      "options": [
+        "Twi'lek",
+        "Wookiee",
+        "Yoda's species",
+        "Gungan"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49745727676_5f76af51ec_b.jpg",
+      "imageAttribution": "\"2020_04_030101 - Mandalorian\" by Gwydion M. Williams is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which smuggler and gambler becomes the administrator of Cloud City?",
+      "options": [
+        "Lando Calrissian",
+        "Chewbacca",
+        "Wedge Antilles",
+        "Han Solo"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4052/4319732135_5981f68544_b.jpg",
+      "imageAttribution": "\"Lando Calrissian vs. Two-Face (31/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What gas-mining colony in the clouds is run by Lando Calrissian?",
+      "options": [
+        "Cloud City",
+        "Coruscant",
+        "Mos Eisley",
+        "Jedha City"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8074/8401382859_1ba23653a7_b.jpg",
+      "imageAttribution": "\"Crowded & Clouded City\" by hilighters is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which Jedi Master is famously small in stature but powerful with the Force?",
+      "options": [
+        "Yoda",
+        "Ki-Adi-Mundi",
+        "Plo Koon",
+        "Mace Windu"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/En-us-Yoda.oga",
+      "imageAttribution": "Paul2520 / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What is the name of the order given to clone troopers to turn on their Jedi commanders?",
+      "options": [
+        "Protocol Zero",
+        "Order 66",
+        "Directive 19",
+        "Order 65"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6062/6075458277_af1c36ca65_b.jpg",
+      "imageAttribution": "\"Order 66\" by whateverjames is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which planet is the site of the volcanic duel between Obi-Wan Kenobi and Anakin Skywalker?",
+      "options": [
+        "Utapau",
+        "Mustafar",
+        "Geonosis",
+        "Kamino"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4590/24273999487_02a78b1db7_b.jpg",
+      "imageAttribution": "\"Lego Star Wars: Mini MOC on Mustafar\" by Legoswbr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of Anakin Skywalker's mother?",
+      "options": [
+        "Shmi Skywalker",
+        "Padmé Amidala",
+        "Satine Kryze",
+        "Beru Whitesun"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4033/4636775444_7e36990e6e_b.jpg",
+      "imageAttribution": "\"Morador de las Arenas\" by Foxspain Fotografía is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which red-and-black Sith apprentice wields a double-bladed lightsaber in 'The Phantom Menace'?",
+      "options": [
+        "Darth Vader",
+        "Darth Sidious",
+        "Darth Tyranus",
+        "Darth Maul"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4658/26004260238_d937ab4db8_b.jpg",
+      "imageAttribution": "\"Darth Sidious vs Darth Maul on Mandalore\" by Legoswbr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of the cantina city on Tatooine where Luke meets Han Solo?",
+      "options": [
+        "Anchorhead",
+        "Mos Espa",
+        "Jabba's Palace",
+        "Mos Eisley"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7092/7074769259_f711131415_b.jpg",
+      "imageAttribution": "\"Mos Eisley\" by pasukaru76 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "question": "Which Jedi Master, voiced by Samuel L. Jackson, wields a purple lightsaber?",
+      "options": [
+        "Saesee Tiin",
+        "Plo Koon",
+        "Mace Windu",
+        "Kit Fisto"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2734/4480282713_aebd06e7b9_b.jpg",
+      "imageAttribution": "\"Mace Windu vs. Nick Fury (90/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What clone trooper commander leads the 501st Legion alongside Anakin Skywalker?",
+      "options": [
+        "Commander Wolffe",
+        "Commander Cody",
+        "Commander Gree",
+        "Commander Rex"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5533/30164832592_b7699fd29d_b.jpg",
+      "imageAttribution": "\"Orando a los viejos dioses de la Guerra - Pray to the old gods of War -\" by abel.maestro is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "question": "What is the name of the underworld crime lord who imprisons Han Solo in carbonite?",
+      "options": [
+        "Jabba the Hutt",
+        "Maul",
+        "Greedo",
+        "Bib Fortuna"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Carrie_Fisher_as_Princess_Leia_Organa_with_Jabba_the_Hutt_and_Salacious_B._Crumb_%2833726767023%29.jpg",
+      "imageAttribution": "\"Carrie Fisher as Princess Leia Organa with Jabba the Hutt and Salacious B. Crumb (33726767023)\" by big-ashb is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which First Order weapon, capable of destroying entire star systems, debuts in 'The Force Awakens'?",
+      "options": [
+        "Starkiller Base",
+        "Death Star II",
+        "Death Star",
+        "Eclipse"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Wars",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7922/33669137408_ab4d702f03_b.jpg",
+      "imageAttribution": "\"75236 Duel on Starkiller Base\" by Brickset is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,706 @@
+{
+  "id": "otq-animals-025",
+  "title": "Animals — Pack 25",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "Which of these animals are among the many marine mammals that use songs for the purposes of communication?",
+      "options": [
+        "All of these",
+        "Blue Whale",
+        "Humpback whale",
+        "Beluga"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these animals cannot be found in North America?",
+      "options": [
+        "Flamingo",
+        "Walrus",
+        "Dingo",
+        "Beaver"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3347/3556577714_f857257745_b.jpg",
+      "imageAttribution": "\"Dingos at Taronga Zoo\" by Brian Giesen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these animals has the largest paws?",
+      "options": [
+        "An average mountain lion",
+        "An average nematode",
+        "An average lynx",
+        "An average lichen"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4069/4700057290_0cdd945cc9_b.jpg",
+      "imageAttribution": "\"Canada Lynx Kitten, not your average kitten\" by U. S. Fish and Wildlife Service - Northeast Region is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which of these animals is NOT a natural predator of penguins?",
+      "options": [
+        "Leopard Seal",
+        "Polar Bear",
+        "Stellars Sea Eagle",
+        "Orca (Killer Whale)"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8361/8316390382_a363bdd40c_b.jpg",
+      "imageAttribution": "\"Polar Bear\" by Noveltyy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these animals is NOT native to Australia?",
+      "options": [
+        "Frilled-neck lizard",
+        "Kangaroo",
+        "Dingo",
+        "Bilby"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3347/3556577714_f857257745_b.jpg",
+      "imageAttribution": "\"Dingos at Taronga Zoo\" by Brian Giesen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these animals swims the fastest?",
+      "options": [
+        "Flounder",
+        "Shark",
+        "Dolphin",
+        "Jellyfish"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Eilat_Dolphin_Reef_%283%29.jpg",
+      "imageAttribution": "טל שמע / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of these animals usually preys on black bear cubs?",
+      "options": [
+        "Hedgehog",
+        "Garden snake",
+        "Cougar",
+        "Dog"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/47752782922_93b7d3141a_b.jpg",
+      "imageAttribution": "\"Male cougar in a tree\" by YellowstoneNPS is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which of these are a part of an ant colony?",
+      "options": [
+        "All of these",
+        "Drones",
+        "Soldiers",
+        "Workers"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these are eaten by the Red Fox?",
+      "options": [
+        "Insects",
+        "worms",
+        "All of these",
+        "eggs"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these are not a function of a zebras stripes?",
+      "options": [
+        "A warning sign to other zebras",
+        "Identification within the herd",
+        "Heat dissipation",
+        "Confusion of predators"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Eurasian_watermilfoil_warning_sign%2C_Desbarats.JPG",
+      "imageAttribution": "\"File:Eurasian watermilfoil warning sign, Desbarats.JPG\" by Fungus Guy is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these areas is the Black Salamander endemic to?",
+      "options": [
+        "Hawaii",
+        "United States",
+        "Australia",
+        "India"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Great_Seal_of_the_United_States_%28reverse%29.svg",
+      "imageAttribution": "Ipankonin / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which of these behaviors is typical of ant societies?",
+      "options": [
+        "Ability to solve complicated problems",
+        "Communication between individuals",
+        "Division of labor",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these body systems do jellyfish NOT have?",
+      "options": [
+        "osmoregulatory",
+        "respiratory",
+        "circulatory",
+        "all of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these books about prehistoric animals and dinosaurs was written by Arthur Conan Doyle?",
+      "options": [
+        "Dinosaur Planet",
+        "Jurassic Park",
+        "Dinotopia",
+        "The Lost World"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/410/32107629192_be0bceded9_b.jpg",
+      "imageAttribution": "\"Mt Widgee and Lost World, Lamington National Park, 1945\" by Queensland State Archives is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which of these characteristics is generally associated with carnivorous animals, particularly predators?",
+      "options": [
+        "Aggressive behavior",
+        "Claws",
+        "Sharp teeth",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these coat colors is not found in wild Red Fox populations?",
+      "options": [
+        "Golden",
+        "Spotted",
+        "Red",
+        "Black"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2129/2094032782_8f075ed396_b.jpg",
+      "imageAttribution": "\"hand in black\" by beegHead is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these dinosaurs had dorsal plates and spikes?",
+      "options": [
+        "Heloderma  suspectum",
+        "H. horridum",
+        "Hydrodamalis gigans",
+        "Stegosaurus"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Stegosaurus_stenops_Life_Reconstruction.png",
+      "imageAttribution": "\"Stegosaurus stenops Life Reconstruction\" by Fred Wierum is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these do grizzly bears eat?",
+      "options": [
+        "Moose",
+        "Berries",
+        "Fish",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these do manatees use to communicate with their calves and other manatees?",
+      "options": [
+        "Sounds",
+        "All of these",
+        "Touch",
+        "Movement"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these dog breeds originated in Hungary?",
+      "options": [
+        "Pumi",
+        "Puli",
+        "Mudi",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these flamingo species is not native to the Americas?",
+      "options": [
+        "Chilean Flamingo",
+        "Andean Flamingo",
+        "Lesser Flamingo",
+        "James Flamingo"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1969/44562182444_2d7082ea74_b.jpg",
+      "imageAttribution": "\"Lesser Flamingos, Lake Amboseli\" by Ray in Manila is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these foods does the Canada goose include in its diet?",
+      "options": [
+        "Green vegetation",
+        "All of these",
+        "Grains",
+        "Seaweeds"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these giraffe subspecies is easily distinguished by the very light colored spots on its body?",
+      "options": [
+        "All of these",
+        "South African Giraffe",
+        "Somali Giraffe",
+        "West African Giraffe"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Giraffe_koure_niger_2006.jpg",
+      "imageAttribution": "Roland H. https://www.flickr.com/photos/rolandh/ / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Which of these in NOT a species of raccoon?",
+      "options": [
+        "Common Raccoon",
+        "Tree Raccoon",
+        "Tres Marias Raccoon",
+        "Crab Eating Raccoon"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Common_Raccoon_in_a_Tree.jpg",
+      "imageAttribution": "N0n-Sum-Qua1is-Eram / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Which of these is NOT a species of crocodile?",
+      "options": [
+        "Nile Crocodile",
+        "Mugger Crocodile",
+        "American Crocodile",
+        "African Crocodile"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3690/12223033193_08ea94eb3b_b.jpg",
+      "imageAttribution": "\"African crocodile swimming by.\" by Derek Keats is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is NOT a species of dolphin?",
+      "options": [
+        "Eastern Dolphin",
+        "Orca",
+        "Pilot whale",
+        "False Killer Whale"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6173/6182461448_d4a37031c2_b.jpg",
+      "imageAttribution": "\"beluga or white whale, Delphinapterus leucas courtship\" by brian.gratwicke is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is NOT a species of rhinoceros?",
+      "options": [
+        "African Rhino",
+        "Indian Rhino",
+        "Javan Rhino",
+        "Sumatran Rhino"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5021/5611549301_d3550e8652_b.jpg",
+      "imageAttribution": "\"African Rhino\" by Eric Kilby is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these is TRUE about pandas?",
+      "options": [
+        "They belong to the raccoon family.",
+        "They are poor climbers.",
+        "They were unknown to the Western world until the 1600s.",
+        "They are carnivores."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2425/3789542952_737b6f8c54_b.jpg",
+      "imageAttribution": "\"Lily and the Carnivorous Carpet\" by Giles Watson's poetry and prose is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these is not a part of the badgers diet?",
+      "options": [
+        "Insects",
+        "Birds",
+        "Ground squirrels",
+        "Rattlesnakes"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3474/3360049018_857e5d92cb_b.jpg",
+      "imageAttribution": "\"The Insects' World\" by williamcho is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these is not a relative of the starfish?",
+      "options": [
+        "Sea Urchin",
+        "Sea Cucumber",
+        "Sand Dollar",
+        "Sea Horse"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg",
+      "imageAttribution": "Hans Hillewaert / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of these is not a sound made by cheetahs?",
+      "options": [
+        "Hiss",
+        "Yelp",
+        "Roar",
+        "Purr"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7017/6478838431_dc0c8244da_b.jpg",
+      "imageAttribution": "\"Lion Roaring\" by Eric Kilby is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these is not a species of hyena?",
+      "options": [
+        "Brown",
+        "Striped",
+        "Golden",
+        "Spotted"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1543/26091227515_2c8fbb9518_b.jpg",
+      "imageAttribution": "\"Golden Lion Tamarin\" by Charles Patrick Ewing is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is not a species of reindeer?",
+      "options": [
+        "Woodland carribou",
+        "Northern caribou",
+        "Arctic reindeer",
+        "Mountain reindeer"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/The_Caribou_Eskimos.djvu",
+      "imageAttribution": "Kaj Birket-Smith / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these is not a subspecies of giraffe?",
+      "options": [
+        "Somali Giraffe",
+        "Rothschilds Giraffe",
+        "Kordofan Giraffe",
+        "East African Giraffe"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6039/6254336861_c7ecd2ace7_b.jpg",
+      "imageAttribution": "\"n388_w1150\" by BioDivLibrary is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which of these is not a type of beetle?",
+      "options": [
+        "Long-horn beetle",
+        "Stag beetle",
+        "Flea beetle",
+        "Burrowing beetle"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Bolbohamatum_drescheri_Ssp._birmanicum_Burrowing_Beetle_Chaiyaphum_%2815777969984%29.jpg",
+      "imageAttribution": "\"Bolbohamatum drescheri Ssp. birmanicum Burrowing Beetle Chaiyaphum (15777969984)\" by Len Worthington is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these is not an actual breed of horse?",
+      "options": [
+        "Sioux",
+        "Russian Trotter",
+        "Belgian",
+        "Murgese"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1248/525348256_4d1df693ba_b.jpg",
+      "imageAttribution": "\"Sioux Woman and child\" by Anthony Arvin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is not an actual breed of sheep?",
+      "options": [
+        "Scottish black-face",
+        "Dakota",
+        "Hampshire",
+        "Merino"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3132/2878915572_f578ea498b_b.jpg",
+      "imageAttribution": "\"Her Know, Dakota Sioux, by Heyn Photo, 1899\" by trialsanderrors is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is not one of the most popular names for female cats in the USA?",
+      "options": [
+        "Missy",
+        "Pumpkin",
+        "Socks",
+        "Tigger"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Socks_the_Cat_Explores.jpg",
+      "imageAttribution": "Barbara Kinney / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these is not within the natural diet of the omnivorous Eastern Box Turtle?",
+      "options": [
+        "Small amphibians",
+        "Earthworms",
+        "Snails",
+        "Carrion"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3204/5734871494_6fff8044ff_b.jpg",
+      "imageAttribution": "\"Frog Fatale ...\" by jinterwas is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is one of the nicknames of the tiger shark?",
+      "options": [
+        "Garbage Can of the Deep",
+        "Predators  that will kill",
+        "Wastebasket of the Sea",
+        "Killers of the Ocean"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4134/4887517035_173b614f96_b.jpg",
+      "imageAttribution": "\"Waste bin by the sea\" by Simone Ramella is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is only a dog food brand?",
+      "options": [
+        "Eukanuba",
+        "Cesar",
+        "Iams",
+        "Purina"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cesar_Baldaccini%2C_1981%2C_photographie_Olivier_VM_Dumay.jpg",
+      "imageAttribution": "Dumay Olivier Victor Marius / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of these is the largest species of penguins?",
+      "options": [
+        "King Penguin",
+        "Giant Penguin",
+        "Emperor Penguin",
+        "Royal Penguin"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5511/12024433706_473906cd2b_b.jpg",
+      "imageAttribution": "\"Emperor Penguins of Gould Bay\" by Christopher.Michel is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is the most distinctive feature of one of the largest marine creatures, which is also known to be the best diver - the sperm whale?",
+      "options": [
+        "Its huge vivid eyes",
+        "Its extremely long tail",
+        "Its enormous head",
+        "The unique curvatures of its fins"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2395/1507863434_ba151627de_b.jpg",
+      "imageAttribution": "\"mom and daughter - madre e hija\" by ferran pestaña is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these is true about ants diet?",
+      "options": [
+        "All ants are herbivores.",
+        "All ants are carnivores.",
+        "Most ant species are carnivores.",
+        "Most ants are omnivores."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/The_social_microbiome_-_gut_microbiome_diversity_and_abundance_are_negatively_associated_with_sociality_in_a_wild_mammal.pdf",
+      "imageAttribution": "Pfau, Madison; Degregori, Sam; Johnson, Gina; Tennenbaum, Stavi R.; Barber, Paul H.; Philson, Conner S.; Blumstein, Daniel T. / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Which of these is true about raccoons?",
+      "options": [
+        "They do not produce enough saliva to moisten their food",
+        "They use their front paws to examine their food and remove unwanted parts",
+        "Only wild raccoons douse their food",
+        "All of these"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these is true about the sloths diet?",
+      "options": [
+        "Sloths are carnivores.",
+        "Sloths are autotrophic organisms.",
+        "Sloths are herbivores.",
+        "Sloths are omnivores."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8099/8473087445_868f00904f_b.jpg",
+      "imageAttribution": "\"Yellow-headed Caracara\" by wallygrom is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these lizard species is not endangered?",
+      "options": [
+        "Eastern Bearded Dragon",
+        "Blunt-nosed Leopard Lizard",
+        "Mona Ground Iguana",
+        "Komodo Dragon"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Eastern-Bearded-Dragon-2.2%2C-Vic%2C-3.1.2008.jpg",
+      "imageAttribution": "\"Eastern-Bearded-Dragon-2.2,-Vic,-3.1.2008\" by jjron is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these makes Cockatoos different from other parrot species?",
+      "options": [
+        "They have a gall bladder.",
+        "All of these",
+        "They are not so colorful as other parrots.",
+        "They have a headcrest."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these mammals was brought to Australia by humans?",
+      "options": [
+        "The echidna",
+        "The dingo",
+        "The koala",
+        "The Tasmanian tiger"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3347/3556577714_f857257745_b.jpg",
+      "imageAttribution": "\"Dingos at Taronga Zoo\" by Brian Giesen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these marine mammals matches the description: Very large body, has tusks and whiskers?",
+      "options": [
+        "Tusked seal",
+        "Elephant seal",
+        "Walrus",
+        "Polar bear"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6185/6078298422_78a71b7c6c_b.jpg",
+      "imageAttribution": "\"walrus my friend\" by shannonkringen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

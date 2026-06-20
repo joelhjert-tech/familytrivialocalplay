@@ -1,0 +1,120 @@
+{
+  "id": "otq-celebrities-064",
+  "title": "Celebrities — Pack 64",
+  "description": "8 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "World famous actor Antonio Banderas once had another dream concerning his career. What was the job of his dreams, when he was a child?",
+      "options": [
+        "a cook",
+        "a professional soccer-player",
+        "a photographer",
+        "a teacher"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Antonio_Banderas.jpg",
+      "imageAttribution": "\"Antonio Banderas\" by David Shankbone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Yes, there are many great tap dancers but when tap dancers talk about the greatest  they always mention this dancer and his brother, Fayard.",
+      "options": [
+        "DeBradley Simmons",
+        "Harold Nichols",
+        "Steps  Ryan",
+        "Bill Robinson"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52749146426_0fcea8107d_b.jpg",
+      "imageAttribution": "\"Think Pink!\" by JOHN K THORNE is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "You cant handle the truth. is a famous Jack Nicholson quote from what movie?",
+      "options": [
+        "A Few Good Men",
+        "The Last Detail",
+        "Ironweed",
+        "The King of Marvin Gardens"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/A_Few_Good_Men_at_Haymarket_Theatre_London.jpg",
+      "imageAttribution": "\"File:A Few Good Men at Haymarket Theatre London.jpg\" by Nitin Parmar from Bath is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0. (BY-SA)"
+    },
+    {
+      "question": "You need a home Exterminator, so you call a service, and a guy shows up to do the job.  What famous actor do you suppose was in your basement, hunting up pests and rodents?",
+      "options": [
+        "Tom Cruise",
+        "Russell Crowe",
+        "Gene Hackman",
+        "Warren Beatty"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Warren_Beatty.jpg",
+      "imageAttribution": "\"Warren Beatty\" by Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "You remember this actress voice from Mulan (Grandmother Fa), Cinderella (Lucifer the Cat) and The Smurfs (Jokey Smurf and Mother Nature). She was also Granny, the owner of Tweety and Sylvester the cat.",
+      "options": [
+        "Adriana Caselotti",
+        "Mary K. Bergman",
+        "Shaaron Claridge",
+        "June Foray"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49334324332_f39e6a1081_b.jpg",
+      "imageAttribution": "\"June Foray, Shel Dorf 1978\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "You talkin to me? is a signature phrase of which movie character portrayed by Robert De Niro?",
+      "options": [
+        "Jake LaMotta from Raging Bull",
+        "Vito Corleone from The Godfather: Part II",
+        "Johnny Boy from Mean Streets",
+        "Travis Bickle from Taxi Driver"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "You think celebrities riches are endless? Ok, hear this: this 80s glamorous star had to declare herself bankrupt in order to handle the $8.1 million claim by the studio that sued her.",
+      "options": [
+        "Andie MacDowell",
+        "Catherine Zeta-Jones",
+        "Kim Basinger",
+        "Winona Ryder"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2099/2106547996_d82f2e4b69_b.jpg",
+      "imageAttribution": "\"Kim Basinger\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "“Man, I was tame compared to what they do now. Are you kidding? I didn’t do anything but just jiggle.” At what famous venue were these words uttered by Elvis Presley?",
+      "options": [
+        "Radio City Music Hall",
+        "Nashville Opry Center",
+        "Boston Garden",
+        "Madison Square Garden"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Madison_Square_Garden_%28MSG%29_-_Full_%2848124330357%29.jpg",
+      "imageAttribution": "Ajay Suresh from New York, NY, USA / Wikimedia Commons (CC BY 2.0)"
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

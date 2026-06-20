@@ -1,0 +1,680 @@
+{
+  "id": "otq-movies-080",
+  "title": "Movies — Pack 80",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Which of these movies was not directed by Francois Truffaut?",
+      "options": [
+        "The Last Metro",
+        "Day for Night",
+        "Jules and Jim",
+        "Close Encounters of the Third Kind"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3579/3498326145_1ba3f63fa1_b.jpg",
+      "imageAttribution": "\"Devil's Tower Wyoming as in close encounters of the third kind\" by Tim Pearce, Los Gatos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these movies was not directed by Woody Allens favorite director, Ingmar Bergman?",
+      "options": [
+        "The Virgin Spring",
+        "Cries and Whispers",
+        "Wild Strawberries",
+        "A Good Marriage"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/54241902208_3828b4561e_b.jpg",
+      "imageAttribution": "\"A good marriage and a good rake\" by snelson951 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Which of these movies was the first box-office success for director Francis Ford Coppola since Apocalypse Now?",
+      "options": [
+        "The Godfather Part III",
+        "The Mosquito Coast",
+        "The Outsiders",
+        "Peggy Sue Got Married"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Francis_Ford_Coppola_%2833906700778%29_%28cropped%29.jpg",
+      "imageAttribution": "\"Francis Ford Coppola (33906700778) (cropped)\" by Greg2600 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these movies, starring Tom Hanks won the most Oscars?",
+      "options": [
+        "Forrest Gump",
+        "Saving Private Ryan",
+        "Philadelphia",
+        "Splash"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4074/4759823839_4d315f9754_b.jpg",
+      "imageAttribution": "\"from Forrest Gump Movie\" by Prayitno / Thank you for (12 millions +) view is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these songs was not in the soundtrack for movie, Pulp Fiction?",
+      "options": [
+        "Stuck in the Middle with You",
+        "Lets Stay Together",
+        "You Never Can Tell",
+        "Lonesome Town"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3938/15566841375_0504a7d3ac_b.jpg",
+      "imageAttribution": "\"Dove Valley Dusk - Sept 2014 - Stepping Stones - Stuck in the Middle With You\" by Gareth1953 All Right Now is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these stars does not have a cameo in Fear and Loathing in Las Vegas?",
+      "options": [
+        "Jim Carrey",
+        "Tobey Maguire",
+        "Gary Busey",
+        "Cameron Diaz"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Jim_Carrey_2008.jpg",
+      "imageAttribution": "\"Jim Carrey 2008\" by Ian Smith from London, England is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these was Tom Cruises feature film debut?",
+      "options": [
+        "The Outsiders",
+        "Endless Love",
+        "Losin It",
+        "Taps"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3119/2722712047_6bccceb8b3.jpg",
+      "imageAttribution": "\"Endless Love\" by Sabrina Campagna Live Music Photographer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which old, greedy businessman is ranked #6 on the American Film Institutions list of the top movie villains?",
+      "options": [
+        "Auric Goldfinger",
+        "Hans Gruber",
+        "Michael Corleone",
+        "Mr. Potter"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2507/4065299921_bf5cc3a4e5_b.jpg",
+      "imageAttribution": "\"Read On Mr. Potter\" by jeff_golden is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which one of the Lord of the Rings movies won the Academy Award for Best Picture?",
+      "options": [
+        "The Lord of the Rings: Fellowship of the Ring",
+        "The Lord of the Rings: Return of the King",
+        "None of them",
+        "The Lord of the Rings: The Two Towers"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3107/2312398053_8820746429_m.jpg",
+      "imageAttribution": "\"treebeard-action-figure-lord-of-the-rings-return-of-the-king\" by infonomada is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which one of the ex-presidents gets killed in the final bank robbery in Point Break?",
+      "options": [
+        "Jimmy Carter",
+        "Ronald Reagan",
+        "Richard Nixon",
+        "Lyndon B. Johnson"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Lyndon_B._Johnson_taking_the_oath_of_office%2C_November_1963.jpg",
+      "imageAttribution": "Cecil W. Stoughton / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which one of these movies did not star the actress who portrays Olive in Little Miss Sunshine?",
+      "options": [
+        "The Family Plan",
+        "Signs",
+        "The Sixth Sense",
+        "Raising Helen"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/The_Sixth_Sense_logo.svg",
+      "imageAttribution": "Original:  Hollywood Pictures &amp; Spyglass Entertainment\n\nVectorization:  Logovectorizer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which one of these movies did not win 10 Academy Awards?",
+      "options": [
+        "Amadeus",
+        "Titanic",
+        "Ben-Hur",
+        "The Lord of the Rings: The return of the King"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which one of these movies starred George Clooney, Brad Pitt and Frances McDormand?",
+      "options": [
+        "Oceans Eleven",
+        "Burn After Reading",
+        "Thelma and Louise",
+        "Oceans Twelve"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4052/4256773211_98cf7913e7_b.jpg",
+      "imageAttribution": "\"Burn After Reading - Avia Venefica\" by Avia Venefica is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which one of these pairs actor - western movie he has played in is wrong?",
+      "options": [
+        "Rock Hudson - Gun Fury",
+        "Liam Dunn - The Mark of Zorro",
+        "Eli Wallach - The Magnificent Seven",
+        "Lance Henriksen - Dead Man"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which one of these ships does Luke Skywalker fly?",
+      "options": [
+        "Y-Wing",
+        "X-wing",
+        "Bomber",
+        "V-Wing"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5300/5520399713_9949d52476_b.jpg",
+      "imageAttribution": "\"X-wing\" by psiaki is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which one of these was not among the directors of The Longest Day?",
+      "options": [
+        "Ken  Annakin",
+        "James Jones",
+        "Bernhard  Wicki",
+        "Andrew  Marton"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/James_Jones.jpg",
+      "imageAttribution": "\"James Jones\" by Keith Allison is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which planet featured in Star Wars was renamed Imperial Center?",
+      "options": [
+        "Jabiim",
+        "Kashyyyk",
+        "Byss",
+        "Coruscant"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4024/5167362986_37326b1fc6_b.jpg",
+      "imageAttribution": "\"coruscation\" by jenny downing is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which pop legend featured zombies in the video for his song Thriller?",
+      "options": [
+        "Michael Jackson",
+        "Bruce Springsteen",
+        "Phil Collins",
+        "Justin Timberlake"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3429/3710066082_9ff160b62a_m.jpg",
+      "imageAttribution": "\"michael-jackson (1)\" by kronic.it is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which popular film directed by Bernardo Bertolucci portrays the life of an American widower?",
+      "options": [
+        "La Luna",
+        "Last Tango in Paris",
+        "Stealing Beauty",
+        "The Dreamers"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ultimo_tango_a_Parigi_-_wikillustrazione_1.jpg",
+      "imageAttribution": "Filoump / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which sci-fi comedy features a character who renames himself Johnny 5?",
+      "options": [
+        "Escape to Witch Mountain",
+        "RoboCop",
+        "Honey, I Shrunk the Kids",
+        "Short Circuit"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Short_circuit-diagram.svg",
+      "imageAttribution": "Masur / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which science fiction movie contains these words, spoken by Elliot: He needs to go home, hes calling his people, and I dont know where they are, and he needs to go home.?",
+      "options": [
+        "The Ewok Adventure",
+        "Fire in the Sky",
+        "E.T. the Extra - Terrestrial",
+        "Flight of the Navigator"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4092/5193566273_cbaf704a1e_b.jpg",
+      "imageAttribution": "\"E.T., the Extra-Terrestrial vs. Alien (324/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which song did Randy Travis perform for the Black Dog soundtrack?",
+      "options": [
+        "Road Man",
+        "Nowhere Road",
+        "My Greatest Fear",
+        "I Wanna Remember This"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7777/17371001216_53702bfff9.jpg",
+      "imageAttribution": "\"🏃🏃<-- me when I see a cockroach. 👼👼 <-- me when I see a cockroach with wings... I DIE! I saw this earlier (shared by a friend), apologies for not crediting the source, but this depicts my greatest fear!!\" by leyla.a is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which statement about Bambi is true?",
+      "options": [
+        "Tyrus Wong was the head animator for Bambi, Snow White and the Seven Dwarfs and Cinderella.",
+        "Bambi is played continuously from 9 A.M. to 6 P.M. at the Dover Theater in New York City.",
+        "At first Walt Disney did not want to make the film but his brother, Roy, urged him to.",
+        "Hitler banned Bambi."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement about Butterfly McQueen is true?",
+      "options": [
+        "She received a B.A. degree in Political Science from New York City College.",
+        "She received an Honorary Doctorate in Film from UCLA.",
+        "She received a degree in communications from Howard University.",
+        "She received an Honorary Doctorate in Film from Morehouse University."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement is not true about Soylent Green?",
+      "options": [
+        "Because he had a southern accent, Mike Henrys part had to be dubbed.",
+        "Orson Welles acting role in the movie was shortened to six lines.",
+        "Sol is euthanized because he learns what soylent green is and because he has terminal cancer.",
+        "There is a band called Soilent Green."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement is true about John Larroquette ?",
+      "options": [
+        "He is an avid Chicago Bears fan.",
+        "He has served in the U.S. National Guard.",
+        "He has been  a  member of the National Rifle Association.",
+        "He has been a member of the Democratic Party."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Governor_Mary_Fallin_May_2015.jpg",
+      "imageAttribution": "\"Governor Mary Fallin May 2015\" by Michael Vadon is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which statement is true about the movie The Bourne Identity?",
+      "options": [
+        "The movie takes place in flashbacks.",
+        "The movies was rated R for its violence.",
+        "The guards in the US Embassy scene were all top stuntmen.",
+        "There are no opening credits."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/1954-state-opening-credit-morris-hill.jpg",
+      "imageAttribution": "\"1954-state-opening-credit-morris-hill\" by Morris Hill Office of the Clerk/Parliamentary Service. Licensed by the Clerk of the House of Representatives and/or the Parliamentary Corporation for re-use under the Creative Commons Attribution 4.0 International licence. is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which statement regarding Butterfly McQueens death is true?",
+      "options": [
+        "She died at the age of 94 in Los Angeles, California.",
+        "She died of pneumonia at 77 in her home in Bramwell, South Carolina.",
+        "She died at the age of 84 in Augusta, Georgia.",
+        "She died poverty stricken at the age of 74, in New York City."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which three actors played the members of Fred Millers gang in the western movie High Noon?",
+      "options": [
+        "Otto Kruger, Morgan Farley, Dale Robertson",
+        "Shep Wooley, Lee Van Cleef, Robert J. Wilke",
+        "Thomas Mitchell, Ian McHenry, Vincent Fleming",
+        "Harry Morgan, Lon Chaney, Jr., Lloyd Bridges"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which three movies have won the Top Five Awards i.e. for Best Picture, Best Director, Best Actor, Best Actress and Best Screenplay?",
+      "options": [
+        "The Nuns Story, Gangs of New York and Peyton Place",
+        "Ben-Hur, Titanic, and The English Patient",
+        "Gigi, The Last Emperor  and The Color Purple",
+        "It Happened One Night, One Flew Over the Cuckoos Nest, and The Silence of the Lambs"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2716/4456444343_c503955d23_b.jpg",
+      "imageAttribution": "\"35th U.S. Army Culinary Arts Competition\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which two actors have played the Batman villain, Two-Face?",
+      "options": [
+        "Tommy Lee Jones, Aaron Eckhart",
+        "Jack Nicholson, Tommy Lee Jones",
+        "Danny DeVito, Jim Carrey",
+        "Aaron Eckhart, Jim Carrey"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which two movies have been nominated for 11 Academy Awards but won none?",
+      "options": [
+        "Ragtime and The Elephant Man",
+        "Quo Vadis and The Nuns Story",
+        "Peyton Place and The Sand Pebbles",
+        "The Color Purple and The Turning Point"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Riders_of_the_Purple_Sage.djvu",
+      "imageAttribution": "Zane Grey / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which villain do Han, Leia, C-3P0, Chewbacca, and R2-D2 meet in Cloud City?",
+      "options": [
+        "Emperor Palpatine",
+        "Darth Maul",
+        "Darth Sidious",
+        "Darth Vader"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4131/5046468772_c01b3f7ece_b.jpg",
+      "imageAttribution": "\"Doctor Doom vs. Darth Vader (275/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which word refers to the frames used to make animated movies?",
+      "options": [
+        "frazinoids",
+        "cels",
+        "tabloids",
+        "Thraumas"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Portrait_of_Jean-Michel_Cels%2C_1847%2C_by_Cornelis_Cels.jpg",
+      "imageAttribution": "Cornelis Cels / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which words from the movie Grease were delivered by Kenickie, the character played by Jeff Conaway ?",
+      "options": [
+        "Youre cruisin for a bruisin",
+        "I feel like a defective typewriter",
+        "But its true! Ive just had the best summer of my life, and now I have to go away",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "While in the military, Johnny Cash is inspired by a film about a prison and its inmates and composes what famous song?",
+      "options": [
+        "Behind These Folsom Walls",
+        "Ring of Fire",
+        "Folsom Prison Blues",
+        "Folsom Blues"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4115/4876356664_51c95a9be4_b.jpg",
+      "imageAttribution": "\"These Folsom Prison Blues\" by ShuttrKing|KT is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "While out with Veronica, Ron is asked to perform for the crowd at Tinos Night Club.  What instrument does he play in the comedy movie Anchorman?",
+      "options": [
+        "Violin",
+        "Upright Bass",
+        "Jazz Flute",
+        "Baritone Guitar"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/936/39760342860_7b482433a7_b.jpg",
+      "imageAttribution": "\"Jazz flute\" by Mark Bonica is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "While playing gin rummy in the final scene of this movie, C.C. Baxter confesses his love for Fran, who simply tells him to “Shut up and deal.”",
+      "options": [
+        "The Apartment",
+        "The Hustler",
+        "Some like it Hot",
+        "Tom Jones"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/The_Apartment_%281960_poster%29.jpg",
+      "imageAttribution": "\"Copyright © 1960 – United Artists Corporation\". / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "While playing the Oakland As, Major League character Taylor trash talks with one of the players to distract him into making the final out, making reference to seeing his wife out dancing the night before. What is the Oakland players last name?",
+      "options": [
+        "Feinman",
+        "Goldman",
+        "Whitman",
+        "Rexman"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "While training in Russia, Rocky Balboa was sporting a beard. Did he have a beard during his fight against Drago?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "White Goodman from the movie Dodgeball first met Kate Veatch in his office at Globo Gym. White tried to impress Kate by pretending to read this book when she walked in to meet him.",
+      "options": [
+        "Dantes Inferno",
+        "The Sports Almanac",
+        "Websters dictionary",
+        "Candide"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3913/15127176252_decc75f349_b.jpg",
+      "imageAttribution": "\"1958 Merriam-Webster Dictionary Advertisement Time April 21 1958\" by SenseiAlan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who are the wallet thieves in the movie Dirty Dancing?",
+      "options": [
+        "The Housemans",
+        "The Shumachers",
+        "The Pressmans",
+        "The Sheldricks"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3527/5843788822_2cac98f5a6_b.jpg",
+      "imageAttribution": "\"Micheal Shumacher and Lewis Hamilton\" by leechantmcarthur is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who claims to be a virgin in the movie Wedding Crashers?",
+      "options": [
+        "Gloria Cleary",
+        "Christina Cleary",
+        "Kathleen Cleary",
+        "Clair Cleary"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who coaches the ice-skating girl who switches sides at the end of For Your Eyes Only?",
+      "options": [
+        "Jacoba Brink",
+        "Solveig Marklund",
+        "Georgette  Cousineau",
+        "Ekaterina Pulyanin"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/De_actrices_Joanna_Cornelia_Ziesenis-Wattier_%281762-1827%29_en_Geertruida_Jacoba_Grevelink-Hilverdink_%281786-1827%29_in_Iphigenia_%281674%29_van_Jean_Racine_%281639-99%29%2C_SK-A-2201.jpg",
+      "imageAttribution": "\"<div class='fn'> <div style='font-weight:bold;display:inline-block;'><div style='display:inline-block' dir='ltr' lang='en'><i>De actrices Joanna Cornelia Ziesenis-Wattier (1762-1827) en Geertruida Jacoba Grevelink-Hilverdink (1786-1827) in Iphigenia (1674) van Jean Racine (1639-99) <span class='mw-valign-text-top' typeof='mw:File/Frameless'><a href='https://www.wikidata.org/wiki/Q17327634#P1476' title='Edit this at Wikidata'><img alt='Edit this at Wikidata' src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/10px-OOjs_UI_icon_edit-ltr-progressive.svg.png' decoding='async' width='10' height='10' class='mw-file-element' srcset='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/15px-OOjs_UI_icon_edit-ltr-progressive.svg.png 1.5x, https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png 2x' data-file-width='20' data-file-height='20'></a></span></i></div></div><div style='display: none;'>title QS:P1476,en:'De actrices Joanna Cornelia Ziesenis-Wattier (1762-1827) en Geertruida Jacoba Grevelink-Hilverdink (1786-1827) in Iphigenia (1674) van Jean Racine (1639-99) <span class='mw-valign-text-top' typeof='mw:File/Frameless'><a href='https://www.wikidata.org/wiki/Q17327634#P1476' title='Edit this at Wikidata'><img alt='Edit this at Wikidata' src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/10px-OOjs_UI_icon_edit-ltr-progressive.svg.png' decoding='async' width='10' height='10' class='mw-file-element' srcset='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/15px-OOjs_UI_icon_edit-ltr-progressive.svg.png 1.5x, https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png 2x' data-file-width='20' data-file-height='20'></a></span>'</div> <div style='display: none;'>label QS:Len,'De actrices Joanna Cornelia Ziesenis-Wattier (1762-1827) en Geertruida Jacoba Grevelink-Hilverdink (1786-1827) in Iphigenia (1674) van Jean Racine (1639-99) <span class='mw-valign-text-top' typeof='mw:File/Frameless'><a href='https://www.wikidata.org/wiki/Q17327634#P1476' title='Edit this at Wikidata'><img alt='Edit this at Wikidata' src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/10px-OOjs_UI_icon_edit-ltr-progressive.svg.png' decoding='async' width='10' height='10' class='mw-file-element' srcset='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/15px-OOjs_UI_icon_edit-ltr-progressive.svg.png 1.5x, https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png 2x' data-file-width='20' data-file-height='20'></a></span>'</div> <div style='display: none;'>label QS:Lnl,'De actrices Joanna Cornelia Ziesenis-Wattier (1762-1827) en Geertruida Jacoba Grevelink-Hilverdink (1786-1827) in Iphigenia (1674) van Jean Racine (1639-99)'</div></div>\" by Louis Moritz is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Who created the Golden Raspberry Awards?",
+      "options": [
+        "Pauline Kael",
+        "John J.W. Wilson",
+        "Drew Wilson",
+        "Weird Al Yankovic"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1842/42540727950_94624cf051_b.jpg",
+      "imageAttribution": "\"HC07867\" by Community Archives of Belleville & Hastings County is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Who created the James Bond character?",
+      "options": [
+        "Alistair MacLean",
+        "James Herriot",
+        "Leslie Charteris",
+        "Ian Fleming"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3522/3225600637_879b1978b8.jpg",
+      "imageAttribution": "\"Fleming, Ian Fleming\" by Paul Baack is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who created the character of James Bond?",
+      "options": [
+        "Alistair McLean",
+        "George Sand",
+        "Louis Bromfield",
+        "Ian Fleming"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3522/3225600637_879b1978b8.jpg",
+      "imageAttribution": "\"Fleming, Ian Fleming\" by Paul Baack is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who delivered the following movie quote: Im gonna change you from a rooster to a hen with one shot!!?",
+      "options": [
+        "Dolly Parton to Dabney Coleman",
+        "Clint Eastwood to Eli Wallach",
+        "Lily Tomlin to Dabney Coleman",
+        "Jane Fonda to Dabney Coleman"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who delivered these words: ”So you’d better grow eyes in the back of your head cause you won’t see it coming?",
+      "options": [
+        "John Travolta in Pulp Fiction",
+        "Matt Dillon in My Bodyguard",
+        "Christopher Lee in The Man With the Golden Gun",
+        "Keifer Sutherland in Stand By Me"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who did Alan Rickman portray in Robin Hood: Prince of Thieves?",
+      "options": [
+        "the Sheriff of Nottingham",
+        "Friar Tuck",
+        "Big John",
+        "Robin Hood"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7477/15960373121_641ea8e9f0_b.jpg",
+      "imageAttribution": "\"Galleries of Justice Museum - High Pavement, Nottingham - sign - Sheriff of Nottingham\" by ell brown is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

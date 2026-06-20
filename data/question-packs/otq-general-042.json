@@ -1,0 +1,696 @@
+{
+  "id": "otq-general-042",
+  "title": "General Knowledge — Pack 42",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "This was the name of the first bubble gum on the market.",
+      "options": [
+        "Hubba Bubba",
+        "Wrigleys",
+        "Dubble Bubble",
+        "Bazooka"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/1929_Dubble_Bubble_ad.jpg",
+      "imageAttribution": "Fleer Co. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This will fade a tattoo over time.",
+      "options": [
+        "Washing substances",
+        "Water",
+        "The change of skin structure",
+        "Sunlight"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4703/39858920154_a79a081e26_b.jpg",
+      "imageAttribution": "\"SUNLIGHT IN THE WOOD. EARLY SPRING\" by kunst.ftf is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This woman, who was the second wife and queen consort of Henry VIII, is said to have become a headless ghost after her death.",
+      "options": [
+        "Mary Magdeline",
+        "Anne Boleyn",
+        "Mary Cox",
+        "Anne Cox"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7211/7386452086_eb9d7bdcbc.jpg",
+      "imageAttribution": "\"Anne Boleyn\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This word can mean a social upstart or a social climber.",
+      "options": [
+        "Selcouth",
+        "Zabern",
+        "Pronk",
+        "Rastaquouere"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Rastaquouere_-_Alberto_del_Solar.pdf",
+      "imageAttribution": "Alberto del Solar / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This word can mean to jump straight up or a foolish and/or weak person.",
+      "options": [
+        "Zaber",
+        "Pronk",
+        "Clouth",
+        "Phenalk"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Springbok_pronk.jpg",
+      "imageAttribution": "\"Springbok pronk\" by Yathin sk is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This word can mean: 1) the upper part of a shoe that covers the instep; 2) an improvised accompaniment in music; 3) a seductive woman.",
+      "options": [
+        "vamp",
+        "tramp",
+        "truel",
+        "hypoxiol"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/INF3-271_Anti-rumour_and_careless_talk_You_forget_-_but_she_remembers.jpg",
+      "imageAttribution": "Unknown (\"Whitear\") / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This word deriving from Latin refers to the act of throwing someone or something out of a window.",
+      "options": [
+        "defenestration",
+        "sylvan",
+        "peloton",
+        "homunculus"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Latin_dictionary.jpg",
+      "imageAttribution": "Dr. Marcus Gossler / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This word is a collective noun, which means a group of ferrets.",
+      "options": [
+        "bevy",
+        "fesnyng",
+        "charm",
+        "leash"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/202305_Mustela_putorius_furo.svg",
+      "imageAttribution": "DataBase Center for Life Science (DBCLS) / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "This word is used to denote a group of cobras.",
+      "options": [
+        "Sedge",
+        "Knot",
+        "Quiver",
+        "Bale"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Rivercane_blowgun_quiver_shawna_cain.jpg",
+      "imageAttribution": "Uyvsdi / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This word means a detailed record of a persons life.",
+      "options": [
+        "Denouement",
+        "Dreeour",
+        "Dossier",
+        "Deluge"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/European_style_folders_dossiers.jpg",
+      "imageAttribution": "unspecified / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "This word means fear of cats. Meow!",
+      "options": [
+        "Ailurophobia",
+        "Arachnephobia",
+        "Alektorophobia",
+        "Apiphobia"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/53660598948_b59e3b610b_b.jpg",
+      "imageAttribution": "\"Peanuts - Phobias\" by Brett Jordan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This word refers to the ancient art of aerodynamically stabilizing arrows from materials, such as feathers or modern plastics.",
+      "options": [
+        "Feathereting",
+        "Fletching",
+        "Cooperring",
+        "Chancelloring"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Turning_Vanes_-_GPN-2000-001918.jpg",
+      "imageAttribution": "NASA / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Thomas Harris created this terrible fictional murderer.",
+      "options": [
+        "Michael  Everett",
+        "Garland  Saunderson",
+        "Jason Thomas",
+        "Hannibal Lecter"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7241/7179722969_939fbbb094.jpg",
+      "imageAttribution": "\"Hannibal Lecter eyes DDC_3377\" by Abode of Chaos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Three of the following albums are by the band Red Hot Chili Peppers. Which is the odd one?",
+      "options": [
+        "Blood Sugar Sex Magik",
+        "Freaky Styley",
+        "In Another Land",
+        "By the Way"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/In_Another_Land%2C_Ivy_Ma.jpg",
+      "imageAttribution": "Ivy Ma / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Three of the following animals are herbivorous. Which is the odd one?",
+      "options": [
+        "Guinea pig",
+        "Beaver",
+        "Capybara",
+        "Opossum"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3187/2549417400_092470b61c_b.jpg",
+      "imageAttribution": "\"baby opossum\" by foreversouls is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Three of the following movies are produced by 20th Century Fox. Which is the odd one?",
+      "options": [
+        "Me, Myself  Irene",
+        "Dr. Dolittle 2",
+        "Cast Away",
+        "House of Wax"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3229/2701348633_4556949432_b.jpg",
+      "imageAttribution": "\"House of Wax, Busy Bee Cafe, Ventura, CA\" by Randy Son Of Robert is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Three of the following terms mean one and the same thing - fear of storms. Which is the forth one that is related to sleep?",
+      "options": [
+        "Keraunophobia",
+        "Clinophobia",
+        "Brontophobia",
+        "Astraphobia"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/LL-Q1860_%28eng%29-Flame%2C_not_lame-somniphobia.wav",
+      "imageAttribution": "Speaker: Flame, not lame\nRecorder: Flame, not lame / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Three of the four players have been recognized as Most Valuable Player of the Chicago White Sox, which bore the nickname The Chicago Black Sox for a while. Who is the odd one?",
+      "options": [
+        "Ozzie Guillén",
+        "Frank Thomas",
+        "Dick Allen",
+        "Nellie Fox"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Ozzie_Guill%C3%A9n.jpg",
+      "imageAttribution": "\"Ozzie Guillén\" by ISU_79 from San Diego, USA is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Three of the listed singers are baritones. Who is the odd one?",
+      "options": [
+        "Elvis Presley",
+        "Roberto Alagna",
+        "Robert Goulet",
+        "Frank Sinatra"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Roberto_Alagna_Angela_Gheorghiu_Cannes.jpg",
+      "imageAttribution": "\"Roberto Alagna Angela Gheorghiu Cannes\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Three of these Al Pacino movies were released in the 1970s. Which one was not?",
+      "options": [
+        "The Godfather: Part II",
+        "The Godfather",
+        "Scarface",
+        "Serpico"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2367/1795844718_a4b61c2e75_b.jpg",
+      "imageAttribution": "\"Scarface Impala Rims\" by mil8 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Three of these are not real bodies of water; which one is?",
+      "options": [
+        "North Sea",
+        "Northwest Sea",
+        "South Sea",
+        "Southeast Sea"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Norderney%2C_Nordsee_am_Oststrand_--_2016_--_5167_%28bw%29_-_2.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Three of these people were competitors and / or critics of Newton.  Can you spot the odd one?",
+      "options": [
+        "Gottfried Leibnitz",
+        "Christian Huygens",
+        "Issac Barrow",
+        "Robert  Hooke"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7489/15705498943_29b0a248d9_b.jpg",
+      "imageAttribution": "\"Leigh Barrow, Karl Westvig, Aubrey Issacs, Stephen Courtney & Pete Haw\" by UCT Athletics Club is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Three of these religious organisations are notorious for their suicides motivated by religious and spiritual beliefs. Mark the odd one.",
+      "options": [
+        "Order of the Solar Temple",
+        "Peoples Temple",
+        "THC Ministry",
+        "Heavens Gate"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Istanbul_Turkish_and_Islamic_Museum_Seljuk_carpet_C_13th_century_in_2017_08_2345.jpg",
+      "imageAttribution": "\"Istanbul Turkish and Islamic Museum Seljuk carpet C 13th century in 2017 08 2345\" by Dosseman is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Tigers are native to what continent?",
+      "options": [
+        "Australia",
+        "Africa",
+        "Asia",
+        "America"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3861/14426976189_c38ec3da6b_b.jpg",
+      "imageAttribution": "\"Sony #A7s High ISO 6400 Test #HK #HongKong #Asia #Cityscape #City #VictoriaHarbour #Harbour #prosperity #skyline\" by Studio Incendo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "To build the 747, The Boeing Co. needed to design and construct a large number of tools.  Approximately how many?",
+      "options": [
+        "170 000",
+        "1 800",
+        "270 000",
+        "45 000"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "To remove gum from clothes or other fabrics you should apply this first.",
+      "options": [
+        "Hot iron",
+        "Ice cube",
+        "Oil",
+        "Butter"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7078/6934137598_4382325caa_b.jpg",
+      "imageAttribution": "\"Ice Cube\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "To which of these countries are the Sami people not indigenous?",
+      "options": [
+        "Denmark",
+        "Finland",
+        "Russia",
+        "Sweden"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48006383881_51a30cbe17_b.jpg",
+      "imageAttribution": "\"Denmark\" by Astro_Alex is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "To whom did the inventor of the typewriter sell his patent?",
+      "options": [
+        "A maker of guns",
+        "A sewing machine company",
+        "Thomas A. Edison",
+        "The US government"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2495/4226474728_88e43965d1_b.jpg",
+      "imageAttribution": "\"William Powell & Sons - Gun & Rifle Makers - Carrs Lane - sculptures\" by ell brown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Tom Cruise had a lead role in all, but one of these movies.  Which one?",
+      "options": [
+        "Rain Man",
+        "The Firm",
+        "Magnolia",
+        "Endless Love"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3119/2722712047_6bccceb8b3.jpg",
+      "imageAttribution": "\"Endless Love\" by Sabrina Campagna Live Music Photographer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Tom Hanks co-starred in the TV program Bosom Buddies with this fine actor/juggler.",
+      "options": [
+        "Christopher Knight",
+        "Peter Scolari",
+        "Steve Zahn",
+        "Tom Everett Scott"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Peter_Scolari_%2827023529024%29.jpg",
+      "imageAttribution": "\"Peter Scolari (27023529024)\" by Greg2600 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Tomas Transtr�mer, Assia Djebar and Raja Rao have won one, what is it?",
+      "options": [
+        "Bobbitt National Prize for Poetry",
+        "Pulitzer Prize for Poetry",
+        "Neustadt International Prize for Literature",
+        "Nobel Prize in Literature"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5488/10641786304_ce45374f9d_b.jpg",
+      "imageAttribution": "\"Neustadt Festival 2013 Banquet: Naomi Shihab Nye accepting the Neustadt Prize\" by WorldLitToday is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Topic: Childrens Books. This series, written by Marc Brown, stars this bespectacled aardvark. What is the right question?",
+      "options": [
+        "Who is Arthur?",
+        "Who is Junie B. Jones?",
+        "Who is Captain Underpants?",
+        "Who is Curious George?"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3798/8997991588_741c6e64c1_b.jpg",
+      "imageAttribution": "\"Doctor Who - Ten & Rose\" by Spielbrick Films is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Topic: Fast Foods: This restaurant carries Chicken Tenders, Burger Shots and the Double Croissanwich. Ask the right question.",
+      "options": [
+        "What is Jack in the Box?",
+        "What is Wendys?",
+        "What is Burger King?",
+        "What is Arbys?"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4093/4933735272_fa07ba8df9_b.jpg",
+      "imageAttribution": "\"California Whopper\" by joo0ey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Topic: Name the Videogame. Characters: Samanosuke Akechi, Princess Yuki,  Nobunaga. What is the right question?",
+      "options": [
+        "What is Devil May Cry?",
+        "What is Tenchu: Wrath of Heaven?",
+        "What is Genji: Dawn of the Samurai?",
+        "What is Onimusha?"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Topic: X-Men: This mutant has the ability to teleport. He has blue skin and a tail. His nickname is Nightcrawler. What is the right question?",
+      "options": [
+        "Who is Kurt Wagner?",
+        "Who is Eric Lensherr?",
+        "Who is Scott Summers?",
+        "Who is Bobby Drake"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5086/5284830696_6bc71e05ce_b.jpg",
+      "imageAttribution": "\"Nightcrawler vs. Andorian (356/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Towards the beginning of the new millennium, who was the oldest person elected US President?",
+      "options": [
+        "Reagan",
+        "John Adams",
+        "G. Herbert Bush",
+        "William H. Taft"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5048/5246059627_4b82f3a8d6_b.jpg",
+      "imageAttribution": "\"Mask testing aboard the USS Ronald Reagan [Image 1 of 2]\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Tower Green - part of the Tower of London complex - is frequented by the ghost of Lady Salisbury. According to witnesses the last moments of her life are re-enacted in this part of the infamous Tower where she met her doom. How did lady Salisbury die?",
+      "options": [
+        "She climbed up  jumped from the Tower",
+        "She was murdered by rebels",
+        "She was axed to death",
+        "She was executed by beheading"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2636/3928909964_43c36ed209_b.jpg",
+      "imageAttribution": "\"Elizabeth de St. Michel, wife of Samuel Pepys\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Traditionally the people of the country of Georgia believe that they are descendants of this Biblical personality.",
+      "options": [
+        "Jonah",
+        "Japheth",
+        "Jesus",
+        "Jeremiah"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/2017_Halifax_International_Security_Forum_%2838468648216%29_%28cropped%29Fauziya_Ali%2C_Tolu_Ogunlesi%2C_Japheth_Omojuwa.jpg",
+      "imageAttribution": "\"2017 Halifax International Security Forum (38468648216) (cropped)Fauziya Ali, Tolu Ogunlesi, Japheth Omojuwa\" by Halifax International Security Forum is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Travis Metcalfe, an astronomer at the Harvard-Smithsonian Center for Astrophysics, has presented a fascinating theory: he believes the largest diamond known is located where?",
+      "options": [
+        "In Earth’s core",
+        "On the moon’s dark side",
+        "At the bottom of the Mariana Trench",
+        "In a near star’s core"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8746/16807049968_bd70520b84_b.jpg",
+      "imageAttribution": "\"Stars in Sagittarius\" by geckzilla is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Trepanation is a term that denotes making a hole in this part of the body.",
+      "options": [
+        "Hand",
+        "Skull",
+        "Eyelid",
+        "Foot"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "True of False: Jules Vernes real name was Jean-Luc Vernes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Turtles employ numerous survival techniques,  Which one is not among these natural devices for survival?",
+      "options": [
+        "Their ability to breathe out of their mouth and out of their anus",
+        "Their shells, impervious to attacks by any animals other than humans",
+        "Their ability to live both on land and in the water",
+        "Their incredible orientation skills - they get back to lay eggs where they were born"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/The_American_natural_history%3B_a_foundation_of_useful_knowledge_of_the_higher_animals_of_North_America_%28IA_cu31924078916685%29.pdf",
+      "imageAttribution": "Hornaday, William Temple, 1854-1937 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Twilight Zone is a term used by the United States Air Force to describe the border between day and night on a planetary body.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Two young women and an artist, who finds himself attracted to both of them, form one of the love triangles in this Woody Allen movie.",
+      "options": [
+        "Vicky Cristina Barcelona",
+        "Everyone Says I Love You",
+        "Melinda and Melinda",
+        "A Midsummer Nights Sex Comedy"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3617/3336407414_054f28eaf9_b.jpg",
+      "imageAttribution": "\"[65/365] Vicky Cristina Barcelona\" by aballant38 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "U.S. President Hardings administration was rocked by this scandal, involving oil.",
+      "options": [
+        "Teapot Dome",
+        "Livingston-Heathcote",
+        "Skull Island",
+        "Credit Mobilier"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/36/80019746_afec027c1d.jpg",
+      "imageAttribution": "\"Teapot Dome\" by austinevan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "U.S. antitrust lawyers took Microsoft to court claiming that the company tried to use its monopolistic power to destroy this computer language.",
+      "options": [
+        "JAVA",
+        "LINUS",
+        "LOTUS",
+        "COBOL"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4092/4833512699_761a3fcc61_b.jpg",
+      "imageAttribution": "\"The Evolution of Computer Programming Languages #C #Fortran #Java #Ruby\" by dullhunk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "U2s song Sweetest Thing was reportedly written by vocalist Bono as an apology to his wife Ali Hewson for forgetting this.",
+      "options": [
+        "Forgetting their wedding anniversary",
+        "Forgetting her birthday",
+        "Forgetting to feed her cat",
+        "Forgetting to pick her mother from the airport"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7148/6541968777_19295176e0_b.jpg",
+      "imageAttribution": "\"Happiness.\" by merra marie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "US Army Lt. Thomas Selfridge was the first person killed in a powered fixed-wing aircraft. Where did the accident happen?",
+      "options": [
+        "France",
+        "Virginia",
+        "Colorado",
+        "Pennsylvania"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3686/10933602776_0358771d31_b.jpg",
+      "imageAttribution": "\"Great Falls in Virginia [explored 11-18-13]\" by trishhartmann is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Ube is a shade of this color.",
+      "options": [
+        "Brick",
+        "Mustard",
+        "Olive",
+        "Lavender"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1212/1213155545_b7329a2978_b.jpg",
+      "imageAttribution": "\"Young Living Lavender\" by ka2rina is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Under  which US President were the Barbary Wars fought?",
+      "options": [
+        "James K. Polk",
+        "Thomas Jefferson",
+        "William McKinley",
+        "Teddy Roosevelt"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3059/2812130342_cfd27067ec_b.jpg",
+      "imageAttribution": "\"Biography of Thomas Jefferson (Third President 1801-1809)\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

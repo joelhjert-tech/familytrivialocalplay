@@ -1,0 +1,711 @@
+{
+  "id": "1950s-food",
+  "title": "1950s Food",
+  "description": "Guess classic 1950s foods, drinks, diners, and desserts from the image.",
+  "category": "Hobbies & Lifestyle",
+  "questions": [
+    {
+      "question": "Which classic 1950s food is shown?",
+      "options": [
+        "Cheeseburger",
+        "Taco",
+        "Sushi",
+        "Lasagna"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/cheeseburger.svg"
+    },
+    {
+      "question": "Which classic 1950s drink is shown?",
+      "options": [
+        "Milkshake",
+        "Espresso",
+        "Bubble Tea",
+        "Green Smoothie"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/milkshake.svg"
+    },
+    {
+      "question": "Which diner food is shown?",
+      "options": [
+        "Hot Dog",
+        "Paella",
+        "Kebab",
+        "Ramen"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/hot-dog.svg"
+    },
+    {
+      "question": "Which side dish is shown?",
+      "options": [
+        "French Fries",
+        "Rice Pilaf",
+        "Mashed Turnip",
+        "Couscous"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/french-fries.svg"
+    },
+    {
+      "question": "Which 1950s dessert is shown?",
+      "options": [
+        "Banana Split",
+        "Tiramisu",
+        "Macaron Tower",
+        "Crème Brûlée"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/banana-split.svg"
+    },
+    {
+      "question": "Which classic pie is shown?",
+      "options": [
+        "Apple Pie",
+        "Key Lime Pie",
+        "Shepherd's Pie",
+        "Pecan Pie"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/apple-pie.svg"
+    },
+    {
+      "question": "Which diner breakfast is shown?",
+      "options": [
+        "Pancakes",
+        "Pizza",
+        "Falafel",
+        "Fish Tacos"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/pancakes.svg"
+    },
+    {
+      "question": "Which breakfast food is shown?",
+      "options": [
+        "Waffles",
+        "Nachos",
+        "Spring Rolls",
+        "Risotto"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/waffles.svg"
+    },
+    {
+      "question": "Which classic food is shown?",
+      "options": [
+        "Grilled Cheese Sandwich",
+        "Chicken Curry",
+        "Sushi Roll",
+        "Gyro"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/grilled-cheese.svg"
+    },
+    {
+      "question": "Which soup is shown?",
+      "options": [
+        "Tomato Soup",
+        "Miso Soup",
+        "Pho",
+        "Borscht"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/tomato-soup.svg"
+    },
+    {
+      "question": "Which 1950s party food is shown?",
+      "options": [
+        "Deviled Eggs",
+        "Dumplings",
+        "Bruschetta",
+        "Stuffed Grape Leaves"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/deviled-eggs.svg"
+    },
+    {
+      "question": "Which party appetizer is shown?",
+      "options": [
+        "Cheese Ball",
+        "Falafel Plate",
+        "Spring Rolls",
+        "Mini Quiches"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/cheese-ball.svg"
+    },
+    {
+      "question": "Which 1950s food is shown?",
+      "options": [
+        "Meatloaf",
+        "Chicken Tikka",
+        "Beef Pho",
+        "Tempura"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/meatloaf.svg"
+    },
+    {
+      "question": "Which casserole is shown?",
+      "options": [
+        "Tuna Noodle Casserole",
+        "Moussaka",
+        "Lasagna",
+        "Shepherd's Pie"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/tuna-noodle-casserole.svg"
+    },
+    {
+      "question": "Which 1950s-style dish is shown?",
+      "options": [
+        "Green Bean Casserole",
+        "Pad Thai",
+        "Chicken Shawarma",
+        "Gnocchi"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/green-bean-casserole.svg"
+    },
+    {
+      "question": "Which retro salad is shown?",
+      "options": [
+        "Waldorf Salad",
+        "Caesar Salad",
+        "Greek Salad",
+        "Caprese Salad"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/waldorf-salad.svg"
+    },
+    {
+      "question": "Which retro salad is shown?",
+      "options": [
+        "Ambrosia Salad",
+        "Potato Salad",
+        "Pasta Salad",
+        "Coleslaw"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/ambrosia-salad.svg"
+    },
+    {
+      "question": "Which 1950s gelatin dish is shown?",
+      "options": [
+        "Jell-O Mold",
+        "Cheesecake",
+        "Fruit Tart",
+        "Rice Pudding"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/jello-mold.svg"
+    },
+    {
+      "question": "Which 1950s gelatin dish is shown?",
+      "options": [
+        "Lime Gelatin Salad",
+        "Guacamole",
+        "Pea Soup",
+        "Mint Ice Cream"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/lime-gelatin-salad.svg"
+    },
+    {
+      "question": "Which dessert is shown?",
+      "options": [
+        "Baked Alaska",
+        "Chocolate Fondue",
+        "Panna Cotta",
+        "Baklava"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Hard",
+      "timeLimit": 30,
+      "image": "/assets/questions/1950s-food/baked-alaska.svg"
+    },
+    {
+      "question": "Which cake is shown?",
+      "options": [
+        "Pineapple Upside-Down Cake",
+        "Black Forest Cake",
+        "Red Velvet Cake",
+        "Carrot Cake"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/pineapple-upside-down-cake.svg"
+    },
+    {
+      "question": "Which dessert is shown?",
+      "options": [
+        "Chiffon Cake",
+        "Brownie Sundae",
+        "Lemon Tart",
+        "Cannoli"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Hard",
+      "timeLimit": 30,
+      "image": "/assets/questions/1950s-food/chiffon-cake.svg"
+    },
+    {
+      "question": "Which dessert is shown?",
+      "options": [
+        "Ice Cream Sundae",
+        "Crêpe Suzette",
+        "Mango Sticky Rice",
+        "Fruit Sorbet"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/ice-cream-sundae.svg"
+    },
+    {
+      "question": "Which frozen treat is shown?",
+      "options": [
+        "Ice Cream Float",
+        "Iced Latte",
+        "Lemon Slush",
+        "Fruit Smoothie"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/ice-cream-float.svg"
+    },
+    {
+      "question": "Which 1950s diner drink is shown?",
+      "options": [
+        "Root Beer Float",
+        "Matcha Latte",
+        "Iced Tea",
+        "Hot Chocolate"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/root-beer-float.svg"
+    },
+    {
+      "question": "Which 1950s diner item is shown?",
+      "options": [
+        "Soda Fountain Drink",
+        "Bubble Tea",
+        "Energy Drink",
+        "Herbal Tea"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/soda-fountain-drink.svg"
+    },
+    {
+      "question": "Which snack is shown?",
+      "options": [
+        "Popcorn",
+        "Trail Mix",
+        "Pretzel Sticks",
+        "Nachos"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/popcorn.svg"
+    },
+    {
+      "question": "Which candy is shown?",
+      "options": [
+        "Candy Buttons",
+        "Chocolate Truffles",
+        "Caramel Apples",
+        "Licorice Wheels"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/candy-buttons.svg"
+    },
+    {
+      "question": "Which candy is shown?",
+      "options": [
+        "Wax Bottle Candy",
+        "Gummy Worms",
+        "Chocolate Coins",
+        "Marshmallow Peeps"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Hard",
+      "timeLimit": 30,
+      "image": "/assets/questions/1950s-food/wax-bottle-candy.svg"
+    },
+    {
+      "question": "Which sweet treat is shown?",
+      "options": [
+        "Cupcake",
+        "Éclair",
+        "Baklava",
+        "Cannoli"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/cupcake.svg"
+    },
+    {
+      "question": "Which classic cookie is shown?",
+      "options": [
+        "Chocolate Chip Cookie",
+        "Macaron",
+        "Fortune Cookie",
+        "Biscotti"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/chocolate-chip-cookie.svg"
+    },
+    {
+      "question": "Which sandwich is shown?",
+      "options": [
+        "Club Sandwich",
+        "Bánh Mì",
+        "Falafel Wrap",
+        "Panini"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/club-sandwich.svg"
+    },
+    {
+      "question": "Which sandwich is shown?",
+      "options": [
+        "Reuben Sandwich",
+        "Egg Salad Sandwich",
+        "Meatball Sub",
+        "Chicken Pita"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/reuben-sandwich.svg"
+    },
+    {
+      "question": "Which sandwich is shown?",
+      "options": [
+        "Sloppy Joe",
+        "Pulled Pork Bun",
+        "Falafel Burger",
+        "Chicken Wrap"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/sloppy-joe.svg"
+    },
+    {
+      "question": "Which pasta dish is shown?",
+      "options": [
+        "Spaghetti and Meatballs",
+        "Pad Thai",
+        "Ramen",
+        "Macaroni Salad"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/spaghetti-and-meatballs.svg"
+    },
+    {
+      "question": "Which side dish is shown?",
+      "options": [
+        "Mashed Potatoes",
+        "Fried Rice",
+        "Hummus",
+        "Polenta"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/mashed-potatoes.svg"
+    },
+    {
+      "question": "Which vegetable side dish is shown?",
+      "options": [
+        "Creamed Spinach",
+        "Roasted Eggplant",
+        "Kimchi",
+        "Steamed Bok Choy"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/creamed-spinach.svg"
+    },
+    {
+      "question": "Which seafood dish is shown?",
+      "options": [
+        "Shrimp Cocktail",
+        "Fish and Chips",
+        "Sushi",
+        "Clam Chowder"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/shrimp-cocktail.svg"
+    },
+    {
+      "question": "Which appetizer is shown?",
+      "options": [
+        "Pigs in a Blanket",
+        "Spring Rolls",
+        "Mozzarella Sticks",
+        "Garlic Bread"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/pigs-in-a-blanket.svg"
+    },
+    {
+      "question": "Which party snack is shown?",
+      "options": [
+        "Cheese and Crackers",
+        "Nachos",
+        "Samosas",
+        "Onion Rings"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/cheese-and-crackers.svg"
+    },
+    {
+      "question": "Which retro party tray is shown?",
+      "options": [
+        "Relish Tray",
+        "Sushi Platter",
+        "Tapas Board",
+        "Charcuterie Board"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/relish-tray.svg"
+    },
+    {
+      "question": "Which classic breakfast is shown?",
+      "options": [
+        "Bacon and Eggs",
+        "Avocado Toast",
+        "Granola Bowl",
+        "Breakfast Burrito"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/bacon-and-eggs.svg"
+    },
+    {
+      "question": "Which canned-style food is shown?",
+      "options": [
+        "Baked Beans",
+        "Chickpea Curry",
+        "Refried Beans",
+        "Lentil Stew"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/baked-beans.svg"
+    },
+    {
+      "question": "Which boxed dinner food is shown?",
+      "options": [
+        "Macaroni and Cheese",
+        "Beef Stroganoff",
+        "Chicken Alfredo",
+        "Pierogi"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/macaroni-and-cheese.svg"
+    },
+    {
+      "question": "Which 1950s-style frozen dinner is shown?",
+      "options": [
+        "TV Dinner",
+        "Bento Box",
+        "Lunch Tray",
+        "Picnic Basket"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/tv-dinner.svg"
+    },
+    {
+      "question": "Which classic dessert is shown?",
+      "options": [
+        "Rice Pudding",
+        "Gelato",
+        "Mochi",
+        "Pavlova"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/rice-pudding.svg"
+    },
+    {
+      "question": "Which dessert is shown?",
+      "options": [
+        "Cherry Pie",
+        "Pumpkin Pie",
+        "Lemon Meringue Pie",
+        "Banoffee Pie"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/cherry-pie.svg"
+    },
+    {
+      "question": "Which diner dessert is shown?",
+      "options": [
+        "Chocolate Malt",
+        "Iced Coffee",
+        "Fruit Punch",
+        "Vanilla Custard"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Medium",
+      "timeLimit": 25,
+      "image": "/assets/questions/1950s-food/chocolate-malt.svg"
+    },
+    {
+      "question": "Which classic 1950s candy shop treat is shown?",
+      "options": [
+        "Lollipop",
+        "Chocolate Éclair",
+        "Caramel Slice",
+        "Fruit Tart"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/lollipop.svg"
+    },
+    {
+      "question": "Which retro diner setting is shown?",
+      "options": [
+        "Soda Fountain Counter",
+        "Food Truck",
+        "Sushi Bar",
+        "Coffee Roastery"
+      ],
+      "correctIndex": 0,
+      "category": "1950s Food",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/1950s-food/soda-fountain-counter.svg"
+    }
+  ],
+  "subcategory": "Food & Drink",
+  "theme": "1950s Food",
+  "decade": "1950s"
+}

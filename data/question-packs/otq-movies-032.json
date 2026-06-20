@@ -1,0 +1,672 @@
+{
+  "id": "otq-movies-032",
+  "title": "Movies — Pack 32",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "At what famous landmark does James Bond kill the villain in A View to a Kill?",
+      "options": [
+        "The San Francisco Golden Gate Bridge",
+        "The Statue of Christ in Rio de Janeiro",
+        "The Pyramid of Cheops in Egypt",
+        "The Acropolis in Greece"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/138/380118142_fcc22e5ab9_b.jpg",
+      "imageAttribution": "\"San Francisco - Golden Gate Bridge from Alcatraz 'Sailing Away'\" by David Paul Ohmer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "At what firm does Chris get an internship in the drama movie The Pursuit of Happyness?",
+      "options": [
+        "Merrill Lunch",
+        "Goldman Sachs",
+        "Smith Barney",
+        "Dean Witter"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1429/1136824072_21d7efddef_b.jpg",
+      "imageAttribution": "\"Chris Gardner, the inspiration for the film 'The Pursuit of Happyness' with Will Smith\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Audrey Tautou, famous for her role in Amelie, played Sophie Neveu in the film The Da Vinci Code. Which of the following actresses was originally considered for the role of Sophie?",
+      "options": [
+        "Christina Ricci",
+        "Sarah Michelle Gellar",
+        "Meg Ryan",
+        "Kate Beckinsale"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7559/15731226216_a11fdd6944_b.jpg",
+      "imageAttribution": "\"Elon Musk and Kate Beckinsale\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Aunt Abby and Aunt Martha from Arsenic and Old Lace want Teddy to help them dispose of the dead bodies. What do they tell him about the gentleman they kill?",
+      "options": [
+        "They were spies, so they had to silence them.",
+        "They were yellow fever victims.",
+        "They were prisoners who tried to escape and were shot.",
+        "They died of natural causes."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1151/1339442724_4927d43204_b.jpg",
+      "imageAttribution": "\"Martyrs of Memphis icon\" by St. Mary's Episcopal Cathedral - Memphis is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Aurora Greenway and Garrett Breedlove were Oscar-winning roles in this movie.",
+      "options": [
+        "Terms of Endearment",
+        "A Beautiful Mind",
+        "Network",
+        "Shakespeare in Love"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Terms_of_Endearment.png",
+      "imageAttribution": "Mavelus / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Awarded with Best Picture from the Independent Spirit Awards, this drama is based on the murder of 14-year-old Marcy Renee Conrad.",
+      "options": [
+        "Rivers Edge",
+        "Drugstore Cowboy",
+        "Stand By Me",
+        "Blood Simple"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Cambell_Christie_House_c.1774_with_Outkitchen_Historic_New_Bridge_Landing_River_Edge%2C_NJ.jpg",
+      "imageAttribution": "\"Cambell Christie House c.1774 with Outkitchen Historic New Bridge Landing River Edge, NJ\" by JILLIEE is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Axel Foley in Beverly Hills Cop is originally a policeman from this city.",
+      "options": [
+        "Detroit",
+        "Chicago",
+        "Denver",
+        "San Fransisco"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4068/4303758956_5946e303bd_b.jpg",
+      "imageAttribution": "\"Detroit International Auto Show 01-24-10\" by cletch is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Back to the Future is classified as what kind of movie?",
+      "options": [
+        "Sci-fi comedy",
+        "Sci-fi",
+        "Drama",
+        "Action"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2014/2142181888_b1af72bd6f_b.jpg",
+      "imageAttribution": "\"Name that TV sci-fi comedy ...\" by surprise truck is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Bart, disguised as a Klansman, has infiltrated Hedley Lamarrs talent search for villains to overtake Rock Ridge in the film Blazing Saddles. In describing his qualifications, how does he respond below: Bart: Stampeding cattle. Hedley Lamarr: Thats not much of a crime. Bart: ______________",
+      "options": [
+        "In ladys dresses?",
+        "Into the tavern?",
+        "Through the Vatican?",
+        "Through cemeteries?"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/74/169535429_29c54d9b57_b.jpg",
+      "imageAttribution": "\"Strolling through the Vatican\" by Kaeru is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Batman has long been considered a loner and a bit of a rebel amongst superheroes. Despite this, hes had a few sidekicks, and worked in a number of teams. What was the name of the first team he worked in?",
+      "options": [
+        "The Super Friends",
+        "The Justice League",
+        "Justice Society of America",
+        "Avengers"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2638/3990253363_57da967307_b.jpg",
+      "imageAttribution": "\"Justice Society of America\" by levork is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Batmans sidekick Robin was originally drawn in a rather flamboyant suit of red, green, and yellow. Who was this suit modeled after?",
+      "options": [
+        "The Vision",
+        "The Scarlette Pimpernell",
+        "Robin Hood",
+        "The Three Musketeers"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3138/2797849025_e61878d148_b.jpg",
+      "imageAttribution": "\"MOC-002 Robin Hood Cartoon\" by andertoons is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Be careful how you use this name because Its off the record, on the QT and very hush-hush. In what movie did the dying Det. Jack Vincennes whisper Rollo Tomasi helped solve the Nite Owl Murders?",
+      "options": [
+        "LA Story",
+        "The Untouchables",
+        "LA Confidential",
+        "The Usual Suspects"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Confidential_Magazine_cover_July_1957_-_Liberace.jpg",
+      "imageAttribution": "Confidential (magazine) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Because of his visual acting style, Rowan Atkinson is often compared to this legendary actor.",
+      "options": [
+        "Robert De Niro",
+        "Benny Hill",
+        "Jim Carrey",
+        "Charlie Chaplin"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2128/1535376771_c2fdb233ec_b.jpg",
+      "imageAttribution": "\"Charlie Chaplin\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Before Johnny Depp did it in Fear and Loathing in Las Vegas, which famous actor portrayed a character based on Hunter Thompson in the movie Where the Buffalos roam?",
+      "options": [
+        "Jim Carrey",
+        "David Caradine",
+        "Bill Murray",
+        "Chevy Chase"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bill_Murray-8882.jpg",
+      "imageAttribution": "\"Bill Murray-8882\" by Harald Krichel is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Before being informed  that he was being released from his contract in the movie Bull Durham, Bobby (played by David Neidorf) talks about his hitting slump and colorfully describes that he 0 for his last how many at bats without getting a hit?",
+      "options": [
+        "12",
+        "24",
+        "16",
+        "20"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Before he began his acting career, this Rushmore and Spun star was a drummer and songwriter for the band Phantom Plane.",
+      "options": [
+        "Bill Murray",
+        "Jason Schwartzman",
+        "Nicolas Cage",
+        "Seth Rogen"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Jason_Schwartzman_in_2018_by_Sachyn_Mital_%28cropped%29.jpg",
+      "imageAttribution": "\"Jason Schwartzman in 2018 by Sachyn Mital (cropped)\" by Sachyn is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Before he was offered the Indians managerial job in the film major League, Lou was a former manager for what minor league team?",
+      "options": [
+        "Columbus Clippers",
+        "Peoria Chiefs",
+        "Lansing Lugnuts",
+        "Toledo Mud Hens"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/569/20985664129_73c12b4fb8_b.jpg",
+      "imageAttribution": "\"20150824 63 Toledo Mud Hens baseball\" by davidwilson1949 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Before marrying June Carter, singer Johny Cash was married to whom?",
+      "options": [
+        "Roseanne Cash",
+        "Carlene Cash",
+        "Violet Cash",
+        "Vivian Cash"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7077/7059681791_97a794c1a8_b.jpg",
+      "imageAttribution": "\"120406-N-TO330-578.jpg\" by Commander, U.S. 7th Fleet is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Before playing Arthur Leigh Allen (Zodiac) in the film Zodiac, actor John Carroll Lynch starred in what TV show?",
+      "options": [
+        "Frasier",
+        "Seinfeld",
+        "The Drew Carey Show",
+        "Mad About You"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/The_Drew_Carey_Show_logo.svg",
+      "imageAttribution": "American Broadcasting Company / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Before the car accident in Fight Club, Tyler Durden asks his passengers what they wish they would have done before they died. Stephs answers is Paint a self-portrait.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Before the release of the The Blair Witch Project, the actors in the film were listed as missing and presumed dead on the popular movie website IMDb (Internet Movie Database).",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Ben, the protagonist in the movie 21, is emotionally distracted one night and continues to play after being signaled to leave. How much does he lose?",
+      "options": [
+        "$50,000",
+        "$300,000",
+        "$100,000",
+        "$200,000"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/How_I_Met_Your_Mother_cast.jpg",
+      "imageAttribution": "Francis Orante / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Bens dream in the movie 21 is to transfer to this school.",
+      "options": [
+        "Yale Law School",
+        "Berkley Law School",
+        "Harvard School of Medicine",
+        "Stanford School of Medicine"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7028/6680441249_fa838462e0.jpg",
+      "imageAttribution": "\"Old medicines\" by IN 30 MINUTES Guides is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Bernardo Bertoluccis film La Luna focuses on the troubled life of a teenage boy.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Bernie Mac has a clown at his car lot when he sells Bumblebee to Sam Witwicky in the film Transformers.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Besides Angela Bassett, these actresses auditioned for the role of Tina Turner in the movie Whats Love Got to Do with It.",
+      "options": [
+        "Kimberly Elise, Gabrielle Union, Halle Berry, Lynn Whitfield",
+        "Vivica A. Fox, Halle Berry, Regina King, Jada Pinkett",
+        "Whitney Houston, Pam Grier, Kimberly Elise, Halle Berry",
+        "Robin Givens, Janet Jackson, Halle Berry, Whitney Houston"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Besides Orson Welles with Citizen Kane, who is the only lead actor of a Top Ten American classic who also (co-)directed the film he starred in?",
+      "options": [
+        "John Huston - The African Queen",
+        "Alfred Hitchcock - Psycho",
+        "Gene Kelly  - Singin in the Rain",
+        "Woody Allen - Annie Hall"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4079/4872194918_3a1de0ba90_b.jpg",
+      "imageAttribution": "\"Singin' in the Rain\" by It's No Game is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Besides friendship, what is the relationship between Roul Duke and Dr. Gonzo in the movie Fear and Loathing in Las Vegas?",
+      "options": [
+        "Dr. Gonzo is Dukes attorney",
+        "Dr. Gonzo is Dukes psychiatrist",
+        "Dr. Gonzo is Dukes brother",
+        "Dr. Gonzo is Dukes physician"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Besides screaming, what were villain Skanks last words in The Crow?",
+      "options": [
+        "Skanks dead!",
+        "Fire it up!",
+        "Abash the devil stood, and felt how awful goodness is.",
+        "Ill kill you!!!"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2/1646450_7e4b4ad24e_b.jpg",
+      "imageAttribution": "\"Fabulous Disaster drum stick signed by the drummer (Sally)\" by milesgehm is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Between which characters from the movie A Cinderella Story does this conversation take place? How could I have seen you before and not know who you are now? Maybe you were looking but you werent really seeing.",
+      "options": [
+        "David and Madison",
+        "Shelby and Ryan",
+        "Austin and Sam",
+        "Shelby and Carter"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/117/261802369_a1b0a406af.jpg",
+      "imageAttribution": "\"Mathew and Austin at Sam's wedding\" by Southernpixel - Alby Headrick is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Billy Zane from Titanic got a secondary role in Back to the Future as one of Biffs thugs for this reason.",
+      "options": [
+        "The production personal liked his Jetsons t-shirt.",
+        "He was willing to work for free.",
+        "His father owns Universal Studios.",
+        "His uncle is Bob Gale."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Blazing Saddles was a comedy western about  the first Black sheriff in the west. Do you know who played the role of Sheriff Bart?",
+      "options": [
+        "Mel Brooks",
+        "Cleavon Little",
+        "Pat McCormick",
+        "Samuel Jackson"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Cleavon_Little_in_Purlie_1970_%28cropped%29.JPG",
+      "imageAttribution": "Zodiac Photographers, New York / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Borodin, Captain Ramius Executive Officer in The Hunt for Red October, tells Ramius of his future plans once they have defected to America. He wants to buy an RV and travel to his future homes in what two U.S. states?",
+      "options": [
+        "California and Florida",
+        "Arizona and Montana",
+        "Arizona and Florida",
+        "Montana and California"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Thamnosma_montana_kz06.jpg",
+      "imageAttribution": "Krzysztof Ziarnek, Kenraiz / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Both Patrick Swayze and Jennifer Grey were how many years older in real life than their characters in the movie Dirty Dancing?",
+      "options": [
+        "4",
+        "7",
+        "10",
+        "9"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Brad Pitt was offered the lead role in this Tim Burton movie that was criticized for its violence and bloodshed.",
+      "options": [
+        "In Dreams",
+        "Ed Wood",
+        "Sweeney Todd: The Demon Barber of Fleet Street",
+        "Sleepy Hollow"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5261/5895202765_6ab9178ec8_b.jpg",
+      "imageAttribution": "\"Sleepy Hollow Church\" by patrickhashley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Brad, a character from Fast Times at Ridgemont High, portrayed by Judge Reinhold, was fired from All American Burger, and got a job where?",
+      "options": [
+        "Long John Silvers",
+        "A Slice Of Heaven Pizza",
+        "Burgeritaville",
+        "Captain Hooks"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1188/1479118247_9cd4d9dce3_b.jpg",
+      "imageAttribution": "\"Captain Hook's Pirate Ship\" by wwarby is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Brandon Lee was killed during the shooting of the film The Crow while doing what scene?",
+      "options": [
+        "a guns blazing scene",
+        "a police chase scene",
+        "a flashback scene",
+        "a roof stunt"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7023/6455268089_50aa56b1ef_b.jpg",
+      "imageAttribution": "\"Graves of Bruce Lee and Brandon Lee\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Brian, the hyperactive and irritating waiter in the movie Office Space, worked at which restaurant?",
+      "options": [
+        "Flingers",
+        "Ruby Tuesdays",
+        "Chotchkies",
+        "T. G. I. Fridays"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3123/2913704013_4a857ff188.jpg",
+      "imageAttribution": "\"Chotchkie's Nachos\" by Ryan Finnie is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Brooke Shields starred as Sue-Ellen in Dont Tell Mom the Babysitters Dead.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Brooke and Megan are the names of the two mean girls in the movie Princess Protection Program.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Brooke from the movie The Break-Up has two dates but they both go wrong. What happens?",
+      "options": [
+        "They both turn out to be gays.",
+        "They both are Garys brothers.",
+        "One has a wig on and the other is her sisters husband.",
+        "One tries to get her drunk and the other likes Gary."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/The_iceman%3B_a_farce_in_one_act_%28IA_icemanfarceinone00youn%29.pdf",
+      "imageAttribution": "Young, Lawrence Ditto / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Bruce Wayne wanted to design a persona that struck terror into the heart of his enemies. In the original storyline, what made him decide to choose a bat?",
+      "options": [
+        "He already had a bunch of bat-equipment lying around and decided, What the hay?",
+        "He fell into a well as a child, which lead to a cave full of bats.",
+        "He was bitten by a bat as a child, which made him fear them, and thus decided it would scare his enemies.",
+        "He was in his study, pondering what symbol to use, when a bat flew in through his study window."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3052/2593478599_c331016ef1_b.jpg",
+      "imageAttribution": "\"Bruce Wayne has nothing on this kid.\" by Banjo Brown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Buck Russell",
+      "options": [
+        "Mr. Mom",
+        "Planes, Trains  Automobiles",
+        "Uncle Buck",
+        "Shes Having a Baby"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2647/4148675298_ec6868bd98_b.jpg",
+      "imageAttribution": "\"Uncle Buck\" by anarchosyn is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Bud White was the Top Cop who took the # 4 position.  He was the police  muscle  that helped solve the  Night Owl case and won the heart of the beautiful Lynn Bracken played by Kim Basinger.  What actor said  You look better than Veronica Lake.?",
+      "options": [
+        "Guy Pearce",
+        "Russell Crowe",
+        "James Cromwell",
+        "Kevin Spacey"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Russell_Crowe_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_06_%28cropped%29.jpg",
+      "imageAttribution": "\"Russell Crowe on the Green Carpet at the 2025 Zurich Film Festival 06 (cropped)\" by Quejaytee is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "Build it, and he will come is a quote from this drama movie.",
+      "options": [
+        "Bad News Bears",
+        "Angels In the Outfield",
+        "The Spirit of the Yankees",
+        "Field of Dreams"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5487/9202429296_7a4589c5f8_b.jpg",
+      "imageAttribution": "\"Field of Dreams\" by jumpinjimmyjava is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Butch Cassidy and the Sundance Kid die at the end of the self-titled movie.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "By the end of the movie, Raiders of the Lost Ark, which character does not survive?",
+      "options": [
+        "Sallas",
+        "Marion",
+        "Belloq",
+        "Markus Brody"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/925/29380296108_5abe9d1164_b.jpg",
+      "imageAttribution": "\"Belloq's Bacon Fries\" by HarshLight is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "By what other name is Star Wars character Darth Tyrannus known?",
+      "options": [
+        "Anakin Skywalker",
+        "General Grievous",
+        "Shalamagalagatamaga",
+        "Count Dooku"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6102/6884321326_857dd69290_b.jpg",
+      "imageAttribution": "\"Count Dooku\" by CJ Isherwood is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Cameron Frye",
+      "options": [
+        "The Great Outdoors",
+        "Ferris Buellers Day Off",
+        "Pretty in Pink",
+        "Some Kind of Wonderful"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2361/3539434791_bf0f70bb91_b.jpg",
+      "imageAttribution": "\"1986 Ferris Bueller's Day Off Pin\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Camille Mitchell, Katharine Isabelle, and Jessica Parker Kennedy, who appeared in Another Cinderella Story, have also starred in this TV series.",
+      "options": [
+        "Charmed",
+        "One Tree Hill",
+        "Buffy the Vampire Slayer",
+        "Smallville"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2760/4273312612_e166223b75.jpg",
+      "imageAttribution": "\"Smallville iPhone wallpaper\" by xploitme is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

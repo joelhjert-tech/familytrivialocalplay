@@ -1,0 +1,706 @@
+{
+  "id": "otq-general-052",
+  "title": "General Knowledge — Pack 52",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "What was invented by Levi Spear Parmly?",
+      "options": [
+        "The jet engine",
+        "Dental floss",
+        "Blue Ray discs",
+        "The QWERTYU keyboard"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2617/4104705908_6eb836640d_b.jpg",
+      "imageAttribution": "\"dental floss\" by bradleygee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was meant by spring chickens in the early 1900s?",
+      "options": [
+        "young male chickens",
+        "old male chickens",
+        "young female chickens",
+        "old female chickens"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8674/16650141856_09ca633b0c_b.jpg",
+      "imageAttribution": "\"Traditional Chicken and Pig, Updated\" by Tobyotter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was name of the evil cat in Disneys version of Cinderella?",
+      "options": [
+        "Sneaky Pete",
+        "Satan",
+        "Old Snakeeyes",
+        "Lucifer"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2093/2260648960_382f6a3bd5.jpg",
+      "imageAttribution": "\"DORÉ, Gustave Lucifer 1866\" by carulmare is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was special about the playing cards that were given to British pilots in World War II?",
+      "options": [
+        "They secretly listed safe houses to hide in.",
+        "They contained the code words to alert British RAF headquarters about anti-aircraft emplacements.",
+        "They turned into maps.",
+        "They had very sharp edges so they could be used as weapons."
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Civilization_V_AI_Chart.png",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the Dionysia?",
+      "options": [
+        "The ancient Athenian celebration in honor of Dionysus",
+        "The ancient Greek name for  what we call The Parthenon",
+        "A classical Greek drama that was rewritten by Shakespeare as A Midsummers Nights Dream",
+        "The ancient Spartan creed of the warrior"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the black color associated with in Native American tradition?",
+      "options": [
+        "Storms",
+        "War",
+        "Soil",
+        "Death"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5489/9622786159_5ec6efe406_b.jpg",
+      "imageAttribution": "\"Soil\" by UnitedSoybeanBoard is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the cause of the fire in the movie The Towering Inferno?",
+      "options": [
+        "Short circuit in the elevator shaft",
+        "A loose lid on a can of kerosene stored in a closet",
+        "Faulty electrical wiring",
+        "Arson"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6142/5938991572_ff8c9bb7de_b.jpg",
+      "imageAttribution": "\"Early Apollo Instrument Panels\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the currency of the Netherlands, before the adoption of the euro?",
+      "options": [
+        "Gulden",
+        "Dinar",
+        "Krona",
+        "Florin"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7290/11995459616_403e0aa630_b.jpg",
+      "imageAttribution": "\"Netherlands-4362 - Gulden Belofte\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the first American city to fluoridate its water system?",
+      "options": [
+        "Grand Rapids, Michigan",
+        "San Miguel, California",
+        "Yonkers, New York",
+        "Colorado Springs, Colorado"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/94/219551219_b55edecd9f_b.jpg",
+      "imageAttribution": "\"Farmer's Market / Tansy - Grand Rapids - Michigan - USA\" by docksidepress is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the first Broadway comedy to run for over 5500 performances?",
+      "options": [
+        "Grease",
+        "Hello Dolly",
+        "Oh! Calcutta",
+        "Drat, the Cat"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NYC-Oh_Calcutta-1981.jpg",
+      "imageAttribution": "\"NYC-Oh Calcutta-1981\" by Rainer Halama is licensed under CC BY 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.5/. (BY)"
+    },
+    {
+      "question": "What was the first European nation to grant women the right to vote?",
+      "options": [
+        "Finland",
+        "Norway",
+        "Austria",
+        "Ireland"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4384/35705270533_6f9c5b255b_b.jpg",
+      "imageAttribution": "\"Lumikki, Rovaniemi, Finland\" by pom'. is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What was the first US city to play a Beatles song on the radio?",
+      "options": [
+        "Pittsburgh",
+        "Memphis",
+        "Seattle",
+        "Cleveland"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52374985573_dfe4ebbcc8.jpg",
+      "imageAttribution": "\"Seattle Police Department, circa 1930\" by Seattle Municipal Archives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the first childrens book to be number one on the New York Times Best Seller list?",
+      "options": [
+        "Madeline",
+        "Green Eggs and Ham",
+        "Goodnight Moon",
+        "Harry Potter and the Goblet of Fire"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Goblet_of_Fire_%28Harry_Potter_movies%29.jpg",
+      "imageAttribution": "Robert Clarke / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What was the first credit card?",
+      "options": [
+        "Kresges Green Card",
+        "Diners Club",
+        "Carte Blanc",
+        "American Express"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Diners_Club_Regular_Japan_2016.jpg",
+      "imageAttribution": "\"Diners Club Regular Japan 2016\" by Hitomi is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the first food to be microwaved?",
+      "options": [
+        "Popcorn",
+        "A candy bar",
+        "Coffee",
+        "Frozen corn"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8200/8229791126_d3a88e64bb_b.jpg",
+      "imageAttribution": "\"Christmas Candy Bar // Sweet Table\" by niner bakes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the first jet fighter to hit Mach 3.2?",
+      "options": [
+        "Lockheed f-17-Eagle",
+        "F-15 Falcon",
+        "MIG 25 Foxbat",
+        "F-22 Raptor"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8108/8498921968_3f1d3e1115_b.jpg",
+      "imageAttribution": "\"MiG-25 Foxbat canopy\" by Support your local Air Museum! (HawkeyeUK) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the first meal eaten on the moon?",
+      "options": [
+        "Tang, rib roast, peas and carrots, and sugar cookies",
+        "Milk, eggs with cheese, and blueberries",
+        "Bacon, sugar cookies and peaches",
+        "Tang, chicken breast, and ice cream"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the first message spelled out in a neon sign?",
+      "options": [
+        "Neon",
+        "Eat at Joes",
+        "The Sahara",
+        "Enter"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Glowing_noble_gases.jpg",
+      "imageAttribution": "New work Alchemist-hp (talk) www.pse-mendelejew.de); original single images: Jurii, http://images-of-elements.com. / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "What was the first movie for the Olsen twins?",
+      "options": [
+        "Little Rascals",
+        "Little Man",
+        "The Wizard",
+        "Going Overboard"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1025/1105753112_875be59d3f_b.jpg",
+      "imageAttribution": "\"Little Rascals\" by 'Playingwithbrushes' is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the first movie shown in the White House?",
+      "options": [
+        "The Sheik",
+        "Cabira",
+        "Wings",
+        "The Birth of a Nation"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Strumigenys_cabira_casent0004369_profile_1.jpg",
+      "imageAttribution": "\"File:Strumigenys cabira casent0004369 profile 1.jpg\" is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "What was the first name of Mr Burton, who played Geordi La Forge in Star Trek: The Next Generation?",
+      "options": [
+        "Labatt",
+        "Limahl",
+        "LeVar",
+        "Lamar"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2782/4425188937_117146c88b_b.jpg",
+      "imageAttribution": "\"Levar Burton and his Cupcake!\" by clevercupcakes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the first name of the character Masterson in the musical comedy Guys and Dolls?",
+      "options": [
+        "Uri",
+        "Dom",
+        "Sky",
+        "Job"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3861/15151732555_557e9c5bcc.jpg",
+      "imageAttribution": "\"Sky\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the first nation to field a battle tank?",
+      "options": [
+        "The USA",
+        "Germany",
+        "Austria-Hungary",
+        "Britain"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Satellite_image_of_Great_Britain_and_Northern_Ireland_in_April_2002.jpg",
+      "imageAttribution": "Jacques Descloitres, MODIS Land Rapid Response Team, NASA/GSFC / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the first play Shakespeare wrote?",
+      "options": [
+        "The Tempest",
+        "A Midsummers Night Dream",
+        "Hamlet",
+        "Henry VI, Part One"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/FirstFolioHenryVI1.jpg",
+      "imageAttribution": "Photo taken by Cowardly Lion / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the first product to have a bar code?",
+      "options": [
+        "Scotts Tissue",
+        "Pez candy",
+        "Bounty bar",
+        "Wrigleys gum"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7097/7333513404_a99fa51eb0.jpg",
+      "imageAttribution": "\"Thank you Wrigley's Gum for starting my record obsession.\" by Howdy, I'm H. Michael Karshis is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the first rock group to play at New Yorks Carnegie Hall?",
+      "options": [
+        "America",
+        "The Who",
+        "The Beatles",
+        "Chicago"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3177/3013235262_8f75c04656_b.jpg",
+      "imageAttribution": "\"Chicago Skyline\" by Nimesh M is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the first song transmitted from space to Earth?",
+      "options": [
+        "Space Oddity",
+        "Happy Birthday",
+        "The I Love Lucy Theme Song",
+        "There has been no song transmitted from space to Earth."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3406/3518049993_eb7c437be2.jpg",
+      "imageAttribution": "\"Happy Birthday Woolloo!\" by Vegan Feast Catering is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the first web browser that had both graphics and text?",
+      "options": [
+        "Bob the Dog",
+        "Mosaic",
+        "Tillie",
+        "Gopher"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4059/4300541345_20e5cc523c_b.jpg",
+      "imageAttribution": "\"mosaic\" by Tim Green aka atoach is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the green color associated with during the Middle Ages according to some stories from that period?",
+      "options": [
+        "Lust",
+        "Friendship",
+        "Rivalry",
+        "Royalty"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4062/4323772692_1110936ecc_b.jpg",
+      "imageAttribution": "\"lust\" by arhadetruit is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the last name of Italian brothers Carlo, Bindo, Alfieri, Ettore, and Ernesto who were all in the automobile business?",
+      "options": [
+        "Romeo",
+        "Peugeot",
+        "Ferrari",
+        "Maserati"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Maserati_Grecale_GT_1X7A6371.jpg",
+      "imageAttribution": "Alexander Migl / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What was the last name of the six brothers Carlo, Bindo, Alfieri, Mario, Ettore and Ernesto, who were all involved with automobiles?",
+      "options": [
+        "Lamborghini",
+        "Lancia",
+        "Maserati",
+        "Ferrari"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Maserati_Grecale_GT_1X7A6371.jpg",
+      "imageAttribution": "Alexander Migl / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What was the last state to put photos on drivers licenses?",
+      "options": [
+        "New Jersey",
+        "Hawaii",
+        "Alaska",
+        "New York"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/149/424710073_18f6701cea_b.jpg",
+      "imageAttribution": "\"New York City Public Library front\" by melanzane1013 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the location of the final battle of the First Indo-China War between France and Vietnam?",
+      "options": [
+        "Dien Thu",
+        "Dien Tet Hue",
+        "Dien Bien Phu",
+        "Dien Phu Wei"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Dien_bien_phu_moderne_avec_relief.png",
+      "imageAttribution": "OpenStreetMap contributors / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "What was the name of Alices cat in Alice in Wonderland?",
+      "options": [
+        "Cheshire",
+        "Dinah",
+        "Dapple-Kit",
+        "Rumpleteaser"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8204/8191933784_18419af362_b.jpg",
+      "imageAttribution": "\"Warner's Safe Yeast. Precocious youngster: Mamma, what's the matter with the baby? Mamma: Ah, darling, baby's very sick, I'm afraid we won't be able to raise him. Precocious youngster: Try this mamma, Dinah says Warner's Safe Yeast is the best thing she\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of George and Louise Jeffersons son on All in the Family?",
+      "options": [
+        "Jamar",
+        "Keon",
+        "Lionel",
+        "Tyrone"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Michael_William_Lebron_%28Lionel%29.jpg",
+      "imageAttribution": "Insights Unspoken / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What was the name of Ghana before the country gained its independence?",
+      "options": [
+        "The Belgian Congo",
+        "Ivory Coast",
+        "The Gold Coast",
+        "Limpopo"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3772/9694318893_b92b13ca23_b.jpg",
+      "imageAttribution": "\"Gold Coast Broadwater-06=\" by Sheba Also 18 Million Views is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of Newsweeks unsuccessful sports publication?",
+      "options": [
+        "Sports Newsweek",
+        "Inside Sports",
+        "The Week in Sports",
+        "Sports Weekly"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4025/4271559215_650ce30cd8_b.jpg",
+      "imageAttribution": "\"Soccer Ball\" by Howard O. Young is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of Ricks cafe in the movie classic, Casablanca?",
+      "options": [
+        "Ricks",
+        "The Red Parrot",
+        "Rick and Sams Cafe",
+        "Ricks Cafe American"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Ricks_Cafe_Boatyard_%282669253283%29.jpg",
+      "imageAttribution": "Serge Melki from Indianapolis, USA / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What was the name of Sir Isaac Newtons first wife?",
+      "options": [
+        "Iris Barrow",
+        "Elizabeth Rachel Sandal",
+        "Mary Chennille",
+        "He never had a wife"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3417/3614769520_45c42241ea_b.jpg",
+      "imageAttribution": "\"John Brown, 'Militant Abolitionist' or 'Domestic Terrorist'?\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of Spider Mans main nemesis in Spider Man 2?",
+      "options": [
+        "Venom",
+        "The Sandman",
+        "Doc Oc",
+        "The Goblin"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5520/11227556795_3dacc7798d.jpg",
+      "imageAttribution": "\"Vulture and Doc. Oc!\" by AntMan3001 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of Ted Dansons character in Cheers?",
+      "options": [
+        "Dan",
+        "Sam",
+        "Dom",
+        "Joe"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8666/15727332214_3f3fc07ac4_b.jpg",
+      "imageAttribution": "\"Sam\" by haroldmeerveld is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of Thailand before it was called Thailand?",
+      "options": [
+        "Singapore",
+        "Siam",
+        "Macau",
+        "Persia"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Trees_rising_out_of_Cheow_Lan_Lake%2C_blue_sky%2C_eternal_summer_in_Surat_Thani_edited.jpg",
+      "imageAttribution": "Original:  Vyacheslav Argenberg\nDerivative work:  The Cosmonaut / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What was the name of the First Cat in the Clinton Whitehouse?",
+      "options": [
+        "Alphie",
+        "Monica",
+        "Socks",
+        "Scallops"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Socks_the_Cat_Explores.jpg",
+      "imageAttribution": "Barbara Kinney / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the name of the bartender character created and played by Jackie Gleason?",
+      "options": [
+        "Joe",
+        "Tom",
+        "Sam",
+        "Gus"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1010/838605088_19a35ee592_b.jpg",
+      "imageAttribution": "\"Sen. Joe Biden attends a Creston house party\" by IowaPolitics.com is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the cat in Edgar Allen Poes short story The Black Cat?",
+      "options": [
+        "Midnight",
+        "Neptune",
+        "Blackie",
+        "Pluto"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/461/19104541793_fcf3984a12.jpg",
+      "imageAttribution": "\"First Ever High Resolution View of Pluto's Surface\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the cat that belonged to Topper in Thorne Smiths fiction?",
+      "options": [
+        "Brutus",
+        "Scallops",
+        "Pestilence",
+        "Alexander"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4131/4968191961_9ebca1aee0_b.jpg",
+      "imageAttribution": "\"Aldeburgh Scallop\" by Alan Stanton is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What was the name of the first 3-D film?",
+      "options": [
+        "The Strange Boy",
+        "The Power of Love",
+        "The Power of the Thing",
+        "It Flew to Earth"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/The_Power_ol_Love.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the name of the first Assistant District Attorney on Law and Order?",
+      "options": [
+        "Benjamin Stone",
+        "Paul Robinette",
+        "Bill Flynn",
+        "Michael Moriarty"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8475/8083075084_b8ba48f584_b.jpg",
+      "imageAttribution": "\"Biden vs. Ryan - Post debate psych\" by DonkeyHotey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the first computer game?",
+      "options": [
+        "Tetris",
+        "Myst",
+        "Tennis For Two",
+        "Pong"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Tennis_For_Two_on_a_DuMont_Lab_Oscilloscope_Type_304-A.jpg",
+      "imageAttribution": "Brookhaven National Laboratory (BNL) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the name of the first successful artificial satellite?",
+      "options": [
+        "Explorer",
+        "None of these",
+        "Discoverer",
+        "Sputnik 1"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8018/7275639890_4741b8ac9e_b.jpg",
+      "imageAttribution": "\"Sputnik 1 - Smithsonian Air and Space Museum - 2012-05-15\" by Tim Evanson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

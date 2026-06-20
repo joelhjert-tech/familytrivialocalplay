@@ -1,0 +1,646 @@
+{
+  "id": "otq-movies-037",
+  "title": "Movies — Pack 37",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "How does the movie Grease 2 tie in with the movie Grease?",
+      "options": [
+        "Rizzo from Grease is Paulettes mother.",
+        "Johnny is Kenickies little brother.",
+        "The only similarities are Crater-Face, Principal Mcgee and Blanche.",
+        "Michael is Sandy Olssons cousin."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How does the poor Moroccan goat herder get the rifle in the movie Babel?",
+      "options": [
+        "The tourists from Guatemala give it to him.",
+        "He steals it from Richard.",
+        "He buys it for 500 dirhams and a goat.",
+        "The tourists from Japan give it to him."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How is Coach Patches OHoulihan killed in the movie Dodgeball?",
+      "options": [
+        "His wheelchair battery shorts out and electrocutes him.",
+        "He is assassinated by MeShell.",
+        "He is run over by a car trying to dodge traffic.",
+        "A large sign from inside the casino falls on him."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/The_Water_lily_on_the_Danube-_being_a_brief_account_of_the_perils_of_a_pair-oar_during_a_voyage_from_Lambeth_to_Pesth_%28IA_waterlilyondanub00mansiala%29.pdf",
+      "imageAttribution": "Mansfield, Robert Blachford, b. 1824 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How long did it take to film The Blair Witch Project?",
+      "options": [
+        "3 days",
+        "8 days",
+        "3 weeks",
+        "1 week"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Blair_Witch_Logo_Fr.svg",
+      "imageAttribution": "Haxan Films / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How long has Kyle Gass (KG) been trying to become a famous musician in the movie Tenacious D?",
+      "options": [
+        "all his life",
+        "12 year",
+        "10 years",
+        "15 years"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/2017_Woodstock_203_Kyle_Gass_Band.jpg",
+      "imageAttribution": "\"2017 Woodstock 203 Kyle Gass Band\" by Ralf Lotys (Sicherlich) is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "How long was the opening scene of the movie Scream?",
+      "options": [
+        "11 mins",
+        "12 mins",
+        "10 mins",
+        "9 mins"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7456/16490726822_04650f432c_b.jpg",
+      "imageAttribution": "\"Screaming Tree\" by ElleFlorio is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How many Oscars did Alfred Hitchcock win for Best Director?",
+      "options": [
+        "4",
+        "0",
+        "5",
+        "2"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many Star Wars movies is Obi-Wan alive in?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "5"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many arms does General Grievous have?",
+      "options": [
+        "2",
+        "4",
+        "1",
+        "3"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many biological children does fictional character Vito Corleone have?",
+      "options": [
+        "Five",
+        "Two",
+        "Four",
+        "Three"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48185896622_d3cff855fd_b.jpg",
+      "imageAttribution": "\"On the line...........four spot chaser. Explored.\" by pete. #hwcp is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How many body parts does Obi-Wan cut off Anakin in the Battle of the Heroes in Star Wars: Episode 3?",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many children are left fatherless when The Andrea Gail sinks, and all crew members are lost at sea at the end of The Perfect Storm?",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "5"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many children did Steve Martins character have in the movie Planes, Trains  Automobiles?",
+      "options": [
+        "4",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many children do Miranda and Daniel have in the movie Mrs. Doubtfire?",
+      "options": [
+        "2",
+        "5",
+        "4",
+        "3"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many children does Mel Brooks have from his two marriages?",
+      "options": [
+        "0",
+        "4",
+        "6",
+        "2"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many children does Ron White have from his first wife?",
+      "options": [
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many days are the crew members home from their latest trip, before they set out on their ill fated trip in The Perfect Storm?",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "4"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many different types of animals were used in the movie Eight Below (not including the dogs)?",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "10"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many episodes of The Magnificent Seven series were made?",
+      "options": [
+        "20",
+        "30",
+        "23",
+        "25"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many gigawatts are necessary to achieve time travel in the movie Back to the Future?",
+      "options": [
+        "1.21",
+        "121.0",
+        "100",
+        "1.00"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many languages does Rosie, the protagonist of Princess Protection Program, speak?",
+      "options": [
+        "2",
+        "8",
+        "6",
+        "3"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many law enforcement officers were killed at the motel in Northern California in the movie Eve of Destruction?",
+      "options": [
+        "7",
+        "1",
+        "5",
+        "11"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many make up artists worked on the film Planet of the Apes?",
+      "options": [
+        "more than 25",
+        "more than 37",
+        "more than 80",
+        "more than 50"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1681/25867444056_e43d97dfe4_b.jpg",
+      "imageAttribution": "\"Planet\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How many of the AFI Top Ten American films are also listed among the top 100 titles rented by Netflix subscribers?",
+      "options": [
+        "10",
+        "5",
+        "0",
+        "2"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many of the AFI Top Ten American movies were created by foreign-born directors?",
+      "options": [
+        "2",
+        "7",
+        "1",
+        "4"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many of the Top 10 American films of all time (as chosen by the American Film Institute), did NOT win an Oscar for Best Picture?",
+      "options": [
+        "None. They all won the Best Picture Award.",
+        "All 10",
+        "Five",
+        "Four"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48185896622_d3cff855fd_b.jpg",
+      "imageAttribution": "\"On the line...........four spot chaser. Explored.\" by pete. #hwcp is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How many of the Wolverines actually live through the end of the movie Red dawn?",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "1"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many people are killed in the movie The Wild Bunch?",
+      "options": [
+        "45",
+        "345",
+        "245",
+        "145"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many rings were given to humans by Sauron in Lord of the Rings?",
+      "options": [
+        "5",
+        "9",
+        "7",
+        "11"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many songs are there on the original Black Dog soundtrack?",
+      "options": [
+        "11",
+        "12",
+        "10",
+        "13"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many songs did Corey write about her ex-boyfriend Joe in the movie Say Anything?",
+      "options": [
+        "60",
+        "55",
+        "65",
+        "50"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many students had to spend their Saturday in detention in the movie The Breakfast Club?",
+      "options": [
+        "5",
+        "7",
+        "8",
+        "10"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many terabytes did ILM use for the making of the special effects in Transformers 2, compared to the 15 terabytes for the previous movie?",
+      "options": [
+        "140 terabytes",
+        "95 terabytes",
+        "50 terabytes",
+        "30 terabytes"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2721/4277819177_59b4af4d59_b.jpg",
+      "imageAttribution": "\"Charles Alleneck's wild office at ILM\" by Robert Scoble is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How many times did Laurence Fishburne turn down the role of Ike Turner in Whats Love Got to Do With It?",
+      "options": [
+        "Two",
+        "Zero",
+        "Five",
+        "Seven"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Five_%281951_film%29_trailer_1.jpg",
+      "imageAttribution": "film trailer screenshot (Columbia Pictures) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How many times did Robert Altman get married?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many times does Heath Ledger ask the question, Did I ever tell you how I got these scars? in The Dark Knight?",
+      "options": [
+        "2",
+        "5",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many times does Hoosiers character Coach Dale tell his players they must pass before shooting?",
+      "options": [
+        "4",
+        "0",
+        "5",
+        "2"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many times has Ernest Borgnine been married?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many times was the phrase ”It’s good to be the king said in the movie History of the World, Part I?",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "2"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many youthful offenders were housed at the Wilkinson Home for boys in the film Sleepers?",
+      "options": [
+        "725",
+        "780",
+        "673",
+        "537"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How much did the first two Batmobiles from Batman Returns sell for?",
+      "options": [
+        "$350,000",
+        "$450,000",
+        "$550,000",
+        "$600,000"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4065/4566582291_8fc6594c7c_b.jpg",
+      "imageAttribution": "\"batmobile 059\" by psiaki is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How much does Carl Codys airline ticket to San Francisco cost, and what airline is it on?",
+      "options": [
+        "36.00 round trip - Pacific Southwest Airlines",
+        "29.00 one way - Southwest Airlines, but only from Burbank!",
+        "$45.00, one way -Continenetal Airlines",
+        "$55.00 one way - Shuttle by United"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/SAS_DC_7_i_luften_f%C3%A4rg_-_Nordiska_museet_-_NMAx.0011038.tif",
+      "imageAttribution": "K.W. Gullers / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "How much does Smokey owe to Big Worm in the movie Friday?",
+      "options": [
+        "$200",
+        "$225",
+        "$150",
+        "$100"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Smokey_Robinson_2.jpg",
+      "imageAttribution": "Dwight McCann / Chumash Casino Resort / www.DwightMcCann.com / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "How much money a day was Hedley Lamarr prepared to give to his gang of thugs to destroy the township of Rock Ridge in the movie Blazing Saddles?",
+      "options": [
+        "$50",
+        "$100",
+        "$150",
+        "$200"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Blazing_Saddles_-_geograph.org.uk_-_6395267.jpg",
+      "imageAttribution": "Eirian Evans / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "How much money does Elektra King lose in the casino, in The World Is Not Enough?",
+      "options": [
+        "1 Million Dollars",
+        "0.5 Million Dollars",
+        "0.75 Million Dollars",
+        "2 Million Dollars"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/1_million_dollar_home.jpg",
+      "imageAttribution": "\"1 million dollar home\" by Brendel is licensed under CC BY-SA 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.5/. (BY-SA)"
+    },
+    {
+      "question": "How much money does Evans get for a days work in 3:10 to Yuma when he hires out?",
+      "options": [
+        "Two Dollars",
+        "Eight Dollars",
+        "Fifteen Dollars",
+        "He doesnt hire out"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7016/6682415005_ac6ee67a58_b.jpg",
+      "imageAttribution": "\"Two dollar bills\" by The.Comedian is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How much money does Nick Fisher owe Slim Hopkins/The Boss in Lucky Number Slevin?",
+      "options": [
+        "$96,000",
+        "$68,000",
+        "$82,000",
+        "$104,000"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5021/5606771294_7f89688dcf_b.jpg",
+      "imageAttribution": "\"Nick Fisher & the Meathole\" by SF à gogo is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How much money was up for grabs in the movie Rat Race?",
+      "options": [
+        "$10,000,000",
+        "$5,000,000",
+        "$1,000,000",
+        "$2,000,000"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Work_life_balance_rat_race.svg",
+      "imageAttribution": "j4p4n / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "How old does Star Wars character Yoda say he is?",
+      "options": [
+        "400 years",
+        "100 years",
+        "900 years",
+        "500 years"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7145/6820693745_0ce83fbece_b.jpg",
+      "imageAttribution": "\"Star Wars Episode 1\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How old is Lucy in the movie I Am Sam, when the Social Services try to take her away from Sam?",
+      "options": [
+        "5",
+        "8",
+        "7",
+        "6"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

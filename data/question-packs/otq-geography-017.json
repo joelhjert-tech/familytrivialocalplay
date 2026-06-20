@@ -1,0 +1,586 @@
+{
+  "id": "otq-geography-017",
+  "title": "Geography — Pack 17",
+  "description": "42 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "Which of these statements is wrong about the wildlife of Brazil?",
+      "options": [
+        "It contains the most mammal species on the planet.",
+        "Brazil is the country with the largest biodiversity on the planet.",
+        "All of these",
+        "Brazil is the country with the most endemic species in the world."
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these statements regarding Slovakia and Slovenia is true?",
+      "options": [
+        "Only Slovakia is an Alpine country.",
+        "Only Slovenia is an Alpine country.",
+        "None of them is an Alpine country.",
+        "Both are Alpine countries."
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these states has an official motto that doesnt include the word rights in it?",
+      "options": [
+        "Iowa",
+        "Indiana",
+        "Wyoming",
+        "Alabama"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/4228682331_b58410df92_b.jpg",
+      "imageAttribution": "\"Ruins of St. Margaret's Catholic Church, 1910 - Lake Station / East Gary, Indiana\" by Shook Photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which one of the following national costumes is not Chinese?",
+      "options": [
+        "Kente cloth",
+        "Qipao",
+        "Cheongsam",
+        "Mao suit"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2072/1570855678_5951167a74.jpg",
+      "imageAttribution": "\"Kente Cloth\" by whiteafrican is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which one of these Asian rivers does not flow into the Indian Ocean?",
+      "options": [
+        "Zambezi",
+        "Saigon",
+        "Indus",
+        "Ganges"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Adarga_%28Nymphaea_alba%29%2C_Ciudad_Ho_Chi_Minh%2C_Vietnam%2C_2013-08-14%2C_DD_01.jpg",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which one of these Mediterranean islands does not belong to the group of the Balearic Islands?",
+      "options": [
+        "Ibiza",
+        "Mallorca",
+        "Capri",
+        "Formentera"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/35822445264_7c0f2f4469_b.jpg",
+      "imageAttribution": "\"carmen fiano isola di capri faraglioni island capri\" by shots of carmen fiano is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which one of these Mediterranean islands is the smallest in area?",
+      "options": [
+        "Corsica",
+        "Cyprus",
+        "Crete",
+        "Corfu"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48437603122_2d10e64229_b.jpg",
+      "imageAttribution": "\"Corfu sunrise\" by Andres Papp is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which one of these Mediterranean islands, belonging to Italy, is the largest in area?",
+      "options": [
+        "Sardinia",
+        "Procida",
+        "Capri",
+        "Ischia"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7474/15958881127_e8240d348a_b.jpg",
+      "imageAttribution": "\"Sardinia still life\" by Alessandro Caproni is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which one of these countries is largest in area?",
+      "options": [
+        "Japan",
+        "Jordan and Japan are equal in size",
+        "Jordan",
+        "Jamaica"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7428/11509008454_6f3d7f000b_b.jpg",
+      "imageAttribution": "\"Tokyo, Japan\" by Atif Johari is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which one of these is not a Greek Mediterranean island?",
+      "options": [
+        "Minorca",
+        "Lemnos",
+        "Crete",
+        "Santorini"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Location_map_Minorca.png",
+      "imageAttribution": "\"Location map Minorca\" by Dr. Blofeld is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which one of these mountains is not a volcano?",
+      "options": [
+        "Mauna Kea",
+        "Mount St. Helens",
+        "Mount Vesuvius",
+        "Mount Aspiring"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Mount_Aspiring%2C_New_Zealand_%28Unsplash%29.jpg",
+      "imageAttribution": "Aleks Dahlberg aleksdahlberg / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Which one of these ski resorts is not located in the Alps?",
+      "options": [
+        "Kitzbuhel",
+        "Zermatt",
+        "Mont-Tremblant",
+        "Chamonix-Mont-Blanc"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Mont-Tremblant_Quebec_Canada.jpg",
+      "imageAttribution": "Acarpentier / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Which one of these statements is true about The Bronx, NY?",
+      "options": [
+        "The only borough with a zoo",
+        "The only borough  that has no colleges",
+        "The only borough that is not an island",
+        "The highest  borough above sea level ."
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8284/7668118694_486c381817_b.jpg",
+      "imageAttribution": "\"Looking across Brooklyn Bridge to New York, N.Y. circa 1903\" by Aussie~mobs is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which river, flowing entirely through a single country or state, is the longest?",
+      "options": [
+        "Vistula (Poland)",
+        "Loire (France)",
+        "Iowa (Iowa)",
+        "Illinois (Illinois)"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Krakow_-_Wawel_from_Vistula_-_4.jpg",
+      "imageAttribution": "Ingo Mehling / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which saltwater lake, bordered on the west by Azerbaijan and Russia, is the largest inland body of water in the world?",
+      "options": [
+        "Tanganyika",
+        "Victoria",
+        "Baikal",
+        "Caspian Sea"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/243/453872089_f470d85adb_b.jpg",
+      "imageAttribution": "\"Fisher Men at Caspian Sea\" by Hamed Saber is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which scenic US valley was described by conservationist John Muir in the following way: (...) None can escape its charms. Its natural beauty cleans and warms like a fire, and you will be willing to stay forever in one place like a tree.?",
+      "options": [
+        "Willamette Valley",
+        "Yosemite Valley",
+        "Sun Valley",
+        "Yakima Valley"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1260/1149875151_2902cf9087_b.jpg",
+      "imageAttribution": "\"View from a log -Yosemite valley meditation\" by moonjazz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which square is not correctly matched with the capital city in which it is located?",
+      "options": [
+        "Red Square - Moscow",
+        "Senate Square - Helsinki",
+        "Azadi Square - Karachi",
+        "Leicester Square - London"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement about the emu and the kangaroo is not true?",
+      "options": [
+        "Both are indigenous only to Australia.",
+        "Both are on the national emblem of Australia.",
+        "Both are incapable of flying.",
+        "Both are incapable of  walking backwards."
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4638/25239482438_aac27b0009_b.jpg",
+      "imageAttribution": "\"Aboriginal women and children at the Hope Valley Mission, North Queensland - circa 1907 - reverse\" by Aussie~mobs is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which statement concerning Slovakia and Slovenia is true?",
+      "options": [
+        "Both countries have access to the Black Sea.",
+        "Slovenia has access to the Adriatic Sea.",
+        "Slovakia has access to the Baltic Sea.",
+        "Both countries are landlocked."
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement is true about the explorer and glaciologist Albert P. Crary?",
+      "options": [
+        "He was the first person to set foot on Antarctica.",
+        "He was the first pilot to fly across the South Pole.",
+        "He was the first person to build a home above the Arctic Circle.",
+        "He was the first person to reach both the North and South Poles."
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/From_the_Cape_to_Cairo%3B_the_first_traverse_of_Africa_from_south_to_north_%28IA_fromcapetocairof00ewar%29.pdf",
+      "imageAttribution": "Ewart Scott Grogan / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which tiny lake located in Tibet is the highest lake on Earth?",
+      "options": [
+        "Lhagba Pool",
+        "Rush Lake",
+        "Laguna Lobato",
+        "Poquentica Lake"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Everest%2C_northern_approaches.svg",
+      "imageAttribution": "Thincat / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which two countries border the Dead Sea?",
+      "options": [
+        "Jordan and Israel",
+        "Lebanon and Jordan",
+        "Syria and Jordan",
+        "Lebanon and Israel"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3932/15251155507_5097d56f9b_b.jpg",
+      "imageAttribution": "\"Tulipa agenensis. Currant red flowers with a black 6 point star in the center. Native to Jordan, and Israel. The Botanical Register vol. 14 (1828)\" by Swallowtail Garden Seeds is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which volcano, located on Ross Island, Antarctica, is the southernmost active volcano on Earth?",
+      "options": [
+        "Mayon Volcano",
+        "Cold Bay Volcano",
+        "Mount Erebus",
+        "Teide"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Mount_Erebus_Aerial_2.jpg",
+      "imageAttribution": "\"Mount Erebus Aerial 2\" by jeaneeem is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which would be found at 39 degrees 43 minutes North latitude?",
+      "options": [
+        "The Tropic of Cancer",
+        "The Tropic of Capricorn",
+        "The majority of the Mason-Dixon Line.",
+        "The border between Canada and  Washington State."
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3047/2853725702_3832989788_b.jpg",
+      "imageAttribution": "\"Exit 33, Interstate 83, Parkton, Maryland\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "While driving or walking down Kings Cross Road and Farringdon Road in London few people are aware that unseen beneath them runs which river?",
+      "options": [
+        "River Thames",
+        "River Avon (Shakespeares Avon)",
+        "River Rhodda",
+        "River Fleet"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Fleet_River_Quellast_W_HampsteadPond2_London_155_20220421_1635.jpg",
+      "imageAttribution": "Karlunun / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Who commissioned  the St. Basils Cathedral?",
+      "options": [
+        "Ivan the Marvelous",
+        "Ivan the Terrible",
+        "Ivan the Ultimate",
+        "Ivan the Magnificent"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/156/336845518_5fee85c8a9.jpg",
+      "imageAttribution": "\"Ivan the Terrible and His Son Ivan on November 16, 1581.\" by Tschäff is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is considered the Father of Filipino Language?",
+      "options": [
+        "Gloria Macapagal-Arroyo",
+        "Ferdinand Marcos",
+        "Emilio Aguinaldo",
+        "Manuel Quezon"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Photo_of_Manuel_Quezon_III_-_v1.jpg",
+      "imageAttribution": "\"Photo of Manuel Quezon III - v1\" by Alexandrasuplido is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is given credit  for being the first person to reach the North Pole?",
+      "options": [
+        "Peary",
+        "Bering",
+        "Amundsen",
+        "Scott"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Peary.jpg",
+      "imageAttribution": "Nadar / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who is the 16th president of the United States?",
+      "options": [
+        "Abraham Lincoln",
+        "Andrew Johnson",
+        "James Polk",
+        "Ulysses P. Grant"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1290/1198169487_efd63004b1_b.jpg",
+      "imageAttribution": "\"Abraham Lincoln\" by Androfire is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the first American to ascend all fourteen peaks over 8,000m without oxygen?",
+      "options": [
+        "Reinhold Messner",
+        "Peter Habeler",
+        "Ed Viesturs",
+        "George Mallory"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Seahawks-4thPreseason-game028.jpg",
+      "imageAttribution": "\"File:Seahawks-4thPreseason-game028.jpg\" by Tom McDonald, Jason Fierle. is licensed under CC BY-SA 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.5/. (BY-SA)"
+    },
+    {
+      "question": "Who is the first Filipino-American to become Governor of a US state?",
+      "options": [
+        "Franklin  Rakata",
+        "Jose Nisperos",
+        "Jose Rizal",
+        "Benjamin Cayetano"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5245/5245437869_12714b3c3c_b.jpg",
+      "imageAttribution": "\"101216-F-8767S- 600\" by Hawaii Air National Guard is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the first President of the Russian Federation?",
+      "options": [
+        "Mikhail Kasyanov",
+        "Viktor Khristenko",
+        "Boris Yeltsin",
+        "Vladimir Putin"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Boris_Yeltsin_22_August_1991-1.jpg",
+      "imageAttribution": "\"Boris Yeltsin 22 August 1991-1\" by ITAR-TASS is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "Who made the statue of King Richard I outside the Houses of Parliament in Old Palace Yard in London?",
+      "options": [
+        "John Doubleday",
+        "Baron Carlo Marochetti",
+        "Sir George Frampton",
+        "Joseph Edgar Boehm"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Baron_Carlo_Marochetti_BW.jpg",
+      "imageAttribution": "John Watkins / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Who was the first  female  President of the Philippines?",
+      "options": [
+        "Eleanor Concepcion",
+        "Louiza Rizal",
+        "Ramona  Magsaysay",
+        "Corazon Aquino"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3061/3776602067_fa79ba336d_b.jpg",
+      "imageAttribution": "\"Cory Corazon Aquino\" by www.louiephotography.philwired.net blogs is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the first European to see The Bronx, NY?",
+      "options": [
+        "Henry Hutchinson",
+        "Jonas Bronck",
+        "Henry Hudson",
+        "Jonas Valerian"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7302/14083507885_53403f2320_b.jpg",
+      "imageAttribution": "\"Henry Hudson Bridge Navigation Lights\" by MTAPhotos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the first person to reach the South Pole?",
+      "options": [
+        "Scott",
+        "Amundsen",
+        "Henson",
+        "Peary"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8308/7855253842_7e51bd639a_b.jpg",
+      "imageAttribution": "\"Beers on the Amundsen guest tower\" by Bernt Rostad is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Why is Luxembourg City one of the wealthiest cities in the world?",
+      "options": [
+        "It is the European center of computer and computer related companies.",
+        "There is great mineral wealth in the area around the city.",
+        "It is a banking and administrative center.",
+        "Rich retired people have ranked it as the most desirable place in Europe to live."
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2904/14338442742_e8bd8eb29b_b.jpg",
+      "imageAttribution": "\"Dr. Neil deGrasse Tyson Visits NASA Goddard\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Why was Egypt called Kemet, or black land, back in the ancient times?",
+      "options": [
+        "Because of the coal",
+        "Because of the black soils",
+        "Because of the petrol",
+        "All of these"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Charles_Black_Working_in_the_soils_laboratory_at_Iowa_State_College._Ames%2C_Iowa.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Wichita, a major aircraft manufacturing hub and cultural center, is the capital of Kansas.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "Wichita, the county seat of Sedgwick County, is nicknamed what?",
+      "options": [
+        "Air Capital",
+        "Mountain Capital",
+        "Plain Capital",
+        "River capital"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Puerto_Madero._Buenos_Aires%2C_Capital_Federal._Argentina.jpg",
+      "imageAttribution": "\"Puerto Madero. Buenos Aires, Capital Federal. Argentina\" by 21elsiglo is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "With a surface area of about 82,000 km², this lake between Ontario and Minnesota is the largest single freshwater lake in the world.",
+      "options": [
+        "Turkana",
+        "Michigan",
+        "Lake Superior",
+        "Onega"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1/480331_f3404e6e52_b.jpg",
+      "imageAttribution": "\"Lake Superior\" by kjell is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Yellowstone Caldera is considered a supervolcano because within the past two million years it has erupted extremely violently three times . The most recent eruption occurred this long ago, and spread volcanic ash over most of the North American continent.",
+      "options": [
+        "1,510,000 years",
+        "40,000 years",
+        "640,000 years",
+        "17,000 years"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3263/3170323150_d7f6e3a45b_b.jpg",
+      "imageAttribution": "\"Yellowstone Caldera and Mount St. Helens\" by Image Editor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Geography",
+  "theme": "Geography"
+}

@@ -1,0 +1,708 @@
+{
+  "id": "otq-celebrities-044",
+  "title": "Celebrities — Pack 44",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "This American actor was one of the child stars of The Goonies and also played a brave and helpful hobbit in Lord Of The Rings.",
+      "options": [
+        "Orlando Bloom",
+        "Garrett Hedlund",
+        "Sean Astin",
+        "Norman Reedus"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3879/14618598659_b90a5ee552_b.jpg",
+      "imageAttribution": "\"Guillermo del Toro, Carlton Cuse, Chuck Hogan, Corey Stoll, Mia Maestro, David Bradley, Sean Astin, Kevin Durand, Richard Sammel & Jonathan Hyde\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This American actor, writer, and comedian is famous for his observational humour - a type of comedy where jokes are based on trivial daily life matters.  He delivered the following line:  TV commercials now show you that they can take out bloodstains! I say, if youve got bloodstains on your t-shirt, maybe laundry is not your biggest problem!",
+      "options": [
+        "Bill Maher",
+        "Larry Miller",
+        "Jerry Seinfeld",
+        "George Carlin"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Jerry_Seinfeld_2016_-_2.jpg",
+      "imageAttribution": "slgckgc / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "This American actors famous roles include Oscar Madison and Dr. Quincy.",
+      "options": [
+        "Ron Perlman",
+        "Phil Hartman",
+        "Jack Klugman",
+        "Scatman Caruthers"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8020/7314422548_43780b1fdb_m.jpg",
+      "imageAttribution": "\"Jack Klugman By Phil Konstantin\" by Officer Phil is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This American actress, born in Paris, is best known for voicing Lisa Simpson from The Simpsons series. She also appeared on the situation comedies Hermans Head and Dharma and Greg.",
+      "options": [
+        "Julie Kravner",
+        "Yeardley Smith",
+        "Nancy Cartwright",
+        "Daniella Castellaneta"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Yeardley_Smith_by_Gage_Skidmore.jpg",
+      "imageAttribution": "Gage Skidmore / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This American comedian and actor became best known for the line, I dont get no respect and his monologues on that subject. The following line was delivered by him, too:  When I was born I was so ugly that the doctor didnt know which end to slap!",
+      "options": [
+        "Andrew Dice Clay",
+        "Steven Wright",
+        "Rodney Dangerfield",
+        "Richard Pryor"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Rodney_Dangerfield_1972-1.jpg",
+      "imageAttribution": "Press photo, photographer unknown / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This American comedian and writer became especially popular after her appearances on The Tonight Show with Johnny Carson. This is one of her jokes:  Waiters and waitresses are becoming nicer and much more caring. I used to pay my check, they would say Thank you. That’s now escalated into You take care of yourself, now. The other day I paid my check and the waiter said, Don’t put off that mammogram.",
+      "options": [
+        "Judy Gold",
+        "Rita Rudner",
+        "Rosie ODonnell",
+        "Ellen Degeneres"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Rita_Rudner.jpg",
+      "imageAttribution": "\"Rita Rudner\" by LOL Comedy from Hollywood is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This American comedians most famous stand-up routines include Killing Them Softly and For What Its Worth.",
+      "options": [
+        "Mario Cantone",
+        "George Burns",
+        "Dave Chappelle",
+        "Drew Carey"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Dave_Chappelle_%2842791297960%29_%28cropped%29.jpg",
+      "imageAttribution": "\"Dave Chappelle (42791297960) (cropped)\" by John Bauld from Toronto, Canada is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This American filmmaker was well poised to lampoon British characters since his own father Baron Saling of Essex was a British royal.",
+      "options": [
+        "Harold Lloyd",
+        "Christopher Guest",
+        "Charlie Chaplin",
+        "Christopher  Lloyd"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Guest4.jpg",
+      "imageAttribution": "Hnatiw / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This American is an actor, producer, director and general philanthropist.  He is responsible for setting up the Sundance Independent Film Festival.",
+      "options": [
+        "Stephen Dorff",
+        "Matthew Broderick",
+        "Nick Nolte",
+        "Robert Redford"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7204/7119351971_c1ba8e1f58.jpg",
+      "imageAttribution": "\"Robert Redford\" by http://dirtywhorelebrity.com/ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This American stand-up comedian hosted the Comedy Central show Insomniac.",
+      "options": [
+        "Jim Breuer",
+        "Jon Stewart",
+        "Dave Atell",
+        "Mitch Hedberg"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Dave_Attell_2009.jpg",
+      "imageAttribution": "Mass Communication Specialist 1st Class Chad J. McNeeley / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This American stand-up comedian is an ordained rabbi and is known for his provocative and sometimes abusive language. He delivered the following words:  My grandfather always said, Dont watch your money; watch your health. So one day while I was watching my health, someone stole my money. It was my grandfather.",
+      "options": [
+        "Henny Youngman",
+        "Jack Benny",
+        "Myron Cohen",
+        "Jackie Mason"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/106/257181983_2ee3c11c3c_b.jpg",
+      "imageAttribution": "\"Jackie Mason\" by CLender is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This American stand-up comedian, actor, and writer has an innocent appearance that is in contrast with her comic material, in which she deals with many controversial topics such as racism, abortion, rape and child abuse. The following line was delivered by her:  “My sister was with two men one night. She could hardly walk after that. Can you imagine? Two dinners!�?",
+      "options": [
+        "Paula Poundstoen",
+        "Judy Gold",
+        "Sarah Silverman",
+        "Rita Rudner"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8283/7588066284_e137986cf2_b.jpg",
+      "imageAttribution": "\"Sarah Silverman\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This American ventriloquist and stand-up comedian is best known for acts, which include puppets, such as Achmed, the Dead Terrorist.",
+      "options": [
+        "Jim David",
+        "Meghan Miller",
+        "Blake Clark",
+        "Jeff Dunham"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Jeff_Dunham_and_Achmed.JPG",
+      "imageAttribution": "\"Jeff Dunham and Achmed\" by Richard McLaren is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This American-born actor can been seen in Citizen Kane, The Magnificent Ambersons, The Third Man, Petula, and Tora, Tora, Tora.",
+      "options": [
+        "James Mason",
+        "Joseph Cotten",
+        "Orson Welles",
+        "Robert Shaw"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Joseph-Cotten-1942.jpg",
+      "imageAttribution": "Photoplay Publishing Company; no photographer credited / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This Arquette stars in the television series Medium.",
+      "options": [
+        "Patricia",
+        "David",
+        "Alexis",
+        "Rosanna"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/619/21791023293_de4cc9d020_b.jpg",
+      "imageAttribution": "\"Hurricane Patricia\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Australian city is a popular tourist destination which has a bridge nicknamed The Coat Hanger and an opera house that looks like egg shells.",
+      "options": [
+        "The Gold Coast",
+        "Sydney",
+        "Brisbane",
+        "Geelong"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8504/8284158232_4e08bf1b60_b.jpg",
+      "imageAttribution": "\"The Hobbit Sydney Premiere\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This British actor came to fame playing a drug addict in Trainspotting and has appeared in a variety of independent and blockbuster movies, including the recent Star Wars films.",
+      "options": [
+        "Ian McKellen",
+        "Ryan Reynolds",
+        "Norman Wisdom",
+        "Ewan McGregor"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Ewan_McGregor_Cannes_2012.jpg",
+      "imageAttribution": "\"Ewan McGregor Cannes 2012\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This British actor is mainly known for his portrayal of a schoolboy wizard, but has also appeared on stage naked!",
+      "options": [
+        "Frank Converse",
+        "Kenneth Branagh",
+        "Ewan McGregor",
+        "Daniel Radcliffe"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6019/6345945115_23c85a9358_b.jpg",
+      "imageAttribution": "\"Daniel Radcliffe\" by ellasportfolio is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This British actor is probably best known for playing the villain Blofeld in the James Bond series of films and Dr. Loomis in the Halloween movies.",
+      "options": [
+        "Stuart Townsend",
+        "Samuel West",
+        "Donald Pleasence",
+        "Tom Baker"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Donald_Pleasence_Allan_Warren_edit.jpg",
+      "imageAttribution": "\"<div class='fn'> Donald Pleasence</div>\" by Allan Warren is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This British actor is the eldest of a pair of twins and who played George Weasley in the Harry Potter series of films.",
+      "options": [
+        "Yaphet Kotto",
+        "Sean Astin",
+        "Samuel Sarpong",
+        "Oliver Phelps"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1086/869300331_f90dd0522c_b.jpg",
+      "imageAttribution": "\"James & Oliver Phelps\" by Rob Young is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Broadway musical, produced by David Merrick, featured Jerry Orbach in the role of musical director, Julian Marsh.",
+      "options": [
+        "42nd Street",
+        "6RMS RIV VU",
+        "Chicago",
+        "Annie Get Your Gun"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/42nd_street.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This Cambridge University graduate quit a job with Shell Oil in England to become a stand-up comedian. He was recruited by the Brittish Channel 4, to host the game shows Distraction and Your Face or Mine?",
+      "options": [
+        "Jimmy Carr",
+        "Craig Charles",
+        "Craig Ferguson",
+        "Jackie Danielson"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1342/4598375932_4e59221fe3.jpg",
+      "imageAttribution": "\"Jimmy Carr Quote - Comedian Joke\" by ChuckleBuzz.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Canadian stand-up comedian hosted Saturday Night Lives Weekend Update for three years, before he was fired from the show.",
+      "options": [
+        "Colin Quinn",
+        "Chris Kattan",
+        "Norm Macdonald",
+        "Will Ferrell"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Norm_MacDonald_%2826378045703%29_%28cropped%29.jpg",
+      "imageAttribution": "\"Norm MacDonald (26378045703) (cropped)\" by Greg2600 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This English guitarist, singer-songwriter and pianist is best known for his work with Humble Pie and his signature model Les Paul.",
+      "options": [
+        "Jeff Beck",
+        "Peter Frampton",
+        "Ace Freely",
+        "Don Henley"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Peter_Frampton_at_the_2011_Ottawa_Bluesfest_%28cropped%29.jpg",
+      "imageAttribution": "\"Peter Frampton at the 2011 Ottawa Bluesfest (cropped)\" by ceedub13 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This English stand-up comedians trademark is cross-dressing, on and off stage.",
+      "options": [
+        "John Moloney",
+        "Mike Yates",
+        "James Campbell",
+        "Eddie Izzard"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Eddie_Izzard_2013_%28cropped%29.jpg",
+      "imageAttribution": "\"Eddie Izzard 2013 (cropped)\" by Christopher William Adach from London, UK is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This English-born American comedian, who was also a violinist, is well known for his “one-liners, which were short and simple but at the same time very effective. Two cars collide. The paramedic asks one of the victims, an elderly Jewish man: Are you comfortable? The man answers: I make a good living.",
+      "options": [
+        "George Burns",
+        "Myron Cohen",
+        "Jerry Seinfeld",
+        "Henny Youngman"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7408/27716818075_8190b9d70a.jpg",
+      "imageAttribution": "\"“If at first you don’t succeed… so much for skydiving.” – Henny Youngman\" by brightdrops is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Fonda starred in the movie Wooly Boys.",
+      "options": [
+        "Francis",
+        "Jane",
+        "Henry",
+        "Peter"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2068/2279021868_c2751a5fa7_b.jpg",
+      "imageAttribution": "\"Peter, Paul, and Mary\" by Joe Shlabotnik is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Hawaiian born actress/singer starred in A Knights Tale; Kiss, Kiss, Bang, Bang; and appeared as a guest star on several TV shows. She named her son Audio Science Clayton.",
+      "options": [
+        "Edie Falco",
+        "Shannon Sossamon",
+        "Keira Knightly",
+        "Bette Midler"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "This Jewish-American comedian, who studied drama at Yale University, became popular in the 1970s, with his extensive routines about the Watergate scandal.",
+      "options": [
+        "Robert Klein",
+        "Robert Sclimmel",
+        "George Carlin",
+        "Chris Rock"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Lawrence_Robert_Klein.jpg",
+      "imageAttribution": "\"Lawrence Robert Klein\" by AshokanMtn is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This Oscar winning actress named her daughter Apple.",
+      "options": [
+        "Helen Hunt",
+        "Frances McDormand",
+        "Gwyneth Paltrow",
+        "Hilary Swank"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7245/7172096207_3ff205a15a_b.jpg",
+      "imageAttribution": "\"Beyonce & Gwyneth Paltrow\" by Daniele Dalledonne is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This Scottish actor began his career as a boilermaker, and later switched to folk singing, before he found his true calling as a comedian.",
+      "options": [
+        "Billy Connolly",
+        "Bill Dewar",
+        "Boothby Graffoe",
+        "Daniel Kitson"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4017/4597750751_9314cb1458.jpg",
+      "imageAttribution": "\"Billy Connolly Quote - Comedian Joke\" by ChuckleBuzz.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Scottish author, portrayed by Johnny Depp in the movie Finding Neverland, created the fictional character Peter Pan.",
+      "options": [
+        "John Dunne",
+        "George Eliot",
+        "Joseph Grimm",
+        "James Barrie"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6232/6365932679_5a3870c5b2_b.jpg",
+      "imageAttribution": "\"James Barrie Wreck Bow, Scapa Flow\" by piesgardiner is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This TV and voice actor is from a Jewish family from Greece. He has had many voice roles (numerous characters on the The Simpsons, Eddie Brock in the Spider-Man animated series), several Emmys, and roles in many movies and TV shows.",
+      "options": [
+        "Mike Judge",
+        "Johnny Knoxville",
+        "Hank Azaria",
+        "Paul Giamotti"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Hank_Azaria_2025_%283x4_cropped%29.jpg",
+      "imageAttribution": "\"Hank Azaria 2025 (3x4 cropped)\" by Sarah Bellia is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This Virginia-born American actor has appeared in such movies as About Schmidt, Where the Day Takes You, Copycat and My Best Friends Wedding. Who is this Northwestern University graduate, married to Catherine Keener?",
+      "options": [
+        "Dermot Mulroney",
+        "Gary Elwes",
+        "Cary Elwes",
+        "Dylan McDermott"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Dermot_Mulroney_2013_TIFF_%28cropped%29.jpg",
+      "imageAttribution": "\"Dermot Mulroney 2013 TIFF (cropped)\" by GabboT is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This White Album tune is about an old fairy tale that John Lennon remembered from his youth.",
+      "options": [
+        "Rocky Raccoon",
+        "The Continuing Story of Bungalow Bill",
+        "Cry Baby Cry",
+        "Ob-La-Di, Ob-La-Da"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/161/363243449_6b55f0b318.jpg",
+      "imageAttribution": "\"Cry baby cry\" by tostadophoto.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This actor and director had his own eponymous TV show in the 1950s, his daughter had her own sitcom in the 1960s, and his businessman father was the president of  the New York  Rubber Co. Who was he?",
+      "options": [
+        "Robert Montgomery",
+        "Ronald Reagan",
+        "Stewart Granger",
+        "Dick Powell"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2852/9777599783_6ed26e175c_b.jpg",
+      "imageAttribution": "\"Robert Montgomery\" by Reliv International is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This actor and friend of Jimmy Stewart served on board the U.S.S. destroyer, Satterlee. He served honorably in war, yet his daughter spent most of her early life protesting the Vietnam War.",
+      "options": [
+        "Robert Mitchum",
+        "Kirk Douglas",
+        "John Wayne",
+        "Henry Fonda"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2188/1556669355_3865d140d7_b.jpg",
+      "imageAttribution": "\"Henry Fonda\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This actor from Paterson, New Jersey voiced Joe Swanson in Family Guy, Kronk in The Emperors New Groove, and Tick in TV series, Tick.",
+      "options": [
+        "Mike Judge",
+        "Daws Butler",
+        "Tex Brasher",
+        "Patrick Warburton"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Patrick_Warburton_by_Gage_Skidmore_3.jpg",
+      "imageAttribution": "Gage Skidmore / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This actor gave his voice to the popular animated cartoon cat Garfield. He was also known as the voice of Carlton, the doorman on the television comedy Rhoda, a spin-off of the Mary Tyler More Show.",
+      "options": [
+        "Lorenzo Music",
+        "Billy Gilbert",
+        "Ernie Sabella",
+        "Peter Falk"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8439/7756689652_0ddc55e411_b.jpg",
+      "imageAttribution": "\"Lorenzo's Music practice\" by tmray02 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This actor has played Sam Dawson, Jimmy Markum and Emmet Ray.",
+      "options": [
+        "Sean Penn",
+        "Brad Pitt",
+        "Bruce Willis",
+        "Kevin Bacon"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Sean_Penn_Cannes.jpg",
+      "imageAttribution": "\"Sean Penn Cannes\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This actor has two daughters named Amy and Shauna.",
+      "options": [
+        "Robert Redford",
+        "Steve McQueen",
+        "Paul Newman",
+        "Clint Eastwood"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7204/7119351971_c1ba8e1f58.jpg",
+      "imageAttribution": "\"Robert Redford\" by http://dirtywhorelebrity.com/ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This actor made his film debut in Rubberface and followed it with appearances in Copper Mountain, Once Bitten and Peggy Sue Got Married before he hit the big time.",
+      "options": [
+        "Dean Cain",
+        "Jim Carrey",
+        "Matt Dillon",
+        "Alan Cumming"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Jim_Carrey_2008.jpg",
+      "imageAttribution": "\"Jim Carrey 2008\" by Ian Smith from London, England is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This actor played a brawler accompanied by an orangutan named Clyde.",
+      "options": [
+        "Robert Redford",
+        "Paul Newman",
+        "Steve McQueen",
+        "Clint Eastwood"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/214/475003437_2f9151659a_b.jpg",
+      "imageAttribution": "\"Clint Eastwood\" by Siebbi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This actor portrayed a total of eleven characters opposite the Duke, including an Indian, named Sam Sharpnose and a rancher, named Ben Sage.",
+      "options": [
+        "Bruce Cabot",
+        "Jim Hutton",
+        "Edward Faulkner",
+        "Victor McLaglen"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Angel_and_the_Badman_1947_%283%29.jpg",
+      "imageAttribution": "unknown (film screenshot) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This actor was 19th on Richard Nixons enemy list and regards this as one of his highest achievements.",
+      "options": [
+        "Paul Newman",
+        "Robert Redford",
+        "Clint Eastwood",
+        "Steve McQueen"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2202/2192509049_cb73627b7b_b.jpg",
+      "imageAttribution": "\"Alpha Daytona Paul Newman\" by GuySie is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This actor was born in Limerick, Ireland. He appeared in A Man Called Horse, Camelot, The Field, and This Sporting Life. He was nominated for an Oscar for each of the last two movies on the list.",
+      "options": [
+        "Richard Burton",
+        "Peter OToole",
+        "Richard Harris",
+        "Telly OShea"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5349/8996773123_ec2c4d672f_b.jpg",
+      "imageAttribution": "\"Harry Potter - Richard Harris Dumbledore\" by Spielbrick Films is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This actor was married to Barb, Ali and Neile.",
+      "options": [
+        "Robert Redford",
+        "Steve McQueen",
+        "Paul Newman",
+        "Clint Eastwood"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2108/1543430895_96365a208c_b.jpg",
+      "imageAttribution": "\"Steve McQueen\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This actor, nicknamed Dobe, came from an acting family. He was in 7 movies with John Wayne. In the movie Rio Grande, he played a new recruit in the cavalry. Ben Johnson played his best friend, Tyree.",
+      "options": [
+        "Harry Carey, Jr.",
+        "Paul Fix",
+        "Skip Carey",
+        "Ken Curtis"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5110/5603910596_2e0de481d6_b.jpg",
+      "imageAttribution": "\"MM00030987\" by Florida Keys--Public Libraries is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This actor, who became famous with the movie Captain Blood, had an adventurous son who was presumed to have been killed during the Vietnam War while on assignment as a photographer.",
+      "options": [
+        "Errol Flynn",
+        "Clark Gable",
+        "Victor Mature",
+        "William Powell"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2057/1546035358_829307de31_b.jpg",
+      "imageAttribution": "\"Errol Flynn\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This actor, who starred in the first movie version of The Mark of Zorro, co-founded the United Artists Corporation, together with Charlie Chaplin, Mary Pickford and D.W. Griffith.",
+      "options": [
+        "Robert McKim",
+        "Douglas Fairbanks",
+        "Noah Beery, Sr.",
+        "Sidney De Gray"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Douglas_Fairbanks_cropped.jpg",
+      "imageAttribution": "Harris &amp; Ewing / Wikimedia Commons (Public domain)"
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

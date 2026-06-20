@@ -1,0 +1,670 @@
+{
+  "id": "otq-celebrities-006",
+  "title": "Celebrities — Pack 6",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "What song did Audrey Hepburn sing to President John F. Kennedy in 1963?",
+      "options": [
+        "Marry Christmas, Mr. President",
+        "Happy Birthday, Dear Jack",
+        "Amazing Grace",
+        "Singin in the Rain"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Actor Keanu Reeves was born in this country in 1964.",
+      "options": [
+        "China",
+        "England",
+        "Australia",
+        "Lebanon"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7315/11173964734_b9d7f61849_b.jpg",
+      "imageAttribution": "\"Netting a trade and an income in northern Lebanon\" by DFID - UK Department for International Development is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1964 Lenny Bruce was arrested for obscenity at what famous New York City club?",
+      "options": [
+        "The Eastsider",
+        "The Copacabana",
+        "Cafe Au Go Go",
+        "Studio 54"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2359/2312457272_cc5fc1aea2_b.jpg",
+      "imageAttribution": "\"Decor - Bistro Vue\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1964, when this celebrity was just a 6-year-old boy, his famous father appeared on the cover of Time magazine because of his renown as a city  planner.",
+      "options": [
+        "Kevin Kline",
+        "Kevin Rooney",
+        "Kevin Smith",
+        "Kevin Bacon"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Kevin_Bacon_SDCC_2014.jpg",
+      "imageAttribution": "Gage Skidmore / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "In what 1964 movie did David Carradine make his feature film debut?",
+      "options": [
+        "Invitation to a Gunfighter",
+        "Taggart",
+        "Behold a Pale Horse",
+        "Shane"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Tom_Taggart%2C_Indiana_LCCN2014691854.jpg",
+      "imageAttribution": "Bain News Service, publisher / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The TV series Bewitched, starring Elizabeth Montgomery, debuted on ABC in what year?",
+      "options": [
+        "1964",
+        "1962",
+        "1960",
+        "1966"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement about Don Cheadle is true?",
+      "options": [
+        "Don Cheadle was born 11/29/1964 in Kaknsas City, Mo., went  to High School in Colorado and graduated  the California Institute of the Arts.",
+        "Don Cheadle was born 11/29/1974 in Los Angeles, CA., went  to High School in Phoenix, and graduated from UCLA.",
+        "Don Cheadle was born 11/29/1970 in Brooklyn, NY., went  to High School in Los Angeles, and graduated from San Diego State University.",
+        "Don Cheadle was born 11/29/1972 in Houston, TX., went to High School in Galveston, and graduated from Northwestern University."
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Don_Cheadle_UNEP_2011_%28cropped%29.jpg",
+      "imageAttribution": "\"Don Cheadle UNEP 2011 (cropped)\" by Bob Bekian is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1965, Charles Lane played Uncle Abner in this program.",
+      "options": [
+        "Petticoat Junction",
+        "Beverly Hillbillies",
+        "Get Smart",
+        "The Doris Day Show"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3025/2585859515_1cd2614f35.jpg",
+      "imageAttribution": "\"Terry Crews Get Smart premiere arrival\" by Anthony Citrano is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Between 1966 and 2006 Michael Douglas was involved in at least one movie per year.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Harrison Ford made his first movie appearance in this 1966 movie.",
+      "options": [
+        "Cold in the Park",
+        "A Cold Winter",
+        "Dead Heat on a Marry Go-Round",
+        "Heat of the Desert"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what 1966 movie did Raquel Welch play Loana?",
+      "options": [
+        "One Million Years B.C.",
+        "Lady in Cement",
+        "Myra Breckinridge",
+        "Fathom"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3460/3271093118_05b002a8f0_b.jpg",
+      "imageAttribution": "\"One Million Years B.C.\" by Atomic Mutant Flea Circus is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what 1966 movie did Raquel Welch wear a scuba diving outfit?",
+      "options": [
+        "Lady in Cement",
+        "Bluebeard",
+        "The Last of Sheba",
+        "Fantastic Voyage"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Fantastic_Voyage_Live_Long_Enough_to_Live_Forever.jpg",
+      "imageAttribution": "Raymond Kurzweil / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "On what date was Canadian actor Kiefer Sutherland born?",
+      "options": [
+        "October 20, 1972",
+        "March 8, 1962",
+        "December 21, 1966",
+        "May 15, 1970"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49229707793_6a3a7b4a07_b.jpg",
+      "imageAttribution": "\"Vintage Advertising For The Fantavox 8 Transistor Micro Radio In A Holiday Mart Store Ad In The Honolulu Star Bulletin Newspaper, December 21, 1966\" by France1978 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Paul is dead myth holds that Paul McCartney died on November 9, 1966.  Which of the following is not a clue suggesting that date?",
+      "options": [
+        "The bass drum on the Sgt. Peppers album cover has a hidden message, visible by holding a mirror through the middle of the drum, indicating 11/9.",
+        "The lyrics of Shes Leaving Home include the line, Wednesday morning at five oclock, and November 9, 1966, was a Wednesday.",
+        "The repetition of number nine in the song Revolution 9 means November nine.",
+        "The Beatles had released nine albums by the time Paul supposedly died."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "This Harrison tune was performed on the Beatles very last concert in Candlestick Park on August 29, 1966.",
+      "options": [
+        "Dont Bother Me",
+        "Do You Want to Know a Secret",
+        "If I Needed Someone",
+        "Taxman"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7159/6578280585_7ef11c8556_b.jpg",
+      "imageAttribution": "\"if i needed someone\" by brdonovan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When did actor Buster Keaton die?",
+      "options": [
+        "1966",
+        "1976",
+        "1956",
+        "1946"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "When was American actor Adam Sandler born?",
+      "options": [
+        "September 11th, 1966",
+        "September 9th, 1966",
+        "November 23,1971",
+        "October 5th, 1965"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8077/8334798281_8dc827741e_b.jpg",
+      "imageAttribution": "\"DUBLIN HEBREW CONGREGATION RATHFARNHAM ROAD (DUBLIN)\" by infomatique is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which 1966 Frank Sinatra films plot centred around a heist on an ocean liner?",
+      "options": [
+        "War and Peace at Sea",
+        "Assault on a Queen",
+        "Oceans Eleven",
+        "The Cruise Ship Caper"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/HMS_Queen_Elizabeth_USS_America_JS_Ise.jpg",
+      "imageAttribution": "Ministry of Defence / Wikimedia Commons (OGL v1.0)"
+    },
+    {
+      "question": "Which Baldwin was born May 12, 1966, making him the youngest of the brothers?",
+      "options": [
+        "William",
+        "Alec",
+        "Daniel",
+        "Stephen"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5330/7390229792_3a1008ca3f_b.jpg",
+      "imageAttribution": "\"Wedding at St Stephens Brisbane-6=\" by Sheba Also 18 Million Views is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1967 Gregory Peck received The Jean Hersholt Award from the Academy of Motion Pictures Arts  Science. This award is given for which of the following?",
+      "options": [
+        "Being a member of the Academy for at least 40 years",
+        "Never receiving an Oscar and being in many movies",
+        "Humanitarian activities",
+        "Lifetime achievement in motion pictures"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Spatial_distribution_of_the_number_of_buildings_and_highways_added_to_OpenStreetMap_between_2008-01-01_and_2020-05-20_in_regard_to_overall_and_humanitarian_mapping_activities_-_41598_2021_82404_Fig2.png",
+      "imageAttribution": "Herfort, B., Lautenbach, S., Porto de Albuquerque, J. et al. (2021) / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "In 1967, The Grateful Dead performed at the legendary Monterey Pop Festival.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "What is the song that launched Aretha Franklin into the top of the charts in 1967?",
+      "options": [
+        "I Never Loved a Man (The Way I Love You)",
+        "Think",
+        "Baby I Love You",
+        "Chain of Fools"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8499/8281708338_a8b045af0a_b.jpg",
+      "imageAttribution": "\"I Never Loved A Man The Way I Love You\" by Brett Jordan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When was Will Ferrell born?",
+      "options": [
+        "August 5 1969",
+        "September 18 1965",
+        "July 16 1967",
+        "October 20 1970"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ettelaat13460425.pdf",
+      "imageAttribution": "Ettela'at (newspaper) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Where did Susan Sarandon meet her first husband, actor Chris Sarandon, whom she married in 1967?",
+      "options": [
+        "In college",
+        "On an airplane",
+        "On a movie set",
+        "He lived next door"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Cmglee_Cambridge_Trinity_College_Old_Kitchen.jpg",
+      "imageAttribution": "cmglee / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Arnold Schwarzenegger worked in the United Kingdom for a while, before he moved to the US in this year. He had only $20 in his pocket and could not speak English very well.",
+      "options": [
+        "1968",
+        "1975",
+        "1960",
+        "1983"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1968 Sid Haig played one of three inbred and murderous siblings in this Jack Hill black comedy- horror film starring Lon Chaney, Jr.",
+      "options": [
+        "Cannibal Attack!",
+        "20th Century Wolf Men",
+        "The Atomic Brain",
+        "Spider Baby"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Spider_with_many_baby_spiders_on_its_back_-_2.jpg",
+      "imageAttribution": "Kyu3 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In 1968, Toni Iommi briefly left Black Sabbath to play in this band.",
+      "options": [
+        "Jethro Tull",
+        "Deep Purple",
+        "Led Zeppelin",
+        "Rolling Stones"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Jethro_Tull_%28agr%C3%B3nomo%29.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Jerry Orbach won the Tony Award for Best Actor for his role in which 1968 musical?",
+      "options": [
+        "Carnival",
+        "Promises, Promises",
+        "Chicago",
+        "Guys and Dolls"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Promises_Promises_at_Broadway_Theatre.JPG",
+      "imageAttribution": "OptimumPx / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Name the two actors who co-starred with Raquel Welch in the 1968 western Bandolero!?",
+      "options": [
+        "Jimmy Stewart and John Wayne",
+        "John Wayne and Dean Martin",
+        "Dean Martin and Jerry Lewis",
+        "Jimmy Stewart and Dean Martin"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Documents_about_Martin_Luther_King%2C_Jr.%2C_Executive_Order_14176%2C_44-kx-696_742347_02-01-part_6_of_7.pdf",
+      "imageAttribution": "Federal Government of the United States (Q48525) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "She shared her 1968 Academy Award for Best Actress with Katherine Hepburn.",
+      "options": [
+        "Barbra Streisand",
+        "Madonna",
+        "Beverly Sills",
+        "Bette Midler"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/74/210266217_594d727360.jpg",
+      "imageAttribution": "\"Barbra Streisand\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Singer and songwriter Celine Dion was born on March 30, 1968 in this country.",
+      "options": [
+        "Belgium",
+        "France",
+        "the United States",
+        "Canada"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2110/13156906733_27e2f04f8b_b.jpg",
+      "imageAttribution": "\"Canada\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "These are the opening lines of a song by The Rolling Stones, which first appeared as the opening track on the 1968 album, Beggars Banquet.  Guess the song. Please allow me to introduce myself Im a man of wealth and taste Ive been around for a long long year stolen many mans soul and faith I was around when Jesus Christ had His moment of doubt and pain",
+      "options": [
+        "Harlem Shuffle",
+        "Sympathy for the Devil",
+        "Jumpin Jack Flash",
+        "Get off My Cloud"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Sympathy_for_the_Devil_-_EXPLORE.jpeg",
+      "imageAttribution": "Lies Thru a Lens  / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Vin Diesel was born in New York on July 18, 1968.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "What University did Donald Trump graduate from in 1968?",
+      "options": [
+        "Boston University",
+        "University of Pennsylvania",
+        "Harvard University",
+        "Princeton University"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6216/6328451618_56baef57cd_b.jpg",
+      "imageAttribution": "\"University of Pennsylvania\" by InSapphoWeTrust is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which actor starred in the 1968 movie Bullitt?",
+      "options": [
+        "Clint Eastwood",
+        "Robert Redford",
+        "Paul Newman",
+        "Steve McQueen"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2108/1543430895_96365a208c_b.jpg",
+      "imageAttribution": "\"Steve McQueen\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these singers never recorded albums with Black Sabbath in the period 1968-2008?",
+      "options": [
+        "Tony Martin",
+        "Ronnie James Dio",
+        "Ian Gillan",
+        "Joe Lynn Turner"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Joe_Lynn_Turner.jpg",
+      "imageAttribution": "EduardoLoos / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who did Sally Field marry in 1968?",
+      "options": [
+        "Alan Griesman",
+        "Burt Reynolds",
+        "Paul Lenoke",
+        "Stephen Craig"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Stephen_L_Craig_-_2011.jpg",
+      "imageAttribution": "Burnsidegen / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Actor and comedian, Rodney Dangerfield bought a Manhattan nightclub in 1969, which he turned into a comedy club, named what?",
+      "options": [
+        "Hollywood Comedy Theater",
+        "The Comedy Station",
+        "Rodneys",
+        "Dangerfields"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Crystal_Dangerfield.jpg",
+      "imageAttribution": "\"Crystal Dangerfield\" by Gamecock Central is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Catherine Zeta-Jones was born on September 25, 1969 in this country.",
+      "options": [
+        "England",
+        "Wales",
+        "Ireland",
+        "Scotland"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7888/46531559685_0fc8bc61ff_b.jpg",
+      "imageAttribution": "\"Conwy Harbour, Castle, and the Conway Bridges, Gwynedd, North-west Wales\" by rickmassey1 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Film and stage actor Terrence Howard was born on January 17, 1969.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "In 1969, Steve Martin received an Emmy Award in what category?",
+      "options": [
+        "Best Supporting Actor in a Comedy Special",
+        "Best Supporting Actor in a Comedy Series",
+        "Producing",
+        "Writing"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3579/3463105160_9439706e58_b.jpg",
+      "imageAttribution": "\"Day 110: Student Writing on the Board\" by lorda is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what 1969 film did Paul Newman co-star with Robert Redford?",
+      "options": [
+        "Butch Cassidy and the Sundance Kid",
+        "The Sting",
+        "Winning",
+        "The Hustler"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5070/5613955796_b22e20c771_b.jpg",
+      "imageAttribution": "\"Butch Cassidy and the Sundance Kid\" by IntemporalityDestructurer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Morris Chestnut was born on January 1, 1969.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "This Beatles song is from the Yellow Submarine album (1969) and written by John Lennon.",
+      "options": [
+        "Honey Pie",
+        "Lady Madonna",
+        "Hey Bulldog",
+        "Its All Too Much"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7049/6782520056_42608eb6ee_b.jpg",
+      "imageAttribution": "\"Hey Bulldog\" by Tom Ipri is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When and to what parents was actor Edward Norton born?",
+      "options": [
+        "August 18, 1979 to a banker and a history professor",
+        "August 18, 1969 to a teacher and a lawyer",
+        "August 18, 1974 to an insurance salesman and a doctor",
+        "August 18, 1964 to a doctor and a teacher"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Redbook-1969-1970_%2863GA%29.pdf",
+      "imageAttribution": "J. C. Moore, Superintendent of Printing; L. Dale Ahern, Editor / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Don Rickles was in this 1970 Clint Eastwood movie.",
+      "options": [
+        "Honkytonk Man",
+        "Every Which Way Loose",
+        "Kellys Heroes",
+        "Any Which Way You Can"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Vizinada_Croatia_%28Kelly%27s_Heroes%29.jpg",
+      "imageAttribution": "Vizinadavisitor / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 1970 Karl Malden played the role of George S. Patton in the film Patton.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Both Corey Haim and Corey Feldman were born in 1971.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Comedian Rodney Dangerfields first participation in cinema was in 1971, in this movie.",
+      "options": [
+        "Easy Money",
+        "Little Nicky",
+        "The Projectionist",
+        "Back to School"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/24/64423626_2b9526aea1_b.jpg",
+      "imageAttribution": "\"projectionist\" by Paul Keller is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1971 Jeff Bridges was in a movie about life in a dying Texas town. The movie won great acclaim, especially for the performance of cowboy actor Ben Johnson. What was the name of this movie?",
+      "options": [
+        "The Last Chance Cafe",
+        "The Last Picture Show",
+        "The Last Dance",
+        "The Last Time I Saw Texas"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4415/36855273022_b2a26b23b0_b.jpg",
+      "imageAttribution": "\"Last picture show\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

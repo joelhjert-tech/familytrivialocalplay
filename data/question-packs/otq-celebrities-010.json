@@ -1,0 +1,684 @@
+{
+  "id": "otq-celebrities-010",
+  "title": "Celebrities — Pack 10",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "Tom Savini did special effects work and had a small acting part in this 1986 Tobe Hooper sequel.",
+      "options": [
+        "Night of the Living Dead",
+        "Trauma",
+        "Dawn of the Dead",
+        "The Texas Chainsaw Massacre 2"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/The_Texas_Chainsaw_Massacre_2_Logo.png",
+      "imageAttribution": "Tobe Hopper / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of Eddie Murphys character in the 1986 mystical comedy movie The Golden Child?",
+      "options": [
+        "Til",
+        "Sardo Numspa",
+        "Detective Boggs",
+        "Chandler Jarrell"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2879/9415790506_33bf54d155.jpg",
+      "imageAttribution": "\"The August Animated GIF Challenge: Day 1 - How do you say thank you?\" by Rowan Peter is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the nickname of Tom Cruises character in the 1986 movie Top Gun?",
+      "options": [
+        "Iceman",
+        "Maverick",
+        "Cougar",
+        "Viper"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Maverick_%28Cedar_Point%29_08.jpg",
+      "imageAttribution": "Coasterman1234 at English Wikipedia / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What popular author did Natasha Richardson portray in the 1986 movie Gothic.",
+      "options": [
+        "Emily Bronte",
+        "Jane Austen",
+        "Mary Shelley",
+        "Virginia Woolf"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1403/859641836_94f5b09abf_b.jpg",
+      "imageAttribution": "\"Mary Shelley's Grave, St Peter's Church, Bournemouth, Dorset, England\" by Jim Linwood is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When did James Brown become one of the charter members of the Rock and Roll Hall of Fame?",
+      "options": [
+        "1976",
+        "1986",
+        "1981",
+        "1996"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "When was Kellie Pickler born?",
+      "options": [
+        "September 22, 1986",
+        "June 28, 1986",
+        "June 28, 1985",
+        "March 18, 1984"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5248/5288914314_9d40d50654_b.jpg",
+      "imageAttribution": "\"Canadian Pacific Airlines Boeing 737-200; C-GEPM, June 1986/ BAT\" by Aero Icarus is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which character did Sean Connery portray in the 1986 fantasy movie Highlander?",
+      "options": [
+        "Dugal MacLeod",
+        "Juan Sanchez Villa-Lobos Ramirez",
+        "Sunda Kastagir",
+        "Connor MacLeod"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4018/4536623554_4076fdf55d_b.jpg",
+      "imageAttribution": "\"Juan Sanchez Villa Lobo Ramirez\" by Chris and/or Kevin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these actors played a strong supporting role in Oliver Stones 1986 film, Platoon?",
+      "options": [
+        "John Turturro",
+        "William Peterson",
+        "Willem DaFoe",
+        "John Goodman"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6155/6184921184_d54449325f.jpg",
+      "imageAttribution": "\"Willem Dafoe The Hunter\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is remembered as Larry Appleton on the 1986 ABC TV series hit Perfect Strangers?",
+      "options": [
+        "Paul Michael Glaser",
+        "Douglas Brian Martin",
+        "Billy Bob Thornton",
+        "Mark Linn Baker"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/69/210402115_40beae6fa2_b.jpg",
+      "imageAttribution": "\"Bronson Pinchot & Mark Linn Baker\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Willem DaFoe acted opposite William Peterson in Michael Manns 1986 film, Manhunter.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "William Peterson portrayed Sgt. Elias Grodin in Oliver Stones 1986 film Platoon.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "George Clooney had this large animal as a pet between 1987 and 2006.",
+      "options": [
+        "Panda",
+        "Pig",
+        "Llama",
+        "Tiger"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6144/5920147794_27cdd3ff45_b.jpg",
+      "imageAttribution": "\"Bearded pig\" by Marie Hale is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Hilary Duff, who gained prominence in the television show Lizzie McGuire, was born on what date?",
+      "options": [
+        "September 28, 1987",
+        "December 14, 1999",
+        "September 10, 1978",
+        "December 4, 1988"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Open_Happiness_Piccadilly_Circus_Blue-Pink_Hour_120917-1126-jikatu.jpg",
+      "imageAttribution": "\"File:Open Happiness Piccadilly Circus Blue-Pink Hour 120917-1126-jikatu.jpg\" by Jimmy Baikovicius is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0. (BY-SA)"
+    },
+    {
+      "question": "In 1987 Don Cheadle starred as Pvt. Washburn in this movie about Vietnam.",
+      "options": [
+        "Platoon",
+        "Pork Chop Hill",
+        "Full Metal Jacket",
+        "Hamburger Hill"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1987 Forest Whitaker starred in two movies, one with Emilio Estevez as Jack Pismo and the other with Robin Williams as Edward Garlick. Name the movies. Which were these movies?",
+      "options": [
+        "Young Guns and Cadillac Man",
+        "Stakeout and Good Morning Vietnam",
+        "Repo Man and Club Paradise",
+        "Maximum Overdrive and Bicentennial Man"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1987 this Arquette starred in A Nightmare on Elm Street 3: Dream Warriors.",
+      "options": [
+        "David",
+        "Patricia",
+        "Rosanna",
+        "Alexis"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/619/21791023293_de4cc9d020_b.jpg",
+      "imageAttribution": "\"Hurricane Patricia\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what 1987 Steven Spielberg movie did Ben Stiller play a small part?",
+      "options": [
+        "Indiana Jones and the Last Crusade",
+        "The Land Before Time",
+        "Always",
+        "Empire of the Sun"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Empire_of_the_Sun_2013-05-31.jpg",
+      "imageAttribution": "Luke_Steele_2013-05-31.jpg: Bruce from Sydney, Australia\nLuke Steele 2013-05-31a.jpg: Bruce from Sydney, Australia\nderivative work: Pablodiego15 / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In what sport does Sylvester Stallones character Lincoln Hawk compete in the 1987 movie Over the Top?",
+      "options": [
+        "Chess",
+        "Arm wrestling",
+        "Car racing",
+        "Boxing"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Two_boys_engaged_in_arm_wrestling.jpg",
+      "imageAttribution": "Hector Alejandro / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Meryl Streep began her career in 1987.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Patrick Swayze did not sing the 1987 hit Shes Like the Wind, he only wrote it.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Tom Felton, who is popular for the role of Harry Potters principal rival, Draco Malfoy, was born on this date.",
+      "options": [
+        "28 September, 1987",
+        "28 September ,1988",
+        "22 September, 1987",
+        "22 September, 1988"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Elmore_county_courthouse_2009.jpg",
+      "imageAttribution": "\"Elmore county courthouse 2009\" by Larry D. Moore is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "What does Jennifer Greys character, Baby, bring to the party in the 1987 movie Dirty Dancing, also starring Patrick Swayze?",
+      "options": [
+        "A pumpkin pie",
+        "A whole roasted duck",
+        "A basket of homemade cookies",
+        "A watermelon"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2035/2235333625_b283540a08.jpg",
+      "imageAttribution": "\"Painted belly - watermelon\" by oddharmonic is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of Jean-Claude Van Dammes first-born child, born in 1987?",
+      "options": [
+        "Gladys",
+        "Kristopher",
+        "Bianca",
+        "Nicholas"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1327/690276923_bc5f69eb7d_b.jpg",
+      "imageAttribution": "\"Public Domain: F-14B Tomcat Launches off USS Harry S. Truman by Kristopher Wilson USN (DOD 041123-N-5345W-015)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What is the nickname of Arnold Schwarzeneggers character in the 1987 movie Predator?",
+      "options": [
+        "Spike",
+        "Dutch",
+        "Blade",
+        "Rush"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/32097121368_688815f38a_b.jpg",
+      "imageAttribution": "\"Dutch KLM flight attendants in Amsterdam airport before check-in\" by Kristoffer Trolle is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What name did Vanessa L. Williams choose for her first-born child, born in 1987?",
+      "options": [
+        "Sasha",
+        "Jillian",
+        "Melanie",
+        "Pamella"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Melanie_Safka_1975_crop.jpg",
+      "imageAttribution": "William Morris Agency (management) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What popular fashion brand did supermodel Christy Turlington represent from 1987 to 2007?",
+      "options": [
+        "Versace",
+        "Calvin Klein",
+        "Ralph Lauren",
+        "Armani"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Calvin_Klein_2011_Shankbone.JPG",
+      "imageAttribution": "\"Calvin Klein 2011 Shankbone\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "When was Hilary Duff born?",
+      "options": [
+        "October 28th, 1987",
+        "August 5th, 1986",
+        "November 29th, 1985",
+        "September 28th, 1987"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/The_Education_%28Mandatory_Awards%29_Regulations_1987_%28UKSI_1987-1261%29.pdf",
+      "imageAttribution": "Wikimedia Commons (OGL 3)"
+    },
+    {
+      "question": "Who collaborated with Aretha Franklin on the 1987 single I Knew You Were Waiting (For Me)?",
+      "options": [
+        "Michael Jackson",
+        "George Michael",
+        "Sting",
+        "Elton John"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/147/422104216_bf1c20d249_b.jpg",
+      "imageAttribution": "\"George Michael- My first paparazzi attempt\" by ╚ DD╔ is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Alec Baldwin portrayed a man who dies and turns into a ghost in this 1988 movie.",
+      "options": [
+        "Heavens Prisoners",
+        "Ghost",
+        "Malice",
+        "Beetlejuice"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4049/4541860607_f30155777c_b.jpg",
+      "imageAttribution": "\"Beetlejuice vs. Batman (111/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Arnold Schwarzenegger and Danny De Vito played together in this movie. Their characters were brothers, raised separately at different locations, not knowing about each other.",
+      "options": [
+        "Red Heat (1988)",
+        "Twins (1988)",
+        "The Running Man (1987)",
+        "Junior (1994)"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Les_Twins_profile.jpg",
+      "imageAttribution": "Shawn Welling / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "For what 1988 movie did Michael Douglas win an Academy Award for best leading actor?",
+      "options": [
+        "Basic Instinct",
+        "Jewel of The Nile",
+        "Wall Street",
+        "The War of The Roses"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3040/2932154987_eed6dfb467_b.jpg",
+      "imageAttribution": "\"New York - 'Wall Street'\" by David Paul Ohmer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "From 1988-1992 Judd Hirsch starred in this NBC sitcom about a divorced English teacher.",
+      "options": [
+        "The Teachers Room",
+        "Teacher of One",
+        "Day for Night",
+        "Dear John"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/John_P._Dear_FREng.jpg",
+      "imageAttribution": "LDD2015 / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "In this 1988 comedy, Michelle Pfeiffer plays Angela deMarco who tries to leave the criminal lifestyle after her gangster husband Frank, played by Alec Baldwin is murdered.",
+      "options": [
+        "Married to the Mob",
+        "The Fabulous Baker Boys",
+        "Love Field",
+        "Scarface"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5175/5528463544_f2a2941494.jpg",
+      "imageAttribution": "\"Colette + Married to the Mob + Jalouse\" by The Jauretsi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What funny tagline was used for the theatrical poster of the 1988 comedy movie Twins?",
+      "options": [
+        "Only their mother can tell them apart.",
+        "Youve never seen two people so identical.",
+        "Seriously, these guys here are twins.",
+        "No, you are not seeing double. Arnold Schwarzenegger and Danny DeVito are twins."
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/101/276457989_1511fcb5a4_b.jpg",
+      "imageAttribution": "\"Whoosh! and sister out on a date\" by jez.atkinson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of Vanessa Williams debut album, released in 1988?",
+      "options": [
+        "The Sweetest Days",
+        "The Comfort Zone",
+        "The Right Stuff",
+        "Star Bright"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2059/1608320343_772e4649aa_m.jpg",
+      "imageAttribution": "\"Tom Harmon, Ann Arbor book store employee, had the right stuff\" by In Memoriam: Wystan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of this 1988 comedy movie that starred Peter Riegert as a pickle salesman who was set up by a professional matchmaker on the lower Eastside of New York City.",
+      "options": [
+        "Crossing Delancey",
+        "My New Man",
+        "The Courtesy",
+        "Bell, Book , and Candle"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3458/4570560729_da46f6b348_b.jpg",
+      "imageAttribution": "\"Welcome to the Williamsburg Bridge\" by scriptingnews is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Ben Stiller made a short movie about this huge music legend after he left the Saturday Night Live show in 1989.",
+      "options": [
+        "Jimi Hendrix",
+        "Janis Joplin",
+        "Fred Astaire",
+        "Elvis Presley"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Elvis_Presley%2C_Modern_Screen%2C_June_1958.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Halle Berry made several early appearances on television. Her first series role was in 1989 on this sitcom spinoff of Whos the Boss.",
+      "options": [
+        "Paradise",
+        "Whos Your Boss",
+        "Phenom",
+        "Living Dolls"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Furyu_iki_ningyo_%E9%A2%A8%E6%B5%81%E7%94%9F%E4%BA%BA%E5%BD%A2_%28Fashionable_Living_Dolls%29_%28BM_2008%2C3037.18215%29.jpg",
+      "imageAttribution": "Print artist: Utagawa Kuniyoshi (歌川国芳)\n\nPublished by: Yamaguchiya Tobei (山口屋藤兵衛) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 1989, this member of Irish band U2 became father of a girl named Blue Angel.",
+      "options": [
+        "Adam Clayton",
+        "The Edge",
+        "Larry Mullen, Jr.",
+        "Bono"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3673/13797009414_22aa569351_b.jpg",
+      "imageAttribution": "\"Living on the edge.\" by Simon Matzinger is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In this movie, directed by Woody Allen, Jerry Orbach played a criminal, named Jack Rosenthal.",
+      "options": [
+        "Mad Dog Call (1961)",
+        "Crimes and Misdemeanors (1989)",
+        "Last Exit to Brooklyn (1989)",
+        "The Gang That Couldnt Shoot straight (1971)"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/727/32492769841_6c88a25e39_b.jpg",
+      "imageAttribution": "\"Hungary-02638 - Chain Bridge\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what movie, released in 1989, did Julia Roberts make her acting debut?",
+      "options": [
+        "Mystic Pizza",
+        "Lonely Traveler",
+        "Blood Red",
+        "Blue Sunrise"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Red_blood_cells_infected_with_malaria.jpg",
+      "imageAttribution": "Rick Fairhurst and Jordan Zuspann, National Institute of Allergy and Infectious Diseases, National Institutes of Health / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Mark Margolis plays a Connecticut soldier in this 1989 movie about an all black regiment in the Civil War.",
+      "options": [
+        "The Blue and the Gray",
+        "The Regiment",
+        "Glory",
+        "The Band of Brothers"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5295/5495371253_c7993bdd6a_b.jpg",
+      "imageAttribution": "\"GLORY on the Launch Pad Ready for Liftoff\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The first TV role of Jude Law in this 1989 TV Christmas special.",
+      "options": [
+        "Get Smart, Again!",
+        "The Day After",
+        "Return to Mayberry",
+        "The Tailor of Gloucester"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7340/8750254174_48b5c2aaed_b.jpg",
+      "imageAttribution": "\"Beatrix Potter's House of the Tailor of Gloucester Museum - Gloucester.\" by Jim Linwood is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The following line belongs to an American stand-up comedian, who made his debut on the Tonight Show with Johnny Carson on April 19th, 1989: I voted for the Democrats because I didnt like the way the Republicans were running the country. Which is turning out to be like shooting yourself in the head to stop your headache.",
+      "options": [
+        "Gary Shandling",
+        "Jack Mayberry",
+        "Gilbert Gottfried",
+        "Louis Black"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Mayberry_R.F.D._Cast_1970.jpg",
+      "imageAttribution": "CBS Television Network / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This 1989 thriller stars Sam Neill and Nicole Kidman as a couple vacationing on their yacht in the Pacific. They come across a stranded man played by Billy Zane, who claims to have lost his companions on a sinking ship.",
+      "options": [
+        "Malice",
+        "Days of Thunder",
+        "To Die For",
+        "Dead Calm"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4217/34212317084_17971801e4_b.jpg",
+      "imageAttribution": "\"Dead calm at sea\" by Gael Varoquaux is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Three of the four Baldwin brothers appeared in the 1989 movie Born On The Fourth of July.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Tom Cruise received his first Academy Award nomination for his outstanding performance in this 1989 movie.",
+      "options": [
+        "Rain Man",
+        "Born on the Fourth of July",
+        "A Few Good Men",
+        "Top Gun"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/35/119746208_c7733c183d_m.jpg",
+      "imageAttribution": "\"born on the fourth of july\" by elationcrew is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actor was rumored to have been considered for the leading role in the 1989 movie Dead Poets Society, starring Robin Williams?",
+      "options": [
+        "Bill Murray",
+        "Liam Neeson",
+        "All of these",
+        "Dustin Hoffman"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What disease did Julia Roberts character have in the 1989 dramedy movie Steel Magnolias?",
+      "options": [
+        "Diabetes",
+        "Cancer",
+        "Tuberculosis",
+        "AIDS"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2510/4043160349_d9286853f7.jpg",
+      "imageAttribution": "\"Jeffery at the Diabetes workshop at the Kushi Institute I just shot on Gh1\" by arincrumley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does John Travoltas character James Ubriacco do for a living in the 1989 comedy movie Look Whos Talking?",
+      "options": [
+        "He is a cab driver.",
+        "He is a nurse.",
+        "He is a hair stylist.",
+        "He is a professional nanny."
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5330/9701343182_89c361c309_b.jpg",
+      "imageAttribution": "\"Dublin, Co. Dublin - Ireland\" by Mic V. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

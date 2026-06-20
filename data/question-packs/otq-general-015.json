@@ -1,0 +1,670 @@
+{
+  "id": "otq-general-015",
+  "title": "General Knowledge — Pack 15",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "A woman in the final stage of her pregnancy should not wear under-wired bras.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "A yellow ribbon is worn to recognize the struggle that men and women face when battling cancer.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "About half of the 26,000 kg diamonds mined annually originate from which continent?",
+      "options": [
+        "Asia",
+        "South America",
+        "Europe",
+        "Africa"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5515/10677199886_146792d40f_b.jpg",
+      "imageAttribution": "\"Satellite Captures Eclipse Passing Over Africa\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "About how many feet are there in one kilometer?",
+      "options": [
+        "1762",
+        "3281",
+        "5280",
+        "2089"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "According to Arthurian legend, Queen Guineveres love affair with this knight of the Round Table led to the downfall of Camelot.",
+      "options": [
+        "Tristan",
+        "Lancelot",
+        "Percival",
+        "Galahad"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Lancelot_Du_Lac_.jpg",
+      "imageAttribution": "206rosaparks / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "According to Christianity, besides black magic, there is also white magic.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "According to Douglas Adams book The Hitchhikers Guide to the Galaxy, this number is the answer to the Ultimate Question of Life, the Universe and Everything.",
+      "options": [
+        "37",
+        "53",
+        "42",
+        "27"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "According to Dr. Seuss, what goes with ham?",
+      "options": [
+        "Green eggs",
+        "Orange bacon",
+        "Pink Sausage",
+        "Blue Cheese"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7370/11141122374_afa991d17b_b.jpg",
+      "imageAttribution": "\"Green Eggs\" by normanack is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to GlobalNet UK, less than what percentage of 500 Chinese cities surveyed have clean air?",
+      "options": [
+        "15%",
+        "24%",
+        "30%",
+        "1%"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Wikispecies_logo.jpg",
+      "imageAttribution": "Rafitaxalapa / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "According to Greek mythology, he was the best friend of Pythias.",
+      "options": [
+        "Damion",
+        "Daconias",
+        "Draco",
+        "Desmond"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1155/769318740_5c787a2804.jpg",
+      "imageAttribution": "\"Meet Damion Maynard\" by Gayle Nicholson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to Hindu tradition, the fifth chakra, called Vishuddha and associated with the blue color, is located in this part of the body.",
+      "options": [
+        "Navel",
+        "Neck",
+        "Left ring finger",
+        "Mouth"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/919/41677386500_4195feaf3c_b.jpg",
+      "imageAttribution": "\"The neck\" by elements_of_this_world is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to Islamic beliefs, the Devil was created out of what?",
+      "options": [
+        "Unbreakable rocks",
+        "Smokeless fire",
+        "Clay",
+        "Polluted soil"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/%27The_Children_of_Smokeless_Fire%27%2C_Penistone_Hill_Country_Park_-_geograph.org.uk_-_8187127.jpg",
+      "imageAttribution": "Christine Johnstone / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "According to Japanese folklore, this kind of fox is unusual and has special abilities.",
+      "options": [
+        "Kitsune",
+        "Nuckalavee",
+        "Gamera",
+        "Ghidorah"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Maison_Kitsune_logo.svg",
+      "imageAttribution": "Maison Kitsune / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "According to Leonardo da Vinci the color green represented what?",
+      "options": [
+        "water",
+        "wealth",
+        "wisdom",
+        "earth"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3053/3013680713_cfcebbd403_b.jpg",
+      "imageAttribution": "\"Leonardo Notebook\" by twid is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to Luke 6:13, Jesus called unto him his disciples, and of them he chose twelve, whom also he named apostles.  Which one did Jesus not choose?",
+      "options": [
+        "Judas Iscariot",
+        "Thomas",
+        "Mark",
+        "Thaddaeus"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/367/32716301976_b79d827b9b_b.jpg",
+      "imageAttribution": "\"Skin marks\" by elements_of_this_world is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to Slavic belief, what type of death caused the soul to become unclean and potentially transformed a corpse into a vampire?",
+      "options": [
+        "Early death",
+        "Violent death",
+        "Death of an unbaptized person",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to The Bible, how long did Jonah stay in the whale (i.e. in the leviathan)?",
+      "options": [
+        "40 days and 40 nights",
+        "0 days and 0 nights",
+        "120 years",
+        "3 days and 3 nights"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6146/5994051110_9b7b700dd5_b.jpg",
+      "imageAttribution": "\"Bible\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to a belief,  women should wear diamonds on this finger.",
+      "options": [
+        "The thumb of the right hand",
+        "The index finger of the left hand",
+        "The middle finger of the left hand",
+        "The middle finger of the right hand"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5469/17532370848_77c83c58e2_b.jpg",
+      "imageAttribution": "\"Let me give you a hand\" by ToGa Wanderings is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to a popular 1960s slogan, where would you meet the nicest people?",
+      "options": [
+        "At the AMC theaters",
+        "On a Honda",
+        "At Macys",
+        "In Las Vegas"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4390/36641404111_5e5783a042_b.jpg",
+      "imageAttribution": "\"Honda Freed Spike\" by denniselzinga is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to a popular Greek legend, Thessalonike, the sister of this historical figure, was transformed into a mermaid after her death.",
+      "options": [
+        "Aristotle",
+        "Helen of Troy",
+        "Alexander the Great",
+        "Orpheus"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3632/3462528237_3e01e8c2d0_b.jpg",
+      "imageAttribution": "\"'I am not afraid of an army of lions led by a sheep; I am afraid of an army of sheep led by a lion.' - Alexander the Great\" by Kjunstorm is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to a story, a teenage girl wears her new pair of shrink-to-fit jeans in the bathtub in order to acheive the perfect fit. Unfortunately, the jeans shrink so much that they kill her with their constricting force. What brand of jeans is responsible?",
+      "options": [
+        "Levis",
+        "Abercrombie  Fitch",
+        "Tommy Hilfiger",
+        "Calvin Klein"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4154/4977548265_0e60e46e65_b.jpg",
+      "imageAttribution": "\"Early Levis motorcycle, c. 1915\" by whatsthatpicture is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "According to a study an office desk has nearly 400 times more bacteria than a bathroom toilet.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "According to a study published in the Annals of Neurology, people who regularly come into contact with pesticides are 70 % more likely to develop what disease?",
+      "options": [
+        "Brain Cancer",
+        "Alzheimers disease",
+        "Jakob-Brezlov disease",
+        "Parkinsons disease"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5267/5638462920_46690b90cd.jpg",
+      "imageAttribution": "\"Parkinson's Disease Cure\" by Elva Keaton is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to a theory, palm readers should explore only the left hand of people which of the following people?",
+      "options": [
+        "Unmarried people",
+        "Women",
+        "Men",
+        "Children"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1403/576608945_d0b717817e_b.jpg",
+      "imageAttribution": "\"Women\" by tangi_bertin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to an urban legend, an electrical worker is blinded for life when the following item/s fuse(s) to his eyes.",
+      "options": [
+        "His contact lenses",
+        "His welding rod",
+        "His goggles",
+        "His loose shirt cuff"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2061/1808872014_c9270c8cdb.jpg",
+      "imageAttribution": "\"New prescription\" by Plutor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to articles published in the Journal of American Folklore and the Journal of UFO Studies, abductions generally follow a specific sequence, although most dont involve all of these elements. The sequence is as follows: Capture, Examination, Conference, Tour, Loss of Time, Return, Theophany and Aftermath.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "According to geologists, in which era do we live?",
+      "options": [
+        "Mesozoic",
+        "Cenozoic",
+        "Simpsonian",
+        "Quaternary"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3915/15336155405_890a44e814_b.jpg",
+      "imageAttribution": "\"Carcharodon megalodon fossil shark tooth (upper Cenozoic; Eastern Seaboard of America)\" by James St. John is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to legend, each leaflet of a 4-leaf clover has a meaning. What does the 1st leaf mean?",
+      "options": [
+        "Luck",
+        "Hope",
+        "Strength",
+        "Prosperity"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3618/3525799414_5fb003d0e6_b.jpg",
+      "imageAttribution": "\"HOPE\" by DieselDemon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to modern geological theories, there was only one continent about 200 million years ago. What do geologists call it?",
+      "options": [
+        "Panthalyssia",
+        "Pannotia",
+        "Pangaea",
+        "Rodinia"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Pangaea_continents.svg",
+      "imageAttribution": "\"Pangaea continents\" by User:Kieff is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "According to most theories, when was the color pink invented?",
+      "options": [
+        "17th century",
+        "12th century",
+        "19th century",
+        "15th century"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Frari_%28Venice%29_-_Sacristy_Seventeenth_Century_Clock_by_Stefano_Panata.jpg",
+      "imageAttribution": "Didier Descouens / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "According to popular urban legends, the ghost of an Indiana teen who was killed after 5 other teens pushed her into the sewer will kill anyone who doesnt do which of the following?",
+      "options": [
+        "Draw a cross on 5 manhole covers",
+        "Light a candle in her memory",
+        "Repost her story on Myspace",
+        "Forward her story by email"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "According to the Bible, the very first Rebecca was married to whom?",
+      "options": [
+        "Jacob",
+        "Issac",
+        "Abraham",
+        "Abel"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Issac_%283%29.JPG",
+      "imageAttribution": "Père Igor / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "According to the Bible, where was Jesus Christ born?",
+      "options": [
+        "Jerusalem",
+        "Erichon",
+        "Bethlehem",
+        "Egypt"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Bethlehem_Steel_Pennellb.jpg",
+      "imageAttribution": "Joseph Pennell / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "According to the Christian  tradition there are 39 books in the Old Testament. How many books are there in the Old Testament according to the Jewish tradition?",
+      "options": [
+        "39",
+        "5",
+        "24",
+        "65"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "According to the New Testament, which of the 12 Apostles gave Jesus a kiss, known as the kiss of betrayal?",
+      "options": [
+        "Thaddeus",
+        "Judas",
+        "Bartholomew",
+        "Simon the Zealot"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5066/5692778844_649fbf6d3a_b.jpg",
+      "imageAttribution": "\"Lady Gaga Judas\" by qthomasbower is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to the popular TV show, at what restaurant does Alice work?",
+      "options": [
+        "Dennys",
+        "Burger King",
+        "McDonalds",
+        "Mels Diner"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Mels_Diner_Original_Front.jpg",
+      "imageAttribution": "Kiddo27 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "According to the popular song, in what city is the House of the Rising Sun located?",
+      "options": [
+        "Lexington",
+        "New Orleans",
+        "San Francisco",
+        "Dallas"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3653/3487653486_4e5958af5a_b.jpg",
+      "imageAttribution": "\"New Orleans Jazz Fest 2009\" by Ray Devlin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to the religion of Sikhism, it is every Sikhs duty to defeat what five vices?",
+      "options": [
+        "Religious zealots, political zealots, money lending, sexual allurement and gluttony",
+        "Alcohol, pork, money, gold, and diamonds",
+        "Ego, anger, greed, attachment, and lust",
+        "Drunkenness, lewdness, murder, rape and theft"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Justification_a_philosophic_phantasy_%28IA_justificationphi00whit%29.pdf",
+      "imageAttribution": "White, John H., 1870- / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "According to their mission statement, what is the primary goal of the US Central Intelligence Agency?",
+      "options": [
+        "Providing national security intelligence to senior US policymakers",
+        "Fighting Al-Qaeda",
+        "Rescuing US citizens from terrorists around the world",
+        "Spying on all aliens on US territory"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Intelligence_Community_Assessment_-_Assessing_Russian_Activities_and_Intentions_in_Recent_US_Elections.pdf",
+      "imageAttribution": "Office of the Director of National Intelligence / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "According to urban legends, at Santa Fes Loretto Chapel, this structure defies the laws of physics, standing without any support.",
+      "options": [
+        "A 12 foot tall mirror",
+        "A stained glass window depicting Jesus",
+        "A spiral staircase",
+        "A stained glass window depicting St. Joseph"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1253/696080093_e2745f6ddf_b.jpg",
+      "imageAttribution": "\"Spiral staircase\" by ZeroOne is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to urban legends, in Plainfield, Wisconsin the ghosts of two murdered girls return to kill and skin their parents. Why?",
+      "options": [
+        "The parents murdered them.",
+        "The parents didnt tell their subsequent son about his sisters.",
+        "The parents didnt report the girls murders.",
+        "The parents sold the girls to be murdered."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "According to urban legends, the Titantic sank because it was carrying which of the following?",
+      "options": [
+        "Jack the Ripper",
+        "A man trying to outrun a gypsys curse",
+        "A cursed mummy",
+        "The Book of the Dead"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Ace Frehley, one of the original members of Kiss, created the bands iconic logo, in which the letters SS look like lightning bolts. In which of these countries have Kiss used a modified version of their logo in order to avoid controversy?",
+      "options": [
+        "Australia",
+        "Germany",
+        "Russia",
+        "USA"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1355/1243968682_42adfa2a6c.jpg",
+      "imageAttribution": "\"Germany Lindau\" by Fr Antunes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Acrophobia is a term, defined as an excessive fear of what?",
+      "options": [
+        "Heights",
+        "Travel",
+        "Water",
+        "Light"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/50621822721_70f7defd73_b.jpg",
+      "imageAttribution": "\"Heights\" by U.S. Embassy Jerusalem is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Acrophobia is the fear of flying.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Across the Hall, Friends Like Us, Insomnia Caf� and Six of One are all working titles of one of famous US TV-series.  Name the series.",
+      "options": [
+        "Friends",
+        "Sex and the City",
+        "ALF",
+        "One Tree Hill"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Friends-SSW.jpg",
+      "imageAttribution": "Mike Higgott / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Actors Patrick Swayze, Jennifer Gray, Charlie Sheen and C.Thomas Howell played in both Red Dawn and The Outsiders.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "After fashion designer Gianni Versace was murdered outside his Miami home, his sister Donatella stepped in as creative director of the fashion label. What is the name of Versaces older brother who became CEO of Gianni Versace S.p.A.?",
+      "options": [
+        "Francesco",
+        "Antonio",
+        "Tano",
+        "Santo"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1378/1483062718_caa69693a5_b.jpg",
+      "imageAttribution": "\"Santo\" by nromagna is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Aichmophobia is defined as an abnormal fear of what?",
+      "options": [
+        "algebraic equations",
+        "tombstones",
+        "atomic explosives",
+        "pointy objects"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Pointy_bits_-_geograph.org.uk_-_6433820.jpg",
+      "imageAttribution": "Alan Murray-Rust / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Ailurophobia is fear of these animals.",
+      "options": [
+        "Horses",
+        "Cats",
+        "Dogs",
+        "Fish"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3415/4615217885_0bf565318f_b.jpg",
+      "imageAttribution": "\"cat\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

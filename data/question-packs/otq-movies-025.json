@@ -1,0 +1,660 @@
+{
+  "id": "otq-movies-025",
+  "title": "Movies — Pack 25",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Which actor plays officer Sadusky, the mason who happens to be serving as the chief police detective in the 2004 movie National Treasure?",
+      "options": [
+        "Harrison Woods",
+        "Christopher Plummer",
+        "Sean Bean",
+        "Harvey Keitel"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Harvey_Keitel_VF_2012_Shankbone.JPG",
+      "imageAttribution": "\"Harvey Keitel VF 2012 Shankbone\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Which of these scenes is unique for the 2004 movie The Passion Of The Christ, making it different from the traditional story of the Passion?",
+      "options": [
+        "The crucified thief who mocks at Jesus has his eye pecked out by a crow.",
+        "Judas Iscariot is tormented by demons who appear as children to him.",
+        "In the Garden of Gethsemane Jesus speaks with the Devil and crushes a snake under his foot.",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which one of these actors did not participate in the 2004 movie Crash?",
+      "options": [
+        "Tony Danza",
+        "Jennifer Esposito",
+        "Heath Ledger",
+        "Brendan Frazer"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3228/2675675609_a5295a9f71_b.jpg",
+      "imageAttribution": "\"Heath Ledger Ad On IMDB\" by Nik Cubrilovic is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which statement about the 2004 movie Crash is true?",
+      "options": [
+        "This movie won three Oscars but not the Best Picture Oscar.",
+        "This movie was the closest second place vote-getter in the history of the Oscars.",
+        "This is the first movie set in Oakland to win the Best Picture Oscar.",
+        "The director was so dedicated to the movie that he used his own home as a set to stay in budget."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/2003_Thunderbirds_Mountain_Home_airshow_crash_ejection.jpg",
+      "imageAttribution": "U.S. Air Force photo by Staff Sgt. Bennie J. Davis III / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who crucifies Jesus in the 2004 movie The Passion of the Christ?",
+      "options": [
+        "Mel Gibson",
+        "A movie extra",
+        "Francesco DeVito, who plays Peter",
+        "Luca Lionello, who plays Judas Iscariot"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Whose body was replaced in the 2004 Remastered DVD at the very end of The Return of the Jedi?",
+      "options": [
+        "Obi Wan Kenobis",
+        "Anakin Skywalkers",
+        "Emperor Palpetines",
+        "Mace Windus"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Smooth-billed_ani_%28Crotophaga_ani%29_GC.JPG",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Fast Times at Ridgemont High was added to the list of films preserved by the U. S. National Film Registry in 2005.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "He wrote the screenplay for Batman Begins (2005), but hes probably more famous for writing the Blade movies (Blade, Blade II, and Blade: Trinity).",
+      "options": [
+        "David S. Goyer",
+        "Shinobu Hashimoto",
+        "David Benioff",
+        "Joss Whedon"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/David_S._Goyer.jpg",
+      "imageAttribution": "RoadTrain / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "High School Musical was released in 2005.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the 2005 remake of The House of Wax, the wax museum was located in the real town of Ambrose, Louisiana.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Keanu Reeves starred in the 2005 movie Thumbsucker.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The 2005 movie Rumor Has It was about a young woman who finds out her grandmother may have been the inspiration for The Graduate character Mrs. Robinson.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Descent starring Shauna Macdonald was released in what year?",
+      "options": [
+        "2005",
+        "2008",
+        "2001",
+        "2003"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The movie A Clockwork Orange was set  in Scotland in the year 2005, as imagined in 1965.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The movie The Da Vinci Code was featured in the 2005 Cannes Film Festival.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The words Stick that in your trophy case were said by both Burt Reynolds and Adam Sandler in The Longest Yard and its 2005 remake, respectively.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "This 2005 Woody Allen movie about a tennis star discovering the importance of luck over virtue opens with the line, The man who said Id rather be lucky than good saw deeply into life.",
+      "options": [
+        "Crimes and Misdemeanors",
+        "Match Point",
+        "Vicky Cristina Barcelona",
+        "Scoop"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7316/27587779770_7a57aa0864_b.jpg",
+      "imageAttribution": "\"Match Point\" by Federico Pitto is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This 2005 film was directed by Tobe Hooper and features Star Treks Denise Crosby.",
+      "options": [
+        "The Rage",
+        "Slither",
+        "Mortuary",
+        "Hysterical"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5281/5329855733_b375cc8d87_b.jpg",
+      "imageAttribution": "\"Mortuary Affairs mission to Camp Lemonnier, Djibouti\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 2005 hit comedy was written, directed and produced by Judd Apatow, and starred Steve Carell, Seth Rogen and Paul Rudd.",
+      "options": [
+        "Kicking and Screaming",
+        "The 40-Year-Old Virgin",
+        "Bruce Almighty",
+        "Evan Almighty"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Catherine_Keener_-_The_40-Year-Old-Virgin.jpg",
+      "imageAttribution": "Kevin Paul / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "This 2005 movie is remake of the 1979 film and based on the 1977 Jay Ansen novel of the same name.",
+      "options": [
+        "The Echo",
+        "Black Christmas",
+        "The Hitcher",
+        "The Amityville Horror"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7032/6817099611_d5ede7ea02_b.jpg",
+      "imageAttribution": "\"Amityville Horror\" by Ed.ward is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This 2005 movie stars Johnny Knoxville, Jessica Simpson and a muscular Dodge Charger.",
+      "options": [
+        "Desert Motel",
+        "Lord of War",
+        "Transporter 2",
+        "The Dukes of Hazzard"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2139/2333529517_435924b5f7_b.jpg",
+      "imageAttribution": "\"Dukes of Hazzard Farm House\" by ford8n is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This film is a 2005 remake of the 1980 John Carpenter film of the same name.",
+      "options": [
+        "The Thing",
+        "The Hills Have Eyes",
+        "The Fog",
+        "The Hitcher"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3204/2972500218_5d95043ec7_b.jpg",
+      "imageAttribution": "\"Fog\" by misteraitch is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 2005 movie is this quote from: Hey, towns looking real good. We almost finished what ma started. Those two are good, theyll fit perfectly. What I tell, huh? Aint your work more real now? Ma would be proud, yeah shed be real proud.?",
+      "options": [
+        "Urban Legend",
+        "The Hills Have Eyes",
+        "Captivity",
+        "House of Wax"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3229/2701348633_4556949432_b.jpg",
+      "imageAttribution": "\"House of Wax, Busy Bee Cafe, Ventura, CA\" by Randy Son Of Robert is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Academy Award did the 2005 movie Star Wars Episode III: Revenge of the Sith win?",
+      "options": [
+        "Best Director",
+        "None of these",
+        "Best Visual Effects",
+        "Best Makeup"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Piazza_Cavour%2C_urban_square_in_None%2C_Italy.jpg",
+      "imageAttribution": "K.Weise / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What actor was considered for the role of Willy Wonka in the 2005 movie Charlie and the Chocolate Factory, before it was given to Johnny Depp?",
+      "options": [
+        "All of these",
+        "Brad Pitt",
+        "Jim Carrey",
+        "Nicolas Cage"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What amazing invention does Willy Wonka create in the 2005 movie Charlie and the Chocolate Factory?",
+      "options": [
+        "Ice cream that doesnt melt",
+        "Chewing gum for making giant balloons",
+        "All of these",
+        "Chewing gum that does not lose its flavor"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What did Charlies grandpa do when the little boy showed him the golden ticked he found in the candy bar in the 2005 movie Charlie and the Chocolate Factory?",
+      "options": [
+        "He started dancing.",
+        "He stared crying.",
+        "He tossed his wig.",
+        "He fainted."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4098/4830509420_cc3908f8fe_b.jpg",
+      "imageAttribution": "\"Beside the Seaside - July 2010 - Girl Dancing on Dymchurch Beach 2\" by Gareth1953 All Right Now is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does Willy Wonka want from Charlie in order to make him the heir of his factory in Charlie and the Chocolate Factory 2005?",
+      "options": [
+        "To find and kill Willys father",
+        "To stop brushing his teeth",
+        "To resign himself to eating only chocolate for the rest of his life",
+        "To give up his family"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/220/521555201_1a5f799251_m.jpg",
+      "imageAttribution": "\"What Crime Have I Committed?\" by rikkis_refuge is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does the obese German boy reply to his mother when she tells him to stop eating himself in the 2005 movie Charlie and the Chocolate Factory?",
+      "options": [
+        "I cant hear you, I have chocolate in my ears!",
+        "But I taste so good!",
+        "But Im starving!",
+        "Nobody can tell me what to do!"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3110/3197827727_2caa2900e9_b.jpg",
+      "imageAttribution": "\"Look -Choop for YOU...u...U..u ;-)!\" by Thai Jasmine (Smile..smile...Smile..) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What incredible occupation does Jessica Langes character, Carmen, have in the 2005 dramedy movie Broken Flowers?",
+      "options": [
+        "Animal communicator",
+        "Flower whisperer",
+        "Animal mortician",
+        "Flower chef"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3447/3745270860_327bdc0f06_b.jpg",
+      "imageAttribution": "\"Great Basin as Defined by Plant and Animal Communities\" by brewbooks is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the color of Willy Wonkas gloves that he wears all the time in the 2005 movie Charlie and the Chocolate Factory?",
+      "options": [
+        "Purple",
+        "Yellow",
+        "White",
+        "Red"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of Jennifer Anistons character in the 2005 comedy movie Rumor Has It...?",
+      "options": [
+        "Sarah",
+        "Rita",
+        "Annie",
+        "Molly"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5/6257056_8f96c574cb_m.jpg",
+      "imageAttribution": "\"Sarah\" by pixietart is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the tiny new workers in Willy Wonkas factory in te 2005 movie Charlie and the Chocolate Factory?",
+      "options": [
+        "Cocco-Boccos",
+        "Oompa-Loompas",
+        "Lilliputians",
+        "Pertroblisamians"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7477/16242297055_6cdedecf65_b.jpg",
+      "imageAttribution": "\"Willy Wonka and an Oompa-Loompa\" by greyloch is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the nickname of teacher Alastor Moody in the 2005 movie Harry Potter and the Goblet of Fire?",
+      "options": [
+        "Nest-Hair",
+        "Mad-Eye",
+        "Lazybrains",
+        "Fat-Lip"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Harry_potter_alastor_mad_eye_moody_by_loft_lafeyson.jpg",
+      "imageAttribution": "Loft-Lafeyson / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "What word does Willy Wonka find difficult to pronounce and starts stuttering every time he tries to utter it in the 2005 movie Charlie and the Chocolate Factory?",
+      "options": [
+        "Diet",
+        "Gum",
+        "Parents",
+        "Human"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/222/483475990_9240dccb82_b.jpg",
+      "imageAttribution": "\"Robotic Parenting\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What year did the hilarious movie Wedding Crashers first hit the movie theatres in the United States?",
+      "options": [
+        "2006",
+        "2004",
+        "1999",
+        "2005"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which movie won the 2005 Oscar for Best Documentary Feature?",
+      "options": [
+        "The March of the Penguins",
+        "Darwins Nightmare",
+        "Murderball",
+        "Street Fight"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Falkland_Islands_Penguins_49.jpg",
+      "imageAttribution": "Ben Tubby / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Which of the following statements regarding Godzila and King Kong is true?",
+      "options": [
+        "King Kong has never had a sequel.",
+        "King Kong starred in more movies than Godzila since his creation to 2005.",
+        "Godzilla has never had a sequel.",
+        "Godzilla had 30 sequels and remakes as of 2005, King Kong only starred in seven."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these Academy Awards did the 2005 movie King Kong win?",
+      "options": [
+        "All of these",
+        "Best Actress",
+        "Best Art Direction",
+        "Best Visual Effects"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7296/11453973836_6304a07231.jpg",
+      "imageAttribution": "\"Best Visual Effects: Rolling Pen\" by FontShop is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who played Alfred in the 2005 movie Batman Begins?",
+      "options": [
+        "Efrem Zimbalist Jr.",
+        "Ian McKellen",
+        "Bernard Hill",
+        "Michael Caine"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4073/4784602694_1ecfd69a5f_b.jpg",
+      "imageAttribution": "\"The Establishing Shot: INCEPTION WORLD PREMIERE - JOSH BERGER INTRODUCES THE CAST OF INCEPTION TOM HARDY, CILLIAN MURPHY, MARION COTILLARD, JOSEPH GORDON-LEVITT, ELLEN PAGE, KEN WATANABE, SIR MICHAEL CAINE & LEONARDO DICAPRIO\" by Craig Grobler is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Why did Willy Wonka decide to become a candy maker according to the 2005 movie Charlie and the Chocolate Factory?",
+      "options": [
+        "Because he was obese as a child and was not allowed to eat candy",
+        "Because he loved the smell of chocolate",
+        "Because his father forbade him to eat candy",
+        "All of these"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Joel_Chandler_Harris_and_his_home%3B_a_sketch_%28IA_joelchandlerharr00avar%29.pdf",
+      "imageAttribution": "Avary, Myrta Lockett / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Why did Willy Wonka fire all of his workers, including Charlies grandpa, in the 2005 movie Charlie and the Chocolate Factory?",
+      "options": [
+        "He accused them of being lazy.",
+        "He hated to see people around him.",
+        "He was afraid of spies.",
+        "All of these"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/He_knew_Lincoln_%28IA_heknewlinc2832tarb%29.pdf",
+      "imageAttribution": "Tarbell, Ida M. (Ida Minerva), 1857-1944 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "After having the huge row after the family meal what does Gary purchase on the 2006 film The Break-Up?",
+      "options": [
+        "Art Museum",
+        "Car",
+        "Pool Table",
+        "Strip Club"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Pool_table%21.jpg",
+      "imageAttribution": "Lukeeee112 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Dakota Fanning plays Richards daughter in the 2006 film Babel.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "How much experience did Troy have, when he volunteered to land the plane in the 2006 movie Snakes on a Plane?",
+      "options": [
+        "He used to fly for the Air Force.",
+        "He had two thousand hours of video game experience on the PlayStation 2.",
+        "He was an avid model airplane pilot.",
+        "None"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Computer_Gaming_World_issue_2.4.pdf",
+      "imageAttribution": "Golden Empire Publications / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 2006 Chris Gardner started working for what firm?",
+      "options": [
+        "Martin, Penny  and Forbes",
+        "His own firm",
+        "Goldman Sachs",
+        "No firm"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3047/2963638165_4d1ded2969_b.jpg",
+      "imageAttribution": "\"A man who looks you straight in the eye, particularly if he adds a firm handshake, is hiding something.\" by Schlüsselbein2007 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the 2006 drama Babel, when the nanny tells Richard that she can not take care of the children because she must go to her sons wedding, what does Richard say?",
+      "options": [
+        "He says he would triple her pay if she watches the kids.",
+        "He threatens to turn her over to the INS if she refuses to watch the children.",
+        "He says he would pay for a better wedding on another day.",
+        "He says he would send Susans sister to watch the kids after 5 PM on Sunday."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the 2006 movie Babel, what happened to Chiekos mother?",
+      "options": [
+        "She died of cancer at age 37.",
+        "She shot herself.",
+        "She jumped off her balcony.",
+        "She was killed by her husband."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the 2006 movie Babel, which actress plays Richard’s wife Susan?",
+      "options": [
+        "Jennifer Lopez",
+        "Claire Danes",
+        "Cate Blanchett",
+        "Gwyneth Paltrow"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Cate_Blanchett-63298_%28cropped_2%29.jpg",
+      "imageAttribution": "Harald Krichel / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In the 2006 movie Cars, what was the name of the town that was the home of Mater, Luigi, Guido, Flo, Ramone, Doc and Sally?",
+      "options": [
+        "Engine City",
+        "Transmission County",
+        "Carborator Bottom",
+        "Radiator Springs"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Radiator_Springs_Route_66.jpg",
+      "imageAttribution": "HarshLight from San Jose, CA, USA / Wikimedia Commons (CC BY 2.0)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

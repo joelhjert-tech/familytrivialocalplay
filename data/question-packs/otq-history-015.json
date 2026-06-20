@@ -1,0 +1,630 @@
+{
+  "id": "otq-history-015",
+  "title": "History — Pack 15",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "History",
+  "questions": [
+    {
+      "question": "At the time of the Battle of Trenton, some Hessians were quartered in a stone building that is now a Trenton museum. What is the name of this museum?",
+      "options": [
+        "St. Anthonys Church",
+        "The Old Barracks Museum",
+        "Battlefield House",
+        "The Stone House"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3290/3149484540_c9146134b7_b.jpg",
+      "imageAttribution": "\"Old Barracks Museum, Trenton, NJ\" by pabsanch is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "At the time, this was the most complex ship, employing safety measures unseen before.  She was double-bottomed and separated into 16 watertight compartments. Nevertheless, she sank on her maiden voyage.",
+      "options": [
+        "Titanic",
+        "Britanic",
+        "Andrea Doria",
+        "The Empress of Ireland"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52536469908_04d79f33f4_b.jpg",
+      "imageAttribution": "\"Titan (NIRCam)\" by James Webb Space Telescope is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "At what battle of the American Civil War did Generals U.S. Grant, William T. Sherman, George H. Thomas, and Joseph Hooker all fight at once?",
+      "options": [
+        "Chickamauga",
+        "Vicksburg",
+        "Chattanooga",
+        "Gettysburg"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3130/2832845959_4d47f9fba2_b.jpg",
+      "imageAttribution": "\"Chattanooga\" by Klobetime is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "At what battle of the American Civil War did Native American forces first participate in military action?",
+      "options": [
+        "Pea Ridge",
+        "Poison Spring",
+        "Wilsons Creek",
+        "Westport"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Benton_County_Arkansas_Incorporated_and_Unincorporated_areas_Pea_Ridge_Highlighted_0554200.svg",
+      "imageAttribution": "\"Benton County Arkansas Incorporated and Unincorporated areas Pea Ridge Highlighted 0554200\" by DemocraticLuntz is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Attila the Huns palace and headquarters in Europe were situated on the territory of which modern country?",
+      "options": [
+        "Greece",
+        "Spain",
+        "Bulgaria",
+        "Hungary"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8643/16182961310_de1145ab8e_b.jpg",
+      "imageAttribution": "\"The Problem with Censorship is XXXXXXXXX, Budapest, Hungary\" by gruntzooki is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Barbados has never been a British colony.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Because of the plundering and devastations across Europe, Attila the Hun came to be called by what nickname?",
+      "options": [
+        "The Scourge of God",
+        "The Savage",
+        "The King of War",
+        "The Bane of the Huns"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Great_Men_and_Famous_Women_Volume_1_-_ATTILA%2C_THE_SCOURGE_OF_GOD.jpg",
+      "imageAttribution": "Ulpiano Checa / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Before arriving at Gallipoli, the Anzacs trained in what country?",
+      "options": [
+        "Greece",
+        "Egypt",
+        "Syria",
+        "Libya"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4098/5396682516_4c2c538def_b.jpg",
+      "imageAttribution": "\"Photo Diary of #Egypt Revolution on 28 Jan 2011 by @SultanAlQassemi #Jan25\" by kentbye is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Before committing suicide, Adolf Hitler appointed his successors. Schwerin von Krosigk was one of them.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Before its trans-Atlantic voyage the Mayflower was a merchant ship travelling between England and other European countries. What was its primary cargo?",
+      "options": [
+        "rum",
+        "wine",
+        "livestock",
+        "guns"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1135/791711922_cc453daa4d.jpg",
+      "imageAttribution": "\"Atlantic Storm\" by Joe Thomissen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Before the Civil War, Stonewall Jackson  was a professor of artillery and natural philosophy at which institute of higher learning?",
+      "options": [
+        "West Point",
+        "Sandhurst",
+        "Virginia Military Institute",
+        "The Citadel"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52389092029_e96cab75bc_b.jpg",
+      "imageAttribution": "\"Virginia Military Institute TOG Tour, Sept. 23, 2022\" by 3d U.S. Infantry Regiment (The Old Guard) is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Before the attack on Pearl Harbor, WWII had been fought for well over two years in Europe and even longer between Japan and China. Though officially neutral, what did the US do to help friendly nations?",
+      "options": [
+        "Sent US Marines to help the Chinese nationalists",
+        "Sent part of the US Army Air Force fleet of B17 bombers to help the British",
+        "Provided the Soviet Union with raw materials",
+        "Protected British convoys in the Atlantic"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Beginning with racially discriminatory laws in Germany, the Nazi campaign expanded to the mass murder of a great part of European Jews.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Benjamin Franklin was almost killed by electrocution.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Besides white, what two colors were popular for a wedding dress a few centuries ago?",
+      "options": [
+        "Green and yellow",
+        "Blue and pink",
+        "Grey and purple",
+        "Red and orange"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6089/6093701123_b25857f73a_b.jpg",
+      "imageAttribution": "\"Blue And Pink Piggy Banks\" by kenteegardin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Bolshevik revolutionary and Marxist theorist Leon Trotsky was assassinated in which country?",
+      "options": [
+        "France",
+        "Mexico",
+        "Bulgaria",
+        "Russia"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8147/7176065195_0c814342a8_b.jpg",
+      "imageAttribution": "\"World Naked Bike Ride (Mexico City) 59\" by Carl Campbell is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Britain was not interested in African territories and thus has never controlled any.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Bushido is the philosophy and code of conduct of the Japanese samurai. What does the word Bushido literally mean?",
+      "options": [
+        "Way of the heart",
+        "Way of the warrior",
+        "Way of the sword",
+        "Way of honor"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/416/20236006399_0a0dc5326a_b.jpg",
+      "imageAttribution": "\"Worcester City Art Gallery and Museum - Foregate Street, Worcester - Way of the Warrior - Epic Movie Arms & Armour\" by ell brown is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "By the end of the 13th century, knights were required to swear allegiance.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Caligula almost caused a crisis in the  province of Judea, when he ordered that an image of himself be placed in the Jewish temple in Jerusalem.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Caligula succeeded this emperor, who died in March of 37 A.D.",
+      "options": [
+        "Tiberius",
+        "Claudius",
+        "Nero",
+        "Augustus"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Solidus-Maurice_Tiberius-sb0481.jpg",
+      "imageAttribution": "\"File:Solidus-Maurice Tiberius-sb0481.jpg\" is licensed under CC BY-SA 3.0. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Certainly one of the most famous sieges is the siege of Troy. Although archaeologists are not sue whether or not it really happened, there is evidence that the siege is not merely mythological. According to legends, who killed the Greek hero Achilles?",
+      "options": [
+        "Paris",
+        "Priam",
+        "Ajax",
+        "Hector"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2834/8969633553_ce8d4cc4a7.jpg",
+      "imageAttribution": "\"Reef offices, Paris, June 2000\" by simonov is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Che Guevara was a Marxist revolutionary, who took part in the Cuban Revolution under the command of Fidel Castro. Where did Che Guevara die?",
+      "options": [
+        "Russia",
+        "Argentina",
+        "Cuba",
+        "Bolivia"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Lama_glama_Laguna_Colorada_2.jpg",
+      "imageAttribution": "kallerna / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "China and The United States officially declared war on Japan, how many days after the attack on Pearl Harbor?",
+      "options": [
+        "One",
+        "Seven",
+        "Ten",
+        "Two"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2413/2893549851_ef5121f78b_b.jpg",
+      "imageAttribution": "\"one\" by andrechinn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Clare Boothe Luce (the American ambassador to Italy in the years just following World War II) died of arsenic poisoning.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Classic Maya kings carried this title, meaning supreme and sacred ruler.",
+      "options": [
+        "Ahu hai",
+        "Ahau hai",
+        "K’ul ahau",
+        "Kul ahu"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Cleopatra formed an alliance with Mark Anthony, one of the triumvirs who ruled Rome following Caesars death. How many children did Mark Anthony and Cleopatra have?",
+      "options": [
+        "2",
+        "none",
+        "3",
+        "1"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Cleopatras son by Julius Caesar, who reigned, as a child, jointly with his mother, was nicknamed Caesarion. What does Caesarion mean?",
+      "options": [
+        "Future Caesar",
+        "Little Caesar",
+        "Second Caesar",
+        "Son of Caesar"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5573/14836571222_78923c97f9_b.jpg",
+      "imageAttribution": "\"Little Caesar's\" by JeepersMedia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Commiting suicide by performing seppuku, was the only way for a disgraced samurai to gain his honor once again.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Death Hill was the name of the sight of execution during the Salem witch trials.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Did all dinosaurs become extinct at the end of the Cretaceous period 65 million years ago?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did dinosaurs become extinct due to a large asteroid impact?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did the opposing armies often fraternize and call each other Johnny Reb and Billy Yank?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Dinosaurs first evolved during the middle Triassic period approximately how many years ago?",
+      "options": [
+        "248 million years ago",
+        "190 million years ago",
+        "225 million years ago",
+        "251 million years ago"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Bolshoy_Tkhach%2C_Triassic_cliffs%2C_Mountains_of_Adygea%2C_Western_Caucasus.jpg",
+      "imageAttribution": "Vyacheslav Argenberg / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Dinosaurs once existed on every continent except Antarctica.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Don Quixote de la Mancha is a fictional knight from the self-titled novel, written by this author.",
+      "options": [
+        "Dante Alighieri",
+        "Giuseppe Tomasi di Lampedusa",
+        "Arthur Conan Doyle",
+        "Miguel de Cervantes"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Medal_of_the_Miguel_de_Cervantes_Prize.svg",
+      "imageAttribution": "\"Medal of the Miguel de Cervantes Prize\" by Heralder is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Dorothy Good, who was the youngest person to be accused of witchcraft, was how old?",
+      "options": [
+        "12",
+        "an infant",
+        "4",
+        "21"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Due to the lack of natural resources, the Mayans were not familiar with this material, which helped in the advancement of many other civilizations.",
+      "options": [
+        "Wood",
+        "Clay",
+        "Iron",
+        "Copper"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4092/5096829126_b3b05f21e4.jpg",
+      "imageAttribution": "\"Iron sand from Piha beach in New Zealand\" by Tatters ✾ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Due to the many movies and books, based on stories about honorable samurai warriors, many people have been fascinated by the Japanese culture. This movie of the great film director Akira Kurosawa served as an inspiration for the western A Fistful Of Dollars. It tells the story of a former samurai, involved in a towns gang war.",
+      "options": [
+        "Abarembo Shogun",
+        "Yojimbo",
+        "The Seven Samurai",
+        "The Hidden Fortress"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8465/8140234131_0524271e18.jpg",
+      "imageAttribution": "\"Yojimbo (1961)\" by japanesefilmarchive is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During Cleopatras reign it was believed that she was the re-incarnation and embodiment of this goddess of wisdom.",
+      "options": [
+        "Athena",
+        "Artemis",
+        "Anuket",
+        "Isis"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3190/2754939428_1015e10b65_b.jpg",
+      "imageAttribution": "\"ISIS\" by Tarje Lavik is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "During WW II, Polish-Jewish industrialist Chaim Rumkowski was the leader of the Lodz Ghetto.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "During WWII Joseph Stalin was leader of the Soviet Union. His name, Stalin, means Man of Power.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "During WWII rubber was in short supply since the Japanese took over some of the best rubber producing areas. What measures were taken in the US to curtail the use of rubber by civilians?",
+      "options": [
+        "Speed limits on highways were lowered to reduce wear on tires.",
+        "Gasoline was rationed to reduce travel and therefore reduce wear on tires.",
+        "All of these",
+        "Tires were rationed."
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During WWII, American troops assaulted two beaches at Normandy. Three other beaches with code names Gold, Sword and Juno were assaulted by troops who mostly came from these two nations.",
+      "options": [
+        "France and Poland",
+        "Britain and France",
+        "Britain and Canada",
+        "Britain and Australia"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/British_Columbia_Parliament_Building_in_Victoria%2C_British_Columbia%2C_Canada_07.jpg",
+      "imageAttribution": "Michal Klajban / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "During WWII, besides money, what else did you need in order to buy a scarce product such as gasoline in the US?",
+      "options": [
+        "A certificate from the national rationing bureau",
+        "A ration coupon for the product",
+        "A sworn statement that the product was essential to you",
+        "A US citizens ID card"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3695/13902590734_442d901bd8_b.jpg",
+      "imageAttribution": "\"WWII Ration Books\" by Archives New Zealand is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During WWII, famous athletes, movie stars, and other celebrities often made appearances to encourage Americans to do which of the following?",
+      "options": [
+        "Write letters to servicemen",
+        "Buy war bonds",
+        "Enlist in the armed forces",
+        "Follow the rationing rules"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3050/3022749759_b81a6f873c_b.jpg",
+      "imageAttribution": "\"Buy War Bonds\" by frankieleon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During WWII, the SS formed a unit called the Werewolves to resist allied occupation forces.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "During WWII, the booming defense industries and the shortage of labor opened substantial new job opportunities in the US for this group of people.",
+      "options": [
+        "Neither",
+        "Both",
+        "African Americans",
+        "Women"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7452/15738415444_27419bc325_b.jpg",
+      "imageAttribution": "\"Stringing Lights Both Near And Far\" by Ian Sane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During WWII, this major weapons development project had facilities in New Mexico, Washington state, and Oak Ridge, Tennessee.",
+      "options": [
+        "Phosphine gas",
+        "Atomic bomb",
+        "Jet planes",
+        "B-29 bomber"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8076/8293665374_4e099594aa_b.jpg",
+      "imageAttribution": "\"Dedication to Today's Apocalypse 12.21.12:-) The First Soviet Atomic Bomb RDS-1.\" by Peer.Gynt is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "During WWII, upon leaving the Philippines, American general Douglass Mcarthur said I will never return.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "History",
+  "theme": "History"
+}

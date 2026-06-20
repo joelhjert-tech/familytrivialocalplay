@@ -1,0 +1,738 @@
+{
+  "id": "english-food-trivia",
+  "title": "English Food",
+  "description": "50 questions about classic English cuisine, from Sunday roasts to afternoon tea. Images: CC-licensed photos via Wikimedia Commons/Openverse where available.",
+  "category": "Hobbies & Lifestyle",
+  "subcategory": "Food & Drink",
+  "theme": "English Food",
+  "questions": [
+    {
+      "question": "What dish consists of battered fish served with deep-fried potato strips?",
+      "options": [
+        "Fish and chips",
+        "Toad in the hole",
+        "Shepherd's pie",
+        "Bangers and mash"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/2/2112344_8b8ec33226_b.jpg",
+      "imageAttribution": "\"Fish and chips with mushy peas\" by Kevin Hutchinson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the traditional Sunday meal featuring roasted meat, potatoes, and Yorkshire pudding called?",
+      "options": [
+        "Sunday roast",
+        "Ploughman's lunch",
+        "High tea",
+        "Cream tea"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Sunday_roast_-_roast_beef_1.jpg",
+      "imageAttribution": "\"Sunday roast - roast beef 1\" by Jeremy Keith (Flickr user 'adactio') is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Yorkshire pudding is traditionally made from a batter of flour, eggs, and what?",
+      "options": [
+        "Beer",
+        "Yogurt",
+        "Milk",
+        "Cream"
+      ],
+      "correctIndex": 2,
+      "category": "Food: English Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/8851/17294556256_6fdfd1e4e7_b.jpg",
+      "imageAttribution": "\"Milk\" by JeepersMedia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'bangers and mash'?",
+      "options": [
+        "Sausages with mashed potatoes",
+        "Meat pie with peas",
+        "Bacon and eggs",
+        "Fried bread with beans"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/7723/17126996878_eb4fe31806.jpg",
+      "imageAttribution": "\"•Pizza, Sausages, Mussels & Mashed Potatoes• First plate! Super loved the bacon and sausages! The baked mussels is a must too!\" by debbietingzon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Shepherd's pie' is traditionally made with minced what, topped with mashed potato?",
+      "options": [
+        "Lamb",
+        "Pork",
+        "Beef",
+        "Chicken"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2191/2077104173_0bc1ba2459_b.jpg",
+      "imageAttribution": "\"Moroccan Lamb Burger - Grill'd\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is the beef-based version of shepherd's pie commonly called?",
+      "options": [
+        "Cottage pie",
+        "Lancashire hotpot",
+        "Steak pie",
+        "Bubble and squeak"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2110/2628060286_cba65ef6d0_b.jpg",
+      "imageAttribution": "\"Cottage Pie - whole\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Bubble and squeak' is traditionally made from leftover what?",
+      "options": [
+        "Potatoes and cabbage",
+        "Bread and milk",
+        "Fish",
+        "Roast meat only"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2634/3804300635_1c8100994e_b.jpg",
+      "imageAttribution": "\"L to R - Nasturnums (sp?), Accidental potato, Lavendar, Cabbage Patch and Potatoes\" by Hair Squared is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What savory dish involves sausages baked in a Yorkshire pudding batter?",
+      "options": [
+        "Cumberland pie",
+        "Toad in the hole",
+        "Pigs in blankets",
+        "Cornish pasty"
+      ],
+      "correctIndex": 1,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1145/826992321_45da2b671c_m.jpg",
+      "imageAttribution": "\"Toad in the Hole\" by rexipe is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "A 'Cornish pasty' traditionally contains beef, potato, swede, and what other vegetable?",
+      "options": [
+        "Onion",
+        "Leek",
+        "Pea",
+        "Carrot"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/21/27978405_a95f7ffc67_b.jpg",
+      "imageAttribution": "\"Garbanzo Bake - Diced Onions\" by phil_g is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is a 'ploughman's lunch' typically composed of?",
+      "options": [
+        "Bread, cheese, pickles and cold meats",
+        "Fried fish and chips",
+        "A hot stew",
+        "A meat pie with gravy"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3647/3627967798_4ae905a9d9_b.jpg",
+      "imageAttribution": "\"cheeseburger in paradise\" by emerson12 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What classic English breakfast item is a blood sausage?",
+      "options": [
+        "Black pudding",
+        "Faggot",
+        "Bacon",
+        "Kipper"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2278/2175095780_b2619e1f7b_b.jpg",
+      "imageAttribution": "\"Black Pudding, Stewed Tomatoes, Hash Brown and a Fried Egg - Birdman Eating\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "A 'full English breakfast' traditionally includes eggs, bacon, sausage, baked beans, toast, and what fungi?",
+      "options": [
+        "Truffles",
+        "Morels",
+        "Chanterelles",
+        "Mushrooms"
+      ],
+      "correctIndex": 3,
+      "category": "Food: English Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/4147/5031368547_f04ec665a1_b.jpg",
+      "imageAttribution": "\"Mushroom\" by karen_neoh is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'spotted dick'?",
+      "options": [
+        "A type of sausage",
+        "A steamed suet pudding with dried fruit",
+        "A savory pie",
+        "A fish dish"
+      ],
+      "correctIndex": 1,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20
+    },
+    {
+      "question": "'Trifle' is a layered dessert typically containing sponge cake, custard, fruit, and what topping?",
+      "options": [
+        "Ice cream",
+        "Whipped cream",
+        "Meringue",
+        "Chocolate ganache"
+      ],
+      "correctIndex": 1,
+      "category": "Food: English Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/And_some_whipped_cream_%284315201282%29.jpg",
+      "imageAttribution": "jeffreyw / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What is 'Eton mess', a classic English dessert?",
+      "options": [
+        "A mix of meringue, cream, and strawberries",
+        "A fruit crumble",
+        "A chocolate cake",
+        "A baked apple pudding"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/41/95776426_d7444bbb93_b.jpg",
+      "imageAttribution": "\"'not another one Foshie!'\" by foshie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Victoria sponge' is a classic English cake filled with jam and what?",
+      "options": [
+        "Chocolate sauce",
+        "Custard",
+        "Whipped cream or buttercream",
+        "Marzipan"
+      ],
+      "correctIndex": 2,
+      "category": "Food: English Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/1267/4673005754_b63cc6e98f_b.jpg",
+      "imageAttribution": "\"Mocha Almond Fudge Avocado Cake\" by Vegan Feast Catering is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What hot drink, often served with milk, is most associated with traditional English afternoon tea?",
+      "options": [
+        "Black tea",
+        "Green tea",
+        "Coffee",
+        "Herbal tea"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/8198/8189272425_fd1809b1cf_b.jpg",
+      "imageAttribution": "\"black tea\" by Marntzu cook is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Scones' served with clotted cream and jam are a centerpiece of what English tradition?",
+      "options": [
+        "Afternoon tea",
+        "Pub quiz night",
+        "Boxing Day dinner",
+        "Sunday roast"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/7363/16387153722_491ebab8d4_b.jpg",
+      "imageAttribution": "\"afternoon tea snacks\" by mythailand.blog is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'clotted cream' traditionally made from?",
+      "options": [
+        "Yogurt and honey",
+        "Whipped egg whites",
+        "Scalded unpasteurized cow's milk",
+        "Butter and sugar"
+      ],
+      "correctIndex": 2,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20
+    },
+    {
+      "question": "What dish is made by simmering tripe (cow's stomach lining) with onions, a historically popular English dish?",
+      "options": [
+        "Pease pudding",
+        "Tripe and onions",
+        "Faggots",
+        "Jellied eels"
+      ],
+      "correctIndex": 1,
+      "category": "Food: English Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/3215/3157932348_9ef1db605e_b.jpg",
+      "imageAttribution": "\"Tripe and Onions Dec 2009\" by jojof is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Jellied eels' is a traditional dish especially associated with which English city?",
+      "options": [
+        "London",
+        "Bristol",
+        "Liverpool",
+        "Manchester"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/1640/25799973915_cd38eac4ba_b.jpg",
+      "imageAttribution": "\"London\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'pease pudding' made from?",
+      "options": [
+        "Split yellow peas",
+        "Broad beans",
+        "Lentil soup",
+        "Mashed potatoes"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2016/2213950065_bfa668c132_b.jpg",
+      "imageAttribution": "\"Yellow Split Pea Soup\" by Qfamily is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which English cheese is famously crumbly, tangy, and often paired with chutney?",
+      "options": [
+        "Gouda",
+        "Cheddar",
+        "Brie",
+        "Camembert"
+      ],
+      "correctIndex": 1,
+      "category": "Food: English Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/3564/3807874020_6422e4fe29_b.jpg",
+      "imageAttribution": "\"cheddar & green onion cornbread muffins\" by ginnerobot is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What blue-veined English cheese originates from a village in Leicestershire?",
+      "options": [
+        "Wensleydale",
+        "Double Gloucester",
+        "Stilton",
+        "Red Leicester"
+      ],
+      "correctIndex": 2,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Blue_Stilton_Quarter_Front.jpg",
+      "imageAttribution": "\"Blue Stilton Quarter Front\" by Dominik Hundhammer (User:Zerohund) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+    },
+    {
+      "question": "'Wensleydale' cheese is traditionally paired with which fruit, famously in a cartoon by Wallace and Gromit?",
+      "options": [
+        "Apples",
+        "Christmas cake/fruitcake",
+        "Bananas",
+        "Grapes"
+      ],
+      "correctIndex": 1,
+      "category": "Food: English Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Budapest_XII._Christmas_Fair%2C_Fruitcakes_2.jpg",
+      "imageAttribution": "Globetrotter19 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is a 'Cumberland sausage' traditionally shaped like?",
+      "options": [
+        "A long coiled rope",
+        "A small round patty",
+        "A flat link",
+        "A horseshoe"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Coil_%28rope%29_%28PSF%29.jpg",
+      "imageAttribution": "Pearson Scott Foresman / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "'Lancashire hotpot' is a slow-cooked stew typically made with lamb or mutton and topped with sliced what?",
+      "options": [
+        "Carrots",
+        "Onions",
+        "Potatoes",
+        "Turnips"
+      ],
+      "correctIndex": 2,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3041/4569119702_ea5af61ccd_b.jpg",
+      "imageAttribution": "\"Lay's potato chips bag\" by espensorvik is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'Welsh rarebit', despite its name commonly served in England?",
+      "options": [
+        "Rabbit stew",
+        "A fish dish",
+        "A meat pie",
+        "Cheese sauce on toast"
+      ],
+      "correctIndex": 3,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Roast_beef_spread%2C_green_olives%2C_and_Jarlsberg_cheese_on_rye_toast%2C_warmed%2C_with_guacamole-habanero_sauce_and_black_pepper_-_Massachusetts.jpg",
+      "imageAttribution": "Daderot / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "'Pork pie' from which English town is famously protected by EU geographical indication status?",
+      "options": [
+        "Melton Mowbray",
+        "Oxford",
+        "Bath",
+        "York"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Melton_Mowbray_Railway_Station_-_geograph.org.uk_-_6007172.jpg",
+      "imageAttribution": "Colin Park / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What condiment, dark and tangy, is a classic accompaniment to English roast dinners and cheese?",
+      "options": [
+        "Worcestershire sauce",
+        "Hot sauce",
+        "Fish sauce",
+        "Soy sauce"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Giant%27s_own_Worcestershire_sauce.jpg",
+      "imageAttribution": "Ser Amantio di Nicolao / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is 'mushy peas', a traditional accompaniment to fish and chips?",
+      "options": [
+        "Creamed spinach",
+        "Pureed broad beans",
+        "Pea soup",
+        "Mashed marrowfat peas"
+      ],
+      "correctIndex": 3,
+      "category": "Food: English Food",
+      "difficulty": "Easy",
+      "timeLimit": 15
+    },
+    {
+      "question": "'Sticky toffee pudding' is a moist sponge cake made with chopped what fruit?",
+      "options": [
+        "Raisins",
+        "Dates",
+        "Prunes",
+        "Figs"
+      ],
+      "correctIndex": 1,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7179/6820053542_84383eefbc_b.jpg",
+      "imageAttribution": "\"Dates\" by Cara Harpole is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'rhubarb crumble' topped with?",
+      "options": [
+        "A crumbly mixture of flour, butter, and sugar",
+        "Meringue",
+        "Whipped cream only",
+        "Pastry lattice"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/2638/3756669446_237e071068_b.jpg",
+      "imageAttribution": "\"Caramel Florentine Fudge Cupcake\" by Vegan Feast Catering is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Christmas pudding' is traditionally set alight before serving, doused in what?",
+      "options": [
+        "Whisky",
+        "Brandy",
+        "Rum",
+        "Sherry"
+      ],
+      "correctIndex": 1,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/24/38590948_d1ed86156c.jpg",
+      "imageAttribution": "\"HIGH SCHOOL YEARS: Me and Brandy as Tonya Harding and Nancy Kerrigan for Halloween sophomore year. (Like my crowbar?)\" by ronnie44052 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What savory pastry, often filled with steak and kidney, is a classic English pub dish?",
+      "options": [
+        "Scotch egg",
+        "Cornish pasty",
+        "Sausage roll",
+        "Steak and kidney pie"
+      ],
+      "correctIndex": 3,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/67/187974260_91051aa074.jpg",
+      "imageAttribution": "\"Deconstructed Steak and Kidney Pie with Cream of Parsnip Soup\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "A 'Scotch egg' consists of a hard-boiled egg wrapped in sausage meat and coated in what?",
+      "options": [
+        "Batter",
+        "Breadcrumbs",
+        "Cheese",
+        "Pastry"
+      ],
+      "correctIndex": 1,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/231/470482123_27bf888478.jpg",
+      "imageAttribution": "\"cssedit > live preview > breadcrumbs\" by Gustavo da Cunha Pimenta is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'crumpets', a popular English teatime food?",
+      "options": [
+        "Small griddled yeast cakes with holes",
+        "Deep-fried dough balls",
+        "Flat unleavened bread",
+        "Sweet filled pancakes"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20
+    },
+    {
+      "question": "True or False: Marmite, a savory spread popular in England, is made from yeast extract.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Food: English Food",
+      "difficulty": "Easy",
+      "timeLimit": 10
+    },
+    {
+      "question": "What fruit is the main ingredient in a traditional English 'crumble' alongside apple or rhubarb?",
+      "options": [
+        "Blackberry",
+        "Mango",
+        "Pineapple",
+        "Kiwi"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/4010/4329363938_26522735d1_b.jpg",
+      "imageAttribution": "\"BlackBerry email on the BB 8330\" by IN 30 MINUTES Guides is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Bread and butter pudding' is made by layering bread, butter, and dried fruit, then baking in what?",
+      "options": [
+        "Caramel sauce",
+        "Cream cheese",
+        "A custard mixture",
+        "Chocolate ganache"
+      ],
+      "correctIndex": 2,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/42/117819179_b2b8034f6f_b.jpg",
+      "imageAttribution": "\"Custard mixture\" by rjw1 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is a 'kipper'?",
+      "options": [
+        "A smoked herring",
+        "A pickled onion",
+        "A fried sausage",
+        "A meat pasty"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/48/135275642_fc8da77af3_b.jpg",
+      "imageAttribution": "\"Fran smoking her cigar - Anna and Bens wedding - London\" by Charlie Brewer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is the traditional drink to accompany a Sunday roast in many English pubs?",
+      "options": [
+        "Ale or beer",
+        "Whisky",
+        "Cider only",
+        "Sparkling water only"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/8041/7955285904_d79e90aed6_m.jpg",
+      "imageAttribution": "\"Viz The Real Ale Tw*** : Beer Festival Folk Group : ' The Ale was Bishop's Growler - The Landlord's name was Keith '\" by norbet1 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Pimm's' is a traditional English drink often associated with which summer event?",
+      "options": [
+        "Bonfire Night",
+        "Boxing Day",
+        "Wimbledon tennis",
+        "Halloween"
+      ],
+      "correctIndex": 2,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7128/7457257310_e8858ab107_b.jpg",
+      "imageAttribution": "\"2012 Wimbledon Tennis Championships\" by Su--May is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'treacle tart' primarily made from?",
+      "options": [
+        "Golden syrup and breadcrumbs",
+        "Maple syrup and oats",
+        "Molasses and dates",
+        "Honey and almonds"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20
+    },
+    {
+      "question": "'Banoffee pie' combines banana, toffee, and what other element?",
+      "options": [
+        "Custard",
+        "Meringue",
+        "Chocolate ganache",
+        "Whipped cream on a biscuit base"
+      ],
+      "correctIndex": 3,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3148/2600185341_e749cb1370_b.jpg",
+      "imageAttribution": "\"Synergy\" by Brett Jordan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What dish is named after a famous Earl and consists of thin sandwiches with the crusts removed, served at tea?",
+      "options": [
+        "Club sandwiches",
+        "Finger sandwiches (no specific earl name needed)",
+        "Open sandwiches",
+        "Cucumber sandwiches"
+      ],
+      "correctIndex": 3,
+      "category": "Food: English Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Flickr_bitboy_204619671--Cucumber_sandwiches_with_tea.jpg",
+      "imageAttribution": "\"Flickr bitboy 204619671--Cucumber sandwiches with tea\" by Bit Boy from Los Angeles, California, USA is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the traditional filling of a 'mince pie' eaten at Christmas?",
+      "options": [
+        "Minced beef",
+        "Minced pork",
+        "Mincemeat (dried fruit and spices)",
+        "Mashed potato"
+      ],
+      "correctIndex": 2,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20
+    },
+    {
+      "question": "True or False: 'Faggots' in English cuisine are a type of meatball made from offal.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Food: English Food",
+      "difficulty": "Easy",
+      "timeLimit": 10
+    },
+    {
+      "question": "What is 'gravy' typically made from when served with a roast dinner?",
+      "options": [
+        "Coconut milk",
+        "Meat juices, stock, and flour or cornstarch",
+        "Cream and butter only",
+        "Tomato sauce"
+      ],
+      "correctIndex": 1,
+      "category": "Food: English Food",
+      "difficulty": "Easy",
+      "timeLimit": 15
+    },
+    {
+      "question": "What is a 'ploughman's' platter traditionally served with at a pub?",
+      "options": [
+        "Champagne",
+        "A pint of beer or cider",
+        "Mulled wine",
+        "Hot tea only"
+      ],
+      "correctIndex": 1,
+      "category": "Food: English Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3406/3282261954_02c67d4484_b.jpg",
+      "imageAttribution": "\"Chang beer, from Thailand\" by James Cridland is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

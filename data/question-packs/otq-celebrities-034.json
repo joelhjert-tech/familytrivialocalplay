@@ -1,0 +1,692 @@
+{
+  "id": "otq-celebrities-034",
+  "title": "Celebrities — Pack 34",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "In which U.S. state was Liza Minnelli born?",
+      "options": [
+        "Florida",
+        "New York",
+        "Texas",
+        "California"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2796/4051232045_9220e349e6_b.jpg",
+      "imageAttribution": "\"Ventura, California (13)\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which U.S. state was actress Meryl Streep born?",
+      "options": [
+        "New York",
+        "Philadelphia",
+        "New Jersey",
+        "Pennsylvania"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52215923701_1da77b8872_b.jpg",
+      "imageAttribution": "\"New Jersey National Guard\" by The National Guard is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which category did Meryl Streep win an Oscar for her role as Joanna Kramer in Kramer vs Kramer.",
+      "options": [
+        "Best make-up",
+        "Best Actress",
+        "She didnt win",
+        "Best Actress in a Supporting Role"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/944/28436152588_5815d62fb5_b.jpg",
+      "imageAttribution": "\"TIFF 2017 Jennifer Lawrence\" by JiBs. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which city did John Lennon and Yoko Onos first bed-in for peace take place?",
+      "options": [
+        "New York",
+        "Berlin",
+        "Paris",
+        "Amsterdam"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1598/26048380961_ca018a9d53_b.jpg",
+      "imageAttribution": "\"amsterdam\" by VV Nincic is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which film did Frank Sinatra and Jules Munshin sing the emblematic theme song New York, New York?",
+      "options": [
+        "In Old New York",
+        "On the Town",
+        "New York, New York",
+        "Wonderful Town"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5121/5297881844_e21ca22a7e_b.jpg",
+      "imageAttribution": "\"Cape Town / South africa\" by tsn92 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which film did Frank Sinatra play the owner of a naughty Parisian night spot?",
+      "options": [
+        "The French Twist",
+        "The Joker is Wild",
+        "I Remember Paris",
+        "Can-Can"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/Can_1972_%28Heinrich_Klaffs_Collection_102%29.jpg",
+      "imageAttribution": "Heinrich Klaffs / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "In which film did Steve Carell make his debut?",
+      "options": [
+        "Curly Sue",
+        "Biodome",
+        "Splash",
+        "Bruce Almighty"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1840/28821396627_c4df400913_b.jpg",
+      "imageAttribution": "\"Lily - Curly sue\" by TrotterFechan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which film, directed and produced by Mike Nichols, did Jude Law star opposite Natalie Portman, Clive Owen and Julia Roberts?",
+      "options": [
+        "Cold Mountain",
+        "Duplicity",
+        "Closer",
+        "Bent"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Wheat_close-up.JPG",
+      "imageAttribution": "User:Bluemoose / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In which movie did Burt Young play Lt. Palumbo?",
+      "options": [
+        "Murder By Death",
+        "Murder Can Hurt You",
+        "Clue",
+        "Mrs. Columbo"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/479/19335172933_35ec0003a6_b.jpg",
+      "imageAttribution": "\"Ant-Man #0- Prologue\" by AntMan3001 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which movie did Edward Norton play a poker hustler?",
+      "options": [
+        "The Life of Aaron Stampler",
+        "Oceans Eleven",
+        "Rounders",
+        "Fight Club"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2224/2630849563_8bce67608f_b.jpg",
+      "imageAttribution": "\"KFC Tower Rounder Combo\" by Chris Bloom is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which movie did Frank Sinatra make his starring debut?",
+      "options": [
+        "Higher and Higher",
+        "Take Me Out to the Ballgame",
+        "Miracle of the Bells",
+        "On the Town"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3551/3404053594_076d58ab65_b.jpg",
+      "imageAttribution": "\"Higher and Higher Piles of Books\" by Orin Zebest is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which movie did Meryl Streep play a cynical and ruthless fashion magazine editor?",
+      "options": [
+        "Death Becomes Her",
+        "The Manchurian Candidate",
+        "The Devil Wears Prada",
+        "Silkwood"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/46/176581521_003951ab96.jpg",
+      "imageAttribution": "\"The Devil Wears Prada- more Anne Hathaway\" by TLVshac is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which movie did Milla Jovovich make her film debut?",
+      "options": [
+        "Two Moon Junction",
+        "Ultraviolet",
+        "The Fifth Element",
+        "Resident Evil"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4055/5158016985_d5e6a6ec8e_b.jpg",
+      "imageAttribution": "\"Lone mooning at California Zephyr from Ruby Canyon\" by Loco Steve is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which movie did Robert De Niro portray General Bill Sullivan, a character based on the real-life Major General William Joseph Donovan?",
+      "options": [
+        "15 Minutes",
+        "Hide and Seek",
+        "Stone",
+        "The Good Shepherd"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3939/15535086871_62d8f34d44_b.jpg",
+      "imageAttribution": "\"Church of the Good Shepherd\" by Kiwi Tom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which movie did Robert De Niro portray mafioso Paul Vitti?",
+      "options": [
+        "Righteous Kill",
+        "Casino",
+        "Jacknife",
+        "Analyze This"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4124/5099605109_bd04b3c786_b.jpg",
+      "imageAttribution": "\"Analyzing Financial Data\" by Dave Dugdale is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which movie did Sally Field provide the voice of a cat named Sassy?",
+      "options": [
+        "Homeward Bound: The Incredible Journey",
+        "None of These",
+        "Both of These",
+        "Homeward Bound II: Lost In San Francisco"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7452/15738415444_27419bc325_b.jpg",
+      "imageAttribution": "\"Stringing Lights Both Near And Far\" by Ian Sane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which movie did an infamous gunslinger, played by John Wayne, say, Im looking at a tin star with a ... DRUNK pinned on it.?",
+      "options": [
+        "She Wore a Yellow Ribbon",
+        "The Green Berets",
+        "The Searchers",
+        "El Dorado"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Muisca_raft_Legend_of_El_Dorado_Offerings_of_gold.jpg",
+      "imageAttribution": "\"Muisca raft Legend of El Dorado Offerings of gold\" by Andrew Bertram is licensed under CC BY-SA 1.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/1.0/. (BY-SA)"
+    },
+    {
+      "question": "In which movie does Edward Norton play a thief who tries to double-cross his partner (played by Robert De Niro)?",
+      "options": [
+        "The Destination",
+        "The Score",
+        "Rounders",
+        "Lost in moment"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Atlas-B_with_Score_payload.jpg",
+      "imageAttribution": "U.S. Air Force / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In which movie does Robert Duvall not portray Lt. Col. Meacham, a fighter pilot?",
+      "options": [
+        "The Gift of Fury",
+        "The Ace",
+        "The Great Santini",
+        "The Pilot"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8585/16481898448_0be9574888_b.jpg",
+      "imageAttribution": "\"Spitfire Pilot - Duxford - Explored :-)\" by Airwolfhound is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which of her movies did Renée Zellwegers character develop an obsession for her favorite soap actor, played by Greg Kinnear?",
+      "options": [
+        "Cinderella Man",
+        "Nurse Betty",
+        "Bridget Jones: The Edge of Reason",
+        "Me, Myself  Irene"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Sister_Betty_Chandler.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In which of the Alien movies did Winona Ryder appear as Annalee Call?",
+      "options": [
+        "Alien vs. Predator",
+        "Aliens",
+        "Alien 3",
+        "Alien Resurrection"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/54/115963049_3dc7ecb061_b.jpg",
+      "imageAttribution": "\"Alien: Resurrection\" by Cláudio Franco is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of the Oceans movies has Catherine Zeta-Jones appeared?",
+      "options": [
+        "All of these",
+        "Oceans Twelve",
+        "Oceans Eleven",
+        "Oceans Thirteen"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8105/8625164044_6270576d26.jpg",
+      "imageAttribution": "\"2013_04_050003 Kramer vs Ocean's Twelve\" by Gwydion M. Williams is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of the following films did Bill Murray not appear?",
+      "options": [
+        "Little Miss Sunshine",
+        "Hamlet",
+        "Wild Things",
+        "Get Smart"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Little_Miss_Sunshine_%2826522982130%29.jpg",
+      "imageAttribution": "Steve Ginn from Ventura California, United States / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "In which of the following films does Willem DaFoe not appear?",
+      "options": [
+        "Streets of Fire",
+        "English Patient",
+        "8 Million Ways to Die",
+        "The Last Temptation of Christ"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "In which of the following movies did Terrence Howard play a police officer?",
+      "options": [
+        "Animal",
+        "Four Brothers",
+        "Hustle and Flow",
+        "Street Time"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4013/4712199702_315e3886e9.jpg",
+      "imageAttribution": "\"Boulder engraved by Roy Denny, Victor Denny and Lawrence Denny in the Summer of 1899, on ridge above Gold Creek, northwest of Four Brothers Peak, September 1913\" by IMLS DCC is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of these films did Hilary Duff star?",
+      "options": [
+        "Cheaper by the Dozen",
+        "All of the Above",
+        "Raise your Voice",
+        "Material Girls"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4190/34487302255_59de51b2bc_b.jpg",
+      "imageAttribution": "\"“Or, if you wanted to be cheeky about it: No gods, no masters; no bosses, no landlords. It’s an enticing idea: After all, we’ve rightfully lost faith in all of the above.” ―Molly Osberg 🎨\" by anokarina is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which of these films did Ron Perlman co-star with Wesley Snipes?",
+      "options": [
+        "Blade II",
+        "Blade III",
+        "Art of War",
+        "Aliens"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3150/2865771278_7735a1cc3b_b.jpg",
+      "imageAttribution": "\"Knife Blade II\" by DaveCrosby is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which of these films was Edward Nortons first major role?",
+      "options": [
+        "Destination Anywhere",
+        "The Juror",
+        "Primal Fear",
+        "Deconstructing Harry"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4025/4379357562_0638bd11ff_b.jpg",
+      "imageAttribution": "\"Primal Fear\" by CoelhoVoador.net is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of these movie pairs did Gart Sinise co-star with Tom Hanks?",
+      "options": [
+        "Forrest Gump and Apollo 13",
+        "Philadelphia and Big",
+        "Apollo 13 and Splash",
+        "Big and Forrest Gump"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Tom_hanks_%2847966332008%29.jpg",
+      "imageAttribution": "\"Tom hanks (47966332008)\" by Zach Catanzareti Photo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of these movies did Adam Sandler NOT have a part?",
+      "options": [
+        "Blossoms And Blood",
+        "Good Luck Chuck",
+        "The Animal",
+        "Coneheads"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1315/1431766686_b103a1aa66_b.jpg",
+      "imageAttribution": "\"HDTV Leno Jessica Alba Good Luck Chuck\" by Dave Mathews is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which of these movies did Catherine Zeta-Jones star while she was pregnant with her first child?",
+      "options": [
+        "Traffic",
+        "Chicago",
+        "The Mask of Zorro",
+        "The Haunting"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4030/4672253722_3623f1055e.jpg",
+      "imageAttribution": "\"traffic explosion\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of these movies did Edward Norton sing?",
+      "options": [
+        "Kingdom of Heaven",
+        "The Score",
+        "The Days of Song",
+        "Death to Smoochy"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5251/5544227934_dd46048429_b.jpg",
+      "imageAttribution": "\"Jon Stewart - Caricature\" by DonkeyHotey is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which of these movies did Katie Holmes not appear?",
+      "options": [
+        "The Princess Diaries",
+        "The Ice Storm",
+        "Batman Begins",
+        "Thank You for Smoking"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3248/2680792804_ffcf5ea983.jpg",
+      "imageAttribution": "\"Genovia from the Princess Diaries\" by photoverulam is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which of these movies did Robert De Niro star opposite Al Pacino and Val Kilmer?",
+      "options": [
+        "Marvins Room",
+        "Heat",
+        "Jackie Brown",
+        "All of these"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/12/18736793_97f2237b9b_b.jpg",
+      "imageAttribution": "\"Heat\" by loufi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of these movies did Sidney Poitier play a teacher?",
+      "options": [
+        "To Sir with Love",
+        "In the Heat of the Night",
+        "Blackboard Jungle",
+        "Lets Do It Again"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8200/8225729944_8f6038e898_b.jpg",
+      "imageAttribution": "\"To Sir With Love\" by Charisma: http://pixeltinkerbell.blogspot.com is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which of these movies did actress Demi Moore star alongside Robert Redford?",
+      "options": [
+        "Indecent Proposal",
+        "Ghost",
+        "All of these",
+        "Disclosure"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Indecent_proposal_%2833440794802%29.jpg",
+      "imageAttribution": "Vlad Podvorny / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "In which of these movies does Hilary co-star with her sister, Haylie Duff?",
+      "options": [
+        "Cadet Kelly",
+        "Material Girls",
+        "Parent Trap",
+        "The Perfect Man"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Young_Girls_Strike_a_Pose_-_Busua_-_Ghana_%284737816187%29.jpg",
+      "imageAttribution": "Adam Jones from Kelowna, BC, Canada / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "In which of these movies does Jim Carrey play the adult Joe Wenteworth?",
+      "options": [
+        "Bruce Almighty",
+        "How the Grinch Stole Christmas",
+        "Simon Birch",
+        "Man on the Moon"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7373/16470791995_b4bbbd1854_b.jpg",
+      "imageAttribution": "\"DSCF7702-Edit.JPG\" by Stewart Black is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of these movies does Nicolas Cage play an arms dealer?",
+      "options": [
+        "Warlord",
+        "The Warlords",
+        "Lord of War",
+        "War"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Lord_Shiva-_Lord_Krishna_War_%2C_Sculpture_on_Agnigarh_%28Tezpur%29.jpeg",
+      "imageAttribution": "\"Lord Shiva- Lord Krishna War , Sculpture on Agnigarh (Tezpur)\" by Koolzadityax is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In which of these popular TV shows has Vanessa Williams made a guest appearance?",
+      "options": [
+        "The Fresh Prince of Bel-Air",
+        "Star Trek: Deep Space Nine",
+        "All of these",
+        "Ally McBeal"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of these series did Leoanrd Nimoy not appear?",
+      "options": [
+        "Mission: Impossible",
+        "American Dad",
+        "T. J. Hooker",
+        "Gunsmoke"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2059/2167824349_364febcfaa_b.jpg",
+      "imageAttribution": "\"Roger and Klaus of American Dad\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which of these sports can a father be a mudder, as explained to Costello by Abbott in one of their comedy routines?",
+      "options": [
+        "horse racing",
+        "polo",
+        "wrestling",
+        "golf"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4126/4970873031_63a642ca95_b.jpg",
+      "imageAttribution": "\"Dolores Costello\" by ky_olsen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which one of these biographical movies does Terrence Howard play the lead?",
+      "options": [
+        "Ray",
+        "King of the World",
+        "The Jacksons: An American Dream",
+        "The OJ SImpson Story"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8399/8670574389_8b2f7170c3_b.jpg",
+      "imageAttribution": "\"King Penguins. Sea World Australia.\" by Bernard Spragg is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "In which pair of movies were Forest Whitakers characters shown in flashbacks?",
+      "options": [
+        "First Daughter and Stakeout",
+        "The Crying Game and The Last King of Scotland",
+        "Bloodsport and Jasons Lyric",
+        "Jasons Lyric and The Crying Game"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Bards_and_the_birds%3B_%28IA_bardsbirds00pato%29.pdf",
+      "imageAttribution": "Paton, Frederick Noël, 1861-1914 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In which war did Kirk Douglas participate after he joined the U.S. Navy?",
+      "options": [
+        "World War II",
+        "Vietnam War",
+        "All of these",
+        "Korean War"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3573/3376549739_9a5572bc96_b.jpg",
+      "imageAttribution": "\"Nurses in Africa during World War II\" by gbaku is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Into which professional field did actor William H. Macy originally wish to enter ?",
+      "options": [
+        "Banking",
+        "Construction",
+        "Halways wanted to be an actor",
+        "Veterinary medicine"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/University_Veterinary_Hospital%2C_University_of_Mosul-College_of_Veterinary_Medicine.jpg",
+      "imageAttribution": "Abdulsalam Al Dabbagh / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Is Dane Cook a fan of the baseball team the As?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is actor Will Ferrell a drop out?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that Drew Barrymores first marriage lasted less than 6 months?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that John Wayne had 6 children?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

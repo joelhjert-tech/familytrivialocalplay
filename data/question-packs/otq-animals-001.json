@@ -1,0 +1,644 @@
+{
+  "id": "otq-animals-001",
+  "title": "Animals — Pack 1",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "Manatees range in weight from 900 to 1200 pounds (400-550 kg.)",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "In what year was the dodo discovered?",
+      "options": [
+        "1627",
+        "1605",
+        "1681",
+        "1598"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year did the dodo become extinct?",
+      "options": [
+        "1705",
+        "1789",
+        "1681",
+        "1803"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "What year was the Clydesdale horse introduced to North America?",
+      "options": [
+        "1636",
+        "1715",
+        "1525",
+        "1800"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year were the first Moa remains discovered by Europeans?",
+      "options": [
+        "1765",
+        "1857",
+        "1839",
+        "1724"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "The first evidence of herding behaviour among dinosaurs was discovered in 1878 in which part of the world?",
+      "options": [
+        "USA",
+        "Argentina",
+        "Belgium",
+        "China"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7534/15530866609_fe4bff4a29_b.jpg",
+      "imageAttribution": "\"Gent, Belgium\" by Lex Kravetski is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What year was the Clydesdale Horse Society formally founded?",
+      "options": [
+        "1925",
+        "1901",
+        "1887",
+        "1885"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year was Triceratops first discovered?",
+      "options": [
+        "1894",
+        "1888",
+        "1885",
+        "1906"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the meaning of the term Triceratops, referring to a dinosaur genus discovered in 1888 in North America?",
+      "options": [
+        "Three heads",
+        "Beast with three tails",
+        "Three-tongued beast",
+        "Three horns on the face"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2422/3751995010_8c04e894bd.jpg",
+      "imageAttribution": "\"Top enlisted U.S. Army Africa Soldiers lecture in Ethiopia 090724\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Name the largest known species of ammonite, which was found in Germany in 1895.",
+      "options": [
+        "Parapuzosia seppenradensis",
+        "Allonautilus perforatus",
+        "Nautilus pompilius",
+        "Parapuzosia bradyi"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Parapuzosia_seppenradensis_cast.jpg",
+      "imageAttribution": "\"Parapuzosia seppenradensis cast\" by Markus Schweiss is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What year was the very first cat show held?",
+      "options": [
+        "1895",
+        "1926",
+        "1877",
+        "1901"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "This shark was believed to be extinct, until it was found on the coast of Japan in 1898.",
+      "options": [
+        "cookie cutter shark",
+        "mako shark",
+        "goblin shark",
+        "angel shark"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7428/11509008454_6f3d7f000b_b.jpg",
+      "imageAttribution": "\"Tokyo, Japan\" by Atif Johari is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How many fatal brown and grizzly bear attacks have been reported between 1900 and 2003 in North America?",
+      "options": [
+        "175",
+        "53",
+        "542",
+        "257"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Although the grizzly bear is on the flag of this state, the last grizzly was shot there in 1922.",
+      "options": [
+        "Nevada",
+        "California",
+        "Oregon",
+        "Idaho"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2796/4051232045_9220e349e6_b.jpg",
+      "imageAttribution": "\"Ventura, California (13)\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When was the last reported killing of a Thylacine in Australia?",
+      "options": [
+        "1930",
+        "1880",
+        "1900",
+        "1910"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "This fictional koala character, created by author Dorothy Wall, fist appeared in the 1933 book Jacko - the Broadcasting Kookaburra.",
+      "options": [
+        "Nutsy",
+        "Jeremy",
+        "Noozles",
+        "Blinky Bill"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5598/15437862466_7aafd7d7ed_b.jpg",
+      "imageAttribution": "\"Blinky Bill on the TED stage. Awesome\" by afromusing is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Was there ever any evidence found after 1936 that Thylacines may have still been living in Australia?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the name of the zoo in which the last known Thylacine was placed in 1936?",
+      "options": [
+        "Hobart Zoo",
+        "Queensland Zoo",
+        "Queen Elizabeth Zoological Gardens",
+        "Australia Zoo"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49203422282_a4b5eb6a06_b.jpg",
+      "imageAttribution": "\"Billy and Betty, the lions, posed at the Hobart Zoo in Tasmania - circa 1928\" by Aussie~mobs is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Warner Brothers highest grossing film of 1954 was about enormous ants that threatened a small town in the USA. What was the title of this movie?",
+      "options": [
+        "Ants!",
+        "Them!",
+        "Invasion",
+        "Invaders"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Them_%28band%29.png",
+      "imageAttribution": "London Records / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "It was proven that Thylacines killed some sheep in 1957.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "According to Guinness Book of World Records, the heaviest wild bear was caught in 1960 and weighed 1,960 lbs (890 kg). What was its length?",
+      "options": [
+        "Over 11 feet (3,40 m) tall",
+        "Over 12 feet (3,70 m) tall",
+        "Over 9 feet (2,70 m) tall",
+        "Over 10 feet (3 m) tall"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "The panda is the symbol of this conservation organization, formed in 1961.",
+      "options": [
+        "Leave It Wild",
+        "The Conservation Society",
+        "The African Conservation Foundation",
+        "The World Wildlife Fund"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5501/10841136844_65fe7242ea_b.jpg",
+      "imageAttribution": "\"World Wildlife Fund (WWF) and International Fund for Animal Welfare (IFAW) constructing scaffolding which will display a life sized herd of elephants.\" by USFWS Mountain Prairie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1966 was found the first ant fossil. From which geological period did it come from?",
+      "options": [
+        "Cretaceous",
+        "Pennsylvannian",
+        "Pre-Fermaceous",
+        "Jurasic"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Reconstruction_of_Marsupites_testudinarius.png",
+      "imageAttribution": "BouNrYSiFErO / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which subspecies of ostrich became extinct around 1966?",
+      "options": [
+        "Red-necked Ostrich",
+        "Middle Eastern Ostrich",
+        "Southern Ostrich",
+        "Somali Ostrich"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Arabian_Ostrich_hunt.jpg",
+      "imageAttribution": "Keyl, Wood and E. A. Smith / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Fossils of a Velociraptor attacking a Protoceratops, proving that dinosaurs attacked and ate each other, were discovered in which part of the world in 1971?",
+      "options": [
+        "Death Valley",
+        "The Gobi Desert",
+        "The Balkans",
+        "Bernissart, Belgium"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Gobi%2C_kompleks_Szambala_%2822%29.jpg",
+      "imageAttribution": "Marcin Konsek / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In what year was the Praying mantis placed on the Endangered Species List?",
+      "options": [
+        "1972",
+        "1970",
+        "1974",
+        "1976"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many million of earthworms were exported from Canada and sold worldwide in 1980?",
+      "options": [
+        "225 million",
+        "260 million",
+        "370 million",
+        "100 million"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2110/13156906733_27e2f04f8b_b.jpg",
+      "imageAttribution": "\"Canada\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What eminent musician released his album The Fox in 1981?",
+      "options": [
+        "Tom Johnes",
+        "Elton John",
+        "Barry White",
+        "Julio Iglesias"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Elton_John_2011_Shankbone_2_%28cropped%29.JPG",
+      "imageAttribution": "\"Elton John 2011 Shankbone 2 (cropped)\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "In 1984 what famous mogul offered a $100,000 reward for proof of the continued existence of Thylacines?",
+      "options": [
+        "Donald Trump",
+        "Rupert Murdock",
+        "Ted Turner",
+        "Bill Gates"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2054/2078375965_a7fed4ca73_b.jpg",
+      "imageAttribution": "\"Ted Turner, Jane Fonda\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year were Thylacines classified as extinct?",
+      "options": [
+        "1986",
+        "1979",
+        "1974",
+        "1965"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "What actor directed and starred in the popular 1990 movie Dances with Wolves?",
+      "options": [
+        "Sean Connery",
+        "Kevin Costner",
+        "Mel Gibson",
+        "Harrison Ford"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Kevin_Costner_2003.jpg",
+      "imageAttribution": "\"Kevin Costner 2003\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "It has been reported that in the period 1992-2008, Ringling Bros. and Barnum  Bailey Circus had at least this many elephant deaths caused by abuse and neglect.",
+      "options": [
+        "24",
+        "0",
+        "1",
+        "7"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "What popular cartoon character from a 1995 animated movie keeps a raccoon as a pet?",
+      "options": [
+        "Simba",
+        "Shrek",
+        "Pocahontas",
+        "Mulan"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Pocahontas_by_Simon_van_de_Passe_1616.jpg",
+      "imageAttribution": "Simon van de Passe / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What actor voiced the guinea pig character called Rodney in the 1998 comedy movie Dr. Dolittle?",
+      "options": [
+        "Jim Carrey",
+        "Chris Tucker",
+        "Eddie Murphy",
+        "Chris Rock"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3092/3139322507_43bff5f378_b.jpg",
+      "imageAttribution": "\"Chris Rock\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Although only a small percent of scorpions are venomous to people, 800 to 2000 human deaths each year are caused by scorpions. During which part of the day are these creatures most active?",
+      "options": [
+        "Morning",
+        "All day",
+        "Noon",
+        "Night"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Esztergom_by_night_01_-_Simor_J%C3%A1nos_utca.jpg",
+      "imageAttribution": "Pudelek / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "According to data from the year 2001, crocodiles were the second leading cause of animal related death worldwide, second to venomous snakes.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Fox hunting was made illegal in the U.K. in 2005.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "What is the name of the Aye-aye character from the 2005 animated comedy movie Madagascar?",
+      "options": [
+        "Maurice",
+        "Marty",
+        "Mort",
+        "King Julien"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Hhof_maurice_richard.jpg",
+      "imageAttribution": "\"Hhof maurice richard\" by No machine-readable author provided. Aude assumed (based on copyright claims). is licensed under CC BY-SA 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.5/. (BY-SA)"
+    },
+    {
+      "question": "In 2006, a crocodile housed at the Australia Zoo, was estimated to be 130 years old.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "What is the special talent of the penguin Mumble from the 2006 animated movie Happy Feet?",
+      "options": [
+        "Shoe making",
+        "Singing",
+        "Break dancing",
+        "Tap dancing"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Tap_Dancing%2C_Elm_Grove_School_%287334933026%29.jpg",
+      "imageAttribution": "doe-oakridge / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 2007 the amount of cheetahs left in the wild dropped to what number?",
+      "options": [
+        "12,000",
+        "20,000",
+        "30,000",
+        "5,000"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Most lions only survive in Africa. But a population of the much endangered Asiatic lion lives in India. How many estimated lions live in India as of 2007?",
+      "options": [
+        "300",
+        "550",
+        "1,500",
+        "3,000"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "The Brazilian wandering spiders are included in Guinness World Records 2007 as the worlds most venomous spiders. How do they inject their venom?",
+      "options": [
+        "By stinging",
+        "By biting",
+        "All of these",
+        "By urticating hairs"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/50/144389397_efd06ca4cc_b.jpg",
+      "imageAttribution": "\"mosquito bites\" by LOLO FROM TAHITI is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What year was named by the United Nations as the Year of the Dolphin?",
+      "options": [
+        "1985",
+        "2007",
+        "2000",
+        "1999"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "What place did the Yorkshire Terrier take in the AKC registered breed popularity in the USA in 2008?",
+      "options": [
+        "1st",
+        "50th",
+        "2nd",
+        "79th"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3013/2296897953_08627d83a0_b.jpg",
+      "imageAttribution": "\"Yorkshire Terrier\" by amber.itaylor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In May 2009 the Tasmanian devil was declared to be endangered because this disease had almost wiped out its population.",
+      "options": [
+        "AIDS",
+        "Facial cancer",
+        "Kawasaki disease",
+        "Rabies"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3073/2864419397_efa03e86e6_b.jpg",
+      "imageAttribution": "\"Bald!\" by jennifrog is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In this 2009 Walt Disney action comedy movie the main characters are guinea pigs.",
+      "options": [
+        "G-Force",
+        "The Fast and the Furry",
+        "Darwin",
+        "Fluffy Spies"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7312/10153253706_3f6040c0c7_b.jpg",
+      "imageAttribution": "\"G force\" by parameter_bond is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "A Chinese Crested dogs ears are not cropped.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "A Clydesdale horse can weight up to 1,000 pounds (500 kg).",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "A baby cobra is fully able to defend itself in as little as this many hours after being born.",
+      "options": [
+        "3",
+        "12",
+        "48",
+        "72"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

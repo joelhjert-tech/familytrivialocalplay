@@ -1,0 +1,552 @@
+{
+  "id": "otq-for-kids-003",
+  "title": "For Kids — Pack 3",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Kids",
+  "questions": [
+    {
+      "question": "Do Harry and Hermione go somewhere, without Ron, at the end of the movie Harry Potter and the Prisoner of Azkaban?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Do Hermione and Ron secretly like each other in the sixth book of the Harry Potter series?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Do all of these numbers fit the sequence: 1, 2, 3, 5, 7, 9?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Dobby, the house-elf, has been collecting Harry Potters letters to make it seem as though his friends had forgotten him.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Does 10 X 10 give 100?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Daniel Radcliffe portray Harry Potter?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Draco Malfoy attempt to kill Dumbledore in the book Harry Potter and the Half-Blood Prince?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Harry Potter fight a dementor in the maze in the third task of the Triwizard Tournament?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Harry Potter have a tattoo on his chest?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Peter, the main character in Peter and the Shadow Thieves, wear shoes?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Voldemort have a rat named Nagini?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Voldemort tell Neville that he has spirit and bravery in the last book of the Harry Potter series?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does animated character Jimmy Neutron have a  brother?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does fictional character Ron Weasley live at 12, Grimmauld Place?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Dr. Quacks Clinic is the doctors office in Webkinz world.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Dudleys gang consisted of Piers, dennis, Malcolm and Gordon.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Dumbledore was in contact with Sirius Black in Harry Potter and the Goblet of Fire.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "During the battle between King Miraz and Peter depicted in the book Prince Caspian, which of the following does not happen?",
+      "options": [
+        "Miraz is betrayed and killed by his own noblemen.",
+        "Aslan stops the battle before anyone is killed.",
+        "Peter is wounded when Miraz puts his full weight into his shield.",
+        "King Miraz stumbles and falls flat on his face."
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Victoria_Daily_Times_%281922-09-06%29_%28IA_victoriadailytimes19220906%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Early in the story of Anne of Green Gables, Marilla proudly presents Anne with three new dresses which she has made to replace the shabby, orphanage issued clothes but is very annoyed when it becomes obvious that Anne doesnt like them. Why doesnt Anne like them?",
+      "options": [
+        "They dont have flounces.",
+        "They dont have petticoats.",
+        "They dont have puffed sleeves.",
+        "They dont have any lace trimming."
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Emma Watson plays Hermione Granger in the Harry Potter film series.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Esme Squalors evilness was due to her boyfriend, Count Olaf.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Even without a permission slip, Harry Potter was able to go to Hogsmeade with Ron and Hermione during certain weekends.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Every book of A Series of Unfortunate Events is dedicated to Beatrice, followed by a short message. Which of the following sentences was never written on the dedication page?",
+      "options": [
+        "To Beatrice, when I first saw you, I was breathless. Now, you are.",
+        "To Beatrice, summer without you is as cold as winter. Winter without you is even colder.",
+        "To Beatrice, I always used to sleep late on weekends. Alas, now you do, also.",
+        "To Beatrice, you will always be in my mind, in my heart, and in your grave."
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Every headmaster/headmistress of the fictional Hogwarts school has had the same office.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Fictional character Augustus Rookwood worked in the Department of Mysteries.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Fictional character Mr. Weasley was on guard duty when the basilisk attacked him.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Fictional character Professor Snape is head of Ravenclaw house.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Fictional character Remus Lupin was an animagus.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Fictional character Rita Skeeter wrote a book titled Albus Dumbledore, His Life and Lies.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Fictional character Ron Weasley has male siblings only.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Fictional character Severus Snape was a Death Eater when he died.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Fictional characters Fred and George Weasley get kicked out of Hogwarts.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Fictional characters Ron Weasley and Harry Potter met on the Hogwarts Express.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Fill in the missing words in the nursery rhyme Hush, Little Baby: Hush, little baby, dont say a word Mamas gonna buy you a mockinbird If that mockinbird dont sing Mamas gonna buy you ....................",
+      "options": [
+        "A diamond ring",
+        "A cart and bull",
+        "A billy goat",
+        "A looking glass"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8097/8476801743_393abb9f2d_b.jpg",
+      "imageAttribution": "\"Diamond Ring\" by Jeffrey Beall is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "For what reason does King Miraz seek to kill Prince Caspian in the self-titled book?",
+      "options": [
+        "Miraz has recently had a son who he wishes to appoint as his heir.",
+        "Neither of these",
+        "Caspian is the rightful king of Narnia.",
+        "Both of these"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7452/15738415444_27419bc325_b.jpg",
+      "imageAttribution": "\"Stringing Lights Both Near And Far\" by Ian Sane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "From age 12 to 21, American activist and politician Benjamin Franklin did what?",
+      "options": [
+        "Went to school",
+        "Worked on his autobiography",
+        "Worked on many inventions, including electricity",
+        "Worked as an apprentice"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8028/7690994118_57a58f18e5_b.jpg",
+      "imageAttribution": "\"Teens go to work as HIRED! apprentices\" by Fort George G. Meade is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Ginny died in Harry Potter and the Chamber of Secrets.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Hagrid dies in the last installment of the Harry Potter series entitled Harry Potter and the Deathly Hallows.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Hagrid from the Harry Potter series once cared for a creature named Norbert. What was Norbert?",
+      "options": [
+        "A three-headed dog",
+        "A giant Spider",
+        "A hippogriff",
+        "A dragon"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6223/6218984449_a457d6bf46_b.jpg",
+      "imageAttribution": "\"dragon\" by minicooper93402 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Hagrid, the keeper of the keys at Hogwarts in the Harry Potter books, lives in this building on the edge of the Forbidden Forest.",
+      "options": [
+        "750 meter highrise, which is the tallest building in the wizarding world.",
+        "Wigwam",
+        "Wooden cabin",
+        "A miniature copy of the Tower of Piza"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Moore_Log_House_--_Houston%2C_Texas.jpg",
+      "imageAttribution": "Jim Evans / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Harry Potter and the Chamber of Secrets has a chapter called The Chamber of Secrets. What is the 83rd to last word in this chapter?",
+      "options": [
+        "Riddle",
+        "Rocks",
+        "Lockhart",
+        "Serpents"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3634/3326120328_cb63aef636_b.jpg",
+      "imageAttribution": "\"serpent / snake\" by OliBac is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Harry Potter character Sirius Black was an Animagi meaning that he could take the form of an animal. What animal could he emulate?",
+      "options": [
+        "A wolf",
+        "A dog",
+        "A Deer",
+        "A Rat"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Human%E2%80%93canine_friendship_-_girl_hugging_her_dog_tightly_at_golden_hour_in_Laos.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Harry Potter defeats and kills Lord Voldemort in the final Harry Potter book.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Harry Potter draws a sword from the Sorting Hat during his duel with Tom Riddle and the Basilisk in the Chamber of Secrets. The sword belongs to which of the four founders of Hogwarts houses?",
+      "options": [
+        "Salazar Slytherin",
+        "Godric Gryffindor",
+        "Helga Hufflepuff",
+        "Rowena Ravenclaw"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Harry Potter marries Hermione.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Harry Potter was the seeker of Gryffindors Quidditch Team.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Harry Potter wins 10,000 galleons for winning the Triwizard Tournament.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Harry Potter, Voldemort, and Dumbledore have connected wands.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Harry Potters Dudley Dursley has had many traumatic encounters with wizards.  Which of the following has not happened to him?",
+      "options": [
+        "He gets a pigs tail",
+        "He breaks out in horrible zits",
+        "His tongue is enlarged to almost 4 feet",
+        "He gets attacted by dementors"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Rambles_in_Madeira_and_in_Portugal_in_the_Early_Part_of_1826_with_an_Appendix_of_Details%2C_illustrative_of_the_Health%2C_Climate%2C_Produce%2C_and_Civil_History_of_the_Island_%28IA_dli.granth.34932%29.pdf",
+      "imageAttribution": "Rambles F.W. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Harry Potters middle name is James.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "For Kids",
+  "theme": "For Kids"
+}

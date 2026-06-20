@@ -1,0 +1,692 @@
+{
+  "id": "otq-celebrities-021",
+  "title": "Celebrities — Pack 21",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "Russell Crowe was in this 2007 movie about a 1970s American drug dealer who tries to import heroin in the coffins of Vietnam war soldiers.",
+      "options": [
+        "H",
+        "The Boys in Company C",
+        "Horse",
+        "American Gangster"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/William_Hopper_in_Lady_Gangster_%281942%29.png",
+      "imageAttribution": "film screenshot (Warner Bros.) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The 2007 biographical movie Im Not There, in which Heath Ledger appeared as Robbie Clark, was inspired by the life of this musician?",
+      "options": [
+        "Johnny Cash",
+        "Bob Dylan",
+        "Kurt Cobain",
+        "Jim Morrison"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Joan_Baez_and_Bob_Dylan.jpg",
+      "imageAttribution": "Rowland Scherman, National Archives and Records Administration / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This 2007 movie about a rough gang that roamed a suburb of Sydney, was directed by Russell Crowe.",
+      "options": [
+        "The Abbertons",
+        "Sydney Peak",
+        "South Dorchester",
+        "The Bra Boys"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/2018-10-08_Futsal_RUS_vs_BRA_%28Boys_First_Round%29_at_2018_Summer_Youth_Olympics_by_Sandro_Halank%E2%80%93021.jpg",
+      "imageAttribution": "Sandro Halank, Wikimedia Commons / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This sketch comedy show, starring Aziz Ansari, Rob Huebel and Paul Scheer, premiered on MTV on April 5, 2007.",
+      "options": [
+        "Human Giant",
+        "Wondershowzen",
+        "Funny or Die",
+        "Mind of Mencia"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Attack_of_the_giant_muscle_by_joanhonekawa_d4mlg5g.jpg",
+      "imageAttribution": "Joao Matsunaga / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "What album by Hilary Duff was released in April, 2007 and was certified Gold in the same year?",
+      "options": [
+        "Dignity",
+        "Material Girls",
+        "Hilary Duff",
+        "Metamorphosis"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5088/5333616498_16e495ca79_b.jpg",
+      "imageAttribution": "\"dignity\" by jenny downing is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What character did Anthony Hopkins portray in the 2007 movie Beowulf?",
+      "options": [
+        "Beowulf",
+        "Unferth",
+        "King Hrothgar",
+        "Grendel"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What happens to Shrek in the 2007 animated comedy Shrek the Third?",
+      "options": [
+        "He gets married.",
+        "He divorces Princess Fiona.",
+        "All of these",
+        "He becomes a father."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Father_Christmas_has_become_a_crowd_favorite._Here_he_performs_for_the_2004_Elizabethan_Madrigal_Feast._DSC01099_%281634210260%29.jpg",
+      "imageAttribution": "Thomas Fowler / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the final message shown at the end of the 2007 movie The Number 23, starring Jim Carrey?",
+      "options": [
+        "You will never find a way out",
+        "The end is near",
+        "Be sure that your sins will find you out",
+        "Nothing else makes sense but the number 23"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Your_neighbor_and_you_%28IA_yourneighboryou00gareiala%29.pdf",
+      "imageAttribution": "Garesché, Edward F. (Edward Francis), 1876-1960 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of the record label that Justin Timberlake started in 2007?",
+      "options": [
+        "Tennman Records",
+        "Tennman Productions",
+        "J.T. Productions",
+        "Timberland Records"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Pennsylvania-_ALLEGHENY_County%2C_Enumeration_District_432%2C_Sheet_No._1B_-_DPLA_-_66883c4a52aba6701702b178c15f8dd0.jpg",
+      "imageAttribution": "Department of Commerce and Labor. Bureau of the Census. 7/1/1903-1913 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the name of Kat DeLunas debut single, released on May 15, 2007?",
+      "options": [
+        "Lose Control",
+        "Whine Up",
+        "Work",
+        "Unstoppable"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8425/7524336536_2709e0f0c2_b.jpg",
+      "imageAttribution": "\"Model S, as imagined by the WSJ\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the French journalist portrayed by Angelina Jolie in the 2007 movie A Mighty Heart?",
+      "options": [
+        "Josephine Pearl",
+        "Mariane Pearl",
+        "Natalie Pearl",
+        "Amelie Pearl"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Logo_c%E1%BB%A7a_Marian_Pearls.jpg",
+      "imageAttribution": "\"Logo của Marian Pearls\" by Marianpearls ngoctraibien is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Angelina Jolie and Brad Pitts twins born on July 12, 2008  in this country.",
+      "options": [
+        "Namibia",
+        "France",
+        "Mexico",
+        "Ethiopia"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4855/45813049321_c56f3c6661_b.jpg",
+      "imageAttribution": "\"President Trump and First Lady Melania Trump's Visit to France\" by The White House is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Besides in the Letterman show, Rupert Jee was in one film prior to 2008. What was the name of the film?",
+      "options": [
+        "Comedy Centrals Punkd",
+        "Marginal Victory",
+        "American Stag",
+        "At the Improv"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA5L2xyL2xvYzIwMTc2NjA3MjAtaW1hZ2UuanBn.jpg",
+      "imageAttribution": "\"American stag round-horned elk -\" by libraryofcongress is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "In 2008, Ron Perlman became the oldest actor to play a main superhero.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "In what year was Tom Savinis instructional video Horror Effects: Hosted by Tom Savini released?",
+      "options": [
+        "2008",
+        "1987",
+        "1994",
+        "2001"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What animal character did Alec Baldwin voice in the 2008 animated movie Madagascar: Escape 2 Africa?",
+      "options": [
+        "Zebra",
+        "Lemur",
+        "Lion",
+        "Penguin"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Lion_%28Panthera_leo%29_male_6y.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What animal character did Angelina Jolie voice in the 2008 animated movie Kung Fu Panda?",
+      "options": [
+        "Tigress",
+        "Panda",
+        "Viper",
+        "Goose"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2855/11291244876_5e3b2da12c_b.jpg",
+      "imageAttribution": "\"Tigress and Family\" by Christopher Kray Visuals is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What animal character did John Travolta voice in the 2008 animated movie Bolt?",
+      "options": [
+        "Cat",
+        "Tortoise",
+        "Hamster",
+        "Dog"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Human%E2%80%93canine_friendship_-_girl_hugging_her_dog_tightly_at_golden_hour_in_Laos.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What are the names of Jennifer Lopez and Marc Anthonys twins born on February 22, 2008?",
+      "options": [
+        "Catherine and Michael",
+        "Christina and Jake",
+        "Sean John and Lilly",
+        "Maximilian and Emme"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/The_royal_dictionary_abridged_-_in_two_parts-_I._French_and_English-_II._English_and_French_..._%28IA_royaldictionarya00boye%29.pdf",
+      "imageAttribution": "Boyer, Abel, 1667-1729 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What did Angelina Jolie have to learn to do for her role in the 2008 drama movie Changeling?",
+      "options": [
+        "Roller skate in high heels",
+        "Knit",
+        "All of these",
+        "Play the piano"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Impala_Marawa_Quad_Skates_Comparison.jpg",
+      "imageAttribution": "MossAlbatross / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What did Time magazine claim that Jean-Claude Van Damme deserved for his performance in the 2008 movie JVCD?",
+      "options": [
+        "A Golden Raspberry",
+        "A capital punishment",
+        "An Oscar",
+        "A hundred black belts"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2598/4017912004_eafb8cdf5f_b.jpg",
+      "imageAttribution": "\"Oscar\" by Bonio is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What flowers were included in the names of Rebecca Romijn and Jerry OConnells twin girls born on December 28, 2008?",
+      "options": [
+        "Rose and Tulip",
+        "Daisy and Lily",
+        "Hyacinth and Daffodil",
+        "Rose and Lily"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7591/17188965676_1e60a6272d_b.jpg",
+      "imageAttribution": "\"yellow roses and tulips bouquet in a blue glass mason jar vase from ProFlowers\" by Berries.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of Angelina Jolies character in the 2008 action movie Wanted?",
+      "options": [
+        "Cross",
+        "The Butcher",
+        "Sloan",
+        "Fox"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4101/4896172484_865abc87f3_b.jpg",
+      "imageAttribution": "\"Fox, Pembrey dunes 1b\" by Dluogs is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of Mike Myers character in the 2008 comedy movie The Love Guru?",
+      "options": [
+        "Guru Jacques Grande",
+        "Guru Rajneesh",
+        "Guru Tugginmypudha",
+        "Guru Maurice Pitka"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of the golden statue of model Kate Moss created by artist Marc Quinn in 2008?",
+      "options": [
+        "Siren",
+        "Moss",
+        "Waif",
+        "Kate"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4103/5087870373_df3997d3d8.jpg",
+      "imageAttribution": "\"Siren Sexting Sailors, after Edward Armitage\" by Mike Licht, NotionsCapital.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What magazine ranked Aretha Franklin number one on the list of The Greatest Singers of All Time in 2008?",
+      "options": [
+        "People",
+        "Time",
+        "Rolling Stone",
+        "All of these"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/26/62164680_943c49c041_b.jpg",
+      "imageAttribution": "\"some girls - the rolling stones 1978\" by oddsock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What popular soul singer did Beyonce portray in the 2008 movie Cadillac Records?",
+      "options": [
+        "Etta James",
+        "Chaka Khan",
+        "Diana Ross",
+        "Aretha Franklin"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Etta_James.jpg",
+      "imageAttribution": "\"Etta James\" by John K. Addis is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What real estate mogul offered to purchase Ed McMahons home in 2008 so it would not be foreclosed?",
+      "options": [
+        "Donald Trump",
+        "Johnny Carson",
+        "Young Woo",
+        "Hugh Hefner"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5768/20957543938_56fa021b94_b.jpg",
+      "imageAttribution": "\"Donald Trump Signs The Pledge\" by Michael Vadon is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the song that actor Jackie Chan recorded for the 2008 Summer Olympics?",
+      "options": [
+        "We Are Ready",
+        "The Spirit",
+        "We Are The Champions",
+        "The Time Has Come"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2828/34395638545_8d1ed0778b_b.jpg",
+      "imageAttribution": "\"We are ready\" by Aiko, Thomas & Juliette+Isaac is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When were Jennifer Lopez and Marc Anthonys twins Emme and Maximilian born?",
+      "options": [
+        "November 24, 2007",
+        "January 13, 2008",
+        "February 22, 2008",
+        "December 28, 2007"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3099/2284508884_2f28afa655_b.jpg",
+      "imageAttribution": "\"February 22, 2008\" by Susan Dennis is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which of the following movies starring Will Ferrell was released in 2008?",
+      "options": [
+        "Old School",
+        "Zoolander",
+        "Semi-Pro",
+        "Anchorman"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7279/7449353138_63ded1d309_b.jpg",
+      "imageAttribution": "\"T. Zeina take Mauritanian semi-pro championship | فريق تفرغ زينة يفوز بدوري البطولة الموريتانية شبه الاحترافية | T. Zeina remporte le championnat semi-professionnel mauritanien\" by Magharebia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which world ranking had Denmark at the top in 2008?",
+      "options": [
+        "The most competitive economy",
+        "The least corrupt country",
+        "The highest per capita GDP",
+        "The most peaceful country"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Wisconsin_corrupt_practices_law_%28IA_wisconsincorrupt00wisc%29.pdf",
+      "imageAttribution": "Wisconsin. Laws, statutes, etc. [from old catalog]\nWisconsin. Department of state. [from old catalog] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who is the father of Lisa Marie Presleys twins, born on October 7, 2008?",
+      "options": [
+        "Michael Jackson",
+        "Michael Lockwood",
+        "John Oszajca",
+        "Nicolas Cage"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Michael_Lockwood_in_midst_of_creative_spark.jpg",
+      "imageAttribution": "\"Michael Lockwood in midst of creative spark\" by Photo by Joseph Llanes. Michael Lockwood is the copyright holder. is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Ed McMahon, who was the sidekick for Johnny Carson for 30 years, died in 2009.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "In 2009, Naomi Campbell made the headlines after using this word to describe the fashion industry.",
+      "options": [
+        "Fake",
+        "Racist",
+        "All of these",
+        "Soulless"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/27/52082335_06bcc85e50.jpg",
+      "imageAttribution": "\"Racist Names on Xbox Live\" by justin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Liam Neeson was married to this actress until her tragic death left him a widower in 2009.",
+      "options": [
+        "Farrah Fawcett",
+        "Anna Nicole Smith",
+        "None of these",
+        "Natasha Richardson"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Natasha_Richardson_1999.jpg",
+      "imageAttribution": "\"Natasha Richardson 1999\" by Natasha_Richardson_in_1999.jpg: bucksboy derivative work: Wildhartlivie (talk) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Dirty Dancing star died in September of 2009.",
+      "options": [
+        "David Carradine",
+        "Patrick Swayze",
+        "Jerry Orbach",
+        "Jennifer Grey"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2337/2072039058_2e7cf2093b_b.jpg",
+      "imageAttribution": "\"Patrick Swayze\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This actor who died in 2009 is best known for co-starring in Burt Reynolds movies in the 70s and 80s.",
+      "options": [
+        "Jerry Reed",
+        "Marvin Kaplan",
+        "Dom DeLuise",
+        "Henry Gibson"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3398/3510974986_f8617cd19e.jpg",
+      "imageAttribution": "\"Dom Deluise and I\" by jelene is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This actor who died in 2009, used to be the co-star on the 70s television show The Streets of San Francisco.",
+      "options": [
+        "Tommy Whitmore",
+        "Karl Malden",
+        "David Carradine",
+        "Ed McMahon"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5166/5348052570_747b29c7b5_b.jpg",
+      "imageAttribution": "\"Bette Davis, George Sanders, Karl Malden, Greer Garson, Humphrey Bogart and Ronald Colman\" by classic film scans is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This actress who passed away in 2009, starred on the hit television show Maude.",
+      "options": [
+        "Rue McClanahan",
+        "Adrienne Barbeau",
+        "Bea Arthur",
+        "Betty White"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/75/211193459_d8d15e66ee_b.jpg",
+      "imageAttribution": "\"Bea Arthur & Angela Lansbury\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This famous boxer died in July of 2009.",
+      "options": [
+        "Randall Tex Cobb",
+        "Arturo Gatti",
+        "Scott LeDoux",
+        "Marvin Hagler"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Arturo_Gatti_24_November_2002.jpg",
+      "imageAttribution": "\"Arturo Gatti 24 November 2002\" by upload user chamberoffear is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This famous news reporter died at the age of 92 in July of 2009.",
+      "options": [
+        "Chuck Scarborough",
+        "Roger Grimsby",
+        "Walter Cronkite",
+        "Bill Beautel"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/79/272796318_937e4d52d6.jpg",
+      "imageAttribution": "\"Public Domain: Walter Cronkite in Vietnam with CBS News, February 1968 (NARA)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This folk singing legend, who was a member of the group Peter, Paul and Mary, died in September of 2009.",
+      "options": [
+        "Mary Travers",
+        "Peter Lemongello",
+        "Paul Stookey",
+        "Peter Yarrow"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1548/25692536872_1844d12680_b.jpg",
+      "imageAttribution": "\"Mary Travers (known as “La Bolduc”)—Swing la baquaisse / Mary Travers (connue sous le nom de « La Bolduc »)—Swing la baquaisse\" by BiblioArchives / LibraryArchives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This former famous wrestling manager died in 2009.",
+      "options": [
+        "Capt. Lou Albano",
+        "The Grand Wizard",
+        "Sir Oliver Humperdinck",
+        "Classie Fred Blassie"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "This former pornographic actress died in April of 2009.",
+      "options": [
+        "Seka",
+        "Sharon Mitchell",
+        "Nina Hartley",
+        "Marilyn Chambers"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Marilyn_Chambers_DSC_0326_levels.jpg",
+      "imageAttribution": "\"Marilyn Chambers DSC 0326 levels\" by Original Photo from www.lukeisback.com, used with permission (see here). is licensed under CC BY-SA 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.5/. (BY-SA)"
+    },
+    {
+      "question": "What are the names of Sarah Jessica Parker and Matthew Brodericks twin girls born on June 22, 2009?",
+      "options": [
+        "Christie and Ruth",
+        "Alicia and Farrah",
+        "Amelia and Tina",
+        "Marion and Tabitha"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of Vanessa Williams eighth studio album, released on June 2, 2009?",
+      "options": [
+        "The Real Thing",
+        "Everlasting Love",
+        "Woman",
+        "Vanessa"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2111/1969195091_a6dac3ef34_b.jpg",
+      "imageAttribution": "\"How This Re-creation Is Not Like the Real Thing\" by John Scalzi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the title of the 2009 movie that is based on the life of rapper The Notorious B.I.G.?",
+      "options": [
+        "Notorious",
+        "Life After Death",
+        "B.I.G.",
+        "Ready To Die"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/202/460090959_e0345a5fc6_b.jpg",
+      "imageAttribution": "\"The notorious Butterfat Gang\" by anyjazz65 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of accident caused actress Natasha Richardsons death on March 18, 2009?",
+      "options": [
+        "Swimming accident",
+        "Skiing accident",
+        "Fencing accident",
+        "Car accident"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1210/607113668_e557e8ff9c.jpg",
+      "imageAttribution": "\"Riu Palace Cabo jet ski accident\" by Vox Efx is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the last movie in which actress Natasha Richardson appeared before her sudden death in 2009?",
+      "options": [
+        "Evening",
+        "Wild Child",
+        "Asylum",
+        "The White Countess"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3636/5773342131_bcd3e173c3_b.jpg",
+      "imageAttribution": "\"Wild Child.\" by sleepyjeanie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

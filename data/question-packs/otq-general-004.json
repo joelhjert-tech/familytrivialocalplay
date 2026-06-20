@@ -1,0 +1,666 @@
+{
+  "id": "otq-general-004",
+  "title": "General Knowledge — Pack 4",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "All of these French writers were born before 1900 except one.",
+      "options": [
+        "Alexandre Dumas",
+        "Simone de Beauvoir",
+        "Marcel Proust",
+        "Gustave Flaubert"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/114/315162145_2e616036c3_b.jpg",
+      "imageAttribution": "\"Passerelle Simone de Beauvoir\" by gadl is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Galveston, Indiana was the site of a deadly tornado in 1900.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "He invented instant coffee in 1901.",
+      "options": [
+        "Satori Koto",
+        "Karl von Nestle",
+        "Eduard Helfenmier",
+        "Levi Hutchins"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Sitzungsberichte_der_philosophisch-historischen_Classe_der_Kaiserlichen_Akademie_der_Wissenschaften_%28IA_SitzungsberichteOsterreichischeAkademiePHC48%29.pdf",
+      "imageAttribution": "Kaiserliche Akademie der Wissenschaften zu Wien / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "3M Company was formed in 1902 in Two Harbors, Minnesota near Lake Superior with the intent of selling sandpaper. The company made $22.923 billion USD in 2006 and is famous for several inventions, including Scotch tape. What does 3M stand for?",
+      "options": [
+        "The number 3000",
+        "Minnesota Mining and Manufacturing Company",
+        "The year 3000 A.D.",
+        "Michaels, McCallister and Murphy"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1902 the first movie house opened in the USA, in this city.",
+      "options": [
+        "Menlo Park",
+        "Los Angeles",
+        "Pittsburgh",
+        "New York City"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1930/45620529611_910ce1234c_b.jpg",
+      "imageAttribution": "\"Los Angeles on early morning\" by Söki is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Opel first showed cars of their own design in 1902 at this motor show in Germany.",
+      "options": [
+        "Hamburg Motor Show",
+        "Internationale Automobil-Ausstellung, Frankfurt",
+        "Hanover Motor Show",
+        "Auto Mobil International, Leipzig"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Motor_Boating_v014_n01_%281914-07%29_%28IA_motor-boating-v-014-n-01-1914-07%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This luxury U.S. car make was founded in 1902 from what had remained from the Henry Ford Company, and in 1909 it was bought by General Motors.",
+      "options": [
+        "Hummer",
+        "Cadillac",
+        "Ford",
+        "Chevrolet"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48939692196_ee1b4e0962_b.jpg",
+      "imageAttribution": "\"Cadillac\" by Mike J Maguire is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who wrote and illustrated the famous childrens book The Tale of Peter Rabbit, first published in 1902?",
+      "options": [
+        "Hans Christian Andersen",
+        "Oscar Wilde",
+        "Lewis Carroll",
+        "Beatrix Potter"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1642/24394653622_d4a8d4819f_b.jpg",
+      "imageAttribution": "\"Beatrix Potter with Spot the dog\" by RiversdaleEstateMedia, Tasmania is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Finish the title of a 1903 clasic tune:  Shine on...",
+      "options": [
+        "...Chrome Fenders",
+        "...You Crazy Diamond",
+        "...Harvest Moon",
+        "...In  The Sunshine"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/King%27s_Park%2C_Harvest_Moon_over_football_field_-_geograph.org.uk_-_1010177.jpg",
+      "imageAttribution": "Chris Downer / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "The  protest march from Philadelphia to Teddy Roosevelts home in 1903 was called this.",
+      "options": [
+        "The March of the Mill Children",
+        "The March of the Veterans",
+        "The March of the Unemployed",
+        "The March of the Suffrajets"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3843/14630240946_b6c5af8559_b.jpg",
+      "imageAttribution": "\"Walk for the Women and Children 07122014 006\" by City of Marietta, GA is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "General Slocum was the name of a person involved in the 1904 fire in New York that resulted in over 1000 deaths.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "A major earthquake struck this city in 1906, killing almost 3,000 people.",
+      "options": [
+        "Taipei",
+        "Wellington",
+        "Tokyo",
+        "San Francisco"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2314/2437746896_c6b700525a_b.jpg",
+      "imageAttribution": "\"San Francisco Conservatory of Flowers\" by leslieak is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The first transcontinental car trip, S.F. to NYC, was made in 1906. How long did it take?",
+      "options": [
+        "52  days",
+        "5 weeks",
+        "2 weeks",
+        "52 hours"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Long_Island_City_New_York_May_2015_panorama_3.jpg",
+      "imageAttribution": "King of Hearts / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "How many miles per gallon did the 1908 Ford Model T get?",
+      "options": [
+        "10-15",
+        "25-30",
+        "20-25",
+        "15-20"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1270/4711798085_365732e697_b.jpg",
+      "imageAttribution": "\"Family in a Ford Model T c1920\" by crackdog is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1908, this caricaturist, regarded as the father of French animation, made the film Fantasmagorie, which is considered the first fully-animated film ever made.",
+      "options": [
+        "André Gill",
+        "None of these",
+        "Emile Cohl",
+        "Patrice de Mac-Mahon"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Emile_Cohl.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Select the year in which these vents took place: Petroleum production began in the Middle East, the Cubs beat the Tigers in the World Series, and the Montreal Wanderers won the Stanley Cup.",
+      "options": [
+        "1924",
+        "1916",
+        "1932",
+        "1908"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "This American shoe company, that offered a job to basketball player Chuck Taylor, was opened  in Malden, Massachusetts in 1908.",
+      "options": [
+        "Nike",
+        "Converse",
+        "Airbound",
+        "Rebound"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6145/6044717910_a5161a9db6_b.jpg",
+      "imageAttribution": "\"Conversations...\" by Rameshng is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This great boxer, known as the Galveston Giant, was the worlds Heavyweight Champion from 1908-1915.",
+      "options": [
+        "Jim Jeffries",
+        "Jim Johnson",
+        "Jack Johnson",
+        "Jack Jeffries"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Jack_Johnson_2014.jpg",
+      "imageAttribution": "\"Jack Johnson 2014\" by Peter Chiapperino: a concert photographer in Lexington, Kentucky is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This German car brand was founded by August Horch in 1909.",
+      "options": [
+        "Opel",
+        "BMW",
+        "Smart",
+        "Audi"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5468/7202986684_02d3c5fab3_b.jpg",
+      "imageAttribution": "\"INSTYLE AND AUDI WOMAN OF STYLE AWARDS\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This Japanese car brand is among the largest automobile producers on the planet. It was founded in 1909 under a slightly different name.",
+      "options": [
+        "Mazda",
+        "Isuzu",
+        "Suzuki",
+        "Nissan"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/179/402690354_a4257b0618_b.jpg",
+      "imageAttribution": "\"Suzuki Hayabusa\" by hamilmarker is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Italian car brand was founded on June 24, 1910 in Milan. Its badge features a red cross and a serpent devouring a human.",
+      "options": [
+        "Lancia",
+        "Fiat",
+        "Ferrari",
+        "Alfa Romeo"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6195/6144505412_996743c40d_b.jpg",
+      "imageAttribution": "\"Alfa Romeo 4C at the Frankfurt Motor Show IAA 2011\" by Autoviva.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The painting Mona Lisa by Leonardo da Vinci was stolen on August 21, 1911.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "This American car make was founded in 1911, and was purchased by General Motors in 1917.",
+      "options": [
+        "Hummer",
+        "Ford",
+        "Chevrolet",
+        "Cadillac"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52454258533_9197ebd464_b.jpg",
+      "imageAttribution": "\"Ohio State Highway Patrol Chevrolet Tahoe\" by Seluryar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Was the year 1912 a leap year?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What year did Mary Phelps Jacobs create the first modern bra after getting mad at her hard bodice? She covered its bones with silk handkerchief and attached it with a couple of cords.",
+      "options": [
+        "1912",
+        "1920",
+        "1925",
+        "1913"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the common between the years 1914, 1918, 1935, 1940, 1941, 1942 and 1943?",
+      "options": [
+        "In these years, there was no Dali Lama.",
+        "In these years no received a Nobel Prize in Literature.",
+        "In these years there, Republican and Democratic Parties each had exactly 50 votes in the US Senate.",
+        "In those years an extra 1second was added to the year to make the solar year correct."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8159/7396832302_e9f104663c_b.jpg",
+      "imageAttribution": "\"elga\" by romana klee is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1915, the great American baseball player of the 1920s, Babe Ruth, hit his first home against which team?",
+      "options": [
+        "The Yankees",
+        "The Red Stockings",
+        "The White Sox",
+        "The Red Sox"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/New_York_Yankees_Stadion_%2822037226108%29.jpg",
+      "imageAttribution": "dronepicr / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "In what year did the color burnt orange get its name?",
+      "options": [
+        "1915",
+        "1920",
+        "1913",
+        "1923"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "This word is Sanskrit for Great Soul, and is used like the title Saint. Some believe that it was first used in 1915 when speaking of Ghandi.",
+      "options": [
+        "Master",
+        "Mahatma",
+        "Mehta",
+        "Mohandas"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7114/7506238944_bb90d2ee49.jpg",
+      "imageAttribution": "\"Mahatma Gandhi\" by VinothChandar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1916 young Antonio Gentile won a $5 prize for an original drawing. The drawing eventually became this.",
+      "options": [
+        "The model for Picassos Lady With Guitar",
+        "The model for Paramount Studios logo",
+        "Mr. Peanut",
+        "The Coca Cola bottle"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7521/15489601554_ea828bc128_b.jpg",
+      "imageAttribution": "\"Giant fiberglass Mr Peanut ('a priceless treasure'), the Big Apple, Colborne, Ontario, Canada\" by gruntzooki is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Los Angeles Earthquake of 1916 caused a 3-day fire.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The first African-American professional baseball player played for Oakland in 1916.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Which company did Clarence Saunders found in 1916?",
+      "options": [
+        "Kentucky Fried Chicken",
+        "The Piggly Wiggly",
+        "Dominos Pizza",
+        "Burger King"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/52/121359709_251d7d3342.jpg",
+      "imageAttribution": "\"Piggly Wiggly Flour Bag\" by afiler is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When was the first major use of tanks in a battle?",
+      "options": [
+        "World War I - Nov 20, 1914",
+        "World War II - 1941",
+        "World War I - Nov 20, 1917",
+        "World War I - Nov 20, 1918"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5510/30976766871_edc51fb846_b.jpg",
+      "imageAttribution": "\"The War of the Nations_WW1_324\" by O Suave Gigante is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "1919 saw the first general, city-wide strike in the USA. It involved about 35,000 workers. In which city did this strike occur?",
+      "options": [
+        "New York, N.Y.",
+        "Chicago, Illinois",
+        "Seattle, Washington",
+        "Memphis, Tennessee"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/108/276890512_14b9327282.jpg",
+      "imageAttribution": "\"3 people making cell phone calls simultaneously, Fremont, Seattle, Washington, USA\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year did Capt. John Alcock and Lt. A.W. Brown make the first nonstop transatlantic flight?",
+      "options": [
+        "1929",
+        "1939",
+        "1909",
+        "1919"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "On January 15, 1919, 21 Bostonians drowned but no water was involved.  How can this be explained?",
+      "options": [
+        "They had influenza so their lungs filled with fluids, drowning them",
+        "They drowned as actors in a play about the Titanic",
+        "They drowned in molasses",
+        "They were drowned in beer"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/The_aristocracy_of_Boston%3B_who_they_are%2C_and_what_they_were-_being_a_history_of_the_business_and_business_men_of_Boston%2C_for_the_last_forty_years_%28IA_aristocracyofbos00wilsrich%29.pdf",
+      "imageAttribution": "Wilson, Thomas L. V / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Museum of Natural Science in Ottawa, Ontario, Canada is said to be haunted by the ghost of the Canadian Prime Minister Sir Wilfrid Laurier, whose body laid there for some time after his death in 1919.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "This German car brand, founded in 1919, is nicknamed Beamer in English.",
+      "options": [
+        "Volkswagen",
+        "BMW",
+        "Opel",
+        "Audi"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/21/29969152_bfdebe90cd.jpg",
+      "imageAttribution": "\"BMW X5\" by Piutus is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This person, who in 1919 became the General Manager of Radio Corporation of America (RCA), claimed  that he was the first person to receive a signal from the sinking Titanic in 1912.",
+      "options": [
+        "Leonhard Dresdorff",
+        "Burr Tilstrom",
+        "Capt. Jonas Bray",
+        "David Sarnoff"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/DavidSarnoff_1922.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Born in Vladivostok, Russia in 1920, this Academy Award-winning actor is best know for playing King Mongkut of Siam 4,626 times onstage. He also reprised the role in the film version of the musical.",
+      "options": [
+        "Telly Savalas",
+        "Yul Brenner",
+        "Lee J. Cobb",
+        "Peter Sellers"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Filmopnamen_The_light_of_the_end_of_the_world_in_Spanje%2C_Bestanddeelnr_923-8617.jpg",
+      "imageAttribution": "\"Filmopnamen The light of the end of the world in Spanje, Bestanddeelnr 923-8617\" by Anefo is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "In 1920 Edward P. Eddie Eagan won the first Olympic boxing gold medal for the USA. In 1932, he won a second gold Olympic medal in which sport?",
+      "options": [
+        "Wrestling",
+        "Bobsledding",
+        "Greco-Roman Wrestling",
+        "The Shot Put"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5094/5432097379_c1bc070705_b.jpg",
+      "imageAttribution": "\"Olympic bobsledding- Sgt. John Napier and teammate Steve Langton\" by expertinfantry is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The first automatic electric traffic light with 3 colors was installed in Detroit, Michigan in what year?",
+      "options": [
+        "1920",
+        "1885",
+        "1850",
+        "1942"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Born Charles Dennis Buchinsky in 1921, this The Dirty Dozen and Rider on the Rain actor was known in Italy as Il Brutto (The Ugly One).",
+      "options": [
+        "Ernest Borgnine",
+        "Telly Savalas",
+        "Charles Bronson",
+        "Donald Pleasence"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6069/6061280407_d8c5e387a4.jpg",
+      "imageAttribution": "\"Charles Bronson y Alfredo Ruiz del Rio en Taiwan\" by ardrmex is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What Oklahoma city saw a race riot that triggered a fire in 1921?",
+      "options": [
+        "Enid",
+        "Ada",
+        "Oklahoma City",
+        "Tulsa"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5227/5621922247_1e89c3e25a_b.jpg",
+      "imageAttribution": "\"Social Media Tulsa Conference\" by Party Aficionado is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where in the USA would you find the place that in 1921 set a North American record for the largest snowfall in a 24-hour period?",
+      "options": [
+        "Alaska",
+        "North Dakota",
+        "Vermont",
+        "Colorado"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/15/68184844_6a11904df0_b.jpg",
+      "imageAttribution": "\"Colorado State Capitol, Denver, Colorado\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what year was the World Series first broadcast on radio?",
+      "options": [
+        "1932",
+        "1912",
+        "1922",
+        "1942"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "This British car make was founded under the name Swallow Sidecar Company in 1922, and is known for its elegant sports cars and luxury saloons.",
+      "options": [
+        "Jaguar",
+        "Bentley",
+        "Rolls-Royce",
+        "Land Rover"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3231/2798354430_575b6722b7_b.jpg",
+      "imageAttribution": "\"Jaguar XK150\" by pyntofmyld is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This modern amphitheatre, officially opened in 1922, on the site of a natural amphitheatre formerly known as the Daisy Dell, is used primarily for music performances.",
+      "options": [
+        "Hollywood Bowl",
+        "Red Rocks",
+        "None of these",
+        "Isirium"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Hollywood_bowl_and_sign.jpg",
+      "imageAttribution": "Matthew Field, http://www.photography.mattfield.com / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "This novel written by German author Herman Hesse was published in 1922.",
+      "options": [
+        "Nirvana",
+        "Siddhartha",
+        "Sartaka",
+        "Samsara"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

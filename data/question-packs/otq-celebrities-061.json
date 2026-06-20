@@ -1,0 +1,666 @@
+{
+  "id": "otq-celebrities-061",
+  "title": "Celebrities — Pack 61",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "Which song by Iron Maiden contains the following lyrics ...at 5 oclock they take me to the gallows pole, the sands of time for me are running low...?",
+      "options": [
+        "Wrathchild",
+        "Flash of the Blade",
+        "Still Life",
+        "Hallowed be Thy Name"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51649014853_f72fdfc3bb_b.jpg",
+      "imageAttribution": "\"Hallowed be thy name\" by Marcus Grbac is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which song by Linkin Park do these lyrics belong to? And I/ Just wish that it didnt feel like there was something I missed And I/ Take back all things that I said to you.",
+      "options": [
+        "By Myself",
+        "My December",
+        "Valentines Day",
+        "Faint"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/My_Thai%2C_Wade_Lane%2C_Leeds_%2818th_December_2022%29.jpg",
+      "imageAttribution": "Mtaylor848 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which song by Styx contains this line: Well I’m so tired of losing- I got nothing to do and all day to do it.?",
+      "options": [
+        "Too Much Time on My Hands",
+        "So Tired",
+        "Nothing to Do",
+        "The Loser"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Too_Much_Alone_%28Hutchinson%2C_1890%29.pdf",
+      "imageAttribution": "Charlotte Riddell / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which song by System of a Down contains the following lines: Banana banana banana banana terracotta banana terracotta terracotta pie! Banana banana banana banana terracotta banana terracotta terracotta pie!?",
+      "options": [
+        "B.Y.O. B",
+        "Vicinity of Obscenity",
+        "Radio/Video",
+        "Shes Like Heroin"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7181/6906820829_d9d45e1217_b.jpg",
+      "imageAttribution": "\"Vicinity of obscenity in your eyes\" by sdaponte is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which song by pop-rock band Hootie and the Blowfish opens with the following lines: Tomorrow used to be a day away Now love is gone and youre into someone far away. I never thought the day would come When I would see his hand, not mine, holding onto yours because I could not find the time. Now I cant deny?",
+      "options": [
+        "Innocence",
+        "Only Wanna Be With You",
+        "Goodbye",
+        "Only Lonely"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/The_Unspoken_Goodbye_%2821Sept09%2C_J132178%2C_copy_A%29.webm",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which song by rock band Evanescence opens with these lines: Give me a reason to believe that youre gone I see your shadow so I know theyre all wrong?",
+      "options": [
+        "October",
+        "So Close",
+        "Even in Death",
+        "Anywhere"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which song by rock band Styx contains the following lyrics: Sad story, old story Bring out the band Another divorce just a few hundred grand?",
+      "options": [
+        "Half-Penny, Two-Penny",
+        "Another Divorce",
+        "Sad Story",
+        "Bring Out the Band"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4109/4992770058_777db1e67e_b.jpg",
+      "imageAttribution": "\"MEDFLAG 2010, Chaplains Outreach, Kinshasa, Democratic Republic of Congo, September 2010\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which song composed by Charlie Chaplin was covered by Nat King Cole?",
+      "options": [
+        "Let There Be Love",
+        "Paradise",
+        "Smile",
+        "Poinciana"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+      "imageAttribution": "Leonardo da Vinci / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which song from the debut album of Evanescence includes these lyrics: I know I can stop the pain, if I will it all away?",
+      "options": [
+        "Bring Me to Life",
+        "Breath No More",
+        "Lies",
+        "Whisper"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5182/5766506970_64806a7180_b.jpg",
+      "imageAttribution": "\"Girls Whispering\" by Kevin Shorter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which song on Hootie and the Blowfishs debut album contains these lines: P.E.s coming is all I gotta say Wanna turn and run away Theyre just telling you how they see it Right or wrong they dont care, you wish that they would quit?",
+      "options": [
+        "Only Wanna be with you",
+        "Drowning",
+        "Only Lonely",
+        "Time"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8379/8527527570_34f3fbe92a_b.jpg",
+      "imageAttribution": "\"Drowning in Social Media\" by mkhmarketing is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which song released by rock band Evanescence contains these lines: I want to heal you, I want to save you from the dark.",
+      "options": [
+        "Anywhere",
+        "Give Unto Me",
+        "Understanding",
+        "Before the dawn"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4219/34524841640_2b22e5ee3a_b.jpg",
+      "imageAttribution": "\"Israel-06799 - Jesus Christ Conquers\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which song, recorded by Evanescence begins with these lyrics: I cant run anymore, I fall before you, Here I am, I have nothing left?",
+      "options": [
+        "Solitude",
+        "Forgive me",
+        "October",
+        "Whisper"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7011/6817100979_e1b9b25a0d_b.jpg",
+      "imageAttribution": "\"Hot Sulphur Springs -- Bridge: October ( 3 views )\" by Loco Steve is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which song, written by guitarist Mark Bryan, contains the following lyrics: Another reason to doubt me Another teardrop falls Can’t wait for a friend when loneliness calls Another kiss in the basement Pour salt on my tongue?",
+      "options": [
+        "Only Lonely",
+        "Time",
+        "Earth Stopped Cold at Dawn",
+        "Only Wanna Be With You"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Red_dawn_1984_movie_start_of_ww3.PNG",
+      "imageAttribution": "Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which state was American actress and singer Hilary Duff born in?",
+      "options": [
+        "New York",
+        "Kansas",
+        "California",
+        "Texas"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/University_of_North_Texas_September_2015_40_%28pedestrian_bridge%29.jpg",
+      "imageAttribution": "Michael Barera / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which statement about Burt Young is true?",
+      "options": [
+        "Burt played the town drunk in Gunsmoke.",
+        "Burt played William Conrads assistant in Cannon.",
+        "Burt played the driver in Hart to Hart.",
+        "Burt played Robert Blakes brother in Baretta."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement about Emmy-winning American actor William H. Macy is true?",
+      "options": [
+        "He played in The Lost World: Jurassic Park",
+        "He had a role in the first Jurassic Park movie.",
+        "He was in Jurassic Park III.",
+        "He was never in a Jurassic Park movie."
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement about Flip Wilson is untrue?",
+      "options": [
+        "Flips wives were named Peaches and Tuanchai.",
+        "Flips last album was an album of songs he performed.",
+        "Flip quit show business to take care of his kids.",
+        "Flip joined the US Air Force at the age of 16."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/The_Evangelical_Roots_of_Rock_n%E2%80%99_Roll.pdf",
+      "imageAttribution": "Clay Motley / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Which statement about James Brown is untrue?",
+      "options": [
+        "Brown has never had a number one song on The Billboard Hot 100.",
+        "Browns eyebrows are tattoos.",
+        "Brown was once a minor league baseball player.",
+        "Brown has sold more albums, singles, and CDs than Elvis Presley."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement about Lenny Bruce is correct?",
+      "options": [
+        "Lenny was married and divorced twice.",
+        "Lenny Bruce was married to a woman, Honey Harlow, who was a stripper.",
+        "Lenny Bruce was never legally married.",
+        "Lenny Bruce was married four times and  divorced three times."
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Interview_with_former_LCDR_Allan_Adeeb%2C_MC%2C_USN%2C_flight_surgeon%2C_pilot%2C_and_senior_medical_officer_of_USS_Oriskany._%28IA_AdeebAllan%29.pdf",
+      "imageAttribution": "U.S. Navy. Bureau of Medicine and Surgery / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which statement about Lenny Bruce is incorrect?",
+      "options": [
+        "Lennys autobiography was titled How to Talk Dirty and Influence People.",
+        "Lennys last years were his most successful years as a comic.",
+        "Lenny died of a drug overdose in Hollywood in 1966.",
+        "Lennys last years were filled with increasing use of narcotics."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement about Leonard Nimoy is untrue?",
+      "options": [
+        "Leonard Nimoy is the only Star trek cast member to be in every episode.",
+        "Leonard Nimoy has an honorary doctorate.",
+        "Both William Shatner and Leonard Nimoy have been married 4 times.",
+        "Shatner and Nimoy are both vegetarians."
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement about Redd Foxx is untrue?",
+      "options": [
+        "In the 40s and 50s Redd engaged in illegal activities including draft dodging.",
+        "Redd was one of the first comedians to use relationship humor in his  act.",
+        "Redd took his last name from baseball star Jimmy Foxx.",
+        "Redd first gained comedic fame with his very raunchy stand-up."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement about Richard Dreyfuss is false?",
+      "options": [
+        "Dreyfus quit movies in 2004.",
+        "Dreyfus is a Civil War enactor.",
+        "Richard Dreyfuss says the line This is no boating accident.",
+        "Dreyfus is the only major actor to appear in films by both Spielberg and George Lucas."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Richard_Dreyfuss_Cannes_2013.jpg",
+      "imageAttribution": "\"Richard Dreyfuss Cannes 2013\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which statement about Shari Lewis  father, Abe Hurwitz is true?",
+      "options": [
+        "He was in the music business as a private music teacher.",
+        "He was a Professor of Mathematics.",
+        "He was a New York City music teacher.",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Johann_Sch%C3%B6ner%2C_professor_of_mathematics_at_Nuremberg%2C_a_reproduction_of_his_globe_of_1523_%28IA_cu31924095914861%29.pdf",
+      "imageAttribution": "Schöner, Johann, 1477-1547\nSchöner, Johann, 1477-1547. De Nvper ... repertis Insulis / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which statement about Sharis mother, Ann Ritz Hurwitz is true?",
+      "options": [
+        "She did not work but devoted herself completely to bringing up her children.",
+        "She was a teacher of special education classes in New York.",
+        "She was the supervisor of music education for the New York public schools.",
+        "She was a professional singer."
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Manual_of_patriotism%2C_for_use_in_the_public_schools_of_the_state_of_New_York_%28IA_manualofpatrioti00ski%29.pdf",
+      "imageAttribution": "Skinner, Charles Rufus, 1844-1928 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which statement about William Shatner is false?",
+      "options": [
+        "Shatner is a vegetarian.",
+        "Shatner has never done his own stunts in a movie.",
+        "Shatners rendition of Lucy in the Sky with Diamonds was voted the worst rendition of a Beatles song (2003).",
+        "Shatner recorded a spoken version of Hey Mr. Tambourine Man."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement about comedian Lenny Bruce is true?",
+      "options": [
+        "Lenny and his wife Honey adopted one child, named Kitty.",
+        "Lenny and his wife Honey had no children.",
+        "Lenny and his wife Honey had three children named: Kitty Bruce, Holly Bruce, and  Lawrence Bruce.",
+        "Lenny and his wife Honey had one  daughter, Kitty Bruce."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement best describes Shari Lewis work as children’s entertainer?",
+      "options": [
+        "She wrote 60 books for children (and parents), recorded over 20 albums for children and adults and won a Peabody Award.",
+        "Her beloved show Lamb Chops Playhouse won her a Peabody Award and an Emmy.",
+        "She wrote 20 childrens books, recorded 15 albums for children and won three Peabody Awards.",
+        "She participated in several TV shows for children but never had a special one of her own."
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Shari_lewis_1960.JPG",
+      "imageAttribution": "Ford Motor Company (show sponsor).  Ford used their advertising agency, J. Walter Thompson, to distribute the photos / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which statement best describes Steve Allens personal life?",
+      "options": [
+        "He was never married and had no children.",
+        "His first marriage lasted less than 10 years but his second was a 46-year one.",
+        "He was happily married to the same woman for almost 58 years.",
+        "He was married six times, each ending in divorce."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement concerning Don Cheadle is untrue?",
+      "options": [
+        "Don Cheadle began his career as a dancer.",
+        "Don Cheadle used to work as a stand-up comic.",
+        "Don Cheadle is an expert at Go.",
+        "Don Cheadle plays the piano."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement concerning Jerry Seinfelds education is true?",
+      "options": [
+        "He attended Oswego College  in upstate New York and transferred to Queens College in New York City. He graduated from Queens College.",
+        "He got his B.A. degree from Oswego College in upstate New York in psychology.",
+        "He attended Long Island University but graduated from Queens College in 1976.",
+        "He attended  and graduated from Long Island University with a degree in 1976."
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/79/211273179_88d8863c4c_b.jpg",
+      "imageAttribution": "\"Jerry Seinfeld & me\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which statement concerning Lenny Bruce is incorrect?",
+      "options": [
+        "Lenny wrote a burlesque film in 1954.",
+        "Lenny recorded his first two albums at his own expense.",
+        "Lenny was a close friend of Frank Zappa and Phil Spector.",
+        "Lenny wrote a childrens film."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement describes the Meisner Technique?",
+      "options": [
+        "Acting begins when the actor is able to use his own lines, not those of the author.",
+        "Acting is the ability to attract. An actor is an attractor.",
+        "Acting must begin with voice warm-up and concentration techniques.",
+        "Acting is the ability to live truthfully under imaginary circumstances."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement is  true about Lenny Bruce?",
+      "options": [
+        "He was born Leonard Bruce Fried in The Bronx, New York.",
+        "He was born Leonard Alfred Friedman in Brooklyn, New York.",
+        "He was born Bruce Alfred Scheidermann in Babylon, Long Island, NY.",
+        "He was born Leonard Alfred Schneider in Mineola, Long Island, NY."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement is incorrect about Luciana Pedraza, Robert Duvalls fourth wife?",
+      "options": [
+        "She is over 40 years younger than he is.",
+        "She was the writer and director of the movie Portrait of Billy Joe.",
+        "She and Robert are avid Tango dancers.",
+        "She was born in Verz Cruz, Mexico."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement is true about Burt Youngs acting education?",
+      "options": [
+        "Burt studied with Lee Strassberg at The Actors Studio.",
+        "Burt studied drama with Uta Hagen.",
+        "Burt studied drama at Temple University in Philadelphia.",
+        "Burt is a self-taught actor."
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement is true about Don Rickles personal life?",
+      "options": [
+        "He has been married to one woman for many years.",
+        "He has no children.",
+        "He has never been married.",
+        "He has been married three times."
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Image_from_page_188_of_%22The_pink_fairy_book%22_%281897%29.jpg",
+      "imageAttribution": "\"Image from page 188 of 'The pink fairy book' (1897)\" by Internet Archive Book Images is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en. (CC0)"
+    },
+    {
+      "question": "Which statement is true about Keanu Reeves first-born daughter, Ava?",
+      "options": [
+        "She committed suicide",
+        "She was stillborn.",
+        "She was killed in a car crash.",
+        "She died from leukemia."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/55/129626585_de95603733_b.jpg",
+      "imageAttribution": "\"Bird on a Wire\" by Andreas Kollegger is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which statement is true about Mark Margolis drama training?",
+      "options": [
+        "He studied with Uta Hagen and Stanford Meisner.",
+        "He studied with Stella Adler and The Actors Studio.",
+        "He studied with the Royal Vic Shakespearean Company.",
+        "He studied drama at Northwestern University and the Screen Guild Playhouse in Los Angeles."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement is true about Rupert Jee?",
+      "options": [
+        "He was born and raised in China and entered the USA as an adult in 1970.",
+        "He was born and raised in the USA.",
+        "He was born and raised in China and entered the USA in 1980.",
+        "He was born in China and raised in New Jersey."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3746/32999879171_ca21418912_b.jpg",
+      "imageAttribution": "\"President of the United States Donald J. Trump at CPAC 2017 February 24th 2017 by Michael Vadon\" by Michael Vadon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which statement is true about Rupert Jees education?",
+      "options": [
+        "He has a B.A. in Economics",
+        "He has a B.F.A. in Drama",
+        "He has a teaching degree from The University of Fujian in China",
+        "He has an M.S. in Biology"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2122/2499646079_d42f458b95_b.jpg",
+      "imageAttribution": "\"Jim Moran _ Congressman from Virginia\" by Kathleen Tyler Conklin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which statement is untrue about  Don Cheadle?",
+      "options": [
+        "He was in  a spinoff of TVs The Golden Girls.",
+        "He played a politician in The Golden Palace.",
+        "He played a criminal in Rush Hour 2.",
+        "He played Sammy Davis, Jr. in a movie."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement is untrue about Gregory Peck?",
+      "options": [
+        "He never appeared in an anti-war movie.",
+        "Like todays stars, he owned his own production company.",
+        "He was an opponent of nuclear weapons.",
+        "He was an opponent of gun control."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/33777389338_22ebae160a_b.jpg",
+      "imageAttribution": "\"Barack Obama (2009-17) - National Portrait Gallery in Washington DC\" by Ross Dunn is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which statement is untrue about Mark Margolis?",
+      "options": [
+        "His wife, Jacqueline Margolis, is an actress.",
+        "His daughter, Jennifer Margolis, is an actress.",
+        "His son, Morgan H. Margolis, is also an actor.",
+        "His son, Morgan H. Margolis, became the manager of the Los Angeles branch of the Knitting Factory, a music venue."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement is untrue about Peter Riegert?",
+      "options": [
+        "He is a former eighth-grade teacher.",
+        "In his first show business role he portrayed Chico Marx.",
+        "He was nominated for a Tony Award for his role in Chicago.",
+        "He lived with Bette Midler during the 1970s."
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Planning_ahead-_Notes_for_the_planning_and_policy_community_-_USACE-p16021coll8-32.pdf",
+      "imageAttribution": "United States. Army. Corps of Engineers / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which statement is untrue about Sidney Poitier?",
+      "options": [
+        "When he was 16, he moved to new York to study acting.",
+        "While a drama student, Poitier was once the understudy for Harry Belafonte.",
+        "Poitier worked as a janitor in The American Negro Theater in exchange for drama lessons.",
+        "Poitier came to the USA after graduating from High School in the Bahamas."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement regarding Redd Foxx is false?",
+      "options": [
+        "The IRS seized his house and jewelry in a raid in 1989.",
+        "The original choice for Fred Sanford was Clevon Little.",
+        "Redd made a comeback in 1991.",
+        "Redd has a star on the L.A. Walk of Fame."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement regarding Richard Dreyfuss is false?",
+      "options": [
+        "Moon Over Parador starring Dreyfuss was not set in Mexico.",
+        "Dreyfuss was a conscientious objector during the Vietnam War.",
+        "Dreyfuss never appeared in a movie set in Canada.",
+        "Dreyfuss was only 30 when he first won the Oscar for Best Actor."
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement, concerning the awards and honors received by Duke Ellington, is true?",
+      "options": [
+        "He was awarded the Legion of Honor by France in 1973",
+        "He was awarded the Presidential Medal of Freedom",
+        "A 22 cent commemorative stamp with his name and picture was issued in 1986",
+        "All of these are true"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4880/45965542102_992134bbbd_b.jpg",
+      "imageAttribution": "\"All The Stories Are True\" by #rallebuzz is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which television and movie actor has a child named Thyme?",
+      "options": [
+        "Patrick Dempsey",
+        "Kevin Bacon",
+        "Bruce Willis",
+        "Isiah Washington"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Isiah_Thomas_2007_%28cropped%29.jpg",
+      "imageAttribution": "\"Isiah Thomas 2007 (cropped)\" by Keith Allison is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

@@ -1,0 +1,646 @@
+{
+  "id": "otq-animals-008",
+  "title": "Animals — Pack 8",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "Hyenas are most closely related to what creatures?",
+      "options": [
+        "Badger",
+        "Bears",
+        "Cats",
+        "Mongoose"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6076/6113151887_b452eb511e_b.jpg",
+      "imageAttribution": "\"Central Park Zoo: Mongoose\" by allisonmeier is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Hyenas are only found in Africa.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Hyenas were domesticated and eaten in ancient Egypt.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "If a cat pushes its face against your head, this means what?",
+      "options": [
+        "Impatience",
+        "Submission",
+        "Acceptance",
+        "Aggression"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/DDG-125_acceptance_trials.jpg",
+      "imageAttribution": "United States Navy/Huntington Ingalls Industries / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "If attacked by a shark it is recommended that you punch the shark in the nose.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "If the ears of a chinchilla turn red, it is a sign of this condition.",
+      "options": [
+        "It is pregnant.",
+        "The animal is in heat.",
+        "The animal is disturbed or angry.",
+        "Overheating"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Hyperthermia_and_Hypothermia_oct2021.png",
+      "imageAttribution": "Kayra Kaya / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "If you happen to be near a big cat (e.g. lion, tiger, lynx) that seems to be about to attack you, which of the following shouldn’t you do in any case?",
+      "options": [
+        "Scream and shout",
+        "Try to look larger than you really are",
+        "Turn back and run",
+        "Stare at its eyes"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Switzerland-01842_-_Looking_Back_on_approach_to_Turn_-2_%2822112321119%29.jpg",
+      "imageAttribution": "Dennis G. Jarvis / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "In Asian folklore the rhinoceros would stomp out fires in the jungle.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Europe goldfish were first introduced to what country?",
+      "options": [
+        "France",
+        "England",
+        "Italy",
+        "Portugal"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Mask_Diabo_of_Portugal_used_on_folk_fest_and_rituals.jpg",
+      "imageAttribution": "Wilfredor / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "In Europe, the European Beaver (Castor fiber) was almost wiped out. It was driven to near extinction because of its fur and its scent gland that was used for medicinal purposes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Herman Melvilles Moby-Dick, the leading character Ahab, consumed with the desire for revenge for his lost leg, mindlessly pursues a whale nicknamed Moby Dick. What type of whale is Moby Dick, according to the book?",
+      "options": [
+        "Sperm whale",
+        "Baleen whale",
+        "Blue whale",
+        "Humpback whale"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7045/6793446294_8582785861_b.jpg",
+      "imageAttribution": "\"The Sperm Whale Stone\" by Simaron is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In Islamic history, 570 A.D. was The Year of the Elephant. Which of these happened in that year?",
+      "options": [
+        "The Qur’an was written in book form",
+        "Muhammad received his first revelation",
+        "Muhammad was born",
+        "Muhammad became ill and died"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8307/7833460866_1e001b8c47_b.jpg",
+      "imageAttribution": "\"Sawar Muhammad Hussain Shaheed Nishan e Haider - Battle Account\" by meemainseen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Toronto, Canada the raccoon has become a great urban pest, only exceeded by the Gray Squirrel.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "In cetaceans, the species identification “rorqual” comes from the Norwegian word “rorhval” which means “furrow.” These furrows are obvious on all rorqual whales. Which of the following is not a rorqual whale?",
+      "options": [
+        "Beluga whale",
+        "Sei whale",
+        "Bryde’s whale",
+        "Minke whale"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/28/65889649_da2a09a760_b.jpg",
+      "imageAttribution": "\"Beluga Whale\" by Mike Johnston is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In jaguars society only male animals hunt while females look after the cubs.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "In marine science, ichthyology, branch of zoology closely related to marine biology and oceanography, is the study of what?",
+      "options": [
+        "Microscopic marine life",
+        "Fish",
+        "Marine mammals",
+        "Marine plant life"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Oweston_sting_fish_for_sale_at_Tsukiji_Fishmarket%2C_Tokyo-30.jpg",
+      "imageAttribution": "MichaelMaggs / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In nature adult jaguars are apex predators in the food chain. What does this mean?",
+      "options": [
+        "They are not preyed on by other predators.",
+        "They feed only on other predators.",
+        "They do not hunt on other predators.",
+        "Besides hunting they also feed on plants."
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Lotka_Volterra_dynamics-ru.svg",
+      "imageAttribution": "Alexei Kopylov / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In nature, chinchillas can be found in only one color. Which one is it?",
+      "options": [
+        "Grey",
+        "Black",
+        "Brown",
+        "Beige"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Grey_crowned_crane_%28Balearica_regulorum_gibbericeps%29_head_2.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In the 17th century a ban was placed on eating meat during lent but the beaver meat was not included in that ban.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the 1930s movie King Kong, the giant ape battles a pterodactyl.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the 1980s, who voiced the character of Dino, the pet dinosaur in the animated series The Flintstones?",
+      "options": [
+        "Frank Welker",
+        "Mel Blanc",
+        "Jean Vander Pyl",
+        "Alan Reed"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Mel_Blanc_4-15-05.JPG",
+      "imageAttribution": "\"Mel Blanc 4-15-05\" by Robert A. Estremo is licensed under CC BY-SA 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.5/. (BY-SA)"
+    },
+    {
+      "question": "In the book Jurassic Park, the fictional island Isla Nublar, where recreated dinosaur species live, is situated in which part of the world?",
+      "options": [
+        "Near Costa Rica",
+        "Near Japan",
+        "Near Chile",
+        "Near Spain"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Capuchin_Costa_Rica.jpg",
+      "imageAttribution": "\"Capuchin Costa Rica\" by David M. Jensen (Storkk) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In the cartoon Dinosaucers, Bronto Thunder is what kind of dinosaur?",
+      "options": [
+        "An evolved Apatosaurus",
+        "An evolved Stegosaurus",
+        "An evolved Archaeopteryx",
+        "An evolved Triceratops"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/The_origin_and_evolution_of_life%2C_on_the_theory_of_action%2C_reaction_and_interaction_of_energy_%281917%29_%2814743165866%29.jpg",
+      "imageAttribution": "Internet Archive Book Images / Wikimedia Commons (No restrictions)"
+    },
+    {
+      "question": "In the scientific classification of animals, what does the term Dinosauria signify?",
+      "options": [
+        "A family",
+        "A superorder",
+        "A genus",
+        "A kingdom"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Round-backed_Millipedes_%28Superorder_Juliformia%29.jpg",
+      "imageAttribution": "Wildreturn / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "In the winter, many turtles enter a dormant state called torpor which resembles hibernation .",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "In what European city is the popular bronze statue Capitoline Wolf located?",
+      "options": [
+        "Madrid",
+        "Paris",
+        "London",
+        "Rome"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Rome_%28Italy%29%2C_Piazza_della_Rotonda%2C_Hub_of_a_Coach_--_2013_--_10.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In what European country did the Rough Collie dog breed originate?",
+      "options": [
+        "Scotland",
+        "Germany",
+        "Ireland",
+        "France"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3199/2536398784_f02cebfb35_b.jpg",
+      "imageAttribution": "\"Nature (Scotland)\" by orgthingy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what Latin American country did the Chihuahua dog breed originate?",
+      "options": [
+        "Mexico",
+        "Cuba",
+        "Guatemala",
+        "Nicaragua"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8147/7176065195_0c814342a8_b.jpg",
+      "imageAttribution": "\"World Naked Bike Ride (Mexico City) 59\" by Carl Campbell is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what color does the Pekingese dog breed come?",
+      "options": [
+        "Light gold",
+        "White",
+        "Black",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what country did the American Akita dog breed originate?",
+      "options": [
+        "Canada",
+        "Japan",
+        "China",
+        "United States"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7428/11509008454_6f3d7f000b_b.jpg",
+      "imageAttribution": "\"Tokyo, Japan\" by Atif Johari is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what country was the goldfish first domesticated?",
+      "options": [
+        "Egypt",
+        "China",
+        "Japan",
+        "India"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3275/2930064710_9b521bc06d.jpg",
+      "imageAttribution": "\"China - Great Wall\" by iNathan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what geographical area is the Rock monitor lizard, or Legavaan, found?",
+      "options": [
+        "South America",
+        "New Guinea",
+        "Australia",
+        "Africa"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5515/10677199886_146792d40f_b.jpg",
+      "imageAttribution": "\"Satellite Captures Eclipse Passing Over Africa\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what geographical region can you find the Paradise Flying Snake, also called Paradise Tree Snake?",
+      "options": [
+        "Central and South America",
+        "North America",
+        "Australia",
+        "Asia"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3861/14426976189_c38ec3da6b_b.jpg",
+      "imageAttribution": "\"Sony #A7s High ISO 6400 Test #HK #HongKong #Asia #Cityscape #City #VictoriaHarbour #Harbour #prosperity #skyline\" by Studio Incendo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what northern country did the Siberian Husky dog breed originate?",
+      "options": [
+        "Norway",
+        "Finland",
+        "Russia",
+        "Alaska, USA"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7498/29580038603_815e0c7f87_b.jpg",
+      "imageAttribution": "\"Autumn, Moscow, Russia\" by Lex Kravetski is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what novel one of the main characters is a white whale hunted by a whaling ship?",
+      "options": [
+        "North Against South",
+        "Moby-Dick",
+        "Twenty Thousand Leagues Under the Sea",
+        "The Purchase of the North Pole"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6082/6076106036_a9b9bf7e70_b.jpg",
+      "imageAttribution": "\"Moby Dick's more sedate cousin\" by harald18 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what ocean can the 50 species of Exocoetidae, also known as flying fish, be found?",
+      "options": [
+        "Atlantic ocean",
+        "All of these",
+        "Indian ocean",
+        "Pacific ocean"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what part of their body do Tasmanian devils store body fat?",
+      "options": [
+        "Abdomen",
+        "Neck",
+        "Tail",
+        "Back"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2/3894005_2f3e64fa6f_b.jpg",
+      "imageAttribution": "\"question mark tail - cupcake cat\" by bnilsen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what places does the nocturnal Aye-aye sleep during the daytime?",
+      "options": [
+        "On a branch, covering its body with a big leaf",
+        "Hanging from a branch.",
+        "On trees",
+        "In holes in the ground"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Trees_in_fog_on_the_northern_side_of_Loch_Tay%2C_Scottish_Highlands%2C_Scotland.jpg",
+      "imageAttribution": "Michal Klajban / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In which European country did the Dalmatian dog breed originate?",
+      "options": [
+        "Croatia",
+        "Netherlands",
+        "Italy",
+        "Denmark"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3368/3481600301_dd603acdfa_b.jpg",
+      "imageAttribution": "\"Croatia\" by Marko D Photography is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which country is the Gohongaze Starfish considered an edible delicacy?",
+      "options": [
+        "China",
+        "Italy",
+        "New Zealand",
+        "Japan"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7428/11509008454_6f3d7f000b_b.jpg",
+      "imageAttribution": "\"Tokyo, Japan\" by Atif Johari is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which country is the grizzly bear listed as a threatened species?",
+      "options": [
+        "U.S.",
+        "Germany",
+        "Canada",
+        "Sweden"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4012/4567209763_e2570b8b4a_b.jpg",
+      "imageAttribution": "\"U.S. Army Medical Research Unit - Improving malaria diagnostics, Kisumu, Kenya 05-2010\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of the following states will you not find the mudpuppy?",
+      "options": [
+        "Texas",
+        "Indiana",
+        "Kentucky",
+        "Ohio"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/University_of_North_Texas_September_2015_40_%28pedestrian_bridge%29.jpg",
+      "imageAttribution": "Michael Barera / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In which of these African environments are hyenas NOT found?",
+      "options": [
+        "Desert",
+        "Forests",
+        "Mountains",
+        "Grasslands"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3260/2627275724_98e3325a4d_b.jpg",
+      "imageAttribution": "\"Desert\" by Herkie is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which of these studies are chinchillas used as animal models?",
+      "options": [
+        "Studies of vocalization",
+        "Eyesight studies",
+        "Studies of the auditory system",
+        "Studies of the reproductive system"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Configurations_of_auditory_cortical_organization_in_humans_and_non-human_primate_Fnsys-07-00011-g003.jpg",
+      "imageAttribution": "Simon Baumann, Christopher I. Petkov and Timothy D. Griffiths / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Indoor cats tend to live longer.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Is dolphins sense of hearing superior to that of humans?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it believed that Smilodon was a social animal?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that goldfish only have a 3-second memory?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is soil pollution one of the biggest threats to earthworms?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is the Giant Panda an endangered species?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

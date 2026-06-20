@@ -1,0 +1,708 @@
+{
+  "id": "scifi-star-trek",
+  "title": "Star Trek",
+  "description": "50 questions covering Starfleet captains, alien species and technology across the Star Trek franchise. Images: CC-licensed photos via Wikimedia Commons/Openverse where available.",
+  "category": "Movies & TV",
+  "subcategory": "Sci-Fi Franchises",
+  "theme": "Star Trek",
+  "questions": [
+    {
+      "question": "Who is the captain of the USS Enterprise in the original Star Trek series?",
+      "options": [
+        "Benjamin Sisko",
+        "Kathryn Janeway",
+        "James T. Kirk",
+        "Jean-Luc Picard"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4013/4658982704_1cd132f682_b.jpg",
+      "imageAttribution": "\"Mr. Spock vs. James T. Kirk (151/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the Vulcan greeting accompanied by a split-fingered hand gesture?",
+      "options": [
+        "Resistance is futile",
+        "Live long and prosper",
+        "Engage",
+        "Make it so"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8705/28467360901_27eded84ca_b.jpg",
+      "imageAttribution": "\"Live Long And Prosper - LLAP\" by brenkee is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "question": "Who is the half-Vulcan, half-human science officer of the original Enterprise?",
+      "options": [
+        "Data",
+        "Spock",
+        "Worf",
+        "Tuvok"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4013/4658982704_1cd132f682_b.jpg",
+      "imageAttribution": "\"Mr. Spock vs. James T. Kirk (151/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which captain commands the USS Enterprise-D in 'Star Trek: The Next Generation'?",
+      "options": [
+        "Jean-Luc Picard",
+        "Christopher Pike",
+        "James T. Kirk",
+        "William Riker"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4140/4816480169_2bd3a315a6_b.jpg",
+      "imageAttribution": "\"Lieutenant Jean-Luc Picard vs. Lieutenant Thomas Riker (202/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of the android officer who serves on the Enterprise-D?",
+      "options": [
+        "Spock",
+        "Seven of Nine",
+        "Data",
+        "The Doctor"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Data_ST.jpg",
+      "imageAttribution": "Glenn Cote Brent Spiner.jpg: Grcote\nderivative work: El Carlos (talk) / Wikimedia Commons (GFDL)"
+    },
+    {
+      "question": "Which alien race is known for cybernetically assimilating other species into a hive mind?",
+      "options": [
+        "The Romulans",
+        "The Klingons",
+        "The Borg",
+        "The Ferengi"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Borg_dockingstation.jpg",
+      "imageAttribution": "Marcin Wichary / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What is the common catchphrase associated with the Borg?",
+      "options": [
+        "Make it so",
+        "Live long and prosper",
+        "Engage",
+        "Resistance is futile"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Resistance_is_futile_-_geograph.org.uk_-_387260.jpg",
+      "imageAttribution": "Richard Webb / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Which species is known for its warrior culture and forehead ridges?",
+      "options": [
+        "Romulans",
+        "Andorians",
+        "Klingons",
+        "Vulcans"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Actors_in_klingon_costumes_raise_cups_on_table.jpg",
+      "imageAttribution": "Guy F. Wicke / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What is the name of the space station at the center of 'Star Trek: Deep Space Nine'?",
+      "options": [
+        "Starbase 1",
+        "Deep Space Nine",
+        "Regula I",
+        "Spacedock"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Deep_Space_Nine_filming_model_-_Star_Trek_-_Exploring_New_Worlds_Exhibit_at_the_Henry_Ford_Museum%2C_Dearborn%2C_Michigan.jpg",
+      "imageAttribution": "Joe Ross / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Who is the captain of the USS Voyager?",
+      "options": [
+        "James T. Kirk",
+        "Benjamin Sisko",
+        "Jean-Luc Picard",
+        "Kathryn Janeway"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4024/4239911090_a58658cb8f_b.jpg",
+      "imageAttribution": "\"relic pre-2007 kathryn janeway hair o.O\" by inacentaurdump is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which character on Voyager is a former Borg drone who rejoins humanity?",
+      "options": [
+        "Kes",
+        "Seven of Nine",
+        "B'Elanna Torres",
+        "Tuvok"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2769/4126999348_c2389a07b5_b.jpg",
+      "imageAttribution": "\"[Dragon*Con 2009] Seven of Nine from Star Trek Voyager\" by Rob Speed is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is the founding governing body of planets, including Earth, in Star Trek?",
+      "options": [
+        "The Dominion",
+        "The Klingon Empire",
+        "The United Federation of Planets",
+        "The Romulan Star Empire"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/947/28430232838_c50622916b_b.jpg",
+      "imageAttribution": "\"Captain Kirk (Starfleet Officer - United Federation of Planets - Star Trek)\" by Gamma Man is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of Captain Kirk's iconic starship?",
+      "options": [
+        "USS Defiant",
+        "USS Discovery",
+        "USS Enterprise",
+        "USS Voyager"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8515/8389766696_1d49a7ba54_b.jpg",
+      "imageAttribution": "\"USS Enterprise-D On The Star Trek Christmas Tree 2012\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which officer on the original Enterprise is the chief medical officer known for saying 'He's dead, Jim'?",
+      "options": [
+        "Spock",
+        "Leonard McCoy",
+        "Sulu",
+        "Scotty"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4020/4265409236_fcd99acf96_b.jpg",
+      "imageAttribution": "\"Dr. Hank McCoy vs. Dr. Leonard McCoy (11/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Who is the chief engineer of the original USS Enterprise, often called 'Scotty'?",
+      "options": [
+        "Hikaru Sulu",
+        "Pavel Chekov",
+        "Montgomery Scott",
+        "Leonard McCoy"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1362/4732353866_0501653e48_b.jpg",
+      "imageAttribution": "\"Montgomery Scott vs. Phineas Flynn (175/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of the energy-based weapon commonly used by Starfleet personnel?",
+      "options": [
+        "Disruptor",
+        "Photon Torpedo",
+        "Phaser",
+        "Bat'leth"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1353/1065156117_c1551aa533_b.jpg",
+      "imageAttribution": "\"First Phasers\" by Randy Son Of Robert is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which device allows instantaneous travel between a ship and a planet's surface?",
+      "options": [
+        "Transporter",
+        "Tractor Beam",
+        "Warp Drive",
+        "Replicator"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3909/14860155225_e28973b39f_b.jpg",
+      "imageAttribution": "\"Lego Transport Solution\" by pasukaru76 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "question": "What technology allows starships to travel faster than light?",
+      "options": [
+        "Tricorder",
+        "Impulse Engine",
+        "Warp Drive",
+        "Transporter"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5546/9471041982_54d295c0a4_b.jpg",
+      "imageAttribution": "\"Engage Warp Drive\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which species is known for being shrewd, profit-driven traders with large ears?",
+      "options": [
+        "Cardassians",
+        "Ferengi",
+        "Klingons",
+        "Bajorans"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Hallow_Ferengi_and_Borg.jpg",
+      "imageAttribution": "\"Hallow Ferengi and Borg\" by Kreg Steppe is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Who is the Klingon security officer aboard the Enterprise-D?",
+      "options": [
+        "Data",
+        "Riker",
+        "Geordi La Forge",
+        "Worf"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4080/4753480007_63fd4ec2e4_b.jpg",
+      "imageAttribution": "\"Worf vs. Chewbacca (182/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What blind engineer on the Enterprise-D wears a special visor to see?",
+      "options": [
+        "Geordi La Forge",
+        "Data",
+        "Wesley Crusher",
+        "Worf"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4105/5084723843_b1b0bcda8e_b.jpg",
+      "imageAttribution": "\"Lieutenant Commander Geordi La Forge vs. Cyclops (288/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of Captain Picard's iconic catchphrase when giving the order to proceed?",
+      "options": [
+        "Make it so",
+        "Energize",
+        "Live long and prosper",
+        "Engage"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7727/17310600972_8eeab23d4a_b.jpg",
+      "imageAttribution": "\"So, what's your proposition? You make me so curious (IMG_0410)\" by cindy richardson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which prequel series follows the crew of the USS Discovery?",
+      "options": [
+        "Star Trek: Enterprise",
+        "Star Trek: Discovery",
+        "Star Trek: Picard",
+        "Star Trek: Lower Decks"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Gretchen_J%2C_Berg_at_Star_Trek-_Discovery_panel_%2836571420635%29_%28cropped%29.jpg",
+      "imageAttribution": "\"Gretchen J, Berg at Star Trek- Discovery panel (36571420635) (cropped)\" by vagueonthehow from Tadcaster, York, England is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Who is the Bajoran security chief on Deep Space Nine?",
+      "options": [
+        "Odo",
+        "Garak",
+        "Worf",
+        "Quark"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2750/4374135567_e4ece17541_b.jpg",
+      "imageAttribution": "\"Odo vs. Chameleon (51/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which Ferengi runs the bar on Deep Space Nine?",
+      "options": [
+        "Quark",
+        "Rom",
+        "Odo",
+        "Nog"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4241/35368455390_d1572c9ac2_b.jpg",
+      "imageAttribution": "\"Quarks\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What rank does Spock hold aboard the USS Enterprise?",
+      "options": [
+        "Captain",
+        "Lieutenant",
+        "Ensign",
+        "Commander"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5207/5285503759_775998580c_b.jpg",
+      "imageAttribution": "\"Command\" by Spunkr. is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which device is used by Starfleet officers to scan and record scientific data?",
+      "options": [
+        "Communicator",
+        "PADD",
+        "Phaser",
+        "Tricorder"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/CCEE_2016_-_Tricorder_%2826834048382%29.jpg",
+      "imageAttribution": "Cory Denton from Saskatoon / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What is the name of the Romulan and Vulcan shared planet of origin in deep history?",
+      "options": [
+        "Vulcan",
+        "Romulus",
+        "Qo'noS",
+        "Cardassia"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Vulcan_Works_relief.jpg",
+      "imageAttribution": "Rodhullandemu / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which planet is the homeworld of the Klingon Empire?",
+      "options": [
+        "Vulcan",
+        "Qo'noS",
+        "Ferenginar",
+        "Romulus"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Qo%27noS.svg",
+      "imageAttribution": "Shisma / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Who is the first officer of the USS Enterprise under Captain Picard?",
+      "options": [
+        "Geordi La Forge",
+        "Worf",
+        "Data",
+        "William Riker"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Long_Beach_Comic_%26_Horror_Con_2011_-_Commander_Riker_from_Star_Trek_the_Next_Generation_%286301706292%29.jpg",
+      "imageAttribution": "The Conmunity -  Pop Culture Geek from Los Angeles, CA, USA / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What is the name of the genetically engineered villain played by Ricardo Montalban?",
+      "options": [
+        "General Chang",
+        "Gul Dukat",
+        "Q",
+        "Khan Noonien Singh"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Vivaldi_-_Four_Seasons_2_Summer_mvt_3_Presto_-_John_Harrison_violin.oga",
+      "imageAttribution": "Antonio Vivaldi / Wikimedia Commons (CC BY-SA)"
+    },
+    {
+      "question": "Which omnipotent, mischievous being frequently torments Captain Picard?",
+      "options": [
+        "Khan",
+        "The Borg Queen",
+        "Q",
+        "Trelane"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20
+    },
+    {
+      "question": "What organization is the primary antagonist faction in Deep Space Nine's later seasons?",
+      "options": [
+        "Section 31",
+        "The Romulan Star Empire",
+        "The Dominion",
+        "The Borg"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7298/10056492813_e52f7ba52a_b.jpg",
+      "imageAttribution": "\"Toronto: Dominion Heritage Building\" by The City of Toronto is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of the holographic doctor aboard Voyager?",
+      "options": [
+        "Data",
+        "Moriarty",
+        "Vic Fontaine",
+        "The Doctor"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3669/13852058414_c4b2962c73_b.jpg",
+      "imageAttribution": "\"Men's-doctor-1938\" by cheapsurrealist is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "question": "Which half-Klingon engineer serves aboard Voyager?",
+      "options": [
+        "T'Pol",
+        "Seven of Nine",
+        "Kes",
+        "B'Elanna Torres"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://cdn.thingiverse.com/renders/72/cf/6c/f0/f7/128e964f985c82d4b3420b7fd79b7dda_display_large.jpg",
+      "imageAttribution": "\"Klingon Forehead Ridges - Female (B'elanna Torres)\" by Jeremy Zongker is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "question": "What is the title given to the supreme leader of the Klingon Empire's ruling council?",
+      "options": [
+        "Chancellor",
+        "Emperor",
+        "Kai",
+        "Praetor"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51956508541_52d37acbdd_b.jpg",
+      "imageAttribution": "\"Chancellor of Exchequer Rishi Sunak Spring Statement\" by UK Prime Minister is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of the small, hand-held communication device used by Starfleet crews?",
+      "options": [
+        "Communicator",
+        "PADD",
+        "Tricorder",
+        "Combadge"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4139/4773742888_d057e55789.jpg",
+      "imageAttribution": "\"One to an undefined many communication\" by Wesley Fryer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which Vulcan science officer serves on the NX-01 Enterprise in 'Star Trek: Enterprise'?",
+      "options": [
+        "Saavik",
+        "Tuvok",
+        "T'Pol",
+        "Spock"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2544/4126224663_5e5119de06_b.jpg",
+      "imageAttribution": "\"[Dragon*Con 2009] Seven of Nine, Yeoman Rand and T'Pol from Star Trek Voyager, Star Trek and Enterprise\" by Rob Speed is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Who is the Cardassian tailor and former spy on Deep Space Nine?",
+      "options": [
+        "Garak",
+        "Damar",
+        "Weyoun",
+        "Dukat"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Garak.jpg",
+      "imageAttribution": "\"Garak\" by Eoin H (UltimateHurl) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+    },
+    {
+      "question": "What religious and political leader role does Captain Sisko come to hold among the Bajorans?",
+      "options": [
+        "The Emissary",
+        "The Sarah",
+        "The Kai",
+        "The Praetor"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2685/4482773595_ff0f2cc78e_b.jpg",
+      "imageAttribution": "\"Easter Bunny Emissary\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which device aboard a starship can materialize food and objects from stored patterns?",
+      "options": [
+        "Tractor Beam",
+        "Holodeck",
+        "Replicator",
+        "Transporter"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8358/8411703484_e927ed4410_b.jpg",
+      "imageAttribution": "\"Miniature Queen Anne Chair - Replicator 2 - 3D-printed at 0,1 mm-layer v01\" by Creative Tools is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the simulated reality recreation room found on Starfleet vessels called?",
+      "options": [
+        "Ready Room",
+        "Holodeck",
+        "Replicator",
+        "Sickbay"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_holodeck_in_USS_Eclipse%2C_Star_Trek%2C_Second_life_-_1.png",
+      "imageAttribution": "\"The holodeck in USS Eclipse, Star Trek, Second life - 1\" by Jin Zan is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+    },
+    {
+      "question": "Who is the female Romulan/Vulcan helm officer aboard the USS Enterprise in 'The Wrath of Khan'?",
+      "options": [
+        "Saavik",
+        "T'Pol",
+        "Deanna Troi",
+        "Tasha Yar"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2843/33993412616_2c2888d3f6.jpg",
+      "imageAttribution": "\"Kirstie Alley smoking 6\" by Nicholas R. Andrew is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "question": "What is the principal directive that forbids Starfleet from interfering with the internal development of alien civilizations?",
+      "options": [
+        "The Prime Directive",
+        "The Omega Directive",
+        "The Temporal Prime Directive",
+        "General Order 7"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2488/3978968078_ab68cf3523_b.jpg",
+      "imageAttribution": "\"what if parenting was governed by the starfleet's prime directive?\" by woodleywonderworks is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which Star Trek captain is portrayed by Patrick Stewart?",
+      "options": [
+        "Benjamin Sisko",
+        "James T. Kirk",
+        "Christopher Pike",
+        "Jean-Luc Picard"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4140/4816480169_2bd3a315a6_b.jpg",
+      "imageAttribution": "\"Lieutenant Jean-Luc Picard vs. Lieutenant Thomas Riker (202/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which Star Trek captain is portrayed by William Shatner?",
+      "options": [
+        "James T. Kirk",
+        "Kathryn Janeway",
+        "Christopher Pike",
+        "Jean-Luc Picard"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4013/4658982704_1cd132f682_b.jpg",
+      "imageAttribution": "\"Mr. Spock vs. James T. Kirk (151/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the counselor aboard the Enterprise-D, known for her empathic abilities, called?",
+      "options": [
+        "Deanna Troi",
+        "Guinan",
+        "Tasha Yar",
+        "Beverly Crusher"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5135/5570445628_2cbbe81824_b.jpg",
+      "imageAttribution": "\"The Deanna Troi Is In\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Who is the bartender aboard the Enterprise-D known for her wisdom and long lifespan?",
+      "options": [
+        "Beverly Crusher",
+        "Vash",
+        "Deanna Troi",
+        "Guinan"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3150/2631509190_3a1c4e7ba1_b.jpg",
+      "imageAttribution": "\"Guinan back from the Vet\" by alexik is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is the chief medical officer's title aboard a Starfleet vessel commonly abbreviated as?",
+      "options": [
+        "CO",
+        "CMO",
+        "XO",
+        "COB"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3127/3192314056_e0df39ed3c.jpg",
+      "imageAttribution": "\"Airplane Prop + CMOS Rolling Shutter = WTF\" by sorenragsdale is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which 2009 film rebooted the Star Trek franchise with a new timeline and younger cast?",
+      "options": [
+        "Star Trek (2009)",
+        "Star Trek: Nemesis",
+        "Star Trek: Insurrection",
+        "Star Trek: Generations"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Star Trek",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4117/4752174450_6578452d13.jpg",
+      "imageAttribution": "\"11 Star Trek 2009\" by dkalo is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

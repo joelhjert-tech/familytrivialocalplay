@@ -1,0 +1,670 @@
+{
+  "id": "otq-movies-010",
+  "title": "Movies — Pack 10",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Which of these movies won the Golden Raspberry Award for Worst Picture for 1980?",
+      "options": [
+        "Friday the 13th",
+        "Xanadu",
+        "Cant Stop the Music",
+        "The Nude Bomb"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Darkness_cant_stop_music_and_dance.jpg",
+      "imageAttribution": "Aubry Arihona / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of these nominees won the 1980 Golden Raspberry Award for Worst Actor?",
+      "options": [
+        "Kirk Douglas for Saturn 3",
+        "Richard Dreyfuss for The Competition",
+        "Neil Diamond for The Jazz Singer",
+        "Anthony Hopkins for A Change of Seasons"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/114/284992334_8566cc61db_b.jpg",
+      "imageAttribution": "\"The Jazz Singer\" by DrStarbuck is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which year and in which city did the events the movie Miracle was based on took place?",
+      "options": [
+        "1976 - Innsbruck, Austria",
+        "1980 - Lake Placid, U.S.A",
+        "1984 - Sarajevo, Yugoslavia",
+        "1972 - Sapporo, Japan"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://images.memorix.nl/pgl_noc/thumb/fullsize/815bca09-4ada-1756-f73c-3527530aeaf2.jpg",
+      "imageAttribution": "\"IJshockey puck 'XIII Olympic Winter Games Lake Placid Gold Medal USA' van de Olympische Winterspelen 1980 Lake Placid\" is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Who directed the 1980 movie “The Shining”, based on a Stephen King novel and starring Jack Nicholson?",
+      "options": [
+        "Francis Ford Coppola",
+        "Alfred Hitchcock",
+        "Stanley Kubrick",
+        "Steven Spielberg"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3020/3075592257_e8d39d15f0_b.jpg",
+      "imageAttribution": "\"Stanley Kubrick: Lingerie model smoking in an office, Chicago, 1949\" by trialsanderrors is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Das Boot is a 1981 film which realistically depicts the harsh life on a what?",
+      "options": [
+        "Fighter submarine",
+        "Aircraft Carrier",
+        "Overseas military base",
+        "Deserted Island"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/631/23584647745_55aec2730a_b.jpg",
+      "imageAttribution": "\"Wilds Cat joins NATO Exercise Trident Juncture\" by Defence Images is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Ethel and Norman Thayer were Oscar-winning roles in this 1981 drama.",
+      "options": [
+        "The English Patient",
+        "Crash",
+        "Network",
+        "On Golden Pond"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Domestic_duck_bathing_and_splashing_in_a_pond_at_golden_hour_in_Don_Det_Laos_-_side_view.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Gabriel Byrne appeared in the 1981 film Excalibur, directed by John Boorman.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In 1981 Jane starred in this movie with her father Henry Fonda.",
+      "options": [
+        "The China Syndrome",
+        "On Golden Pond",
+        "Barbarella",
+        "Wall Street"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Domestic_duck_bathing_and_splashing_in_a_pond_at_golden_hour_in_Don_Det_Laos_-_side_view.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In 1981 John  starred in a comedy about a group of  friends  trying to enlist in the US Army. What was the name of this  comedy that also starred Harold Ramis,  John Candy, Dave Thomas, Arkady Rakhman, and  Bill Murray?",
+      "options": [
+        "Youre in the Amy Now",
+        "Basic",
+        "Stripes",
+        "The Marching Band"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3834/12561460075_b00c406d77_b.jpg",
+      "imageAttribution": "\"Custom Stripes (2) By Alang7™\" by Alang7™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the 1981 movie The Evil Dead, the real cabin that the 5 college students stay in is located in North Carolina.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In what year and season did John and Tom kill Nokes in the movie Sleepers?",
+      "options": [
+        "Summer 1982",
+        "Summer 1981",
+        "Fall 1981",
+        "Fall 1982"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5291/5531726487_903d1f266f_b.jpg",
+      "imageAttribution": "\"Fall 1981 Varsity Cross Country Team.\" by EaglebrookSchool is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year did the horror flick An American Werewolf in London come out?",
+      "options": [
+        "1981",
+        "1980",
+        "1983",
+        "1986"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Mel Gibson starred in the movie Mad Max released in 1981.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "This 1981 Italian film was set in New Orleans at the Seven Doors Hotel which was supposedly built over the gates of hell.",
+      "options": [
+        "Poltergeist",
+        "Suspiria",
+        "The House By The Cemetery",
+        "The Beyond"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2848/9527779732_b18b1ecaae_b.jpg",
+      "imageAttribution": "\"Beyond the Deep, to the most remote place on Earth\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 1981 film was Jack Albertsons final film and included a scene with a dissolving head.",
+      "options": [
+        "The Aftermath",
+        "Dead Alive",
+        "Dead  Buried",
+        "Waxwork"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1532/26218247606_f6f4afb54a_b.jpg",
+      "imageAttribution": "\"“Let the dead bury the dead, but while I'm alive, I must live and be happy.” ―Leo Tolstoy 🇰🇷 🌋\" by anokarina is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This 1981 movie was honored with a Golden Raspberry Award for Worst Picture.",
+      "options": [
+        "Mommie Dearest",
+        "Endless Love",
+        "Tarzan, the Ape Man",
+        "The Legend of the Lone Ranger"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7602/16400753094_cc7941258f_b.jpg",
+      "imageAttribution": "\"mommy dearest\" by jumpinjimmyjava is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 1981 movie was the winner of the Academy Award for Best Picture at the 54th Academy Awards in 1982.",
+      "options": [
+        "Atlantic City",
+        "Raiders of the Lost Ark",
+        "Chariots of Fire",
+        "On Golden Pond"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4818/45637794352_94bd5a14f2_b.jpg",
+      "imageAttribution": "\"Chariots of fire\" by Luis Alvarez Marra is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1981 movie is this quote from:  Soon all of you will be like me... And then who will lock you up in a cellar??",
+      "options": [
+        "The Last House on the Left",
+        "The Evil Dead",
+        "The Hills Have Eyes",
+        "The Texas Chainsaw Massacre"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3088/3804614795_54b2c0408f_b.jpg",
+      "imageAttribution": "\"Evil Dead 2, The\" by dockedship is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Academy Award-winning actress received the Golden Raspberry Award for Worst Actress for the 1981 movie Mommie Dearest?",
+      "options": [
+        "Meryl Streep",
+        "Whoopi Goldberg",
+        "Faye Dunaway",
+        "Jane Fonda"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/70/210604441_a3e122790c_b.jpg",
+      "imageAttribution": "\"Faye Dunaway and me\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the villains nickname in the 1981 movie For  Your Eyes Only?",
+      "options": [
+        "The Wolf",
+        "The Bear",
+        "The Dove",
+        "The  Owl"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2652/4201807953_9f1dfdd3da_b.jpg",
+      "imageAttribution": "\"Galápagos dove\" by Peter Wilton is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What legendary Hollywood actress uttered the following lines in the 1981 movie On Golden Pond: Listen to me, mister. Youre my knight in shining armor. Dont you forget it. Youre going to get back on that horse, and Im going to be right behind you, holding on tight, and away were gonna go, go, go!?",
+      "options": [
+        "Greta Garbo",
+        "Marlene Dietrich",
+        "Katharine Hepburn",
+        "Audrey Hepburn"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2137/1538904299_f560737c0f_b.jpg",
+      "imageAttribution": "\"Katharine Hepburn\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What singer and actress starred in the 1981 comedy movie Arthur?",
+      "options": [
+        "Madonna",
+        "Barbra Streisand",
+        "Liza Minnelli",
+        "Cher"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/97/211213385_c46c24c903_b.jpg",
+      "imageAttribution": "\"Liza Minnelli\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the poisoned food item that Indiana Jones almost ate in the 1981 blockbuster Raiders of the Lost Ark?",
+      "options": [
+        "Apple",
+        "Date",
+        "Prune",
+        "Grape"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1179/990802343_0bb8ea9378.jpg",
+      "imageAttribution": "\"Dates\" by DBduo Photography is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the antagonist in Steven Spielbergs 1981 movie Raiders of the Lost Ark?",
+      "options": [
+        "The Russian Secret Service",
+        "All of these",
+        "The French Secret Service",
+        "The Nazis"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3202/3103063894_9f9d5a6f2d.jpg",
+      "imageAttribution": "\"Nazi Unicorn\" by GorillaSushi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who won the Razzie Award for Worst Actor for 1981?",
+      "options": [
+        "Kris Kristofferson for Heavens Gate",
+        "Kris Kristofferson for Rollover",
+        "Richard Harris for Tarzan, the Ape Man",
+        "Klinton Spilsbury for The Legend of the Lone Ranger"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Fast Times at Ridgemont High, directed by Amy Heckerling, was released to theaters in what year?",
+      "options": [
+        "1989",
+        "1972",
+        "1992",
+        "1982"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Identify the 1982 movie from the quote: I know Im human. And if you were all these things, then youd just attack me right now, so some of you are still human.",
+      "options": [
+        "Dawn of the Dead",
+        "The Fog",
+        "Alien",
+        "The Thing"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4058/4415545757_6d551c9c37.jpg",
+      "imageAttribution": "\"thing\" by davedehetre is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1982 Julie Andrews, James Garner and Lesley Ann Warren starred in this musical about a female impersonator.",
+      "options": [
+        "Bosum Buddies",
+        "Mrs. Doubtfire",
+        "Mr. Mom",
+        "Victor Victoria"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7831/39929096153_7a016cbcba_b.jpg",
+      "imageAttribution": "\"Super Victor Victoria's Secret Girl!\" by phit2btyd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In a 1982 movie, Mel Gibson played a post-apocalyptic warrior named Mad Max. In what movie does Mad Max lead a convey driving a fuel-oil semi MACK truck chased by gasoline pirates?",
+      "options": [
+        "Gone in Sixty Seconds",
+        "Convey",
+        "The Road Warrior",
+        "Thunderdome"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Mad_Max_2_Museum_Silverton-1_%285141665025%29.jpg",
+      "imageAttribution": "Sheba_Also 43,000 photos / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "In what California area was the 1982 film Poltergeist primarily shot?",
+      "options": [
+        "Hollywood",
+        "Aqoura Hills",
+        "Laguna Beach",
+        "Ft Lauderdale"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year did the movie Fast Times at Ridgemont High premiere?",
+      "options": [
+        "1982",
+        "1984",
+        "1981",
+        "1983"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Jennifer Tilly starred in the 1982 horror movie One Dark Night with Adam West.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Meryl Streeps performance in this 1982 movie brought her her first Academy Award for Best Actress.",
+      "options": [
+        "Silkwood",
+        "Sophies Choice",
+        "Kramer vs. Kramer",
+        "Out of Africa"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2684/4149644632_c86a36d0e0_b.jpg",
+      "imageAttribution": "\"SOPHIE'S CHOICE ...\" by mrbill78636 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Napoleon’s uncle Rico is constantly contemplating his high school football years and one particular game when the coach failed to put him in the game. What year was that game played?",
+      "options": [
+        "1989",
+        "1980",
+        "1979",
+        "1982"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "She won the Worst Actress Razzies in 1982  for Butterfly and in 1983 for The Lonely Lady.",
+      "options": [
+        "Pia Zadora",
+        "Bo Derek",
+        "Faye Dunaway",
+        "Liza Minelli"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Martians_shot6.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Sylvester Stallones other major success was First Blood,where he played the troubled Vietnam war veteran John Rambo. The movie was released in this year.",
+      "options": [
+        "1982",
+        "1990",
+        "1981",
+        "1985"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The 1982 movie Creepshow was a combination of 5 individual stories. Which of the following is NOT one of the titles?",
+      "options": [
+        "Theyre Creeping Up On You",
+        "Fathers Day",
+        "The Lonely Death of Jordy Verril",
+        "The Tide Is High"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8491/8325818510_f593718c2b_b.jpg",
+      "imageAttribution": "\"The Tide is High\" by Bert Kaufmann is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The 1982 movie The Thing is set at the North Pole.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Golden Raspberry Award for Worst Picture for 1982 was awarded to this movie.",
+      "options": [
+        "Annie",
+        "Butterfly",
+        "Inchon",
+        "The Pirate Movie"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6174/6185783412_04dd8bfe87_b.jpg",
+      "imageAttribution": "\"Marines Landing at Inchon, Korea, 15 September 1950\" by Archives Branch, USMC History Division is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The all-pro defensive tackle from the Detroit Lions, Alex Karras, played the role of Porky in the 1982 film Porkys.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "There is a rumor of a curse surrounding the 1982 movie Poltergeist and its sequels. What happened after the movie was filmed?",
+      "options": [
+        "All of these",
+        "A child actress died at the age of 12.",
+        "One of the actors was brutally murdered.",
+        "An actress was killed at the age of 22."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This actress was honored with a Razzie Award for Worst Actress for her role in the 1982 film Butterfly?",
+      "options": [
+        "Olivia Newton-John",
+        "Pia Zadora",
+        "Shelley Duvall",
+        "Nancy Allen"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Martians_shot6.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What 1982 courtroom drama movie stars Paul Newman as alcoholic lawyer Frank Galvin.",
+      "options": [
+        "The Firm",
+        "The Case",
+        "The Verdict",
+        "The Juror"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/The_verdict_LCCN2011645193.jpg",
+      "imageAttribution": "Mirs (?) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What 1982 movie contains the following exchange: -The wife and I decided to take the kids to Disney World this year... -I dont give a #@% if you decided to take the kids to Attica this year. There are still roaches in this place, Reynolds. I killed one not five minutes ago.?",
+      "options": [
+        "Creepshow",
+        "The Fly",
+        "Re-Animator",
+        "Friday the 13th"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/The_Creepshow-2.jpg",
+      "imageAttribution": "Pistenwolf / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What 1982 movie starring Meryl Streep and Kevin Kline was about a survivor of a Nazi concentration camp?",
+      "options": [
+        "Sophies Choice",
+        "Schindlers List",
+        "The Killing Fields",
+        "The Pianist"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2684/4149644632_c86a36d0e0_b.jpg",
+      "imageAttribution": "\"SOPHIE'S CHOICE ...\" by mrbill78636 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Hollywood actress starred in Steven Spielbergs 1982 movie E.T. the Extra-Terrestrial as little Gertie?",
+      "options": [
+        "Drew Barrymore",
+        "Julia Roberts",
+        "Cameron Diaz",
+        "Pamela Anderson"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Drew_Barrymore_Berlin_2014.jpg",
+      "imageAttribution": "\"Drew Barrymore Berlin 2014\" by www.GlynLowe.com from Hamburg, Germany is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actor received the Razzie Award for Worst Actor for 1982?",
+      "options": [
+        "Christopher Atkins The Pirate Movie",
+        "Arnold Schwarzenegger for Conan the Barbarian",
+        "Laurence Olivier for Inchon",
+        "Luciano Pavarotti Yes, Giorgio"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What actor starred in the 1982 science fiction movie Blade Runner as Rick Deckard?",
+      "options": [
+        "Bruce Willis",
+        "John Travolta",
+        "Sean Connery",
+        "Harrison Ford"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2857/33403346161_1766088649_b.jpg",
+      "imageAttribution": "\"Harrison Ford\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the title of the 1982 film that received the Oscar for Best Picture at the 55th Academy Awards in 1983?",
+      "options": [
+        "Tootsie",
+        "E.T. the Extra-Terrestrial",
+        "The Verdict",
+        "Gandhi"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Mahatma_Gandhi_leaves_Presidency_Jail_in_Calcutta.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What rank does James T. Kirk hold in the second Star Trek feature film, Star Trek II: The Wrath of Khan (1982)?",
+      "options": [
+        "Vice Admiral",
+        "Captain",
+        "Admiral",
+        "Commodore"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Admiral_%281847_steamboat%29_by_Heyl.jpg",
+      "imageAttribution": "Erik Heyl / Wikimedia Commons (Public domain)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

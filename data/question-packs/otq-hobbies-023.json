@@ -1,0 +1,702 @@
+{
+  "id": "otq-hobbies-023",
+  "title": "Hobbies — Pack 23",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Hobbies & Lifestyle",
+  "questions": [
+    {
+      "question": "Which is the national flower of Mexico and Columbia, introduced to Europe as late as the end of the 19th century?",
+      "options": [
+        "Dahlia",
+        "Lilac",
+        "Iris",
+        "Rose"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Dahlia_Pollen_27012015.jpg",
+      "imageAttribution": "Joydeep / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which kind of breakfast is sometimes referred to as a Full Monty?",
+      "options": [
+        "Continental breakfast",
+        "Irish breakfast",
+        "French breakfast",
+        "Full English breakfast"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Full_English_breakfast_at_the_Chalet_Cafe%2C_Cowfold%2C_West_Sussex%2C_England.jpg",
+      "imageAttribution": "Acabashi / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of the following brands of beer is not German and is manufactured in an Asian country?",
+      "options": [
+        "Jever",
+        "Veltins",
+        "Holsten",
+        "Kirin"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Adult_video_supporting_actress_prize_CIMG1945.jpg",
+      "imageAttribution": "Bject / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of the following cards has a converted mana cost of 2 in the game Magic: The Gathering?",
+      "options": [
+        "Ink-eyes, Servant of the Oni",
+        "Shock",
+        "Disenchant",
+        "Char"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7082/6950281250_4be038d89f.jpg",
+      "imageAttribution": "\"BOLEROS FOR THE DISENCHANTED\" by Huntington Theatre Company is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following cards in the game Magic: the Gathering is from the Onslaught Block?",
+      "options": [
+        "Orims Chant",
+        "Visara, the Dreadful",
+        "Hypnotic Specter",
+        "Savra, Queen of the Golgari"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following cheeses is a hard cheese?",
+      "options": [
+        "Lyonnais",
+        "La Vache Qui Rit",
+        "Emmental",
+        "Formaggio di capra"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/R%C3%B6thenbach_im_Emmental-coat_of_arms.svg",
+      "imageAttribution": "\"Röthenbach im Emmental-coat of arms\" by Aliman5040 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following colors is  not used in the card game Magic: The Gathering?",
+      "options": [
+        "Blue",
+        "Orange",
+        "Green",
+        "Red"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Oranges_-_whole-halved-segment.jpg",
+      "imageAttribution": "Ivar Leidus / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of the following groups of fruits are considered low-acid fruits?",
+      "options": [
+        "Cherries, sweet peaches, sweet plums",
+        "Blueberries, huckleberries, strawberries",
+        "All of these",
+        "Mangos, elderberries, olives, fresh figs"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following is an example of the so-called relay bid in the contract bridge bidding system?",
+      "options": [
+        "A 3 clubs opening with a 7-card clubs",
+        "A 2 diamonds answer after a 2 clubs opening from partner",
+        "A 3 clubs after a 2 No Trump opening from partner",
+        "A 2 No Trump answer after a 2 clubs opening from partner"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/A_flurry_in_diamonds_%28IA_flurryindiamonds00pric%29.pdf",
+      "imageAttribution": "[Price, Thomas E.] [from old catalog] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the following is an example of underpromotion in chess?",
+      "options": [
+        "Giving your opponent knight odds",
+        "Telling your opponent you are a duffer when you are really an expert",
+        "Taking your opponents pawn with your knight instead of your queen",
+        "Converting your pawn into a knight"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following is not a Magic: The Gathering game format?",
+      "options": [
+        "Two Headed Giant",
+        "Free For All",
+        "Emporer",
+        "One Eyed Cyclops"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7514/28450835874_18be8fbb26_b.jpg",
+      "imageAttribution": "\"06 !4 hitotume kozou (rez) - one eyed cyclops, choco.ruby\" by ▓▒░ TORLEY ░▒▓ is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following is not a grape variety used for producing Champagne?",
+      "options": [
+        "Pinot Meunier",
+        "White Chardonnay",
+        "Red Pinot Noir",
+        "Cabernet Franc"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Cabernet_Franc_Weinsberg_20060909.jpg",
+      "imageAttribution": "\"Cabernet Franc Weinsberg 20060909\" by Rosenzweig is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following is the most expensive card in the game Magic: The Gathering?",
+      "options": [
+        "Wildfire",
+        "Mox Diamond",
+        "Black Lotus",
+        "Wrath of God"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Black_Lotus_at_Kraftwerk_Berlin.jpg",
+      "imageAttribution": "Neutrum27 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of the following is usually a disadvantage in chess?",
+      "options": [
+        "A castled king in the opening",
+        "A passed pawn",
+        "An isolated pawn",
+        "A centralized king in the ending"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8180/7975204842_1ba6f41063_b.jpg",
+      "imageAttribution": "\"3D Employee Empowerment\" by ccPixs.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following spells in the card game Magic: The Gatheringcan destroy both creatures and enchantments?",
+      "options": [
+        "Blaze",
+        "Wrath of God",
+        "Putrefy",
+        "Mortify"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Francesco_Zuccarelli_-_The_Mortification_-_1967.131_-_Cleveland_Museum_of_Art.tif",
+      "imageAttribution": "Francesco Zuccarelli / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Which of the following versions of Blackjack is most favorable to the player?",
+      "options": [
+        "Two-deck game",
+        "Eight-deck game",
+        "Four-deck game",
+        "Single deck game"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2872/9355452545_86926bae4d_b.jpg",
+      "imageAttribution": "\"Emergency Games Kit v1\" by Kevan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the the following is not a step in the brewing of beer?",
+      "options": [
+        "steeping",
+        "sparging",
+        "mashing",
+        "boiling"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6041/6332288367_72615aa00e_b.jpg",
+      "imageAttribution": "\"Start of the Steep Trail\" by Dan Cook Archived (dan-scape.co.uk) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these Western games is most similar to Mahjong?",
+      "options": [
+        "Bridge",
+        "Rummy",
+        "Dominoes",
+        "Risk"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/A_Game_of_Rummy.JPG",
+      "imageAttribution": "\"A Game of Rummy\" by David Lazich is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these animals is a pest for the Garden strawberry, feeding on its fruit and leaves and transmitting various diseases?",
+      "options": [
+        "All of these",
+        "Fruit fly",
+        "Moth",
+        "Slug"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these animals produces the milk with the highest fat content in the world",
+      "options": [
+        "Seal",
+        "Whale",
+        "Guinea pig",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these cities is known as the Milk Capital of the World?",
+      "options": [
+        "Genoa, Italy",
+        "Harvard, Illinois",
+        "Bern, Switzerland",
+        "Bombay, India"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5028/5624674774_c1178c1b77_b.jpg",
+      "imageAttribution": "\"Harvard, Illinois\" by Tobyotter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these cocktails includes the following ingredients: Champagne, cognac, raspberry liqueur, lemon juice and fresh raspberries?",
+      "options": [
+        "Gimlet",
+        "Marilyn Monroe",
+        "Manhattan",
+        "Rose of the Ritz"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Rose%2C_Ritz%2C_%E3%83%90%E3%83%A9%2C_%E3%83%AA%E3%83%83%E3%83%84%2C_%2821168110689%29.jpg",
+      "imageAttribution": "T.Kiya from Japan / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Which of these cooking methods does not involve hot oil or fat?",
+      "options": [
+        "Boiling",
+        "Stir Frying",
+        "Pan Frying",
+        "Sauteing"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8253/8749857318_533678fc8b_b.jpg",
+      "imageAttribution": "\"Cooling oven prepared 'boiled' eggs\" by Teresa Trimm is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these countries exports the most coffee per year?",
+      "options": [
+        "Colombia",
+        "Brazil",
+        "Viet Nam",
+        "Ethiopia"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7324/14081736074_4345c03ece_b.jpg",
+      "imageAttribution": "\"Brazil-Guyana Border\" by D-Stanley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these countries has adopted the rose as its national flower?",
+      "options": [
+        "England",
+        "Turkey",
+        "France",
+        "Spain"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Team_England_penalty_shootout.jpg",
+      "imageAttribution": "Voltmetro / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Which of these countries is believed to possess the largest apple cultivars collection in the world?",
+      "options": [
+        "France",
+        "China",
+        "England",
+        "United States"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Team_England_penalty_shootout.jpg",
+      "imageAttribution": "Voltmetro / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Which of these countries is the largest producer and consumer of cows milk in the world?",
+      "options": [
+        "United States",
+        "South Africa",
+        "India",
+        "China"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1503/25532684964_ffabe39a87_b.jpg",
+      "imageAttribution": "\"India 2-332\" by University of the Fraser Valley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these countries is the leading producer of apples in the world?",
+      "options": [
+        "United states",
+        "China",
+        "France",
+        "Mexico"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3275/2930064710_9b521bc06d.jpg",
+      "imageAttribution": "\"China - Great Wall\" by iNathan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these creatures continues to consume milk as an adult in the wild?",
+      "options": [
+        "Bear",
+        "Primate",
+        "None of these",
+        "Platypus"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/FR_Coats-of-arms-of-None.svg",
+      "imageAttribution": "\"FR Coats-of-arms-of-None\" by Allocer is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these descriptions best describes the Scottish product Irn -Bru?",
+      "options": [
+        "A lamb dish that contains raisins, barley, hops, and cherries",
+        "A very strong breakfast tea that is brewed from tea leaves, barley, and seaweed",
+        "A type of dessert that is made from an orange marmalade/barley mixture",
+        "An orange colored soft drink that contains ammonium ferric citrate and quinnine"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these dishes is a traditional Mexican dish, prepared out of a tortilla dipped in a sauce, containing peppers?",
+      "options": [
+        "Polenta",
+        "Enchilada",
+        "Baccala",
+        "Jambalaya"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1365/1039405231_a3c7a96ebd.jpg",
+      "imageAttribution": "\"Enchiladas potosinas\" by marthax is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these essential nutrients is present naturally in milk?",
+      "options": [
+        "Selenium",
+        "Riboflavin",
+        "All of these",
+        "Biotin"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these fictional characters is known for wearing a top hat all the time?",
+      "options": [
+        "The Mad Hatter",
+        "All of these",
+        "Willy Wonka",
+        "The Penguin"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these foods is generally poached in white wine?",
+      "options": [
+        "Fruit",
+        "Eggs",
+        "Fish",
+        "Poultry"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2110/2456788026_f6c7d0709a_b.jpg",
+      "imageAttribution": "\"Fish\" by PhotogragherGirl is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these fruits is a an accessory fruit, just like strawberries?",
+      "options": [
+        "Fig",
+        "Cashew",
+        "All of these",
+        "Pineapple"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these games of skill and strategy has a pen and pencil version, played on a field of 8x10 boxes?",
+      "options": [
+        "Volleyball",
+        "Pool",
+        "Soccer",
+        "Baseball"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3052/2923471098_75779962a7_b.jpg",
+      "imageAttribution": "\"Soccer Practice\" by mill56 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these in not one of the traditional ingredients used for the preparation of the Greek salad?",
+      "options": [
+        "Cheese",
+        "Onion",
+        "Olives",
+        "Ham"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Ham_the_chimp_%28cropped%29.jpg",
+      "imageAttribution": "NASA / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these ingredients is not used in the preparation of the Chinese dish called Ants climbing a tree?",
+      "options": [
+        "Garlic",
+        "Fish",
+        "Noodles",
+        "Meat"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2110/2456788026_f6c7d0709a_b.jpg",
+      "imageAttribution": "\"Fish\" by PhotogragherGirl is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is a French dish, whose main ingredients are veal, onions and mushrooms?",
+      "options": [
+        "Blanquette de veau",
+        "Souffle",
+        "Pot-au-feu",
+        "Coq au Vin"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Blanquette_de_veau_%C3%A0_l%27ancienne_06.jpg",
+      "imageAttribution": "Arnaud 25 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of these is a basic ingredients of the summer yogurt soup called tarator, very popular on the Balkans?",
+      "options": [
+        "Cucumber",
+        "All of these",
+        "Dill",
+        "Garlic"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is a multiple fruit, just like the pineapple?",
+      "options": [
+        "Mulberry",
+        "Breadfruit",
+        "Fig",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is a traditional Japanese breakfast dish?",
+      "options": [
+        "Kapi",
+        "No Ko Bashi",
+        "Natto",
+        "Kimchee"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Natto_mixed.jpg",
+      "imageAttribution": "User:Gleam / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which of these is a traditional Japanese low-alcoholic sweet drink?",
+      "options": [
+        "Hojicha",
+        "Kukicha",
+        "Matcha",
+        "Amazake"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Amazake_%28a_little_bit_thick%29.jpg",
+      "imageAttribution": "Zenyrgarden / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of these is added to the ingredients of the Devils food cake to raise the pH level of the batter and deepen its color?",
+      "options": [
+        "Coffee powder",
+        "Baking powder",
+        "None of these",
+        "Baking soda"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3/3699086_f4883e2ca7.jpg",
+      "imageAttribution": "\"Baking Soda & Vinegar\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is not a Swiss chocolate manufacturer?",
+      "options": [
+        "Suchard",
+        "Nestle",
+        "Lindt",
+        "Hersheys"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these is not a corkscrew-shaped pasta?",
+      "options": [
+        "cavatappi",
+        "farfalle",
+        "rotini",
+        "fusilli"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/583/32304587680_a3ea5d8c58_b.jpg",
+      "imageAttribution": "\"PRECIOSA Farfalle™ 41\" by PRECIOSA ORNELA is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is not a name of a Calvin Klein fragrance?",
+      "options": [
+        "Euphoria",
+        "Obsession",
+        "cK be",
+        "Dolce Vita"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3717/9647584320_a6e295a292_b.jpg",
+      "imageAttribution": "\"La dolce vita\" by arctia is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these is not a term used for the building in which maple syrup is boiled?",
+      "options": [
+        "Sugarhouse",
+        "Cabane a sucre",
+        "Sugar Barn",
+        "Sugar Shanty"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3769/13735988124_b32a8a9de1_b.jpg",
+      "imageAttribution": "\"Moth ....Let me out !!!!\" by Orchids love rainwater is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is not a variety of the lemon tree?",
+      "options": [
+        "Lisbon",
+        "California",
+        "Verna",
+        "Lemonade"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2796/4051232045_9220e349e6_b.jpg",
+      "imageAttribution": "\"Ventura, California (13)\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these is not among the traditional ingredients used for the making of the Japanese dish Nikujaga?",
+      "options": [
+        "Meat",
+        "Onions",
+        "Potatoes",
+        "Seaweed"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Harvesting_seaweed_in_Jambiani.jpg",
+      "imageAttribution": "Yann Macherez / Wikimedia Commons (CC BY-SA 4.0)"
+    }
+  ],
+  "subcategory": "Hobbies",
+  "theme": "Hobbies"
+}

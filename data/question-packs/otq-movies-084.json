@@ -1,0 +1,702 @@
+{
+  "id": "otq-movies-084",
+  "title": "Movies — Pack 84",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Who portrays Mr. Wong in the comedy film Norbit?",
+      "options": [
+        "Eddie Murphy",
+        "Dave Chappelle",
+        "Cuba Gooding Jr.",
+        "Chris Tucker"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4041/4566499801_b23966d832_b.jpg",
+      "imageAttribution": "\"Eddie Murphy David Shankbone 2010 NYC\" by david_shankbone is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Who portrays plastic surgeon Dr. Einstein in Arsenic and Old Lace?",
+      "options": [
+        "John Alexander",
+        "Peter Lorre",
+        "Raymond Massey",
+        "Cary Grant"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2167/1538628259_3109b950ae.jpg",
+      "imageAttribution": "\"Peter Lorre\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who provided the voice for Lewis in the movie Meet the Robinsons?",
+      "options": [
+        "None of these",
+        "Both of these",
+        "Jordan Fry",
+        "Daniel Hansen"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7452/15738415444_27419bc325_b.jpg",
+      "imageAttribution": "\"Stringing Lights Both Near And Far\" by Ian Sane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who said Huh? Sorry in the film The Goonies?",
+      "options": [
+        "Brand",
+        "Data",
+        "Mikey",
+        "Mouth"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Fire_inside_an_abandoned_convent_in_Massueville%2C_Quebec%2C_Canada.jpg",
+      "imageAttribution": "Sylvain Pedneault / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Who said So it shall be written, so it shall be done?",
+      "options": [
+        "Peter OToole in Troy",
+        "Yul Brenner in The King and I",
+        "Richard Harris in Gladiator",
+        "Yul Brenner in Ten Commandments"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who said We’re gonna get us some farm girls.?",
+      "options": [
+        "George Kennedy in Cool Hand Luke",
+        "Kevin Bacon in Footloose",
+        "Burt Reynolds in Semi-Tough",
+        "Gene Hackman in Bonnie and Clyde"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Luke_Gridley%27s_diary_of_1757_while_in_service_in_the_French_and_Indian_war_%28IA_lukegridleysdiar00grid%29.pdf",
+      "imageAttribution": "Gridley, Luke. [from old catalog] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who said You got it in the movie The Goonies?",
+      "options": [
+        "Mikey",
+        "Mouth",
+        "Stef",
+        "Andi"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Anggota_Dewan_Perwakilan_Rakyat_Daerah_Kabupaten_Bengkalis_Andi_Fahlevi.jpg",
+      "imageAttribution": "Dewan Perwakilan Rakyat Daerah\n\nKabupaten Bengkalis / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who said the words There’s your gawd-damned dinner!! ?",
+      "options": [
+        "Kevin Spacey in Seven",
+        "Mel Brooks in To Be Or Not To Be",
+        "Nick Nolte in 48 Hours",
+        "Danny Devito in Ruthless People"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Southern_campus_%28IA_southerncampus1980univ%29.pdf",
+      "imageAttribution": "University of California (1868-1952). Southern Branch\nUniversity of California (1868-1952). Southern Branch. Associated Students\nAssociated Students of UCLA / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who said: Youre gonna need a bigger boat.?",
+      "options": [
+        "Dennis Quaid in Jaws III",
+        "Roy Scheider in Jaws",
+        "Richard Dreyfuss in Jaws",
+        "Nick Nolte in The Deep"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who sang the theme song to St. Elmos Fire, subtitled Man in Motion?",
+      "options": [
+        "John Parr",
+        "Huey Lewis",
+        "Daryl Hall",
+        "Steve Perry"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/John_Parr_2011_Acoustic_Festival_of_Great_Britain.jpg",
+      "imageAttribution": "\"John Parr 2011 Acoustic Festival of Great Britain\" by Sean Rowe from Wexford, Ireland is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who sang the theme song to the James Bond classic, From Russia With Love?",
+      "options": [
+        "Matt Monroe",
+        "Neil Sedaka",
+        "Bobby Vinton",
+        "Ricky Nelson"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4869/45541834354_ba0ec94ff8_b.jpg",
+      "imageAttribution": "\"matt monro- three classic albums plus singles\" by cdrummbks is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who shouldnt live in Gotham according to fictional character Jack Napier?",
+      "options": [
+        "Batman",
+        "decent people",
+        "honest people",
+        "smart people"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3803/10047723023_b967d2a256_b.jpg",
+      "imageAttribution": "\"Lasioglossum gotham, F, Back, MD, Cecil County_2013-07-10-16.45.08 ZS PMax\" by Sam Droege is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Who sings As Time Goes By, the first song in the Sleepless in Seattle soundtrack?",
+      "options": [
+        "Harry Connick, Jr.",
+        "Jimmy Durante",
+        "Joe Cocker",
+        "Frank Sinatra"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2237/1543378050_8c1f027922_b.jpg",
+      "imageAttribution": "\"Jimmy Durante\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who sings the song Tell Me Something I Don’t Know in the movie Another Cinderella Story?",
+      "options": [
+        "Joey and Mary",
+        "Joey",
+        "Tami",
+        "Mary"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/T%C3%BCbingen_-_Altstadt_-_Stiftskirche_-_Chorraum_-_Gew%C3%B6lbe_-_Schlussstein_Madonna_mit_Kind.jpg",
+      "imageAttribution": "Roman Eisele / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Who sings the title song in the movie For Your Eyes Only?",
+      "options": [
+        "Kim Carnes",
+        "Deborah Harry",
+        "Hazel O Connor",
+        "Sheena Easton"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5209/5295893843_223fa0923a_b.jpg",
+      "imageAttribution": "\"Sheena Easton Greatest Hits\" by Mark Morgan Trinidad B is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who starred as Marshall Will Kane in High Noon?",
+      "options": [
+        "John Wayne",
+        "Gary Cooper",
+        "James Arness",
+        "Clark Gable"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7342/9360916520_e617d942ac_b.jpg",
+      "imageAttribution": "\"Gary Cooper star - Ellen Theater - Bozeman Montana - 2013-070-09\" by Tim Evanson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who stars as Chris Gardner in the movie The Pursuit of Happyness?",
+      "options": [
+        "Will Smith",
+        "Tim Robbins",
+        "Chris Gardner",
+        "Samuel L. Jackson"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52291377925_a218e97d64_b.jpg",
+      "imageAttribution": "\"Mark Finchem, Joseph Chaplik & Austin Smith with attendees\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who stars as Danny Archer, the protagonist of the movie Blood Diamond?",
+      "options": [
+        "Matt Damon",
+        "Brad Pitt",
+        "Leonardo DiCaprio",
+        "Richard Gere"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/201/514101827_38d6ab534d_b.jpg",
+      "imageAttribution": "\"Leonardo Dicaprio - cannes\" by tangi_bertin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who stars as NYPD police officer John McClane in the hit movie Die Hard?",
+      "options": [
+        "Tom Cruise",
+        "Harrison Ford",
+        "James Earl Jones",
+        "Bruce Willis"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4127/4839930769_1da268698a_b.jpg",
+      "imageAttribution": "\"Bruce Willis\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who takes over as Don in The Godfather Part II, when Michael leaves after an attempt on his life?",
+      "options": [
+        "Frank Pentangeli",
+        "Al Neri",
+        "Fredo Corleone",
+        "Tom Hagen"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Tom_Hagen.webp",
+      "imageAttribution": "\"Tom Hagen\" by Ganiyev2009 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who told Vadas dad, Harry, about Thomas J.s death in the movie My Girl?",
+      "options": [
+        "Thomas mother",
+        "a police officer",
+        "a nurse",
+        "Shelley"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3065/5832633804_a020c28c14_b.jpg",
+      "imageAttribution": "\"Ondu Plate Idli Vada\" by mynameisharsha is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who turned down the the role of Shug Avery in the movie The Color Purple?",
+      "options": [
+        "Oprah Winfrey",
+        "Tina Turner",
+        "Aretha Franklin",
+        "Gladys Knight"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Ike_%26_Tina_Turner%2C_Bestanddeelnr_924-2170_-_Restoration.jpg",
+      "imageAttribution": "Rob Mieremet / Adam Cuerden / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Who voices Princess Fiona in Shrek 2?",
+      "options": [
+        "Kirsten Dunst",
+        "Cameron Diaz",
+        "Katie Holmes",
+        "Keira Knightley"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Cameron_Diaz_2016_%28cropped%29.jpg",
+      "imageAttribution": "https://www.flickr.com/photos/greg2600 / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Who voices the main computer on the Axiom in the movie WALL-E?",
+      "options": [
+        "Carrie Fisher",
+        "Majel Barrett",
+        "Sigourney Weaver",
+        "June Lockhart"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2072/2071458567_273aba8c21_b.jpg",
+      "imageAttribution": "\"Sigourney Weaver and her father, Pat\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was Batmans love interest in the first Batman movie?",
+      "options": [
+        "Selina Kyle",
+        "Chase Meridian",
+        "Vicki Vale",
+        "Barbara Gordon"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7192/7019570751_ff780d5d81_b.jpg",
+      "imageAttribution": "\"Vale & Vicky\" by ► V i c k y T a ♫ ♦ ♪ is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was Han Solos well known first mate?",
+      "options": [
+        "Princess Leia",
+        "Jabba the Hut",
+        "Luke Skywalker",
+        "Chewbacca"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4438/36510786166_e36d74a704_b.jpg",
+      "imageAttribution": "\"Chewbacca cosplayer with attendees\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was Luke Skywalkers friend from Tattoine in Star Wars episode four, A New Hope?",
+      "options": [
+        "Bail Organa",
+        "Wedge Antilles",
+        "Biggs Darklight",
+        "Wes Janson"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7123/7857001960_192f231c95_b.jpg",
+      "imageAttribution": "\"Biggs Darklighter\" by Sam Howzit is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was Sonnys last visitor to the bank in the film Dog Day Afternoon?",
+      "options": [
+        "his cousin",
+        "his father",
+        "his mother",
+        "his sister"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6162/6176214402_17ea2ec830_b.jpg",
+      "imageAttribution": "\"All Blacks - Sonny Bill Williams\" by Geoff Trotter is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was Top Dollars right hand man in The Crow?",
+      "options": [
+        "Shades",
+        "Markus",
+        "Grange",
+        "Lau"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2601/3947560839_4ec8f5a81b_b.jpg",
+      "imageAttribution": "\"Kilburn Grange Cinema\" by bishib70 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Who was considered to play the role of The Old Man in the film A Christmas Story?",
+      "options": [
+        "Paul Newman",
+        "Robert Redford",
+        "Jack Nicholson",
+        "Dennis Hopper"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Jack_Nicholson_cropped_2010.jpg",
+      "imageAttribution": "Angela George at https://www.flickr.com/photos/sharongraphics/ (cropped by user:LeeGer) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Who was director Christopher Nolans first choice for the role of Leonard Shelby in the movie Memento?",
+      "options": [
+        "Brad Pitt",
+        "Joe Pantoliano",
+        "Johnny Depp",
+        "Stephen Baldwin"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4124/5072490175_c07741df5d.jpg",
+      "imageAttribution": "\"Brad Pitt\" by Perfect Boys is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was not a member of the Average Joes Gymnasium dodgeball team featured in the movie Dodgeball?",
+      "options": [
+        "Steve, the pirate",
+        "Gordon, a subscriber to Obscure Sports Quarterly magazine",
+        "Fran, the female Romanovian dodgeball champion",
+        "Justin, a high school male cheerleader"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who was on the boat in Echo Park with Hollis I. Mulwray in the film Chinatown?",
+      "options": [
+        "Ida Sessions",
+        "Sophie",
+        "Evelyn Cross Mulwray",
+        "Katherine Cross"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Katherine%27s_Cross_-_geograph.org.uk_-_153976.jpg",
+      "imageAttribution": "\"Katherine's Cross - geograph.org.uk - 153976\" by Paul Dixon is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was originally cast as Marty McFly in Back to the Future?",
+      "options": [
+        "John Cusak",
+        "Neil Patrick Harris",
+        "Eric Stoltz",
+        "Michael J. Fox"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7297/10701793234_c097b2e96b.jpg",
+      "imageAttribution": "\"With cherry tomatoes in cheeks, Emery does her Eric Stoltz in Mask imitation.\" by Barnaby is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was supposed to direct Fear and Loathing in Las Vegas, before Terry Gliliam took over?",
+      "options": [
+        "Alex Cox",
+        "Steven Spielberg",
+        "George Lucas",
+        "David Fincher"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Alex_Cox.jpg",
+      "imageAttribution": "hinnk / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Who was the Separatist leader in Star Wars episodes one to three?",
+      "options": [
+        "Haako",
+        "Newt Gunray",
+        "Rute Gunnay",
+        "San Hill"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who was the actor who knew, You should always serve white wine with fish and Chianti with census takers.?",
+      "options": [
+        "Steve Buscemi",
+        "Tony Perkins",
+        "Anthony Hopkins",
+        "Will Patton"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Anthony_Hopkins_Red_Sea_Festival_2025_Portrait.jpg",
+      "imageAttribution": "\"Anthony Hopkins Red Sea Festival 2025 Portrait\" by Omar David Sandoval Sida is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the actress starring in And Your Mother Too (Y Tu Mama Tambien)?",
+      "options": [
+        "Lumi Cavazos",
+        "Catalina Sandino Moreno",
+        "Penelope Cruz",
+        "Maribel Verdu"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Maribel_VERDU_y_Emma_Suarez.JPG",
+      "imageAttribution": "\"Maribel VERDU y Emma Suarez\" by Campeones 2008 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the best friend and roommate of Julia Roberts character in the film Pretty Woman?",
+      "options": [
+        "Kat",
+        "Lee",
+        "Lou",
+        "Kit"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1076/1309185586_ee8ca959a1_b.jpg",
+      "imageAttribution": "\"Vampire Killing Kit\" by JoshBerglund19 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the director of Cape Fear?",
+      "options": [
+        "Wesley Stricle",
+        "Wes Craven",
+        "Martin Scorsese",
+        "Ron Howard"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Martin_Scorsese_Cannes_2010_%28cropped%29.jpg",
+      "imageAttribution": "\"Martin Scorsese Cannes 2010 (cropped)\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the director of the hit movie The Shawshank Redemption?",
+      "options": [
+        "Ron Howard",
+        "Rob Reiner",
+        "Frank Darabont",
+        "Shimon  Bentzvi"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Frank_Darabont_at_the_PaleyFest_2011_-_The_Walking_Dead_panel.jpg",
+      "imageAttribution": "\"Frank Darabont at the PaleyFest 2011 - The Walking Dead panel\" by PopCultureGeek.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the first Australian actress to win the Academy Award for Best Actress?",
+      "options": [
+        "Cate Blanchett",
+        "Naomi Watts",
+        "Nicole Kidman",
+        "Judy Davis"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7210/6902628805_423d79c121_b.jpg",
+      "imageAttribution": "\"Nicole Kidman\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the first actor of Latino-American heritage to win an Academy Award?",
+      "options": [
+        "Rita Moreno",
+        "Anthony Quinn",
+        "Henry Silva",
+        "Guilliermo Hernandez"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Rita_Moreno_face.jpg",
+      "imageAttribution": "\"Rita Moreno face\" by John Ferguson is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the first time traveler in the movie Back to the Future?",
+      "options": [
+        "Marty",
+        "Doc",
+        "Einstein",
+        "Marty and Doc"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/77/167065699_5b25d67e29.jpg",
+      "imageAttribution": "\"einstein-chuza\" by dorfun is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Who was the male lead in Rabbit Test?",
+      "options": [
+        "Alex Porter",
+        "Gary Shandling",
+        "Billy Crystal",
+        "Johnny  Rocco"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Billy_Crystal_VF_2012_Shankbone.JPG",
+      "imageAttribution": "\"Billy Crystal VF 2012 Shankbone\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Who was the only African-American awarded an Oscar for an acting performance in one of the 100 American films on AFIs list?",
+      "options": [
+        "Sidney Poitier",
+        "Hattie McDaniel",
+        "Cedric the Entertainer",
+        "Morgan Freeman"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Studio_publicity_Hattie_McDaniel.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who was the timid assistant to the heroes in every Star Wars film?",
+      "options": [
+        "Battle Droid",
+        "C-3P0",
+        "Storm trooper",
+        "R-4"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8522/8475139650_506d977c3a_b.jpg",
+      "imageAttribution": "\"Vintage Star Wars Swiss-Made Mechanical-Wind Watch Featuring C-3P0 & R2D2\" by France1978 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the title character in the movie Young Frankenstein?",
+      "options": [
+        "Gene Hackman",
+        "Peter Boyle",
+        "Gene Wilder",
+        "Kenneth Mars"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8806/17502326573_dee2a71713_b.jpg",
+      "imageAttribution": "\"Surreal Gene Wilder pasteup, Brick Lane, Tower Hamlets, London, UK\" by gruntzooki is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was/were the first victim(s) of the snakes in the movie Snakes on a Plane?",
+      "options": [
+        "a man urinating in a bathroom",
+        "a flight attendant",
+        "a couple having sex in a bathroom",
+        "the planes captain"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/22/32689486_9c0666ca67_b.jpg",
+      "imageAttribution": "\"Robo-snakes\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who were the faithful soldiers to the Imperial Army in the Star Wars movies?",
+      "options": [
+        "Stormtroopers",
+        "Battle Droids",
+        "Marines",
+        "Super Battle Droids"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2698/4144213514_8101b81083_b.jpg",
+      "imageAttribution": "\"Portrait of a Lego Stormtrooper\" by pasukaru76 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

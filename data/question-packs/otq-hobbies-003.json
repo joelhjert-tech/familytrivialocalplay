@@ -1,0 +1,656 @@
+{
+  "id": "otq-hobbies-003",
+  "title": "Hobbies — Pack 3",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Hobbies & Lifestyle",
+  "questions": [
+    {
+      "question": "What country was the largest producer of tomatoes in the world in 2008?",
+      "options": [
+        "India",
+        "United States",
+        "Turkey",
+        "China"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3275/2930064710_9b521bc06d.jpg",
+      "imageAttribution": "\"China - Great Wall\" by iNathan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What year was declared the International Year of the Potato by the United Nations?",
+      "options": [
+        "2004",
+        "2008",
+        "2001",
+        "2006"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Where was a depiction of a domino tile included in 2008?",
+      "options": [
+        "In the flag of Nicaragua",
+        "In Unicode",
+        "In the Chinese alphabet",
+        "In Microsofts logo"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Unicode_0x1F12F.svg",
+      "imageAttribution": "\"Unicode 0x1F12F\" by Kwamikagami is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "42 is a domino game popular in which part of the world?",
+      "options": [
+        "France",
+        "Guatemala",
+        "Hawaii",
+        "Texas"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/24/66296057_a7aac27011_b.jpg",
+      "imageAttribution": "\"Dallas, Texas Skyline from I-35 Eastbound\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "99% of the broccoli crop in U.S.A. is produced in these two states.",
+      "options": [
+        "California and Arizona",
+        "Ohio and Maryland",
+        "Florida and Texas",
+        "Kansas and Nebraska"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Arizona_%26_California_Railroad_system_map_%282011-%29.png",
+      "imageAttribution": "NE2 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "A Grasshopper is characterized by its soft color and taste, which comes from this strong green liqueur.",
+      "options": [
+        "Apple Pucker",
+        "Creme de Grasshopper",
+        "Creme de Menthe",
+        "Lime Juice"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Creme_de_menthe.jpg",
+      "imageAttribution": "M.Lawrenson / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "A Matryoshka is a wooden nested doll, whose name is derived from the female first name Matryona, which was popular among peasants in this country.",
+      "options": [
+        "Austria",
+        "Poland",
+        "Hungary",
+        "Russia"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7498/29580038603_815e0c7f87_b.jpg",
+      "imageAttribution": "\"Autumn, Moscow, Russia\" by Lex Kravetski is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "A clog is a type of shoe, made predominantly out of leather, associated with the Netherlands.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "A fellow comes in on the night shift and orders a Hockey puck with wax, wreck em, frog sticks in the alley, and draw one in the dark.  What on Earth does he want to eat?",
+      "options": [
+        "Medium-rare burger, onion rings, fries, and a strawberry shake.",
+        "Tuna salad with cheese, fries on the side and black forest cake.",
+        "Liver, no onions, frog legs, fried eggs, and black coffee.",
+        "Well done burger with American cheese, fries on the side, scrambled eggs, and black coffee."
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2821/12679123553_bfb536e305_b.jpg",
+      "imageAttribution": "\"Military hockey teams skate at European tournament\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "A guy orders a drag it through Georgia for his son.  What has he ordered?",
+      "options": [
+        "Fried chicken basket",
+        "Chili dog, all the way",
+        "A slice of key lime pie",
+        "Cola with chocolate syrup"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7012/6424851723_d3744d48dd_b.jpg",
+      "imageAttribution": "\"De Molen Mooi & Meedogenloos\" by Bernt Rostad is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "A human being can live entirely on a diet consisting only of potatoes and milk.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "A marmite is a large circular sieve made with bamboo and mesh.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "A player begins a game of Magic: The Gathering with 40 life points.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "A potato will sometimes have green skin. What is characteristic of this skin?",
+      "options": [
+        "It is sweet.",
+        "It identifies a foreign (non USA) potato.",
+        "It is ugly but edible.",
+        "It contains a poisonous alkaloid."
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3020/2692744968_1524e48918_b.jpg",
+      "imageAttribution": "\"Mescal Bean Seeds (Texas Mountain Laurel)\" by desertdutchman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "A rook is worth more than a bishop.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "A serving of espresso contains more caffeine than a serving of instant coffee.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "A single shot (1 ounce) of espresso contains more caffeine than a 7-ounce cup of drip coffee.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "A study on 2,018 women showed that the consumption of green tea and mushrooms decreases the risk of developing this disease by 90%.",
+      "options": [
+        "All of these",
+        "Breast cancer",
+        "Cervical cancer",
+        "Ovarian cancer"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Breast_cancer_spheroids_with_aptamers.png",
+      "imageAttribution": "Frank H. T. Nelissen, Wenny J. M. Peeters, Timo P. Roelofs, Anika Nagelkerke, Paul N. Span, and Hans A. Heus / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "A wedge of what fruit is traditionally used as a garnish of the Cuba Libre cocktail?",
+      "options": [
+        "Lime",
+        "Pineapple",
+        "Lemon",
+        "Apple"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/9/69667785_721017ee66_b.jpg",
+      "imageAttribution": "\"limes up close\" by Florian Maul is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "AW Root Beer  inspired a restaurant chain.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Abrupt cessation of coffee consumption can cause caffeine-withdrawal headaches.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Absinthe was most popular in this country as it was the common beverage among artists and writers in the late 19th and early 20th centuries.",
+      "options": [
+        "Germany",
+        "Italy",
+        "England",
+        "France"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4855/45813049321_c56f3c6661_b.jpg",
+      "imageAttribution": "\"President Trump and First Lady Melania Trump's Visit to France\" by The White House is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "According to Chinese astrology, why is it considered to be a poor match, if your partner is six years older or younger than you?",
+      "options": [
+        "None of these",
+        "The signs are not a part of a perfect triangle creating balance.",
+        "The signs are directly opposite each other.",
+        "The years you were born in are represented by the same animal."
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "According to Feng Shui the toilet should be this.",
+      "options": [
+        "It does not matter where the toiler is.",
+        "Attached to the bedroom.",
+        "Hidden.",
+        "Always open."
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4092/5170711207_5c88665e5c_b.jpg",
+      "imageAttribution": "\"Hidden\" by http://underclassrising.net/ is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to Feng Shui water symbolizes one of these.",
+      "options": [
+        "Intelligence",
+        "Prosperity",
+        "Health",
+        "Posterity"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/39/94760000_b572d91d4c.jpg",
+      "imageAttribution": "\"God of Prosperity\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to Russian biologist Ilya Mechnikov what explained the longevity of certain Bulgarian peasants?",
+      "options": [
+        "The concentrated calcium in yogurt",
+        "The bacteria in yogurt",
+        "The vitamins in yogurt",
+        "The cholesterol-lowering properties of yogurt"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8235/8521504535_3594843986_b.jpg",
+      "imageAttribution": "\"দই (Yogurt)\" by Nasir Khan Saikat is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to a legend, when Confucius died, twelve animals rushed to his bedside. The order of the Chinese Horoscope is the order in which they arrived. What was the first animal to arrive at Confucius bedside?",
+      "options": [
+        "the horse",
+        "the rat",
+        "the dragon",
+        "the tiger"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Confucius%2C_fresco_from_a_Western_Han_tomb_of_Dongping_County%2C_Shandong_province%2C_China.jpg",
+      "imageAttribution": "Anonymous Chinese painter of the Western Han period / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "According to her biography, this Hollywood actress once took a bath in 350 bottles of Champagne.",
+      "options": [
+        "Ava Gardner",
+        "Katharine Hepburn",
+        "Marilyn Monroe",
+        "Vivien Leigh"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Marilyn_Monroe_photo_pose_Seven_Year_Itch%2C_edit.jpg",
+      "imageAttribution": "Sam Shaw / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "According to historians this indigo-colored vegetable originates from India.  However, there are some written accounts from the 5th century in China, which indicate its cultivation there as well.",
+      "options": [
+        "Celery",
+        "Eggplant",
+        "Pumpkin",
+        "Cucumber"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6/77078969_22c497ec60.jpg",
+      "imageAttribution": "\"Eggplant Fritters close-up - Molley\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to legend, what year is the luckiest year to be born in?",
+      "options": [
+        "the year of the rooster",
+        "the year of the boar",
+        "the year of the dragon",
+        "the year of the dog"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7003/6736230285_8c6f86b50a_b.jpg",
+      "imageAttribution": "\"Happy Year of the Dragon\" by laszlo-photo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to some studies, lycopene, which is found in tomatoes, prevents this disease.",
+      "options": [
+        "Diabetes",
+        "Thrombosis",
+        "Cancer",
+        "Heart attack"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/746/20683459225_a7bcabab3a_b.jpg",
+      "imageAttribution": "\"Bone cancer cell\" by National Institutes of Health (NIH) is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "According to the Bureau of Justice statistics, graffiti is the most common form of this.",
+      "options": [
+        "Pollution",
+        "Art",
+        "Street exhibition",
+        "Vandalism"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/D%C3%BClmen%2C_Kirchspiel%2C_ehem._Sondermunitionslager_Visbeck%2C_Beobachtungsturm_der_US_Army_--_2022_--_4452_%28bw%29.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "According to the Chinese Zodiac, what is the last year in the twelve-year cycle?",
+      "options": [
+        "the year of the boar",
+        "the year of the ox",
+        "the year of the snake",
+        "the year of the tiger"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4008/4647978359_2215c6597b_b.jpg",
+      "imageAttribution": "\"Chinese Zodiac\" by Vegan Feast Catering is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to the official Monopoly rules what happens if the bank runs out of money during the course of the game?",
+      "options": [
+        "Noone wins",
+        "The game ends",
+        "The game continues but players cannot get money from the bank anymore",
+        "The game continues - additional money can be added"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Addiction, hyper excitability, and hallucinations were believed to be manifestations of this syndrome, urged by absinthe. People considered that these traits, once acquired from absinthe drinking, became hereditary and could be passed over to their children.",
+      "options": [
+        "Downing syndrome",
+        "Absinthism",
+        "Opitz G/BBB Syndrome",
+        "Aspergers syndrome"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3054/2741820586_329dc07d0f_b.jpg",
+      "imageAttribution": "\"Cocktails at Absinthe\" by SanFranAnnie is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "After 10 years of research LOreal found this molecule, which effectively stops hair loss.",
+      "options": [
+        "Ceramide",
+        "Aminexil",
+        "THC",
+        "Nanozome"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Kopexil_tautomerism.svg",
+      "imageAttribution": "Leyo / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "After harvesting, coffee beans must be dried.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "After roasting, one pound (0.5 kg) of green coffee beans yields how much dried coffee?",
+      "options": [
+        "Slightly more than one pound / 0.5 kg",
+        "Almost two pounds / 1 kg",
+        "Slightly less than one pound / 0.5 kg",
+        "One pound / 0.5 kg"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Age-related macular degeneration, cancer, heart diseases and neural-tube defects are all diseases which this green leafy vegetable will help you with, as a preventive measure. It is also a good source of iron.",
+      "options": [
+        "Leeks",
+        "Lettuce",
+        "Asparagus",
+        "Spinach"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3820/8807705542_596457f027_m.jpg",
+      "imageAttribution": "\"Baked Salmon, Creamy Dill Sauce, Spinach, Green Beans, Tomatoes\" by diettogo1 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Airag is a Turkish semi-soft cheese made from what milk?",
+      "options": [
+        "Mare milk",
+        "Goat milk",
+        "Cow milk",
+        "Yak milk"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Mare_milking_Suusamyr.jpg",
+      "imageAttribution": "\"Mare milking Suusamyr\" by Firespeaker is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Ajiaco is a popular soup that originated in this Latin American country.",
+      "options": [
+        "Colombia",
+        "Argentina",
+        "Brazil",
+        "Venezuela"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1522/25024382055_6e849ec926_b.jpg",
+      "imageAttribution": "\"Bogota, Colombia\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "All other things being equal, if you had a triangle, a 3-card meld and a 4-card meld, and drew a card which could expand the 3-card meld into a 4-card meld, you should expand the meld and discard one card of the triangle.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "All other things being equal, which 3-card meld is more likely to be increased to a 4-card meld in the game gin rummy?",
+      "options": [
+        "Jack Queen King of Hearts",
+        "Eight Nine Ten of Diamonds",
+        "Three Kings",
+        "Ace Two Three of Spades"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/2242_Post_Medieval_gold_Etui_%2810%29_%28FindID_231944%29.jpg",
+      "imageAttribution": "\"<div class='fn'> 2242 Post Medieval gold Etui (10).jpg</div>\" by Bristol City Council, Kurt Adams, 2008-09-09 14:28:13 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Although natural, this food contains more calories than beet-sugar. It is used in a lot of skin-care products, but in the ancient Egyptians considered it --to be a cure for impotence and sterility.",
+      "options": [
+        "Honey",
+        "Chocolate",
+        "Avocado",
+        "Cinnamon"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49506511142_dbfdbb4545_b.jpg",
+      "imageAttribution": "\"H is for Honey bees, Hive, Honey [Explored]\" by Carol (vanhookc) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Although the Parker Brothers company states that the right length of a Monopoly game should be about 45 minutes, the game often continues for hours because of the hard-to-reach terminating conditions. How much did  the longest Monopoly game on record last according to the toy company Hasbro (owner of Parker Brothers)?",
+      "options": [
+        "70 days",
+        "70 hours",
+        "40 days",
+        "40 hours"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7329/10962421575_28cef4e585_b.jpg",
+      "imageAttribution": "\"Vintage Battlestar Galactica Jigsaw Puzzle by Parker Brothers, 'Interstellar Battle', Size 14 x 18 Inches, 140 Pieces, Copyright 1978\" by France1978 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Although too smelly, this member of the onion family is considered to be an aphrodisiac. It also has antioxidant properties and is used in alternative medicine.",
+      "options": [
+        "Spinach",
+        "Leeks",
+        "Celery",
+        "Garlic"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/153/349883289_c7b1b16c63_b.jpg",
+      "imageAttribution": "\"Garlic sensation.\" by Sebastian Mary is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Animal liver is very rich in this health-beneficial mineral, as well as in vitamin A.",
+      "options": [
+        "Iron",
+        "Magnesium",
+        "Calcium",
+        "Potassium"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4092/5096829126_b3b05f21e4.jpg",
+      "imageAttribution": "\"Iron sand from Piha beach in New Zealand\" by Tatters ✾ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Another research used mice to reveal that red wine can slow down the development of cancer cells and increase life expectancy of rodents. Researchers attribute this to the anti-oxidizing properties of these agents.",
+      "options": [
+        "Minerals",
+        "Polyphenols",
+        "Free radicals",
+        "Enzymes"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Dendrimers-Bind-Antioxidant-Polyphenols-and-cisPlatin-Drug-pone.0033102.s002.ogv",
+      "imageAttribution": "Abderrezak A, Bourassa P, Mandeville J, Sedaghat-Herati R, Tajmir-Riahi H / Wikimedia Commons (CC BY 2.5)"
+    },
+    {
+      "question": "Apart from China and the United States, which other country produces peaches on a large scale?",
+      "options": [
+        "Greece",
+        "India",
+        "All of these",
+        "Italy"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Approximately how many commercial maple syrup producers are there in North America?",
+      "options": [
+        "5,000",
+        "16,000",
+        "12,000",
+        "20,000"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Hobbies",
+  "theme": "Hobbies"
+}

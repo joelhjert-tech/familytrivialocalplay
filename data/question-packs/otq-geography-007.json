@@ -1,0 +1,662 @@
+{
+  "id": "otq-geography-007",
+  "title": "Geography — Pack 7",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "The Holy Roman Empire of the German Nation was a loosely coupled union of mostly German speaking principalities. Which part of the union was the driver of the 19th century unification of Germany?",
+      "options": [
+        "Austria",
+        "Prussia",
+        "Saxony",
+        "Bavaria"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Flag_of_Prussia_%281892-1918%29.svg",
+      "imageAttribution": "Drawing created by David Liuzzo / Wikimedia Commons (Attribution)"
+    },
+    {
+      "question": "The Ifugao Rice Terraces are  located in Luzon, in the Philippines. If it were possible to place them end to  end, how long would they extend?",
+      "options": [
+        "1,500 miles",
+        "5,800 miles",
+        "8,000 miles",
+        "1,400 miles"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Banaue_Philippines_Ifugao-Tribesman-01.jpg",
+      "imageAttribution": "CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "The Independence State is one of the nicknames of this U.S. state.",
+      "options": [
+        "Virginia",
+        "New Hampshire",
+        "Pennsylvania",
+        "West Virginia"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/ISS033-E-22378_-_View_of_Pennsylvania.jpg",
+      "imageAttribution": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Kalahari Desert, meaning great thirst translated from the local language, is a vast area of red-brown sands, taking up a considerable area of which of these regions?",
+      "options": [
+        "Central Asia",
+        "South Africa",
+        "The Middle East",
+        "Southwest Asia"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7326/10346101216_f55a3fbd70_b.jpg",
+      "imageAttribution": "\"Great White Shark in South Africa\" by travelbagltd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Kremlin, a historic fortified complex at the heart of Moscow, overlooks this square to the east.",
+      "options": [
+        "Black Square",
+        "Azadi Square",
+        "Palace Square",
+        "Red Square"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3494/3795503874_6464e2500f_b.jpg",
+      "imageAttribution": "\"Plaza roja de Moscú, Moscow red square.\" by Vvillamon is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Marianas Trench, the deepest location on the surface of the Earths crust, lies in this ocean.",
+      "options": [
+        "The Pacific Ocean",
+        "The Southern Ocean",
+        "The Indian Ocean",
+        "The Atlantic Ocean"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5499/9106136098_5f30fea941_b.jpg",
+      "imageAttribution": "\"Entrance to heaven, cloudscape over Oregon state and the Pacific Ocean, from Alaska Airlines jet, West Coast, USA\" by Wonderlane is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "The Mediterranean Sea is connected to the Atlantic Ocean by this strait.",
+      "options": [
+        "The Strait of Gibraltar",
+        "The Dardanelles",
+        "Strait of Magellan",
+        "Strait of Dover"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Bucht_%26_Stra%C3%9Fe_von_Gibraltar.jpg",
+      "imageAttribution": "Andreas Meck / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Menomonee Valley along the Menomonee River in Milwaukee, Wisconsin has what peculiar shape?",
+      "options": [
+        "S-shape",
+        "Y-shape",
+        "U-shape",
+        "V-shape"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/31/66258328_0d844f6f30_b.jpg",
+      "imageAttribution": "\"U-Shaped Valley, Going-to-the-Sun Road, Glacier National Park, Montana\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Navagio Bay (also known as the Shipwreck) is the most popular beach of which Greek island?",
+      "options": [
+        "Mykonos",
+        "Zakynthos",
+        "Lefkada",
+        "Thasos"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Greece%2C_Zakynthos_island%2C_Zakynthos.jpg",
+      "imageAttribution": "Andrzej Rękas / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The Nile is generally considered the longest river in the world.  The source of this mighty river remained unknown for centuries. Finally Lake Victoria was decided to be its source, although there are other theories. Lake Victoria is located on the territories of these three countries.",
+      "options": [
+        "Sudan, Ethiopia and Kenya",
+        "Zambia, Angola and Sudan",
+        "Uganda, Kenya and Tanzania",
+        "Egypt, Morocco and Zimbabwe"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2422/4018636272_afcaa20d20_b.jpg",
+      "imageAttribution": "\"Natural Fire 10 Opens, U.S. Army Africa, Kitgum, Uganda 091016\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Ohio River does not flow though the territory of this American state.",
+      "options": [
+        "Illinois",
+        "Virginia",
+        "Kentucky",
+        "West Virginia"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3686/10933602776_0358771d31_b.jpg",
+      "imageAttribution": "\"Great Falls in Virginia [explored 11-18-13]\" by trishhartmann is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Ottoman Empire used to rule over North Africa, the Middle East and south-eastern Europe. Which modern day country is the successor of the empire?",
+      "options": [
+        "Israel",
+        "Saudi Arabia",
+        "Turkey",
+        "Egypt"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2924/14253434103_abe3a44f8d_b.jpg",
+      "imageAttribution": "\"What's in My Bag? Two weeks in Turkey\" by brewbooks is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Pacific Ocean is the largest of the Earths oceanic divisions. Its name is derived from the Latin name Mare Pacificum which has the following meaning.",
+      "options": [
+        "The Peaceful Sea",
+        "The Lonely Sea",
+        "The Smooth Sea",
+        "The Lonely Sea"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2475/3600515941_e6114a0aac_b.jpg",
+      "imageAttribution": "\"Peaceful Sea\" by creativedc is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Philippines has the worlds largest deposit of heavy water which can be used for atomic energy, in spectroscopy, and as an automobile fuel. What makes heavy water different from water?",
+      "options": [
+        "An extra hydrogen molecule",
+        "One  less hydrogen molecule making it HO not H2O",
+        "An extra oxygen molecule",
+        "The presence of deuterium"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Method_and_apparatus_for_the_rapid_conversion_of_deuterium_oxide_into_deuterium_%28IA_jresv19n6p605%29.pdf",
+      "imageAttribution": "Knowlton, J.W.\nRossini, F.D. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Pyrenees-Mediterranean region is located along the border of which two countries?",
+      "options": [
+        "France - Italy",
+        "Norway - Sweden",
+        "France - Spain",
+        "Spain - Portugal"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/France_Spain_Locator.png",
+      "imageAttribution": "\"France Spain Locator\" by Base file by Hoshie, this file by JLogan is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The Rosenbergs, who were convicted of conspiracy, were held at what prison?",
+      "options": [
+        "Folsom",
+        "Alcatraz",
+        "Attica",
+        "Sing Sing"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2189/2459121059_0168603ca9.jpg",
+      "imageAttribution": "\"Sing, Sing a Song\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Sanskrit name of Mt. Everest is Devgiri.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Santorini volcanic islands are part of what European country?",
+      "options": [
+        "Denmark",
+        "Spain",
+        "Italy",
+        "Greece"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Thira_%28Santorini%29_-_Ia-01.jpg",
+      "imageAttribution": "Taxiarchos228 / Wikimedia Commons (FAL)"
+    },
+    {
+      "question": "The Shaolin temples are perhaps the Buddhist monasteries best known in the West. The word Shaolin means this.",
+      "options": [
+        "Blue Sky",
+        "Silent Soul",
+        "Young Forest",
+        "Pure Water"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/New_snow_on_young_oaks_in_Tuntorp.jpg",
+      "imageAttribution": "W.carter / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The Shenandoah Valley in western Virginia derives its name from a Native American expression meaning what?",
+      "options": [
+        "Beautiful Daughter of the Fields",
+        "Beautiful Mother of the Fruits",
+        "Beautiful Mother of the Land",
+        "Beautiful Daughter of the Stars"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2119/2138821843_8a29c1a3ac_b.jpg",
+      "imageAttribution": "\"Princesses of pop♫ ♫♪♫♫♪ ♫[Erin & Lauren]\" by † Jimmy MacDonald † is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Shinsengumi group remained loyal to the Tokugawa shogunate until the end of the Bakamatsu.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Sonoma Valley in California is famous in the USA for its long-lived and high quality wine industry.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Swedish name of Sweden is Sverige. What does this word literally mean?",
+      "options": [
+        "Snow kingdom",
+        "Kingdom of the Swedes",
+        "Land of snow",
+        "Northern land"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Red_fishing_huts_in_R%C3%A5g%C3%A5rdsdal.jpg",
+      "imageAttribution": "W.carter / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The Tower of London was built primarily to function as a fortress, a royal palace and a prison.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The TriRhena Euroregion is spans these three countries crossed by the Rhine River.",
+      "options": [
+        "France, Germany and Switzerland",
+        "Belgium, Germany and Luxembourg",
+        "Austria, Germany and Switzerland",
+        "France, Germany and Holland"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7744/17146117317_b55af6eb19_b.jpg",
+      "imageAttribution": "\"Maman - Spider Sculpture - National Gallery of Canada\" by Arch_Sam is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The U.S. state of Oregon has been nicknamed after this animal, which is the official state animal.",
+      "options": [
+        "Raccoon",
+        "Beaver",
+        "Marmot",
+        "Bear"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Castor_canadensis_MHNT.OST.3.jpg",
+      "imageAttribution": "Didier Descouens / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The US is one of the leading countries in the number plastic surgery procedures.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The area around what Italian volcano is the most densely populated volcanic region in the world, making the volcano one of the most dangerous on the planet?",
+      "options": [
+        "Mount Vesuvius",
+        "Mount Etna",
+        "None of these",
+        "Stromboli"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Pyroclastic_bomb_from_Vesuvius_Italy.jpg",
+      "imageAttribution": "Jebulon / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "The capital city of this US state is Trenton, and its largest city is Newark.",
+      "options": [
+        "Montana",
+        "New Hampshire",
+        "New Mexico",
+        "New Jersey"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52215923701_1da77b8872_b.jpg",
+      "imageAttribution": "\"New Jersey National Guard\" by The National Guard is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The capital city of what country is called Quito?",
+      "options": [
+        "Bolivia",
+        "Macedonia",
+        "Ecuador",
+        "Yemen"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/1870101147_7bf498e730_b.jpg",
+      "imageAttribution": "\"Zaruma, Ecuador\" by Rinaldo Wurglitsch is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The capital of this island country is Kingston.",
+      "options": [
+        "Jamaica",
+        "Haiti",
+        "Hispaniola",
+        "Cuba"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5284/5264505458_788f51a99c_b.jpg",
+      "imageAttribution": "\"Jamaica airport immigration, 1971\" by rickpilot_2000 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The cities of Niagara Falls, Ontario and Niagara Falls, New York are connected by three bridges. Which of them is the oldest one?",
+      "options": [
+        "Whirlpool Rapids Bridge",
+        "Rainbow Bridge",
+        "Kingston Bridge",
+        "Lewiston-Queenston Bridge"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Whirlpool_Rapids_Bridge_2009.jpg",
+      "imageAttribution": "\"Whirlpool Rapids Bridge 2009\" by Balcer is licensed under CC BY 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.5/. (BY)"
+    },
+    {
+      "question": "The city of Fargo is the largest city in which of these U.S. states?",
+      "options": [
+        "North Carolina",
+        "South Dakota",
+        "North Dakota",
+        "South Carolina"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Flag-map_of_North_Dakota.svg",
+      "imageAttribution": "\"Flag-map of North Dakota\" by Darwinek is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The city of Saint Louis, nicknamed Gateway to the West, is located in which state?",
+      "options": [
+        "Missouri",
+        "Nebraska",
+        "Mississippi",
+        "Ohio"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8004/7695414056_b616328254_b.jpg",
+      "imageAttribution": "\"Downtown Kansas City Missouri\" by StuSeeger is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The code of Shinsengumi comprised five rules. What was the punishment for breaking these rules?",
+      "options": [
+        "Sepuku",
+        "Cutting of one finger",
+        "Exile",
+        "Paying six gold coins"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2147/2188590392_ee27906dda_b.jpg",
+      "imageAttribution": "\"Jan08 145\" by Lord Jim is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The easier and more frequently-used of the two main routes for climbing Mount Everest is the Northeast Ridge (or North Col Route).",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The famous department store Harrods that occupies an entire block is located on which road in London?",
+      "options": [
+        "Abbey Road",
+        "Threadneedle Street",
+        "Brompton Road",
+        "Fleet Street"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2561/4224228007_1317e56e21_b.jpg",
+      "imageAttribution": "\"Brompton Road\" by The Wolf is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The famous Île Notre-Dame, an artificial island built from earth excavated for a metropolitan railway, is located in which country?",
+      "options": [
+        "England",
+        "Canada",
+        "France",
+        "Switzerland"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2110/13156906733_27e2f04f8b_b.jpg",
+      "imageAttribution": "\"Canada\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The first European to explore the Chesapeake Bay surrounded by modern day Maryland and Virginia was the Italian Giovanni da Verrazzano.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The first people to settle Madagascar came from Africa.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The first person in space was Russian.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The first time Antarctica was officially visited is a subject of controversy. Three people have claimed to have achieved this feat. Which of these is not one them?",
+      "options": [
+        "Edward Bransfield",
+        "Nathaniel B. Palmer",
+        "Fabian von Bellinghausen",
+        "James Cook"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3689/9725249403_bac1a1b9b6_b.jpg",
+      "imageAttribution": "\"Capitan James Cook\" by MEDIODESCOCIDO is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The flag of Luxembourg consists of three vertical stripes of red, blue, green.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The flag of what US state features a gold torch and nineteen stars on a blue rectangular field?",
+      "options": [
+        "Illinois",
+        "Idaho",
+        "Indiana",
+        "Iowa"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/4228682331_b58410df92_b.jpg",
+      "imageAttribution": "\"Ruins of St. Margaret's Catholic Church, 1910 - Lake Station / East Gary, Indiana\" by Shook Photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The flag of which US state features a white American Bison on a blue field?",
+      "options": [
+        "Nevada",
+        "Wyoming",
+        "Texas",
+        "South Dakota"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7467/15962371816_fb7372843c_b.jpg",
+      "imageAttribution": "\"The Oregon National Historic Trail in Wyoming - Poster\" by mypubliclands is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The geographic North and South Poles are at fixed locations and have not moved.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The gowni is a typical national costume in which African country?",
+      "options": [
+        "Tanzania",
+        "Malawi",
+        "Uganda",
+        "Indonesia"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8099/8654694150_a4a50ef35c.jpg",
+      "imageAttribution": "\"Shamy, Tanzania\" by Rod Waddington is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The head of John the Baptist can be seen in the Amiens Cathedral.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The highest mountain in the world is named after Sir George Everest, a famous Welshman. What was his profession?",
+      "options": [
+        "Defender of human rights",
+        "Actor",
+        "Surveyor and geographer",
+        "President"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2323/2180876957_b43b5762c3_b.jpg",
+      "imageAttribution": "\"A Section of the Map of North America (Aaron Arrowsmith 1802)\" by Manitoba Historical Maps is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The huge grain industry in Colorado gives rise to breweries. Which of the following owns the biggest single site brewery located in Golden, Colorado?",
+      "options": [
+        "Anheuser-Busch",
+        "Molson Coors Brewing Company",
+        "Jacob Leinenkugel Brewing Company",
+        "Highfalls Brewing Company"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Molson_Coors_Beverage_Company_logo.svg",
+      "imageAttribution": "Molson Coors Beverage Company / Wikimedia Commons (Public domain)"
+    }
+  ],
+  "subcategory": "Geography",
+  "theme": "Geography"
+}

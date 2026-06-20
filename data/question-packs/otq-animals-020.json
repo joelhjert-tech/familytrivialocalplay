@@ -1,0 +1,704 @@
+{
+  "id": "otq-animals-020",
+  "title": "Animals — Pack 20",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "What is the color of the eggs of all parrot species?",
+      "options": [
+        "White",
+        "Green",
+        "Multicolored",
+        "Blue"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4017/4497035077_9448e2843a_b.jpg",
+      "imageAttribution": "\"White lions\" by monkeywing is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the color of the legs, bill and eye rims of the Green Magpie, a small Asian bird with bright green plumage?",
+      "options": [
+        "Purple",
+        "Blue",
+        "Red",
+        "Bright pink"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1571/24691508856_f3d86af8e1_b.jpg",
+      "imageAttribution": "\"RED\" by fovallwilliam is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the common length of a full grown male Komodo Dragon?",
+      "options": [
+        "11 feet",
+        "8 feet",
+        "6 feet",
+        "9 feet"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5132/5418187901_a981d8cb7c.jpg",
+      "imageAttribution": "\"The Komodo Dragon\" by Adhi Rachdian is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the common name for baby sharks?",
+      "options": [
+        "calves",
+        "pecks",
+        "cubs",
+        "pups"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7670/17108051289_9380026be7_b.jpg",
+      "imageAttribution": "\"pups-in-log_stephenson_usfws\" by Oregon Department of Fish & Wildlife is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the common name for the pigeon that we see in the city streets and in our backyards?",
+      "options": [
+        "Mourning Dove",
+        "Rock Dove",
+        "Common Dove",
+        "Fancy Dove"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Common_pigeon_at_Waterlow_Park%2C_London_01.jpg",
+      "imageAttribution": "Satdeep Gill / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the common name of cecotropes, products of the cecum which rabbits reingest to get nutrients?",
+      "options": [
+        "Rabbit pellets",
+        "False feces",
+        "All of these",
+        "Night feces"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52138955660_1ee7ea96fc_b.jpg",
+      "imageAttribution": "\"un pensiero nemico di pace\" by fusion-of-horizons is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the common name of the Eudyptes schlegeli penguin species that have a white face and live in the waters surrounding Antarctica?",
+      "options": [
+        "King Penguin",
+        "All of these",
+        "Emperor Penguin",
+        "Royal Penguin"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Eudyptes_schlegeli_28418673.jpg",
+      "imageAttribution": "Ellen Rykers / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What is the common name of the Quoll, a carnivorous marsupial native to Australia and Papua New Guinea?",
+      "options": [
+        "Native cat",
+        "Native rat",
+        "Native fox",
+        "Native dog"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Eastern_quoll_%28Dasyurus_viverrinus%29_fawn_morph_Esk_Valley.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the deadliest jellyfish in the world?",
+      "options": [
+        "Box Jellyfish",
+        "Lions Mane Jellyfish",
+        "Moon Jellyfish",
+        "Sea Nettle"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1328/1285937237_82a5db4415_b.jpg",
+      "imageAttribution": "\"small box jellyfish (Chironex fleckeri, possibly yamaguchii)\" by gautsch. is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the definition of the term hypercarnivore?",
+      "options": [
+        "It is a synonym for apex carnivore.",
+        "A predator that feeds on carnivorous animals.",
+        "It is a term that refers to humans.",
+        "An animal whose diet consists exclusively of meat."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Light_diet_%28electronic_resource%29_-_a_handbook_of_diet_and_cookery_for_all_classes_of_invalids_%28IA_b2039794x%29.pdf",
+      "imageAttribution": "Seager, H. W / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the difference between the digestion of kangaroos and the digestion of ruminants?",
+      "options": [
+        "Nothing",
+        "Kangaroos need to consume some animal matter to provide essential digestive bacteria.",
+        "Kangaroos do not release methane.",
+        "Kangaroos digest plant matter five times faster than ruminants do."
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Rangely_carbon_dioxide_pipeline%2C_Wyoming_to_Colorado_-_USACE-p16021coll7-23254.pdf",
+      "imageAttribution": "United States. Army. Corps of Engineers / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the difference between the male and the female Galah, a cockatoo bird native to Australia?",
+      "options": [
+        "There is no difference between them.",
+        "Males and females have different eye colour.",
+        "Galah males are crested.",
+        "Galah females have shorter tails."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7429/9860177576_27c86183ce_b.jpg",
+      "imageAttribution": "\"Wrinkled Hornbill (EXPLORE)\" by Steve Wilson - over 10 million views Thanks !! is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the estimated average lifespan of a crocodile?",
+      "options": [
+        "80+ years",
+        "50+ years",
+        "90+ years",
+        "70+ years"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/BLR_Medal_%2770_years_of_the_Liberation_of_the_Republic_of_Belarus_from_the_Nazi_Invaders%27_ribbon.svg",
+      "imageAttribution": "\"BLR Medal '70 years of the Liberation of the Republic of Belarus from the Nazi Invaders' ribbon\" by Borodun is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "What is the expected lifespan of a turtle-dove?",
+      "options": [
+        "28 years",
+        "9 months",
+        "7 years",
+        "20 years"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8669/16149052746_3594ae5b91_b.jpg",
+      "imageAttribution": "\"Solar Wind Workhorse Marks 20 Years of Science Discoveries\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the fastest animal on 6 legs?",
+      "options": [
+        "Ladybug",
+        "Cockroach",
+        "Beetle",
+        "Ant"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Blatta_orientalis_-_Wilhelma_01.jpg",
+      "imageAttribution": "H. Zell / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the favorite food of the Fairy-bluebird, which is found only in Asia?",
+      "options": [
+        "Goji berries",
+        "Grasshoppers",
+        "All of these",
+        "Figs"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52461947845_c2d5604976_b.jpg",
+      "imageAttribution": "\"G606 Fig Leaf Macro\" by FolsomNatural is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the gestation period for an aardvark?",
+      "options": [
+        "1 full year",
+        "9 months",
+        "3 months",
+        "7 months"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3188/2892009560_d96e427a1c_b.jpg",
+      "imageAttribution": "\"SIRAMAN part of 7 month pregnancy\" by micro.cosmic is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the gestation period of a beaver?",
+      "options": [
+        "2 months",
+        "3 months",
+        "6 months",
+        "4 months"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Durbuy_-_L%27Ourthe_et_le_ch%C3%A2teau.jpg",
+      "imageAttribution": "JackyM59 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the gestation period of a dolphin?",
+      "options": [
+        "Varies by species",
+        "16 months",
+        "9 months",
+        "12 months"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2584/4128055386_bba61e1b66_b.jpg",
+      "imageAttribution": "\"Galapagos Land Iguana\" by A.Davey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the gestation period of a rhino?",
+      "options": [
+        "12 months",
+        "16 months",
+        "20 months",
+        "24 months"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3811/12413002424_4074da460a_b.jpg",
+      "imageAttribution": "\"16 Months after Sandy\" by GWP Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the gestation period of the Giant Panda?",
+      "options": [
+        "40-50 days",
+        "60-90 days",
+        "90-120 days",
+        "95-160 days"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1019/1217150684_9d1aebd7ca_b.jpg",
+      "imageAttribution": "\"connecting with giant pandas\" by woodleywonderworks is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the greatest depth the shell of a nautilus can withstand before imploding?",
+      "options": [
+        "800 meters",
+        "100 meters",
+        "300 meters",
+        "187 meters"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/30/94176215_d38a08b9d1_b.jpg",
+      "imageAttribution": "\"Hey, it's just 800 meters down to the fjord\" by Marcus Hansson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the incubation period for turtle-dove eggs?",
+      "options": [
+        "7 weeks",
+        "17-25 days",
+        "12-14 days",
+        "1 month"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Common_blackbird_%28Turdus_merula%29_chicks_2_days_old.jpg",
+      "imageAttribution": "Romate / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the largest crocodilian in Africa?",
+      "options": [
+        "Gharial",
+        "Slender-snouted Crocodile",
+        "Nile crocodile",
+        "Saltwater crocodile"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3649/3453104567_a9b68326bf_b.jpg",
+      "imageAttribution": "\"Nile Crocodile\" by wallygrom is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the largest extant butterfly species on the planet?",
+      "options": [
+        "Rajah Brookes Birdwing",
+        "Goliath Birdwing",
+        "Queen Alexandras Birdwing",
+        "Cairns Birdwing"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/013602428_Ornithoptera_alexandrae_ventral_male.jpg",
+      "imageAttribution": "Peter Wing / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What is the largest fish in existence?",
+      "options": [
+        "Manta ray",
+        "Whale shark",
+        "Ocean sunfish",
+        "Basking shark"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1083/1485976066_846d6d08bc.jpg",
+      "imageAttribution": "\"Whale Shark\" by frotzed2 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the largest living bird of prey on the planet?",
+      "options": [
+        "Philippine Eagle",
+        "Booted Eagle",
+        "Lappet-faced Vulture",
+        "Eurasian Black Vulture"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Eurasian_Black_Vulture_Zoo_Praha_detail.jpg",
+      "imageAttribution": "\"Eurasian Black Vulture Zoo Praha detail\" is licensed under CC BY-SA 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.5/. (BY-SA)"
+    },
+    {
+      "question": "What is the largest living subspecies of giraffe on the planet?",
+      "options": [
+        "Masai Giraffe",
+        "South African Giraffe",
+        "Rothschild Giraffe",
+        "Nubian Giraffe"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/042_Masai_giraffe_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+      "imageAttribution": "Giles Laurent / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the largest living terrestrial organism on the planet?",
+      "options": [
+        "African Forest Elephant",
+        "Asian Elephant",
+        "African Bush Elephant",
+        "Indian Elephant"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/50627864261_a7c1a90958_b.jpg",
+      "imageAttribution": "\"African Bush Elephants, Maasai Mara\" by Ray in Manila is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the largest wolf species on the planet as well as the largest wild representative of the Canidae family?",
+      "options": [
+        "Grey wolf",
+        "Polar wolf",
+        "Black wolf",
+        "Red wolf"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the life span of a rhino?",
+      "options": [
+        "15 years",
+        "40 years",
+        "20 years",
+        "30 years"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2671/3748930529_faf9ecd0bd_b.jpg",
+      "imageAttribution": "\"NCO wraps up 40 years with Africa tour\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the literal meaning of the word carnivore which has a Latin origin?",
+      "options": [
+        "Blood drinker",
+        "Animal killer",
+        "Meat eater",
+        "Monster"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/115/388446657_08ec95f316.jpg",
+      "imageAttribution": "\"Pony singles out the meat eater for special interest\" by spjwebster is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the literal meaning of the word giraffe considering its Arabic origin?",
+      "options": [
+        "Unbelievable",
+        "Ambiguous",
+        "Scary",
+        "Tall"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4430/35663435583_50b9db2704_b.jpg",
+      "imageAttribution": "\"Royal Academy Summer Exhibition - Aug 2017 - Portrait of a Tall Elegant Mature Woman\" by Gareth1953 All Right Now is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the literal meaning of the word raccoon, which originates from the Algonquin word ahrah-koon-em and denotes a scavenging mammal?",
+      "options": [
+        "One who grasps with their hand just like a human",
+        "One who rubs, scrubs and scratches with its hands",
+        "One who eats whatever is in front of them",
+        "One who washes their hands and their food before eating"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the literal translation of the Greek word Embioptera, which denotes an order of insects, also known as webspinners?",
+      "options": [
+        "Small wings",
+        "None of these",
+        "Yarn knitter",
+        "Lively wings"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Chernoyarov_manor_living_wing_%282024-04-25%29_07.jpg",
+      "imageAttribution": "\"Chernoyarov manor living wing (2024-04-25) 07\" by Vyacheslav Kirillin is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the literal translation of the Greek word amphibios, from which the modern word amphibian originated?",
+      "options": [
+        "Water and land",
+        "Both kinds of life",
+        "Two in one",
+        "Water and air"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1065/1439623468_0cf1259cf6_b.jpg",
+      "imageAttribution": "\"Sri Lanka debuts the world’s most expensive desert\" by Byflickr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the literal translation of the word lanigera in the name of the chinchilla species Chinchilla lanigera?",
+      "options": [
+        "Long-tailed",
+        "Having long ears",
+        "Sleeping in straw",
+        "Wearing a woolen coat"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7325/16585948212_3df20fe15d_b.jpg",
+      "imageAttribution": "\"Boy with coat and tie, Congo, c. 1900-1915 (IMP-CSCNWW33-OS10-66)\" by Fæ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the main food source for the sloth, an omnivorous mammal living in Central and South America?",
+      "options": [
+        "Small reptiles",
+        "Leaves",
+        "Insects",
+        "Fruit"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3061/2663319459_5ae8b45382_b.jpg",
+      "imageAttribution": "\"Leaves\" by *0* PrincessCCCC is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the major type of food that Hummingbirds depend on for their survival?",
+      "options": [
+        "All of these",
+        "Seeds",
+        "Buds",
+        "Nectar"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3038/3030795133_7ba93992ab_b.jpg",
+      "imageAttribution": "\"Birds of Paradise: Give Me Some Sweet Nectar too! A monk spoons out nectar, a Tibetan Buddhist Blessing for the children (and adults) outside Tharlam Monastery wearing blindfolds, Sakya Lamdre, Highest Yoga Tantra Empowerment, Bodha, Kathmandu, Nepal\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the meaning of the figurative expression a white elephant?",
+      "options": [
+        "Something that is idolized but that does not exist",
+        "An extraordinary person",
+        "A pricey and useless possession",
+        "A chimera"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the meaning of the name Stegosaurus?",
+      "options": [
+        "Tank Lizard",
+        "Roof Lizard",
+        "Spike Lizard",
+        "Spike Tail"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/2026-03-21_Green_Iberian_Wall_Lizard_on_a_roof_in_Ferrel.jpg",
+      "imageAttribution": "Alexkom000 / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What is the meaning of the term apex predator which is related to carnivorous animals?",
+      "options": [
+        "A predator that has no predators itself.",
+        "A very skilled predator that is highly specialized in killing animals.",
+        "It is a term for a human being.",
+        "An animal which consumes the highest number of animal species."
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Predator-OS.screenshot.jpg",
+      "imageAttribution": "hossein seilani / Wikimedia Commons (GPL)"
+    },
+    {
+      "question": "What is the meaning of the term graminivore?",
+      "options": [
+        "an animal that feeds on fruit",
+        "an animal that feeds on seaweed",
+        "an animal that feeds on grass",
+        "an animal that feeds on tree leaves"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3122/2660228806_da8246df4b_b.jpg",
+      "imageAttribution": "\"Zebras\" by Corey Leopold is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the meaning of the word Sarcophilus, the name of the genus that the Tasmanian devil belongs to?",
+      "options": [
+        "Devil creature",
+        "Blood-lover",
+        "Dog-like",
+        "Meat-lover"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6104/6334728131_05cac203f6_b.jpg",
+      "imageAttribution": "\"Meat lover\" by MariusBoatca is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the meaning of the word kangaroo according to legend?",
+      "options": [
+        "I dont know.",
+        "Look at this!",
+        "I dont understand you.",
+        "What is this?"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8070/8210346685_e968925159_b.jpg",
+      "imageAttribution": "\"I dont understand you\" by CIRILOMAN is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the meaning the word which stands for fox in many languages?",
+      "options": [
+        "Fur",
+        "Nose",
+        "Cunning",
+        "Tail"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2/3894005_2f3e64fa6f_b.jpg",
+      "imageAttribution": "\"question mark tail - cupcake cat\" by bnilsen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the mortality rate of a cheetah cub growing to adulthood?",
+      "options": [
+        "50% die",
+        "15% die",
+        "65% die",
+        "95% die"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5064/5624969677_36ddd8aee9_b.jpg",
+      "imageAttribution": "\"Mimosa II\" by alf sigaro is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the most amount of wolf pups ever recorded in a litter?",
+      "options": [
+        "4 pups",
+        "5 pups",
+        "14 pups",
+        "10 pups"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Fox_Pups_May_2025.jpg",
+      "imageAttribution": "Slottsviken51 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the most important sense for raccoons?",
+      "options": [
+        "Vision",
+        "Sense of smell",
+        "Hearing",
+        "Sense of touch"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49893249532_161650d603_b.jpg",
+      "imageAttribution": "\"Five senses series - Touch 2/2\" by Go-tea 郭天 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the Tasmanian devil cartoon character from Looney Tunes by Warner Bros.?",
+      "options": [
+        "Taz",
+        "Tess",
+        "Devlin",
+        "Tassie"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Taz_River.jpg",
+      "imageAttribution": "iSonnik / Wikimedia Commons (CC BY 3.0)"
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

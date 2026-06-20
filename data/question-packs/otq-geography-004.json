@@ -1,0 +1,682 @@
+{
+  "id": "otq-geography-004",
+  "title": "Geography — Pack 4",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "How tall is Mount Everest?",
+      "options": [
+        "8,859 m",
+        "8,849 m",
+        "8,850 m",
+        "8,840 m"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Everest%2C_Himalayas.jpg",
+      "imageAttribution": "Vyacheslav Argenberg / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "How will you say I Love You in Filipino?",
+      "options": [
+        "Mahal Kita",
+        "Ikaw Na Nga",
+        "Sino Ka",
+        "Hindi Ko Alam"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7223/7166348022_fa875b55ed_b.jpg",
+      "imageAttribution": "\"mahal kita!\" by crayonmonkey is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How would you say What is your name? in Tagalog?",
+      "options": [
+        "Ilang taong gulang ka na?",
+        "Ano ang ginagawa mo?",
+        "Ano ang pangalan mo?",
+        "Saan ka nakatira?"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Huang He is the second-longest river in China. Its source is in the Kunlun Mountains at 4,500m (14,764 feet) above sea level. Due to the silts that the river carries, the color of its waters becomes so unnatural that it gave the name of the river . What is the color of the waters of Huang He?",
+      "options": [
+        "Brown",
+        "Orange",
+        "Yellow",
+        "Red"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/63/178199167_ba4c4be6a8_b.jpg",
+      "imageAttribution": "\"Hills, grain elevator, and little yellow plane (really)\" by walla2chick is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "I am a primate endemic to Madagascar. I have large, reflective eyes. I have a long tail. I have long toes, and opposable thumbs, useful for grasping tree branches. What am I?",
+      "options": [
+        "An iguana",
+        "An ape",
+        "A monkey",
+        "A lemur"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1527/26089909676_a08fafc2ed_b.jpg",
+      "imageAttribution": "\"lemur\" by Mathias Appel is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "If magma contains more than 65% silica, the lava is called this.",
+      "options": [
+        "felsic or acidic",
+        "thick",
+        "mafic or basic",
+        "dense"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3674/12602346744_a74c30b27a_b.jpg",
+      "imageAttribution": "\"Mudcracked margin of Artists Paintpots (southwestern pit) (10 August 2011) 2\" by James St. John is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Greek mythology, this island is the legendary birthplace of the goddess of beauty, love, and passion, the charming Aphrodite, where according to the legend, she emerged from the sea foam.",
+      "options": [
+        "Crete",
+        "Cyprus",
+        "Limnos",
+        "Rhodes"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1949/45146872302_c89728492d_b.jpg",
+      "imageAttribution": "\"Cyprus | Zypern\" by Astro_Alex is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In geography, the term desert is used to refer to a region that receives little or no precipitation. Approximately one-third of Earths land surface is desert, with the largest such region being which of these?",
+      "options": [
+        "Sahara",
+        "Antarctica",
+        "Kalahari",
+        "Greenland"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Antarctica_6400px_from_Blue_Marble.jpg",
+      "imageAttribution": "Dave Pape / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the beginning of the new millennium, Russias, Iraqs and Saudi Arabias oil reserves were above 100 billion bbl.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "In what Asian country is the Mount Unzen volcanic group located?",
+      "options": [
+        "Vietnam",
+        "Japan",
+        "China",
+        "Thailand"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7428/11509008454_6f3d7f000b_b.jpg",
+      "imageAttribution": "\"Tokyo, Japan\" by Atif Johari is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what European city are Piazza San Marco and Canale Grande located?",
+      "options": [
+        "Venice",
+        "Lisbon",
+        "Madrid",
+        "Florence"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1588/23512532274_d8c4e495eb_b.jpg",
+      "imageAttribution": "\"Venice\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what European country are the Rhine Falls located?",
+      "options": [
+        "Germany",
+        "Switzerland",
+        "Austria",
+        "Belgium"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4119/4882931163_838fc79992_b.jpg",
+      "imageAttribution": "\"Switzerland\" by Grzegorz Jereczek is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what Oklahoma city was the shopping cart invented?",
+      "options": [
+        "Ardmore",
+        "Guthrie",
+        "Duncan",
+        "Broken Arrow"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Ardmore_ok8.jpg",
+      "imageAttribution": "\"Ardmore ok8\" by Original uploader was Emersonbiggins85 at en.wikipedia is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In what South American country was Che Ernesto Guevara born?",
+      "options": [
+        "Paraguay",
+        "Argentina",
+        "Bolivia",
+        "Suriname"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Flag_map_of_the_Argentine_Republic_%28From_his_own_perspective%29.svg",
+      "imageAttribution": "Henrykez / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In what U.S. state is the famous Bridalveil Fall located?",
+      "options": [
+        "California",
+        "Florida",
+        "Colorado",
+        "Hawaii"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2796/4051232045_9220e349e6_b.jpg",
+      "imageAttribution": "\"Ventura, California (13)\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what U.S. state is the tallest waterfall in the country, Waihilau Falls, located?",
+      "options": [
+        "Idaho",
+        "Wyoming",
+        "Hawaii",
+        "Iowa"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4037/4272952887_b628af5646_b.jpg",
+      "imageAttribution": "\"Hawaii - Group\" by Drregor is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what US state is the Fourpeaked Volcano, also known as Fourpeaked Mountain, situated?",
+      "options": [
+        "Colorado",
+        "Oregon",
+        "Alaska",
+        "Montana"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Parque_estatal_Chugach%2C_Alaska%2C_Estados_Unidos%2C_2017-08-22%2C_DD_94.jpg",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In what city in Switzerland is the headquarters of the World Trade Organization (WTO) located?",
+      "options": [
+        "Geneva",
+        "Berne",
+        "Born",
+        "Bamako"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5544/11130139473_6dbca39f65_b.jpg",
+      "imageAttribution": "\"In Grey, Rhône, Geneva, Switzerland\" by Dimitry B is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what country does the River Po rise?",
+      "options": [
+        "France",
+        "Italy",
+        "Belgium",
+        "Switzerland"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8443/7851642002_0645cb6328_b.jpg",
+      "imageAttribution": "\"Italy, Florence, Duomo, Basilica of Saint Mary of the Flower (2) August 2012\" by Smo_Q is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what country is Gocta Waterfall located?",
+      "options": [
+        "Venezuela",
+        "Peru",
+        "Spain",
+        "Nicaragua"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what country is Jurong Falls, the tallest artificial waterfall in the world, located?",
+      "options": [
+        "Indonesia",
+        "Singapore",
+        "Vietnam",
+        "North Korea"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5333/9774032901_a1b208865c_b.jpg",
+      "imageAttribution": "\"Changi Airport, Singapore\" by travelourplanet.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what country is Virginia Falls located?",
+      "options": [
+        "United States",
+        "Austarlia",
+        "Wales",
+        "Canada"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2110/13156906733_27e2f04f8b_b.jpg",
+      "imageAttribution": "\"Canada\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what country is Yumbilla Falls, the fifth-tallest waterfall on the planet, located?",
+      "options": [
+        "Chile",
+        "Peru",
+        "Thailand",
+        "Australia"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what country is the Angel Falls, the highest waterfall on the planet, located?",
+      "options": [
+        "Brazil",
+        "Argentina",
+        "Colombia",
+        "Venezuela"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Calle_en_centro_de_Maracaibo.jpg",
+      "imageAttribution": "Wilfredor / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "In what country is the active volcano Koryaksky located?",
+      "options": [
+        "Russia",
+        "Ukraine",
+        "Latvia",
+        "Poland"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7498/29580038603_815e0c7f87_b.jpg",
+      "imageAttribution": "\"Autumn, Moscow, Russia\" by Lex Kravetski is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what country is the active volcano Sakurajima located?",
+      "options": [
+        "India",
+        "Peru",
+        "Japan",
+        "South Africa"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7428/11509008454_6f3d7f000b_b.jpg",
+      "imageAttribution": "\"Tokyo, Japan\" by Atif Johari is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what country will you find the impressive Neuschwanstein Castle, which was the inspiration for Sleeping Beauty Castle at Disneyland Park?",
+      "options": [
+        "Denmark",
+        "Austria",
+        "Germany",
+        "England"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1355/1243968682_42adfa2a6c.jpg",
+      "imageAttribution": "\"Germany Lindau\" by Fr Antunes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which European Union member the native people make up only 60% of the total population?",
+      "options": [
+        "Poland",
+        "Austria",
+        "Latvia",
+        "France"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/House_of_Blackheads_and_St._Peter%27s_Church_Tower%2C_Riga%2C_Latvia_-_Diliff.jpg",
+      "imageAttribution": "Diliff / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In which U.S. state is the Multnomah Falls located?",
+      "options": [
+        "Ohio",
+        "Oregon",
+        "Maine",
+        "Missouri"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1918/45037659032_0a80d52498_b.jpg",
+      "imageAttribution": "\"Fall color at Olallie Creek, Oregon\" by Bonnie Moreland (free images) is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In which city was the Shinsengumi group founded?",
+      "options": [
+        "Kyoto",
+        "Tokyo",
+        "Nagasaki",
+        "Osaka"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3090/2759533562_4f38b0bff5_b.jpg",
+      "imageAttribution": "\"Japan - Kyoto\" by Marc Veraart is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which country is the European Union’s biggest lake located?",
+      "options": [
+        "In Finland",
+        "In Poland",
+        "In Sweden",
+        "In Hungary"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7420/14008959744_71c8ab757a_b.jpg",
+      "imageAttribution": "\"Sweden Flags By Alang7™\" by Alang7™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of these years did the Italian national football team win the FIFA World Cup?",
+      "options": [
+        "1982",
+        "2006",
+        "All of these",
+        "1938"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which section of Israel is Eilat located?",
+      "options": [
+        "East",
+        "West",
+        "South",
+        "North"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5751/22148816756_56bf7bd3a5_b.jpg",
+      "imageAttribution": "\"President Park Geun-hye of South Korea Visits NASA Goddard\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Ireland, Germany and Austria are famous for the high consumption of this alcohol.",
+      "options": [
+        "Brandy",
+        "Beer",
+        "Wine",
+        "Vodka"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Hacker-Pschorr_Oktoberfest_Girl_Remix.jpg",
+      "imageAttribution": "File:Hacker-Pschorr Oktoberfest Girl.jpg by Markburger83\nDerivative work: Lauro Sirgado (talk · contribs) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Israels major airport is located near Eilat.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "It has been found that the black mineral soil from the Dead Sea area of Israel helps maintain a good, young complexion. What is the name of the Israeli company that exports beauty products from the Dead Sea area?",
+      "options": [
+        "Naot",
+        "Kfar Gideon",
+        "Rafaele",
+        "Ahava"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Ahavas_Sholom_Newark_Front.JPG",
+      "imageAttribution": "\"Ahavas Sholom Newark Front\" by Peter Greenberg is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "It is practically impossible to drown unwillingly in the Dead Sea.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "It is the second-longest river in the United States. The longest one, Missouri, joins it to form the longest river flow in North America. This river flows through ten states- Minnesota, Wisconsin, Iowa, Illinois, Missouri, Kentucky, Arkansas, Tennessee, Mississippi and Louisiana and mouths into the Gulf of Mexico. I am not going to ask you about its name, but about its source. What is the origin of the Mississippi river?",
+      "options": [
+        "Lake Superior",
+        "Lake Pepin",
+        "Lake Itasca",
+        "Cass Lake"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Itasca_Biological_Station_and_Laboratories_Picture_4.jpg",
+      "imageAttribution": "Hieuntran / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Italy is a major world exporter of which of the following?",
+      "options": [
+        "All of these",
+        "Sport and luxury vehicles",
+        "Motor vehicles",
+        "Fashion items"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Jenin is the largest city in the West Bank.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "Jog Falls is the highest plunge waterfall in this Asian country.",
+      "options": [
+        "India",
+        "Japan",
+        "China",
+        "Thailand"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/India_roadway_map.svg",
+      "imageAttribution": "This Image was created by User:PlaneMad.\nIf you are using the image under the creative commons share alike license please credit the photo CC-by-sa PlaneMad/Wikimedia and include a link to this page. No explicit permission is needed from me, but id appreciate an email if my work has been of help to you.\nIf you dont want to release your work under a creative commons license, please mail me at arun.planemad@gmail.com or catch me at my Website to negotiate a custom license as per your needs. / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Kainji Lake and Lake Chad are considered lakes of this country.",
+      "options": [
+        "Niger",
+        "Nigeria",
+        "Cameroon",
+        "Chad"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7030/6538525687_b27e559433_b.jpg",
+      "imageAttribution": "\"Work in progress: High hopes for health in Nigeria\" by DFID - UK Department for International Development is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Kaskaspakte, Akka and Sielmmacohkka are three mountains in this country.",
+      "options": [
+        "Norway",
+        "Finland",
+        "Denmark",
+        "Sweden"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7420/14008959744_71c8ab757a_b.jpg",
+      "imageAttribution": "\"Sweden Flags By Alang7™\" by Alang7™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Kathmandu is the capital city of what country?",
+      "options": [
+        "Gabon",
+        "Nepal",
+        "Togo",
+        "Rwanda"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Sagarmatha_Everest_Zone%2C_Nepal%2C_Himalayas.jpg",
+      "imageAttribution": "Vyacheslav Argenberg / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Leonardo of Pisa or Leonardo Pisano, also known as Fibonacci, was an Italian mathematician and is best known for the discovery of the Fibonacci numbers, which form the following sequence. 0, 1, 1, 2, 3, 5, ... Do you know what the next number is?",
+      "options": [
+        "10",
+        "15",
+        "8",
+        "6"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Little Rock is the capital and most populous city of this US state.",
+      "options": [
+        "Arkansas",
+        "Wichita",
+        "Kansas",
+        "Topeka"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4153/5070129969_4a9f87573f_b.jpg",
+      "imageAttribution": "\"Hubbard Tub with a Wooden Patient Lift, Fordyce Bathhouse, Hot Springs National Park, Arkansas\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Located at the Peterson Air Force base in Colorado, NORAD is a military organization that tracks aircraft, missiles and space vehicles. It also tracks what fictional character?",
+      "options": [
+        "The Easter Bunny",
+        "The Tooth Fairy",
+        "None of these",
+        "Santa"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3829/12800490244_2b92cc0889_b.jpg",
+      "imageAttribution": "\"Napoli - Settimana Santa\" by altotemi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Luxembourg has a population of approximately how many people?",
+      "options": [
+        "30,000",
+        "one half million",
+        "two million",
+        "three and one half million"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8442/7753691170_75204ae3fc_b.jpg",
+      "imageAttribution": "\"One Half Million Mile Filament\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Luxembourg is bordered by all of the following nations except this one.",
+      "options": [
+        "Belgium",
+        "France",
+        "Germany",
+        "Netherlands"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1275/4691433768_dc0cf83f4a_b.jpg",
+      "imageAttribution": "\"Netherlands\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Luxembourg was not involved in any 20th century war.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "Geography",
+  "theme": "Geography"
+}

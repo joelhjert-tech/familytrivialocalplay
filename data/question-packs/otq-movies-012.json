@@ -1,0 +1,682 @@
+{
+  "id": "otq-movies-012",
+  "title": "Movies — Pack 12",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "In the 1985 movie Pee-Wees Big Adventure, who befriends Pee-Wee and takes him up inside a  dinosaur statue to watch the sunset?",
+      "options": [
+        "Dottie",
+        "Francis",
+        "Large Marge",
+        "Simone"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6056/6283354806_f4d6dc997e_b.jpg",
+      "imageAttribution": "\"Simon getting his massage on\" by flattrcom is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the 1985 movie Weird Science, what color is the underwear Lisa is wearing when she first appears to Gary and Wyatt?",
+      "options": [
+        "Yellow",
+        "Pink",
+        "Blue",
+        "Red"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2775/4177103525_865a276fb7.jpg",
+      "imageAttribution": "\"blue water texture\" by ErrorTribune is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In this 1985 movie, an eccentric scientist fits a time machine into a DeLorean car.",
+      "options": [
+        "Time Waits for Snowman",
+        "Time After Time",
+        "Back to the Future",
+        "The Time Machine"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Back_To_the_Future_Part_III_DeLorean.jpg",
+      "imageAttribution": "Ewen Roberts / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "In what year did the movie The Goonies hit the big screen?",
+      "options": [
+        "1982",
+        "1987",
+        "1984",
+        "1985"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year does the storyline of Watchmen take place?",
+      "options": [
+        "1876",
+        "1990",
+        "1972",
+        "1985"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year was Back to the Future Part I initially set?",
+      "options": [
+        "1986",
+        "1984",
+        "1985",
+        "1982"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year was Rocky IV released?",
+      "options": [
+        "1986",
+        "1984",
+        "1985",
+        "1987"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Name the 1985 movie about a bar-owner in Texas whos certain that his wife is cheating on him.  He hires a private detective to spy on her and discovers that she is.  He then asks the investigator to kill her and her lover.",
+      "options": [
+        "Blood Simple",
+        "Death of a Salesman",
+        "Urban Cowboy",
+        "Red Moon"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5295/5398703147_184c419ea3_b.jpg",
+      "imageAttribution": "\"Blood Simple Paint Peel\" by cdsessums is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the winner of the Razzie Award for Worst Actor for 1985.",
+      "options": [
+        "Richard Gere for King David",
+        "Sylvester Stallone for Rambo: First Blood Part II and Rocky IV",
+        "John Travolta for Perfect",
+        "Al Pacino for Revolution"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The Evil Dead was released in 1985 and cost $150,000 to make.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The movie Back to the Future, directed by Robert Zemeckis, was released in what year?",
+      "options": [
+        "1955",
+        "1986",
+        "1987",
+        "1985"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The movie The Goonies grossed $150,415,432 in 1985?",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "This 1985 George A. Romero film was remade by Steve Miner in 2008.",
+      "options": [
+        "Dawn of the Dead",
+        "Day of the Dead",
+        "Night of the Living Dead",
+        "Zombie Holocaust"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8116/8703571326_ed2f4a6c3e_b.jpg",
+      "imageAttribution": "\"Day of the Dead Paper doll to make\" by davis.jacque is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 1985 comedy-horror film features a puppet that was rejected from Ghostbusters the previous year.",
+      "options": [
+        "Buffy the Vampire Slayer",
+        "Fright Night",
+        "The Lost Boys",
+        "Salems Lot"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3789/10483997456_f5f2132a7e.jpg",
+      "imageAttribution": "\"The Return of Fright Night\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1985 film can the following be heard in? Were all pretty bizarre. Some of us are just better at hiding it, thats all.",
+      "options": [
+        "St. Elmos Fire",
+        "The Goonies",
+        "Cocoon",
+        "The Breakfast Club"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2088/1526962990_66477fc626_b.jpg",
+      "imageAttribution": "\"Goodwood Breakfast Club - Ford Mustang GTR\" by exfordy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1985 movie contains this quote: Whos going to believe a talking head? Get a job in a sideshow.?",
+      "options": [
+        "Cannibal Holocaust",
+        "Motel Hell",
+        "Basket Case",
+        "Re-Animator"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2546/3827045739_471d1baa24_b.jpg",
+      "imageAttribution": "\"F_01B College Hill - Avon Cinema (1938) - 260 Thayer Street - Looking South-West - Where H. P. Lovecraft's, Bride of Re-Animator Premiered\" by CthulhuWho1 (Will Hart) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1985 movie is this quote from: Holy jumped up bald-headed Jesus palomina. From him Id expect it. Sometimes I think your common sense got paralyzed along with your legs. But from you Jane??",
+      "options": [
+        "Silver Bullet",
+        "Re-Animator",
+        "The Return of the Living Dead",
+        "Pumpkinhead"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2648/4160817135_a925e3f61f_b.jpg",
+      "imageAttribution": "\"silver bullet\" by eschipul is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What 1985 movie won the Academy Award for Best Picture at the 58th Academy Awards in 1986?",
+      "options": [
+        "The Color Purple",
+        "Prizzis Honor",
+        "Witness",
+        "Out of Africa"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/1794_Boulton_and_Anville_Wall_Map_of_Africa_%28most_important_18th_cntry_map_of_Africa%29_-_Geographicus_-_Africa2-boulton-1794.jpg",
+      "imageAttribution": "Solomon Boulton / Jean Baptiste Bourguignon d'Anville / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What actor co-wrote the 1985 movie Rambo: First Blood Part II together with James Cameron?",
+      "options": [
+        "Sylvester Stallone",
+        "Arnold Schwarzenegger",
+        "Mel Gibson",
+        "Bruce Willis"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Flickr_-_nicogenin_-_66%C3%A8me_Festival_de_Venise_%28Mostra%29_-_Sylvester_Stallone_%2826%29.jpg",
+      "imageAttribution": "nicolas genin from Paris, France / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What famous movie director worked on the 1985 drama movie The Color Purple, starring Whoopi Goldberg?",
+      "options": [
+        "Milos Forman",
+        "Tim Burton",
+        "Steven Spielberg",
+        "Ingmar Bergman"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Steven_Spielberg_Masterclass_Cin%C3%A9math%C3%A8que_Fran%C3%A7aise_2_cropped.jpg",
+      "imageAttribution": "\"Steven Spielberg Masterclass Cinémathèque Française 2 cropped\" by Romain DUBOIS is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What movie was honored with the Oscar for Best Picture at the 57th Academy Awards in 1985?",
+      "options": [
+        "Amadeus",
+        "A Passage to India",
+        "Places in the Heart",
+        "The Killing Fields"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What type of character did Tom Cruise portray in the 1985 fantasy movie Legend?",
+      "options": [
+        "Goblin",
+        "The Lord of Darkness",
+        "Knight",
+        "Hermit"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Hermit_%28GB%29.jpg",
+      "imageAttribution": "Harry Hall (1813-1882) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What year did the movie The Breakfast Club come out?",
+      "options": [
+        "1981",
+        "1999",
+        "1986",
+        "1985"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What year was the 11 Oscar nominated movie The Color Purple released?",
+      "options": [
+        "1983",
+        "1985",
+        "1984",
+        "1980"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Where does Martys older brother work in 1985 in the movie Back to the Future?",
+      "options": [
+        "McDonalds",
+        "Burger King",
+        "Taco Bell",
+        "Wendys"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7483/15542166634_cec9998b87_b.jpg",
+      "imageAttribution": "\"Burger King\" by JeepersMedia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Arquette sibling starred in the 1985 movie Desperately Seeking Susan?",
+      "options": [
+        "Rosanna",
+        "Patricia",
+        "David",
+        "Alexis"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/2016-02-01_Rosanna_Davison.jpg",
+      "imageAttribution": "\"2016-02-01 Rosanna Davison\" by 9EkieraM1 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who directed the 1985 blockbuster movie Back to the Future?",
+      "options": [
+        "George Lucas",
+        "Stanley Kubrick",
+        "Steven Spielberg",
+        "Robert Zemeckis"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Robert_Zemeckis_by_David_Shankbone.jpg",
+      "imageAttribution": "David Shankbone / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Who directed the 1985 movie A View to a Kill?",
+      "options": [
+        "John Glen",
+        "Michael Ritchie",
+        "Paul Wendkos",
+        "Ferdinand Fairfax"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Official_portrait_of_John_Glen_MP_crop_2%2C_2024.jpg",
+      "imageAttribution": "©House of Commons / Laurie Noble / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Who directed the 1985 movie St. Elmos Fire?",
+      "options": [
+        "John Hughes",
+        "Joe Johnston",
+        "Joel Schumacher",
+        "Joel Zwick"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3062/2678502477_641a230343_b.jpg",
+      "imageAttribution": "\"Quick! Joel Schumacher's coming\" by ewen and donabel is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Identify the 1986 horror movie from this quote: And there, ladies and gentlemen, on the other side of the lake we have the famous Villa Diodati where Lord Byron, greatest living English poet, resides in exile.",
+      "options": [
+        "Home Sweet Home",
+        "Gothic",
+        "Frankenstein",
+        "Ghost Story"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1926/29934442517_ffba93e9cd_b.jpg",
+      "imageAttribution": "\"Milang. The Anglican Gothic style toilet. The Anglican Church opened in 1911 and the toilet was probably built around the same time.\" by denisbin is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "In what year was the movie Hoosiers released?",
+      "options": [
+        "1986",
+        "1982",
+        "1972",
+        "1975"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Name the actor who was honored with the Golden Raspberry Award for Worst Actor for 1986.",
+      "options": [
+        "Prince for Under the Cherry Moon",
+        "Emilio Estevez for Maximum Overdrive",
+        "Sylvester Stallone for Cobra",
+        "Sean Penn for Shanghai Surprise"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Prince_from_Under_the_Cherry_Moon%2C_1986.png",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Sean Connery starred as William of Baskerville in this 1986 movie based on a famous novel by Umberto Eco.",
+      "options": [
+        "The Bomb and the General",
+        "The Name of the Rose",
+        "Foucaults Pendulum",
+        "The Island of the Day Before"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7186/6950499791_d7318bcc0a_b.jpg",
+      "imageAttribution": "\"The Name of the Rose\" by wiredforlego is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The 1986 Razzie for Worst Movie went to this movie that lost over $21 million. It starred Tim Robbins, Lea Thompson, Ed Gale, Chip Zien, and Miguel Sandoval.",
+      "options": [
+        "Howard the Duck",
+        "About Last Night",
+        "April Fools Day",
+        "100 Ways to Murder Your Wife"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7412/13521723644_efe9a0ab6b_b.jpg",
+      "imageAttribution": "\"Custom Lego Howard the Duck\" by AntMan3001 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The actor who played Duckie in the 1986 film Pretty in Pink also starred in what popular CBS sitcom, which began airing in 2003?",
+      "options": [
+        "King of Queens",
+        "Two and a Half Men",
+        "How I Met Your Mother",
+        "The Office"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7203/6793923678_a93c05f71b_b.jpg",
+      "imageAttribution": "\"Angust T. Jones from 'Two and A Half Men' with the Gigaset S795\" by Hollywood_PR is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 1986 movie was the winner of the Oscar for Best Picture at the 59th Academy Awards in 1987.",
+      "options": [
+        "The Mission",
+        "A Room with a View",
+        "Children of a Lesser God",
+        "Platoon"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8161/7693505778_34118d3927_b.jpg",
+      "imageAttribution": "\"Australian soldiers train Afghan Heavy Weapons Platoon on mortar course [Image 9 of 25]\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This actress won The Worst Actress Razzie in 1986, 1987, 1993, 2000 and 2002.",
+      "options": [
+        "Jessica Alba",
+        "Amy Irving",
+        "Madonna",
+        "Jennifer Lopez"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Edvard_Munch_-_Madonna_%281894-1895%29.jpg",
+      "imageAttribution": "Edvard Munch / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What 1986 movie won the Razzie Award for Worst Picture?",
+      "options": [
+        "Under the Cherry Moon",
+        "Shanghai Surprise",
+        "Blue City",
+        "Cobra"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7019/6501094659_aa3e599012_b.jpg",
+      "imageAttribution": "\"Under the Cherry Moon\" by j-dub1980(THANK YOU FOR 100k+ Views) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What acting advice did director Martin Scorsese give to Paul Newman for the 1986 movie The Color of Money?",
+      "options": [
+        "Dont you ever look into the camera!",
+        "Bring out your husky voice and the world is yours.",
+        "Try not to be funny.",
+        "Speak as if you are really drowsy."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3413/3259764251_267c19d5df_b.jpg",
+      "imageAttribution": "\"I don't think that means what you think it does\" by caesararum is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actor played the role of Mr. Rooney, the high school principal, in the 1986 comedy Ferris Buellers Day Off?",
+      "options": [
+        "Jeffery Jones",
+        "Charlie Sheen",
+        "Matthew Broderick",
+        "Alan Ruck"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1158/1419388885_bccb4fd4fc_b.jpg",
+      "imageAttribution": "\"jeffery jones on holiday\" by benaston is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does Mick Dundee say when he sees the thief holding a knife in the 1986 movie Crocodile Dundee?",
+      "options": [
+        "Thats not a knife.",
+        "Holly cow, were going to die!",
+        "What the hell is this?",
+        "Good Lord, Im so scared!"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8334/8368692846_84d6b9f8ca_b.jpg",
+      "imageAttribution": "\"Thats not a knife!\" by rjw1 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What popular singer and actress received the Golden Raspberry Award for Worst Actress for her role in the 1986 film Shanghai Surprise?",
+      "options": [
+        "Barbra Streisand",
+        "Cher",
+        "Gloria Estefan",
+        "Madonna"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Edvard_Munch_-_Madonna_%281894-1895%29.jpg",
+      "imageAttribution": "Edvard Munch / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What severed body part does Kyle MacLachlans character find in the beginning of the 1986 movie Blue Velvet?",
+      "options": [
+        "Tongue",
+        "Head",
+        "Finger",
+        "Ear"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3867/14473495216_0dc87c0906_b.jpg",
+      "imageAttribution": "\"Golden Ears\" by enneafive is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What sport is the subject of the 1986 movie Hoosiers, ranked the 4th best sports movie by the American Film Institute?",
+      "options": [
+        "Basketball",
+        "Baseball",
+        "Rugby",
+        "Football"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5260/5498180074_9d590465d1_b.jpg",
+      "imageAttribution": "\"Basketball 174\" by CodPod.com is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of actors did director James Cameron intend to cast for the 1986 science fiction movie Aliens?",
+      "options": [
+        "Actors with unusual face features",
+        "African American actors",
+        "Tall actors",
+        "Actors with American accents"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7443/10308135474_6e77c28dc6_b.jpg",
+      "imageAttribution": "\"Levon Helm Grave\" by Me in ME is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of Kiefer Sutherlands character in the 1986 film Stand by Me?",
+      "options": [
+        "Gordy",
+        "Teddy",
+        "Denny",
+        "Ace"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ace_playing_cards.jpg",
+      "imageAttribution": "Enoch Lau / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "When did the all-time favorite movie Pretty in Pink come out?",
+      "options": [
+        "Dec 1988",
+        "March 1988",
+        "April 1986",
+        "Feb 1986"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4128/4956383624_c22ba96890.jpg",
+      "imageAttribution": "\"Patrick Kennedy, Esteban Valenzuela, Edward Kennedy, Tomas Jocelyn-Holt, Nora Benoliel y Pablo Andueza Washington feb. 1986\" by Campus Oriente 80' - www.ciberokupa.cl is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which 1986 sci-fi film directed by David Cronenberg is a remake of a 1958 film?",
+      "options": [
+        "Braindead",
+        "The Thing",
+        "The Fly",
+        "Scanners"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4330/36013817706_b5d96b0c9f_b.jpg",
+      "imageAttribution": "\"Flying\" by Reg Natarajan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who played the protagonist role of Jim Halsey in the 1986 thriller The Hitcher?",
+      "options": [
+        "Charlie Sheen",
+        "Rob Lowe",
+        "C. Thomas Howell",
+        "Emilio Estevez"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/C._Thomas_Howell_2013_%28cropped%29.jpg",
+      "imageAttribution": "\"C. Thomas Howell 2013 (cropped)\" by Peabody Awards is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Winston Grooms price for the screenplay rights to his 1986 novel included a share of the profits. However, Paramount and the film’s producers refused to pay him, and to add insult to injury, Grooms name was not mentioned in any of the six Oscar-winner speeches. Name the novel and the self-titled 1994 movie.",
+      "options": [
+        "The Silence of the Lambs",
+        "Kramer vs. Kramer",
+        "From Here to Eternity",
+        "Forrest Gump"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4074/4759823839_4d315f9754_b.jpg",
+      "imageAttribution": "\"from Forrest Gump Movie\" by Prayitno / Thank you for (12 millions +) view is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

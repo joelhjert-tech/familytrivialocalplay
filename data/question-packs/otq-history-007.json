@@ -1,0 +1,672 @@
+{
+  "id": "otq-history-007",
+  "title": "History — Pack 7",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "History",
+  "questions": [
+    {
+      "question": "How many Americans were killed in the capture of Makin Atoll in 1943?",
+      "options": [
+        "218",
+        "66",
+        "37",
+        "152"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1943, General Friedrich Paulus was in charge of the German forces in which area?",
+      "options": [
+        "Egypt",
+        "Caucasus",
+        "the Netherlands",
+        "Paris"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Zagedan_Lakes%2C_Mountain_cirque%2C_Caucasus_Mountains.jpg",
+      "imageAttribution": "Vyacheslav Argenberg / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "On 18 February 1943, Joseph Goebbels gave a speech, aiming to persuade the Germans not to give up Nazi idealism. The speech was delivered in front of which building, located near Potzdamer Platz?",
+      "options": [
+        "Brandenburg Gate",
+        "Berliner Dom",
+        "Berlin Sportpalast",
+        "Reichstag Building"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bundesarchiv_Bild_102-12980%2C_Berlin%2C_Sportpalast%2C_Kundgebung_des_Reichsbanners.jpg",
+      "imageAttribution": "\"<div class='fn'> <div class='language de' style='display:inline;font-weight:bold;'>Berlin, Sportpalast, Kundgebung des Reichsbanners</div> <abbr class='BArchtooltips' title='Short title assigned by the archive'><span typeof='mw:File'><span><img src='https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Info_non-talk.svg/20px-Info_non-talk.svg.png' decoding='async' width='15' height='15' class='mw-file-element' srcset='https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Info_non-talk.svg/40px-Info_non-talk.svg.png 1.5x' data-file-width='62' data-file-height='62'></span></span></abbr></div>\" by Unknown authorUnknown author is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/de/deed.en/. (BY-SA)"
+    },
+    {
+      "question": "The Battle of Stalingrad ended in February 1943.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The armed uprising in the Warsaw ghetto in April-May 1943 was one of the most forceful Jewish uprising in the organized resistance to the Nazis.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "What happened at Prokhorovka on July 12th, 1943?",
+      "options": [
+        "The biggest infantry engagement of WW II",
+        "The launch of Operation Kutzov",
+        "The biggest Tank batlle of WW II",
+        "The launch of Operation Citadel"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the objective of Operation Husky launched in 1943?",
+      "options": [
+        "The capture of Sicily",
+        "The bombardment of the Monte Casino Cloister",
+        "The landings at Anzio",
+        "The final defeat of German forces in Africa"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2466/3666459471_1f408f55f8_b.jpg",
+      "imageAttribution": "\"Taormina-Sicilia-Italy - Creative Commons by gnuckx\" by gnuckx is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "General Jacques Leclercs division received the surrender of the German forces at the Gare Montparnasse and liberated Paris on what date?",
+      "options": [
+        "25 August 1944",
+        "11 August 1944",
+        "19 August 1944",
+        "15 August 1944"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/%28August_25%2C_1944%29%2C_HQ_Twelfth_Army_Group_situation_map._LOC_2004629119.jpg",
+      "imageAttribution": "Allied Forces. Army Group, 12Th. Engineer Section; United States. Army. Army Group, 1St. Headquarters / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How many landing beaches were there in the 1944 Normandy Invasion, known as Operation Overlord?",
+      "options": [
+        "Four",
+        "Six",
+        "Five",
+        "Three"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Five_%281951_film%29_trailer_1.jpg",
+      "imageAttribution": "film trailer screenshot (Columbia Pictures) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 1944 the Allies launched Operation Overlord starting the liberation of Europe. When troops entered the beaches and caught their first prisoners, they were surprised to hear this language.",
+      "options": [
+        "Russian",
+        "Finnish",
+        "Hungarian",
+        "Japanese"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6064/6148619952_83d4e49fb8_b.jpg",
+      "imageAttribution": "\"Russian Tourists\" by Ktoine is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1944 the Allies launched a very ambitious airborne and ground campaign into the Netherlands, codenamed Operation Market Garden.  Who was in direct charge of the 1st British Airborne Division?",
+      "options": [
+        "Montgommery took personal control",
+        "Gen. Horrocks",
+        "Ltn. Gen. Boy Browning",
+        "Maj. Gen. Urquhart"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1944 the US Navy air arm effectively destroyed the Japanese naval air power by sinking three Japanese aircraft carriers and shooting down about 600 Japanese planes in a battle the Americans nicknamed the turkey shoot. In what sea, which gives the battle its name, did this happen?",
+      "options": [
+        "Sea of Japan",
+        "Philippine Sea",
+        "East China Sea",
+        "Celebes Sea"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "In August 1944, the German forces in Paris surrendered to this French general who led a military unit from Normandy.",
+      "options": [
+        "Darlan",
+        "Zedong",
+        "Leclerc",
+        "Patton"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7862/46259315605_fd54e50221_b.jpg",
+      "imageAttribution": "\"FERRARI SF90 / Charles Leclerc / MCO / Scuderia Ferrari\" by Renzopaso is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The American Flag was raised on Mount Surabachi on Iwo Jima in 1944.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Battle of Normandy, also known as Operation Overlord, was the largest sea borne invasion of World War II.  Operation Overlord started with D-Day on 6 June 1944. What does the “D” in D-Day stand for?",
+      "options": [
+        "Deliverance",
+        "Day",
+        "Death",
+        "Doom"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7008/6764024405_e211ef69ab_b.jpg",
+      "imageAttribution": "\"World record attempt at the Havaianas Australia Day Thong Challenge\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The kamikaze, Japanese suicide planes that crashed into Allied ships, first made a systematic appearance in 1944 during the fighting near this location.",
+      "options": [
+        "Makin Atol",
+        "Tarawa",
+        "the Philippines",
+        "Palau"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4112/5000171025_ba5553d62c_b.jpg",
+      "imageAttribution": "\"Philippines - Bohol - Chocolate Hills\" by dibaer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This island, captured by US forces in 1944, was close enough for B29 bombers to fly round trip to Japan. A major air base was built there from which many B29 bombing attacks were launched and the planes carrying the atomic bombs took off.",
+      "options": [
+        "Mindanao",
+        "Palau",
+        "Tinian",
+        "Guam"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1602/23692203383_0010d37383_b.jpg",
+      "imageAttribution": "\"Tinian USMC Photo No. 10-6\" by Archives Branch, USMC History Division is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What day in 1944 is referred to as D-Day?",
+      "options": [
+        "June 6",
+        "August 2",
+        "June 10",
+        "May 9"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7091/7196119716_5ca4ae384f.jpg",
+      "imageAttribution": "\"Wounded soldiers awaiting transfer to a Casualty Clearing Station of the Royal Canadian Army Medical Corps, June 6, 1944 / Soldats blessés attendant leur transfert vers un poste d’évacuation du Corps royal de santé canadien, 6 juin 1944\" by BiblioArchives / LibraryArchives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What happened on D-day, 6th June,1944?",
+      "options": [
+        "Victory over Japan was announced.",
+        "Operation Overlord started.",
+        "Nazi Germany was declared defeated.",
+        "The end of World War II was announced."
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3872/14357345512_5a030d4f09_b.jpg",
+      "imageAttribution": "\"Ga Air Guard over Sainte Mere Eglise\" by Georgia National Guard is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What statement is true about the US Presidential election scheduled in the midst of the war for November 1944?",
+      "options": [
+        "It was canceled and Roosevelt allowed to continue as President.",
+        "It had five voting days instead of one to give people a better chance to vote.",
+        "It was delayed until the Japanese surrender.",
+        "It was carried out without any significant changes."
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/A_670_nm_photobiomodulation_%28PBM%29_alters_the_oral_glucose_tolerance_test_response_within_individuals.jpg",
+      "imageAttribution": "\"A 670 nm photobiomodulation (PBM) alters the oral glucose tolerance test response within individuals\" by Authors of the study: Michael B. Powner, Glen Jeffery is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "What was the codename for the amphibious assault on Normandy, France on 6 June 1944?",
+      "options": [
+        "Husky",
+        "Neptune",
+        "Torch",
+        "Avalanche"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52374271658_f20329f359_b.jpg",
+      "imageAttribution": "\"New Webb Images Capture Rare View of Neptune’s Rings (Labeled)\" by James Webb Space Telescope is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the objective of Operation Hailstone that was launched in 1944 by the United States Navy?",
+      "options": [
+        "Attack on Truk Atoll",
+        "Attack on Okinawa",
+        "Attack on Iwo Jima",
+        "Raid on Tokyo"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/55167809615_bebd1f2285_b.jpg",
+      "imageAttribution": "\"U.S. Navy Douglas SBD-5 Dauntless dive bombers of bombing squadron VB-16 off USS Lexington (CV-16) fly low over Japanese installations on Param Island, Truk Atoll, 17-18 February 1944. Note the smoke rising from the buildings. VB-16 operated from Lexingto\" by WWII in View is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which battle, fought in Europe during WWII, started on December 16, 1944?",
+      "options": [
+        "Battle of the Bulge",
+        "Battle of Normandy (D-Day)",
+        "Battle of Berlin",
+        "Battle of Stalingrad"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "During the 1945 siege of Berlin by Russian forces, rumors spread among the German refugees in the Berlin Underground, that Russian T-34 tanks had entered the Underground.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "In 1945, Churchill, Stalin and Roosevelt made arrangements for post-war Europe. Where did the conference take place?",
+      "options": [
+        "Versailles",
+        "Hawaii",
+        "Yalta",
+        "Warsaw"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Widok_na_Ja%C5%82t%C4%99_ze_statku_04.JPG",
+      "imageAttribution": "Marcin Konsek / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In February 1945, Churchill, Roosevelt and Stalin met in Yalta to discuss the future of  post - war Europe. The Yalta Conference produced important decisions, one of which stated that there would be free elections in Czechoslovakia.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "In what month in 1945 did Japan surrender to the US?",
+      "options": [
+        "October",
+        "September",
+        "January",
+        "December"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3517/3804493549_6b204c88bc.jpg",
+      "imageAttribution": "\"Inviting you and yours September 11th-13th for my 40th Birthday C&O Canal & Potomac River Adventure\" by dionhinchcliffe is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "On 6 August 1945 the B-29 Enolo Gay, piloted by Colonel Paul Tibet, dropped an atomic bomb on Hiroshima, effectively destroying it. What was that bomb called?",
+      "options": [
+        "August Storm",
+        "Flying Tiger",
+        "Little Boy",
+        "Torch"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Littleboy_inner1_info.png",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The 1945 Nobel Prize in Physiology and Medicine went to three men from Oxford University who played a significant role in the discovery and development of penicillin and its use as an antibiotic. Which of these scientists did not share this prize?",
+      "options": [
+        "Sir Howard Walter Florey",
+        "Ernst Boris Chain",
+        "Sir Alexander Fleming",
+        "Paul Winchell"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Kenny_Warren_And_Paul_Winchell.jpg",
+      "imageAttribution": "\"Kenny Warren And Paul Winchell\" by Kenny Warren is licensed under CC BY-SA 1.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/1.0/. (BY-SA)"
+    },
+    {
+      "question": "The Soviet Union declared war on Japan on August 1, 1945.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Yalta Conference ended in February 1945 . Do you know when it started?",
+      "options": [
+        "December 1944",
+        "February 1945",
+        "January 1945",
+        "November 1944"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5021/5600177015_65a3d9eac9.jpg",
+      "imageAttribution": "\"Forward Observation Post, February 1945\" by Archives Branch, USMC History Division is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Japanese city had a large section burned out in a fire storm started by a large B29 air raid in March 1945. Although statistics are inadequate to judge conclusively, the raid may have killed as many people in one night as were killed by the atomic bomb at Hiroshima.",
+      "options": [
+        "Sapporo",
+        "Tokyo",
+        "Osaka",
+        "Kyoto"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7428/11509008454_6f3d7f000b_b.jpg",
+      "imageAttribution": "\"Tokyo, Japan\" by Atif Johari is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This major Nazi leader, called by his supporters “Fuhrer” (leader), committed suicide in his bunker on April 30, 1945 in order not to be caught by the Allied forces.",
+      "options": [
+        "Adolf Hitler",
+        "Friedrich Paulus",
+        "Reinhard Heydrich",
+        "Benito Mussolini"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/167/442013867_364d90218f.jpg",
+      "imageAttribution": "\"Public Domain: Adolf Hitler and Benito Mussolini, June 1940 (NARA)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "United Nations, known initially as United Nations Organization, was founded as a result of the Yalta Conference, which took place on what date?",
+      "options": [
+        "7 to 9 April 1945",
+        "26 to 30 June 1945",
+        "2 to 13 May 1945",
+        "4 to 11 February 1945"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4021/4236745513_df57a627b9_b.jpg",
+      "imageAttribution": "\"Greetings from Nevada - Large Letter Postcard\" by Shook Photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1945 conference considered the final plans for the defeat of Germany and postwar Europe?",
+      "options": [
+        "Yalta Conference",
+        "Tehran Conference",
+        "Dumburton Oaks Conference",
+        "Potsdam Conference"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2048/2049915441_76f0903fc0_b.jpg",
+      "imageAttribution": "\"No Known Restrictions: President Roosevelt at Yalta Conference, 1945 (LOC)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What general was killed by shrapnel in the Battle of Okinawa in 1945?",
+      "options": [
+        "General Jonathan Wainwright",
+        "General Simon Buckner, Jr.",
+        "General Douglas MacArthur",
+        "General Walter Krueger"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8023/6972498106_e39cc65237_b.jpg",
+      "imageAttribution": "\"Simon Bolivar Buckner, Jr., Lemuel C. Shepherd, and William T. Clement, Okinawa, 22 May 1945\" by Archives Branch, USMC History Division is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the airplane that dropped the a-bomb over Nagasaki  on August 9, 1945?",
+      "options": [
+        "Little Boy",
+        "Angela Heart",
+        "Bocks Car",
+        "Enola Gay"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Bocks-Car-enlisted-flight-crew.png",
+      "imageAttribution": "ASAF / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What were the nicknames of the two atomic bombs dropped over Japan on 6 August 1945 and 9 August 1945?",
+      "options": [
+        "Bomb 1 and Bomb 2",
+        "Mother-in-law and Father-in-law",
+        "Sandman and Assassin",
+        "Little Boy and Fat Man"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3925/14202131540_2c37a9de8e_b.jpg",
+      "imageAttribution": "\"Little boy and Fat man\" by beefman is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where did the official Japanese surrender on 2nd September 1945 take place?",
+      "options": [
+        "Berlin",
+        "Potsdam",
+        "USS Missouri",
+        "Washington, DC"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following leaders was not present at  The Yalta Conference that took place in February 1945.",
+      "options": [
+        "Winston Churchill",
+        "Franklin Roosevelt",
+        "Joseph Stalin",
+        "Mao Zedong"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Mao_Zedong_vector_portrait.svg",
+      "imageAttribution": "\"Mao Zedong vector portrait\" by OwcaGierka is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Which organization did the Allies create in 1945 in order to maintain peace after World War II?",
+      "options": [
+        "The United Nations",
+        "The European Union",
+        "The League of Nations",
+        "The North-Atlantic Treaty Organisation (NATO)"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3017/2637529564_725122bcc3_b.jpg",
+      "imageAttribution": "\"United Nations\" by promich is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which was the formal reason for the end of World War II, on September 2, 1945?",
+      "options": [
+        "The surrender of Germany",
+        "The number of civilians that had died",
+        "The usage of an increased number of atomic weapons",
+        "The formal surrender of Japan"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/53149882428_81c403cb6a_b.jpg",
+      "imageAttribution": "\"Memorial marking the location of formal surrender of Japan to the Allied Powers\" by chris.rycroft is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who accepted the surrender of the German military forces in Northwest Germany, Holland and Denmark on May 4, 1945?",
+      "options": [
+        "General Zhukov",
+        "General Jacques Leclerc",
+        "General Montgomery",
+        "General George Marshall"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3065/2591623634_59f6d3c4fa_b.jpg",
+      "imageAttribution": "\"The death of General Montgomery at Quebec\" by Marion Doss is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1946 George Kennan, a Russian specialist in the US embassy in Moscow, sent a long telegram to Washington. His telegram was very persuasive and is given much credit for the US adopting this kind of policy.",
+      "options": [
+        "policy of conciliation",
+        "policy of confrontation",
+        "policy of containment",
+        "policy of isolationism"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/George_F._Kennan_1947.jpg",
+      "imageAttribution": "Harris &amp; Ewing / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Cold war, which began in 1947 was a consequence of World War II. Who were the leaders of the two superpowers (The USA and the Soviet Union) at the beginning of the Cold War?",
+      "options": [
+        "Truman and Stalin",
+        "Eisenhower and Kruschev",
+        "Eisenhower and Stalin",
+        "Molotov and Roosevelt"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Churchill%2C_Truman%2C_Stalin_%28Potsdam%29.jpg",
+      "imageAttribution": "Lawton, Col. Kirke B., U.S. Army / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Marshall Plan of 1947 offered massive economic aid to help war-devastated nations in Europe. However, communist controlled Eastern Europe received none of the aid for what reason?",
+      "options": [
+        "The US Congress stipulated that no aid could be given to communist nations.",
+        "Western European nations refused to participate in the plan if Eastern European communist nations were included.",
+        "The Soviet dictator Stalin refused to allow any communist controlled nation of Eastern Europe to receive Marshall Plan aid",
+        "War damage in Eastern Europe was relatively small."
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Marshall_Plan_Speech.wav",
+      "imageAttribution": "George C. Marshall / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the main purpose of the Truman Doctrine, that was first announced in 1947?",
+      "options": [
+        "containment of communism",
+        "US support for the United Nations Organization for maintaining world peace",
+        "keeping the US isolated from conflicts in Europe and Asia",
+        "economic aid to European allies and Japan"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Special_Message_to_Congress_on_Greece_and_Turkey_The_Truman_Doctrine.jpg",
+      "imageAttribution": "Harry S. Truman Library &amp; Museum / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these events did not  occur in 1947?",
+      "options": [
+        "The Dead Sea Scrolls are found.",
+        "Chuck Yeager breaks the sound barrier.",
+        "The United Nations is founded.",
+        "The Polaroid Camera is invented."
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7408/11270819685_22f03cec2d.jpg",
+      "imageAttribution": "\"#BELOVEDEGYPT - Al-Muizz st. (Shariʻa al-Muizz li-Deen Illah) in Islamic Cairo, Egypt is one of the oldest streets in Cairo, approximately one kilometer long. A United Nations study found it to have the greatest concentration of medieval architectural tre\" by iTripleM is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which statement is untrue about Jackie Robinson, who broke the color barrier in professional baseball in 1947?",
+      "options": [
+        "He also integrated the city of Stamford, Connecticut.",
+        "His older brother was considered the best athlete in the family but was forced to take a job as a sanitation worker in Los Angeles because of segregation.",
+        "He played three sports for UCLA.",
+        "When Walter Alston signed him, both Alston and Robinson received death threats."
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the Netherlands, who headed the famous postwar Cabinet of 1948 - 1958?",
+      "options": [
+        "Barend Biesheuvel",
+        "Victor Marynen",
+        "William Drees",
+        "Pieter Gerbrandy"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Steen%2C_door_Drees_ontvangen_van_de_Amerikaanse_ambassadeur%2C_NG-1991-4-25.jpg",
+      "imageAttribution": "Rijksmuseum / Wikimedia Commons (CC0)"
+    }
+  ],
+  "subcategory": "History",
+  "theme": "History"
+}

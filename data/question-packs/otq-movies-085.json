@@ -1,0 +1,678 @@
+{
+  "id": "otq-movies-085",
+  "title": "Movies — Pack 85",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Who were two of Spicolis stoner buds in the movie Fast Times at Ridgemont High?",
+      "options": [
+        "Nicolas Cage and Forrest Whittaker",
+        "Eric Stoltz and Forrest Whittaker",
+        "Anthony Edwards and Eric Stoltz",
+        "Forrest Whittaker and Anthony Edwards"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who won an Academy Award as the director of Forrest Gump?",
+      "options": [
+        "Stephen Spielberg",
+        "Robert Zemeckis",
+        "Ron Howard",
+        "Rob Reiner"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Robert_Zemeckis_by_David_Shankbone.jpg",
+      "imageAttribution": "David Shankbone / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Who won the award for best actor in a leading role at the 78th Academy Awards?",
+      "options": [
+        "George Clooney",
+        "Philip Seymour Hoffman",
+        "Joaquin Phoenix",
+        "Terrence Howard"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Philip_Seymour_Hoffman_2011.jpg",
+      "imageAttribution": "\"Philip Seymour Hoffman 2011\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who won the award for best actress in a leading role at the 75th Academy Awards?",
+      "options": [
+        "Julia Roberts",
+        "Halle Berry",
+        "Nicole Kidman",
+        "Diane Lane"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7210/6902628805_423d79c121_b.jpg",
+      "imageAttribution": "\"Nicole Kidman\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who wrecked the family car in Back to the Future?",
+      "options": [
+        "Jennifer",
+        "Biff",
+        "Marty",
+        "George"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Takeshi_Kaneshiro_at_BIFF_Square%2C_2011_%28cropped%29.jpg",
+      "imageAttribution": "\"Takeshi Kaneshiro at BIFF Square, 2011 (cropped)\" by Jens-Olaf Walter is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who wrote the book on which the war film The Longest Day is based?",
+      "options": [
+        "Cornelius Ryan",
+        "Jack Seddon",
+        "Roamin Gary",
+        "James Jones"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Cornelius_Ryan_and_Godfried_Bomans_1966.jpg",
+      "imageAttribution": "\"Cornelius Ryan and Godfried Bomans 1966\" by Bilsen, Joop van for Anefo is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en/. (BY-SA)"
+    },
+    {
+      "question": "Who wrote the music for the movie High Noon?",
+      "options": [
+        "Dimitri Tiomkin",
+        "Walter Dormand",
+        "Alexander Bernstein",
+        "Dave Grusin"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8684/16781874454_78981f30e3.jpg",
+      "imageAttribution": "\"The Greatest Film Scores Of Dimitri Tiomkin -rawhide Giant Wild Is The Wind High Noon Dial M For Murder Etc.- Richard Kaufman Lso Live\" by iClassicalCom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who wrote the novels on which the Bourne movies are based?",
+      "options": [
+        "John La Carre",
+        "William Blake Herron",
+        "Robert Ludlum",
+        "Robert Gilroy"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who wrote the original story on which the movie Bambi is based?",
+      "options": [
+        "Felix Salten",
+        "Lance Rentzel",
+        "Ken Anderson",
+        "Carlo Collodi"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Felix_Salten_1910.jpg",
+      "imageAttribution": "Ferdinand Schmutzer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who wrote the screenplay of The Longest Day?",
+      "options": [
+        "Jack Seddon",
+        "David  Purcell",
+        "Cornelius Ryan",
+        "Romain Gary"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Cornelius_Ryan_and_Godfried_Bomans_1966.jpg",
+      "imageAttribution": "\"Cornelius Ryan and Godfried Bomans 1966\" by Bilsen, Joop van for Anefo is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en/. (BY-SA)"
+    },
+    {
+      "question": "Whose face appears at the very end of the film, after the credits roll?",
+      "options": [
+        "Eric Masters",
+        "Ruth Lanier",
+        "Jimmy Harts",
+        "Rick Chance"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3210/3820496256_ed8d3ba505_b.jpg",
+      "imageAttribution": "\"Djibouti: U.S. Army Africa Soldiers offer first responder course 090806\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Whose rulers wife dies giving birth to their son Theodred in Lord of the Rings?",
+      "options": [
+        "Theodens",
+        "Elronds",
+        "Haldirs",
+        "Denethors"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/136/359827771_a0fdf719da.jpg",
+      "imageAttribution": "\"El King Theoden\" by oseillo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Why did Brian get a Saturday detention in the film The Breakfast Club?",
+      "options": [
+        "All of these",
+        "He had pot and marijuana",
+        "He killed someone",
+        "He was going to kill himself"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://iiif.wellcomecollection.org/image/V0041580.jpg/full/512,/0/default.jpg",
+      "imageAttribution": "\"Young Werther sits at his writing desk as a young boy brings him his pistol with which he is going to kill himself while a young woman tries to prevent the boy from delivering the weapon. Line engraving by P. Bonato after A. Kauffman.\" is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "Why did Cher and Christian not get together in Clueless, even though Cher had a big crush on him?",
+      "options": [
+        "He had another girlfriend.",
+        "He told Cher he thought she was shallow.",
+        "He was gay.",
+        "Chers dad did not want them to date."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Gay_He-Man_-_Cosplay_and_Alexsander_Freitas.jpg",
+      "imageAttribution": "istolethetv and Kent / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Why did Janis Ian hate Regina George in the comedy movie Mean Girls?",
+      "options": [
+        "Janis wished she was the queen bee instead of Regina.",
+        "Regina said Janis had slept with the entire football team.",
+        "Regina was rich, and made fun of how poor Janis was.",
+        "Regina started a rumor that Janis was a lesbian."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why did Leonardo DiCaprios parents chose to give him the name Leonardo?",
+      "options": [
+        "Because Leonardos pregnant mother was looking at a da Vinci painting when he first kicked",
+        "Because they admired Leonardo da Vinci",
+        "Because his grandfathers name was Leonardo",
+        "Because his zodiac sign is Leo"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/201/514101827_38d6ab534d_b.jpg",
+      "imageAttribution": "\"Leonardo Dicaprio - cannes\" by tangi_bertin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Why did Lewis have to keep a hat on at all times in the movie Meet the Robinsons?",
+      "options": [
+        "It was the only thing he had from his mother",
+        "So the Robinsons wouldnt see his hair",
+        "Thats just the way the character was created",
+        "He had head lice"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why did Michael Corleone say he enlisted in the army?",
+      "options": [
+        "His brothers had enlisted",
+        "To get out of the family business",
+        "Because of the attack on Pearl Harbor",
+        "To learn how to kill"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3273/3063486589_07ddfb3e2a_b.jpg",
+      "imageAttribution": "\"Mother's Wartime Passport - 1941\" by A.Davey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Why did Robert De Niros character show fits of rage towards his brother Joey in the movie Raging Bull?",
+      "options": [
+        "He thought he was having an affair with his wife.",
+        "He wanted sole possession of his parents estate.",
+        "He crashed his car and didnt tell him.",
+        "He spent all his money gambling."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3526/3902085022_c950643fa3.jpg",
+      "imageAttribution": "\"Cardinal Thomas Wolsey, chancellor of Henry VIII\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Why did Sonny want to rob the bank in the film Dog Day Afternoon?",
+      "options": [
+        "To pay for his boyfriends sex change operation",
+        "To pay the rent.",
+        "To start a new life in a new country",
+        "To pay for a new car"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why did Top Dollar have a tenant relocation program in the movie The Crow?",
+      "options": [
+        "The program was meant to drive down real estate prices, so Top Dollar could buy everything in the neighborhood, fix it back up, stop all the crime, and resell the real estate.",
+        "Because he had to allow his henchmen to do some random crime, because the fun of being bad is what kept them loyal to him.",
+        "The program was meant to keep the neighborhood in fear.",
+        "The program aimed at blackmailing large real estate owners."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3096/2825886255_9f4f001607_b.jpg",
+      "imageAttribution": "\"Top Dollar Pawn Guns Gorillas\" by Infrogmation is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Why does Ben Wade kill Byron McElroy in 3:10 to Yuma?",
+      "options": [
+        "All of these",
+        "Because he never knew when to shut up",
+        "Because he insulted his mother",
+        "To escape"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Why does Blade team up with the Bloodpack in Blade II?",
+      "options": [
+        "To find his mother",
+        "To find a cure to turn him into a mortal",
+        "To help the Shadow Council",
+        "To find Whistler"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2905/14219120186_c6e4bef1dd_b.jpg",
+      "imageAttribution": "\"Now Gone!\" by Jocey K is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Why does Darth Vader wear his suit?",
+      "options": [
+        "It keeps him alive.",
+        "None of these",
+        "It gives him the power of the Force",
+        "It id not revealed."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8326/8445068687_c75d8cc8e2.jpg",
+      "imageAttribution": "\"Mr Ricky is ill\" by Chrismatos ♥90% OFF, sorry is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Why does Paulie think Rocky wants to fight again in Rocky Balboa?",
+      "options": [
+        "Hes bored.",
+        "He thinks he can beat the heavyweight champion.",
+        "Hes mad they took down his statue.",
+        "He has a brain tumor."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why does Peter get beaten up by a bar owner in the movie Forgetting Sarah Marshall?",
+      "options": [
+        "He threw a glass at the bar owner.",
+        "He tried to pick up one of the girls that worked at the bar",
+        "He took a picture off the wall in the restroom.",
+        "He puked all over the bar owner."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why does the Sundance Kid not jump off the cliff into the water to escape inevitable death in the western film Butch Cassidy and the Sundance Kid?",
+      "options": [
+        "Hes afraid of heights.",
+        "He hates being wet.",
+        "He cant swim.",
+        "Hes allergic to water."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Cant%2C_a_satire_.._%28IA_cantsatire00inskrich%29.pdf",
+      "imageAttribution": "Inskip, Thomas / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Why doesnt the IRA hitman shoot Dwight in the film Sin City?",
+      "options": [
+        "Hes Dwights friend from prison.",
+        "He wants to blow him up.",
+        "His gun gets wet in the sewer.",
+        "Dwight falls on his head."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3455/3787463160_a736cd686f_b.jpg",
+      "imageAttribution": "\"2009 08 01 - 8093 - Washington DC - 930 Club - Xavier Rudd\" by thisisbossi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Why dont you wish in one hand and s**t in the other. See which one fills up first is a line from which movie?",
+      "options": [
+        "The Cable Guy",
+        "Kings of Comedy",
+        "How High",
+        "Bad Santa"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/A_bad_sales_day.jpg",
+      "imageAttribution": "Wilfredor / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Why is the submarine in the film Operation Petticoat pink?",
+      "options": [
+        "It was a new experimental camouflage that backfired.",
+        "There wasnt enough undercoating in white or red to do the whole thing in one color so they mixed the two colors together resulting in the pink color.",
+        "The supply crewman was color blind and made a bad trade for paint.",
+        "It was painted pink in order to blend in with the coral reefs where they would be doing maneuvers."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2499/3681139813_1b8a17d485_b.jpg",
+      "imageAttribution": "\"MM008600-8\" by Florida Keys--Public Libraries is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Why so serious? is a tagline from this Batman movie.",
+      "options": [
+        "Batman Begins",
+        "Batman Returns",
+        "Batman",
+        "The Dark Knight"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5156/7055546205_3c50300479_b.jpg",
+      "imageAttribution": "\"dark knight bat signal\" by brdonovan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Why was Gene Hackmans character, Coach Norman Dale, suspended from coaching NCAA basketball?",
+      "options": [
+        "Gambling on the sport",
+        "Assaulting one of his players",
+        "Recruiting violations",
+        "Kicking a referee"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/358/19912889358_36bba50bd5_b.jpg",
+      "imageAttribution": "\"Royal Oak Hotel, O'Connell Street, North Adelaide, 1971\" by State Library of South Australia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Why was Officer Albrecht from The Crow demoted from Detective to Beat Cop?",
+      "options": [
+        "He was caught ogling children at a school crosswalk.",
+        "He was a loose cannon, and just broke the rules too many times.",
+        "He stuck his nose in too deep to the case when Eric and Shelly were murdered.",
+        "He beat up another detective after catching him in bed with his wife."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why was Peter always reluctant to open the front door every morning when he went to work in the movie Office Space?",
+      "options": [
+        "because Peter dreaded seeing Nina, the corporate accounts payable girl, on the other side of the door",
+        "because Peter would immediately see his cubicle and it reminded him how much he hated his job",
+        "because Lumbergh was always waiting for him on the other side of the door to greet him with an irritating yeah, um",
+        "because Peter was always shocked by static electricity when he touched the doorknob"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2068/2279021868_c2751a5fa7_b.jpg",
+      "imageAttribution": "\"Peter, Paul, and Mary\" by Joe Shlabotnik is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Why was Timothy in the Rack trap in Saw III?",
+      "options": [
+        "He killed his wife.",
+        "He was an escaped convict.",
+        "He was responsible for the death of Jeffs son.",
+        "He fled the scene of a crime."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/A_discourse_occasioned_by_the_death_of_Abraham_Lincoln%3B_%28IA_discourseoccasio00hathawa%29.pdf",
+      "imageAttribution": "Hathaway, Warren, 1828-1909. [from old catalog] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Why was the peasant in Scene two (Bring out yer dead!) of Monty Python and the Holy Grail able to discern that Arthur was a king?",
+      "options": [
+        "Es got a band o cohorts!",
+        "Es got all that fancy armour on im.",
+        "E looks right snooty, to me.",
+        "E doesnt got shit all over im."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why were Eric and Shelly killed in The Crow?",
+      "options": [
+        "Top Dollar had a grudge against Eric.",
+        "Because of Top Dollars tenant relocation program.",
+        "The villain crew saw Shelly and followed her home to rape her and killed Eric to get him out of the way.",
+        "The villain crew saw Erics performance one night and they hated guitarists."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/A_summary_of_current_program_as_of_..._and_preliminary_report_of_progress_%28IA_CAT11090394002%29.pdf",
+      "imageAttribution": "United States. Agricultural Marketing Service. Transportation and Facilities Research Division\nUnited States. Agricultural Research Service. Transportation and Facilities Research Division / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Why were the snakes on the plane in the movie Snakes on a Plane?",
+      "options": [
+        "A man wanted to wreck havoc on a plane, as a protest against an air company.",
+        "They were being smuggled.",
+        "They had to bring down the plane and kill a witness, who was going to testify about a murder",
+        "They were being transported to a zoo."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/22/32689486_9c0666ca67_b.jpg",
+      "imageAttribution": "\"Robo-snakes\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "William Conrad played Nero Wolfe and Frank Cannon - two detectives of unique proportions.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "William Friedkin began his directorial career doing documentaries and live TV shows. He won several awards for this documentary about a death-row inmate.",
+      "options": [
+        "The People vs. Paul Crump",
+        "Retribution",
+        "A Measured Life",
+        "An Execution"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "William Friedkin directed several art films after Good Times, including the Golden Globe-nominated film version of this off-Broadway play written by Mart Crowley.",
+      "options": [
+        "The Boys in the Band",
+        "Cry for Us All",
+        "Rizzo",
+        "The Me Nobody Knows"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2632/4137568266_0f1efd1e84_b.jpg",
+      "imageAttribution": "\"The Boys in the Band 06\" by ajrfman24572 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "William Friedkin vehemently opposed the casting of Gene Hackman in The French Connection. Which of these actors were NOT considered to play Popeye Doyle?",
+      "options": [
+        "Jackie Gleason",
+        "Lee Marvin",
+        "Steve McQueen",
+        "Paul Newman"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Le_Gastronome_%28restaurant_part_of_the_Rimini_Company%29._A_festive_diner_with_Placido_Domingo%2C_Chuck_Norris%2C_Sylviane_Katz_%28wife_of_Manfred_Katz%29_and_Lee_Marvin.jpg",
+      "imageAttribution": "\"Le Gastronome (restaurant part of the Rimini Company). A festive diner with Placido Domingo, Chuck Norris, Sylviane Katz (wife of Manfred Katz) and Lee Marvin\" by Suissrael is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "William Katt starred in this 1980s movie with George Wendt of Cheers fame.",
+      "options": [
+        "The Toxic Avenger",
+        "Evil Dead",
+        "Reanimator",
+        "House"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4092/5220536930_ff1365cf51_b.jpg",
+      "imageAttribution": "\"House\" by www.metaphoricalplatypus.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "William Wyler is unique among the AFI directors because there was a  20-year gap between his  earliest and latest classic movies on the Top 100 List.. What are the two movies?",
+      "options": [
+        "Wings and Waynes World",
+        "Wuthering Heights and Ben-Hur",
+        "Wuthering Heights and The Best Years of Our Lives",
+        "The Birth of a Nation and Ben-Hur"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Winger is driving his cab at the beginning of the movie Stripes. Pick up the missing word in this quote: Passenger: [agitated; worried] Are you sure youre not going too fast? John Winger: [weaving back and forth in his cab]: Oh, its not the speed really so much, I just wish I hadnt drunk all that _________ this morning.",
+      "options": [
+        "motor oil",
+        "whiskey",
+        "coffee",
+        "cough syrup"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3834/12561460075_b00c406d77_b.jpg",
+      "imageAttribution": "\"Custom Stripes (2) By Alang7™\" by Alang7™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Winona Ryders character in Alien Resurrection was Callie.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "With Night of the Living Dead and Dawn of the Dead being the previous two, what is the name of the third instalment in George A. Romeros zombie saga?",
+      "options": [
+        "Morning of the Dead",
+        "Afternoon of the Dead",
+        "Noon of the Dead",
+        "Day of the Dead"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8116/8703571326_ed2f4a6c3e_b.jpg",
+      "imageAttribution": "\"Day of the Dead Paper doll to make\" by davis.jacque is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Wordplay is a documentary about  Will Shortz the cross word puzzle editor for the New York Times and people who love the challenge of crossword puzzles.  What do you call a person who creates crossword puzzles?",
+      "options": [
+        "Enigmatologist",
+        "Epigrammatic",
+        "Graphology",
+        "C. P. Puzzler"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Years after a space ship has mysteriously disappeared, a mission is launched to locate it and find out what happened to it and the crew. Once aboard, the investigating team quickly discovers that the entire crew was wiped out but not before they travelled a much further distance than they ever envisioned.",
+      "options": [
+        "Event Horizon",
+        "Hellraiser IV: Bloodline",
+        "Alien",
+        "Dark side of the Moon"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/164/395419629_57bbc2cc18_b.jpg",
+      "imageAttribution": "\"event horizon\" by Ghost of Kuji is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Yippee-Ki-Yay  *#%^#%  is a quote used by Det. John McClane in which series of police thrillers?",
+      "options": [
+        "Die Hard",
+        "Legal Weapon",
+        "Dirty Harry",
+        "The Naked Gun"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2201/2237949922_2e86d57ea6_b.jpg",
+      "imageAttribution": "\"Netflix: Live Free or Die Hard\" by someToast is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

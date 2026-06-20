@@ -1,0 +1,688 @@
+{
+  "id": "otq-general-025",
+  "title": "General Knowledge — Pack 25",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "In the Middle Ages, the purple color was used only for royal clothing because the dye was much more expensive than gold. What was the purple dye made from?",
+      "options": [
+        "Chocolate",
+        "squid Ink",
+        "Violets",
+        "Mollusk"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Inoceramus_steenstrup%2C_world%27s_largest_fossil_mollusk.jpg",
+      "imageAttribution": "\"Inoceramus steenstrup, world's largest fossil mollusk\" by Mike Beauregard from Nunavut, Canada is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the Oscar-winning movie The English Patient, Geoffrey Cliftons wife, Kathrine, fell in love with Count de Almasy, the man who completely rejects nationalism and tries to erase all ties to countries. What was Almasys nationality?",
+      "options": [
+        "Hungarian",
+        "English",
+        "Polish",
+        "Austrian"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/632/31703086653_b6f146891b_b.jpg",
+      "imageAttribution": "\"Hungary-02112 - Hungarian Parliament\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the U.S., the maximum term of an issued patent is this many years, from the earliest claimed filing date.",
+      "options": [
+        "20",
+        "17",
+        "7",
+        "5"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the US Army, this rank is usually in charge of a battalion.",
+      "options": [
+        "Brigadier General",
+        "Lt. Colonel",
+        "Captain",
+        "Major General"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3930/15307309469_2821a6bd1e_b.jpg",
+      "imageAttribution": "\"21 August 2014, a victim is testifying before the Military Court of South Kivu Province during the trial of Lt-Colonel Bedi Mobuli Engangela, alias “106”\" by MONUSCO is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the US, a record can be certified diamond, if it sells this number of copies.",
+      "options": [
+        "50 million",
+        "10 million",
+        "5 million",
+        "20 million"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8389/8637208806_9fa00bd06f_b.jpg",
+      "imageAttribution": "\"Injustice: Gods Among Us Bodypainting\" by humanstatuebodyart is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the USA we often see commercials for Subway sandwiches. They usually feature a man who went  from 425 pounds to 190 pounds because of a diet  based on Subways menu. What is his name?",
+      "options": [
+        "Jared Leto",
+        "Jared Nugent",
+        "Jared Lamanite",
+        "Jared Fogel"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/118/262279442_29af94360b_b.jpg",
+      "imageAttribution": "\"Fogel\" by Bennett 4 Senate is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the USA, what is the longest month?",
+      "options": [
+        "August",
+        "January",
+        "October",
+        "April"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7011/6817100979_e1b9b25a0d_b.jpg",
+      "imageAttribution": "\"Hot Sulphur Springs -- Bridge: October ( 3 views )\" by Loco Steve is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the United States Navy, what is the next rank above Ensign?",
+      "options": [
+        "2nd Lieutenant",
+        "Chief Petty Officer",
+        "Lieutenant (junior grade)",
+        "Captain"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/Lieutenant_Junior_Grade_rank_insignia_%28North_Korea%29.svg",
+      "imageAttribution": "\"Lieutenant Junior Grade rank insignia (North Korea)\" by Kaidor is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In the United States, firewood is usually sold by the cord. How big is a cord of wood?",
+      "options": [
+        "128 cubic feet",
+        "66 cubic feet",
+        "66 feet",
+        "128 square feet"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Great_Seal_of_the_United_States_%28reverse%29.svg",
+      "imageAttribution": "Ipankonin / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In the Waynes World movie, from where is Wayne and Garths live cable-access show broadcast?",
+      "options": [
+        "Waynes bedroom",
+        "Wayne and Garths school",
+        "Garths living room",
+        "Waynes basement"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4082/4826686052_aacdbf0808_b.jpg",
+      "imageAttribution": "\"Chicago (ILL) Downtown, W Adams St. ' The Berghoff restaurant ' 1898\" by (vincent desjardins) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the beginning of the new millennium New Zealand, Australia and the UK were among the countries with highest consumption of cannabis.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the cartoon Augie Doggie and Doggie Daddy, Doggie Daddy spoke like what entertainer?",
+      "options": [
+        "Charlie Chan",
+        "George Burns",
+        "Jimmy Durante",
+        "Bill Cosby"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2237/1543378050_8c1f027922_b.jpg",
+      "imageAttribution": "\"Jimmy Durante\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the context of construction, how long is a 2d nail?",
+      "options": [
+        "1 foot",
+        "20 cm",
+        "1 cm",
+        "1 inch"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3930/15418211132_11416ae200_b.jpg",
+      "imageAttribution": "\"Feather Duster. Diplolaena dampieri. Unusual flowers, featuring fiery, 1 inch long stamens. Fragrant foliage is dark olive green. Small shrub native to Western Australia. Edwards's Botanical Register, vol. 27 (1841)\" by Swallowtail Garden Seeds is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the documentary Grey Gardens, Edie shows a photograph of her younger days as a model and says that it hung in a very unusual place. Where?",
+      "options": [
+        "At the perfume counter in Tiffanys",
+        "In the ladies room at Sax Fifth Avenue",
+        "In the elevator at Macys",
+        "In the front window of Lord and Taylor"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Interior_of_a_vintage_Montgomery_elevator_with_a_modified_controller.jpg",
+      "imageAttribution": "Baron Maddock / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "In the film The Hunt For Red October, what was the unique quality of the Russian submarine Red October?",
+      "options": [
+        "It was a laser guided sub that tracks 24 targets at the same time.",
+        "It was built with a revolutionary stealth propulsion system called the caterpillar drive,",
+        "Its stealth armor confuses the enemy sonar",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8001/7157997903_9744753c2c_b.jpg",
+      "imageAttribution": "\"Sean Connery, The Hunt for Red October\" by daveynin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the first manned rocket flights into space, pencils, not pens, were given to the cosmonauts and astronauts. Why?",
+      "options": [
+        "They were less dangerous because they contained no metal.",
+        "Pencils can write in zero gravity.",
+        "They were less affected by lower amounts of oxygen.",
+        "Pencils are lighter than pens."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5053/5418402840_22d101e887_b.jpg",
+      "imageAttribution": "\"Metallic ballpen tips / biro Ballpen Ballpoint pen in silver with handwritten random blue text on quad-ruled paper\" by photosteve101 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the game of Scrabble, if a player uses all seven of their letters in a turn, they receive a bonus of how many points?",
+      "options": [
+        "10",
+        "100",
+        "50",
+        "25"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the instant messaging system (or IM), what do the letters SYS mean?",
+      "options": [
+        "see you soon",
+        "seeing your sister",
+        "system is down",
+        "still your spouse"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Flag_of_FC_Inter.svg",
+      "imageAttribution": "OttavianoUrsu / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the late 1980s which television station did Rosie ODonnell work for?",
+      "options": [
+        "CBS",
+        "MTV",
+        "ABC",
+        "VH1"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/VH1_logo.svg",
+      "imageAttribution": "\"VH1 logo\" by Paramount Global is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "In the movie Armageddon, the character played by Ben Affleck takes the place of Harry S. Stamper, portrayed by Bruce Willis and detonates the bomb that splits the asteroid in two.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the movie Goldfinger, which one of the following characters does not die?",
+      "options": [
+        "Tilly Masterson",
+        "Pussy Galore",
+        "Goldfinger",
+        "Oddjob"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the movie The Green Mile, Tom Hanks plays Paul Edgecomb, but he was not the first choice for the role. Who was originally considered for the role?",
+      "options": [
+        "George Clooney",
+        "John Travolta",
+        "Bruce Willis",
+        "Tim Robbins"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/37/108524395_fe74fdb613_b.jpg",
+      "imageAttribution": "\"John Travolta\" by Tracy Hunter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie What About Bob?, what does Bob have around his neck when he is riding the bus to Lake Winnipesaukee in New Hampshire ?",
+      "options": [
+        "some anti-bacterial soap",
+        "his goldfish Gil in a jar",
+        "his lucky rabbits foot",
+        "some garlic cloves in a bottle"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the movie, Short Circuit, what is Number 5s original function?",
+      "options": [
+        "Security System",
+        "Mechanic",
+        "A Butler",
+        "Weapon"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7015/6484703089_4c383b3916_b.jpg",
+      "imageAttribution": "\"Space Marine Modular Weapons System (r2)\" by HJ Media Studios is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the music fields Frenchman Francois Tourte is famous for what?",
+      "options": [
+        "He invented the saxophone in collaboration with Adolphe Sax.",
+        "He standardized the size of the violin bow.",
+        "He won the first Gorbachov International Music Award",
+        "He was one of the first prominent saxophonists of the 19th century."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/The_man_in_the_street%3B_papers_on_American_topics_%28IA_maninthestreet00nichrich%29.pdf",
+      "imageAttribution": "Nicholson, Meredith, 1866-1947 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the new car freecreditreport.com commercial, instead of looking fly and rolling phat, what happens when the boys drive their new car?",
+      "options": [
+        "legs are sticking to the vinyl and the posses getting laughed at",
+        "Megs slicker than vinyl and my boss is getting laid back",
+        "pegs are stickin to a rhino and the boss is getting flat",
+        "legs are feelin like a rhino and the mosss betting last"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the original version of Layla by Derek and the Dominoes, the guitar riffs were played by these two men.",
+      "options": [
+        "Eric Clapton and George Harrison",
+        "Eric Clapton and Carl Radle",
+        "Eric Clapton and Bobby Whitlock",
+        "Eric Clapton and Duane Allman"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the pirate freecreditreport.com ad, who stole the mans identity?",
+      "options": [
+        "a hacker",
+        "the Packers",
+        "a Quaker",
+        "a slacker"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8196/8442476626_f74894c161_b.jpg",
+      "imageAttribution": "\"Everybody needs a hacker\" by Alexandre Dulaunoy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the same year that the first Grammy for Rap music was given, this song won for Best Song of the Year and Best Record of the Year and the singer who performed it won the Grammy for Best Performance.",
+      "options": [
+        "Dont Worry, Be Happy by Bobby McFerrin",
+        "Blessings by Betty Winan",
+        "Fast Cars by Tracy Chapman",
+        "Traces by George Michael"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ren%C3%A9_Roub%C3%AD%C4%8Dek%2CDon_t_Worry_Be_Happy_-_vrac%C3%ADme_se_do_Evropy_%285%29%2C_1990.jpg",
+      "imageAttribution": "René Roubíček / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In the sitcom Cheers what was the name of the restaurant that sat above the bar?",
+      "options": [
+        "Melvins",
+        "Mickeys",
+        "Minnies",
+        "Melvilles"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Australia_Melville_Island.png",
+      "imageAttribution": "\"Australia Melville Island\" by Keith Edkins is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In the sophisticated industry of integrated circuits, what does Moores Law say?",
+      "options": [
+        "The rate of advance will continue to double approximately every 18 months.",
+        "Progress will accelerate sharply over the next ten years and then come to a juddering halt.",
+        "Progress will continue at a steady rate indefinitely.",
+        "The rate of technological progress is bound to slow down in the not too distant future."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/E-RATE_2.0-_CONNECTING_EVERY_CHILD_TO_THE_TRANSFORMATIVE_POWER_OF_TECHNOLOGY_%28IA_gov.gpo.fdsys.CHRG-113shrg85768%29.pdf",
+      "imageAttribution": "Committee on Commerce, Science, and Transportation / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the treatment of what serious disease is the isotope gold-198 used?",
+      "options": [
+        "Cancer",
+        "Rabies",
+        "Alzheimers disease",
+        "AIDS"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/746/20683459225_a7bcabab3a_b.jpg",
+      "imageAttribution": "\"Bone cancer cell\" by National Institutes of Health (NIH) is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In the world of airplane technology, what does LOT stand  for?",
+      "options": [
+        "Long Operational Technology",
+        "Lengthy Oppositional Technology",
+        "Low Observational Technology",
+        "Light Opposing Technology"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1551/25204204843_a1ed3233d9_b.jpg",
+      "imageAttribution": "\"3D-printed antenna\" by europeanspaceagency is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the world of design and construction, what is Zodiaq?",
+      "options": [
+        "A material for improving safety glass",
+        "An underlayer for granite",
+        "A product for wall insulation",
+        "A material used for countertops"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8732/17336941525_8b82050166_b.jpg",
+      "imageAttribution": "\"Custom built-in storage systems\" by Jeremy Levine Design is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the year 632, he succeeded Mohamed and became the First Caliph.",
+      "options": [
+        "Abu Bakr",
+        "Tahallah",
+        "Abu Qahafa",
+        "al-Zubahr"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3889/15317640906_4f41f01848_b.jpg",
+      "imageAttribution": "\"Abu Bakr al Baghdadi, painted portrait P1040030\" by Abode of Chaos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In these fractions, used by ancient Egyptians, the numerator is 1 and the denominator is a positive integer.",
+      "options": [
+        "algebraic fractions",
+        "decimals",
+        "continued fractions",
+        "unit fractions"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3150/2811586919_2d042b8a7d_b.jpg",
+      "imageAttribution": "\"Statue of Cleopatra VII Rosicrucian Egyptian Museum and Planetarium San Jose\" by mrkathika is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In this American strategic life-simulation computer game you rule peoples lives. The game was developed by Maxis and published by Electronic Arts.",
+      "options": [
+        "The Sims",
+        "Call of Duty",
+        "MaddenNFL",
+        "StarCraft"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1441/25831376325_a4a76d9ff0_b.jpg",
+      "imageAttribution": "\"Gerry Sims\" by Chris Hunkeler is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In this Indo-European language, which has 11 vowels and 35 consonants, postpositions are used instead of prepositions.",
+      "options": [
+        "Cantonese",
+        "Armenian",
+        "Arabic",
+        "Hindi"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Hindi_language_native_speakers.png",
+      "imageAttribution": "PadFoot2008 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In this Texas town, it is believed that a hill is haunted by the spirits of small children who were killed there. On the way to school one morning a school bus filled with children stalled across railroad tracks. Tragically the bus was hit by an oncoming train and only a few children survived. Today it is reported that cars that stop on this hill are mysteriously pushed up the hill after which small hand prints can be seen along the back and sides of the vehicle. In which Texas town is this hill located?",
+      "options": [
+        "Houston",
+        "Fort Worth",
+        "San Antonio",
+        "Dallas"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/34/68250226_2e06e386f4_b.jpg",
+      "imageAttribution": "\"San Antonio, Texas Skyline from Interstate 35\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In this US state it is illegal to tattoo an unconscious person.",
+      "options": [
+        "Nevada",
+        "Florida",
+        "California",
+        "Texas"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/University_of_North_Texas_September_2015_40_%28pedestrian_bridge%29.jpg",
+      "imageAttribution": "Michael Barera / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In this country one out of ten people owns a bicycle.",
+      "options": [
+        "Belgium",
+        "Denmark",
+        "Sweden",
+        "France"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48006383881_51a30cbe17_b.jpg",
+      "imageAttribution": "\"Denmark\" by Astro_Alex is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In this country, friends of the newly weds will do anything to make the first night as hard as possible.",
+      "options": [
+        "Poland",
+        "Germany",
+        "China",
+        "Norway"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1355/1243968682_42adfa2a6c.jpg",
+      "imageAttribution": "\"Germany Lindau\" by Fr Antunes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In this country, wearing orange blossoms on your wedding day is a symbol of virginity.",
+      "options": [
+        "France",
+        "Turkey",
+        "Greece",
+        "Holland"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4855/45813049321_c56f3c6661_b.jpg",
+      "imageAttribution": "\"President Trump and First Lady Melania Trump's Visit to France\" by The White House is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In this drama film, Penelope Cruz character, Mia, trains to be a nurse and is anxious to join the anti-fascist forces during the Spanish Civil War.",
+      "options": [
+        "All About My Mother",
+        "Vicky Cristina Barcelona",
+        "Head in the Clouds",
+        "Vanilla Sky"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7451/9416641694_13f3faec4f_b.jpg",
+      "imageAttribution": "\"Head of the cloud pyramid\" by Kaustav Das Modak is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "In this fifth novel in Anne Rices The Vampire Chronicles, Lestat is offered a job by the devil himself. The Devil explains to him many things about heaven and hell, and reveals some of the secrets of the world. What is the title of the novel?",
+      "options": [
+        "Tale of the Body Thief",
+        "Inferno",
+        "Memnoch the Devil",
+        "Devils"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2093/4508056975_6374f8f357_b.jpg",
+      "imageAttribution": "\"memnoch the devil\" by cdrummbks is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In this language, jo reggelt means good morning and Beszel angolul means Do you speak English?",
+      "options": [
+        "Romanian",
+        "Hungarian",
+        "Russian",
+        "Croatian"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/632/31703086653_b6f146891b_b.jpg",
+      "imageAttribution": "\"Hungary-02112 - Hungarian Parliament\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In this movie Eminem plays the main character, whose name is Jimmy B-Rabbit Smith, Jr.",
+      "options": [
+        "Torrance Rises",
+        "The Wash",
+        "8 Mile",
+        "The Slim Shady Show"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/8-Mile-Logo.svg",
+      "imageAttribution": "Imagine Entertainment/Mikona Productions / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In this movie Robert De Niro plays a timid and artistic NYC police detective. Bill Murray plays the criminal boss and Uma Thurman is a call girl De Niros character falls for.",
+      "options": [
+        "A Police Story",
+        "Paths to Glory",
+        "Mad Dog and Glory",
+        "Turner and Hooch"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In this novel, set during WWII, Sue Ann Duckett is one of the ward nurses in the hospital where Yossarian gets treated, and later starts a relationship with him.",
+      "options": [
+        "Slaughterhouse-Five",
+        "Catch-22",
+        "One Flew Over the Cuckoos Nest",
+        "Cats Cradle"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/A_Catch_22_Situation_%28Unsplash%29.jpg",
+      "imageAttribution": "\"A Catch 22 Situation (Unsplash)\" by Hans Vivek rickyzden is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en. (CC0)"
+    },
+    {
+      "question": "In this part of the world tattooing has been a common practice since antiquity. Featuring elaborate geometrical figures, tattoos were a natural artistic design on the skin of their owner.",
+      "options": [
+        "Indonesia",
+        "Polynesia",
+        "Malaysia",
+        "The Middle East"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/40/123030612_73d4937b37_b.jpg",
+      "imageAttribution": "\"bb8404_059, Bora Bora, French Polynesia\" by jimg944 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

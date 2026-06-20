@@ -1,0 +1,678 @@
+{
+  "id": "otq-hobbies-010",
+  "title": "Hobbies — Pack 10",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Hobbies & Lifestyle",
+  "questions": [
+    {
+      "question": "Ploughmans Lunch is traditional for this country. It consists of cheese, a bit of pickle and pickled onion, and a slice of bread.",
+      "options": [
+        "Wales",
+        "England",
+        "Scotland",
+        "Ireland"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Team_England_penalty_shootout.jpg",
+      "imageAttribution": "Voltmetro / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Plus sizes are for heavier women.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Pommes de terre is a French term literally translated as apples of the earth.  In English the term refers to which of the following?",
+      "options": [
+        "potatoes",
+        "tomatoes",
+        "apples",
+        "beets"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6014/5896775761_006361cd9b_b.jpg",
+      "imageAttribution": "\"French bulldog\" by br1dotcom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Pong, the first commercially successful video game, is a video screen adaptation of what classic game?",
+      "options": [
+        "Othello",
+        "Tic-tac-toe",
+        "Table tennis",
+        "Soccer"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Popcorn is flavored with salt, butter, sugar, dried spices and many other condiments. In this country they even serve it with vinegar.",
+      "options": [
+        "France",
+        "Italy",
+        "Sweden",
+        "Belgium"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7420/14008959744_71c8ab757a_b.jpg",
+      "imageAttribution": "\"Sweden Flags By Alang7™\" by Alang7™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Popeyes opened their 1000th restaurant in New Orleans, LA.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Potatoes are being called various names around the globe. Which of these names refers to potatoes?",
+      "options": [
+        "All of these",
+        "Tatoes",
+        "Praties",
+        "Taters"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Potatoes are used in millions of cooking recipes around the globe. Which of these dishes contains potatoes?",
+      "options": [
+        "All of these",
+        "Chochoca",
+        "Milcaos",
+        "Champ"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Potatoes contain large amounts of carbohydrates. What is the approximate quantity of carbohydrates in a medium-size potato (about 150 grams)?",
+      "options": [
+        "100 grams",
+        "75 grams",
+        "25 grams",
+        "50 grams"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4038/4548610892_1b8c629494_b.jpg",
+      "imageAttribution": "\"What I got to do to make you love me?\" by VanessaO is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Potatoes contain toxic chemicals that are also found in tobacco and tomatoes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Prepare 1 1/2  oz lemon-flavored vodka, 3/4  oz fresh lemon juice, 1 lemon wedge, 1  teaspoon sugar. Moisten a martini glass with the lemon wedge and then dip it into sugar. Shake the ingredients well and strain into the sugared glass.",
+      "options": [
+        "Lemon Drop Cocktail",
+        "Havana",
+        "Grenada",
+        "Hot Toddy"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7419/10672823144_92f14d0afd_b.jpg",
+      "imageAttribution": "\"Lemon Drop Cocktail\" by Thriving Vegetarian is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Prepare 1 1/2 oz gin, 2 tsp grapefruit juice, 1 tbsp maraschino liqueur.  Mix all ingredients and shake them with ice. Then strain into a cocktail glass. Add a sprig of mint.",
+      "options": [
+        "Singapore Sling",
+        "Silver Fizz",
+        "Sangria",
+        "Seventh Heaven"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8498/8447387445_91f13ec381_b.jpg",
+      "imageAttribution": "\"Whistler Mountain from Seventh Heaven\" by Ruth and Dave is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Prior to fermentation, one of the phases in the production of whisky, dried malt is soaked in water, sugar gets dissolved, and a this sugary liquid is produced.",
+      "options": [
+        "Peat",
+        "Amylase",
+        "Still",
+        "Wort"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Luxemburger-Wort-1946.07.23-p1-Emile-Reuter-2.jpg",
+      "imageAttribution": "\"Luxemburger-Wort-1946.07.23-p1-Emile-Reuter-2\" by Luxemburger Wort, Numérisé par la Bibliothèque nationale de Luxembourg, www.eluxemburgensia.lu. is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/lu/deed.en/. (BY-SA)"
+    },
+    {
+      "question": "Quesadillas are folded tortillas, stuffed with cheese and then grilled.",
+      "options": [
+        "China",
+        "Italy",
+        "Japan",
+        "Mexico"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8147/7176065195_0c814342a8_b.jpg",
+      "imageAttribution": "\"World Naked Bike Ride (Mexico City) 59\" by Carl Campbell is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Rakia is a strong alcoholic drink made of various fruits, usually grapes, plums or apricots.",
+      "options": [
+        "Finland",
+        "Hungary",
+        "Russia",
+        "Bulgaria"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2814/11046168224_86a92eac05_b.jpg",
+      "imageAttribution": "\"Bulgaria-02895 - Ivan Vazov National Theatre\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Raspberries are especially high in this vitamin.",
+      "options": [
+        "Vitamin D",
+        "Vitamin K",
+        "All of these",
+        "Vitamin C"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3676/9600649333_5507f8d6b6_b.jpg",
+      "imageAttribution": "\"Vitamin C Forever\" by John Loo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Researches have found that most graffiti artists fall into this demographic category.",
+      "options": [
+        "Females of age 25 to 35",
+        "Males of age 12 to 21",
+        "Females of age 12 to 21",
+        "Males of age 25 to 35"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Risotto is made with special kinds of rice and is traditionally served with fish products or cheese. What country does this dish come from?",
+      "options": [
+        "Spain",
+        "Italy",
+        "Greece",
+        "Portugal"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8443/7851642002_0645cb6328_b.jpg",
+      "imageAttribution": "\"Italy, Florence, Duomo, Basilica of Saint Mary of the Flower (2) August 2012\" by Smo_Q is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Rose hips, the fruit of the rose plant, are rich in what vitamin?",
+      "options": [
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin C",
+        "Vitamin B5"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3676/9600649333_5507f8d6b6_b.jpg",
+      "imageAttribution": "\"Vitamin C Forever\" by John Loo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Ruled by Mercury, people born under this sign are really clever. It is typical for them to constantly try to separate what is useful from what is not.",
+      "options": [
+        "Pisces",
+        "Virgo",
+        "Leo",
+        "Sagittarius"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7463/15777142330_a988c4e263_b.jpg",
+      "imageAttribution": "\"SuperStar Virgo Hong Kong.\" by Bernard Spragg is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Ruled by Saturn, people born under this zodiac sign, are ambitious and practical.",
+      "options": [
+        "Capricorn",
+        "Pisces",
+        "Sagittarius",
+        "Taurus"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Map_of_South_Africa_with_Capricorn_highlighted_%282011%29.svg",
+      "imageAttribution": "\"Map of South Africa with Capricorn highlighted (2011)\" by Htonl is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Samuel Adams Triple Bock, produced by the Boston Beer Company, reaches what percentage of alcohol by volume?",
+      "options": [
+        "12%",
+        "9%",
+        "23%",
+        "17%"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7271/7412247254_2196af227e_b.jpg",
+      "imageAttribution": "\"Samuel Adams Triple Bock 1997\" by Bernt Rostad is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Sangria is consumed all year round in this country. It is made of wine mixed with fruit and spices.",
+      "options": [
+        "Malta",
+        "Ecuador",
+        "Argentina",
+        "Spain"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3950/15002938523_b2657a4f1e_b.jpg",
+      "imageAttribution": "\"Marbella /\\\\ Spain\" by Nick Kenrick.. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Schnapps is a kind of fruit brandy and is typical for the country which gave the name of this beverage.",
+      "options": [
+        "Austria",
+        "Italy",
+        "The Netherlands",
+        "Germany"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Kloster_Paulinzella%2C_Th%C3%BCringen%2C_170316%2C_ako_%282%29.jpg",
+      "imageAttribution": "Ansgar Koreng / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Sesame is an annual plant , whose closest relatives originated in which continent?",
+      "options": [
+        "South America",
+        "Europe",
+        "Asia",
+        "Africa"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Morocco_Africa_Flickr_Rosino_December_2005_84514010_edited_by_Buchling.jpg",
+      "imageAttribution": "Rosa Cabecinhas and Alcino Cunha / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Shake the following ingredients with ice: 1/2 oz. Creme De Banane, 1/2 oz. pineapple juice, 1 oz. gin, 1 oz. cream and add a dash of Grenadine.",
+      "options": [
+        "Velvet Kiss",
+        "Frozen Irish Coffee",
+        "Silver Fizz",
+        "White Russian"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Red_Velvet_at_Lotte_World_Happy_concert_07.jpg",
+      "imageAttribution": "Kiss it Better / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "She was the fist celebrity to join the Barbie family.",
+      "options": [
+        "Twiggy",
+        "Cindy Crawford",
+        "Jackie Kennedy",
+        "Marilyn Monroe"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Twiggy_%28cropped%29.jpg",
+      "imageAttribution": "Geo993 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Similarly to spinach, this fruit, called petia in Spain, contains plenty of iron.",
+      "options": [
+        "Mango",
+        "Avocado",
+        "Banana",
+        "Watermelon"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Citrullus_lanatus_03.JPG",
+      "imageAttribution": "Prenn / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Simon says, generally a childrens game of concentration and quick reactions, appears in which of these action-packed movies?",
+      "options": [
+        "The James Bond series",
+        "Cobra",
+        "Speed",
+        "The Die Hard series"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3272/2481735162_24ea169926.jpg",
+      "imageAttribution": "\"Richard Dutrow Jr.'s Big Brown\" by BANAMINE is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Sometimes sushi is served rolled in nori. What is nori?",
+      "options": [
+        "meat",
+        "mushroom",
+        "rice",
+        "seaweed"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4038/4548610892_1b8c629494_b.jpg",
+      "imageAttribution": "\"What I got to do to make you love me?\" by VanessaO is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Sprite was originally made in Germany.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Stilton is a cheese which originated in which country?",
+      "options": [
+        "France",
+        "The Netherlands",
+        "Switzerland",
+        "England"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Team_England_penalty_shootout.jpg",
+      "imageAttribution": "Voltmetro / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Stinging nettle has a large number of medicinal properties. What vitamin, essential for blood clotting, does fresh stinging nettle contain in large amounts?",
+      "options": [
+        "Vitamin B12",
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Vitamin_K_structures.svg",
+      "imageAttribution": "\"Vitamin K structures\" by Naturwiki is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Stir frying is a term used to describe two fast Chinese cooking techniques: chǎo and bào.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Studies have shown that this plant, known as Camellia sinensis, contains a chemical that boosts bodily defense systems. It also contains small quantities of caffeine and tannins that mildly energise the body and mind.",
+      "options": [
+        "Wine",
+        "Coffee",
+        "Tea",
+        "Fruit juice"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3438/3315925213_e174023b19_b.jpg",
+      "imageAttribution": "\"Tea\" by trekkyandy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Sugar on snow is a popular New England treat. It is boiled maple syrup cooled in snow and placed on sticks. Which food item is not traditionally served with this candy?",
+      "options": [
+        "Yeast risen Donuts",
+        "Coffee",
+        "Shortbread cookies",
+        "Sour Dill Pickle"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8655/15422405633_808203f344_b.jpg",
+      "imageAttribution": "\"Pink Grapefruit Shortbread Cookie Julie L-\" by thebittenword.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Sweetened condensed whole milk is canned milk concentrate with molasses added to it.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Take 50ml Rye Whiskey, 25ml Sweet Vermouth, 1 dash Angostura Bitters. Stir all the ingredients together with ice and strain in a martini glass. Garnish with a Maraschino cherry.",
+      "options": [
+        "Manhattan",
+        "Irish Coffee",
+        "Grapefruit",
+        "Jamaica Glow"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2138/2481318568_7ef886ca0b_b.jpg",
+      "imageAttribution": "\"Southern Tip of Manhattan, New York\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Taking all thirteen tricks in a game of bridge is referred to as what?",
+      "options": [
+        "Small slam",
+        "Grand slam",
+        "Knock",
+        "Double nil"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2664/4172040539_5811fa7772_b.jpg",
+      "imageAttribution": "\"Roger Federer - 10 Years of Grand Slam History:Infographic\" by sacks08 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Tandoori Chicken is a meal named after the oven in which it is cooked - a small clay oven using a wood fire.",
+      "options": [
+        "Indonesia",
+        "Thailand",
+        "India",
+        "Siam"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1503/25532684964_ffabe39a87_b.jpg",
+      "imageAttribution": "\"India 2-332\" by University of the Fraser Valley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Tea is made by a process called infusing.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Tequila is named after a town with the same name in the country where it is a traditional drink.",
+      "options": [
+        "Chile",
+        "Spain",
+        "Portugal",
+        "Mexico"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8147/7176065195_0c814342a8_b.jpg",
+      "imageAttribution": "\"World Naked Bike Ride (Mexico City) 59\" by Carl Campbell is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Absinthe Drinker and Woman Drinking Absinthe are paintings that immortalise the fame of absinthe. Who is the artist that painted them?",
+      "options": [
+        "Van Gogh",
+        "Monet",
+        "Picasso",
+        "Dali"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/29/101164507_a2a3349df6_b.jpg",
+      "imageAttribution": "\"Picasso - Cubism 1937\" by oddsock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The American Philatelic Society is the U.S. organization of the fans of one of the worlds most popular hobbies. Which is it?",
+      "options": [
+        "Stamp collecting",
+        "Coin collecting",
+        "Knitting",
+        "Matchbox collecting"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Jongen_bezig_met_een_postzegelverzameling%2C_Bestanddeelnr_252-8770.jpg",
+      "imageAttribution": "Willem van de Poll / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "The Arabian dish Manakish is very similar to this very popular Italian food.",
+      "options": [
+        "Lasagna",
+        "Pizza",
+        "Spaghetti",
+        "Ravioli"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Vegetarian_Pizza.jpg",
+      "imageAttribution": "Petar Milošević / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The Berjaya Times Square Mall has 45 restaurants, its own theme park , and hip-hop town.  Where is it located?",
+      "options": [
+        "Kuala Lumpur",
+        "Delhi",
+        "Riyadh",
+        "Bangalore"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Butorides_striata_javanica_%40_Kuala_Lumpur%2C_Malaysia_%281%29.jpg",
+      "imageAttribution": "GerifalteDelSabana / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The Chonmage is a mans hairstyle traditional for this country.",
+      "options": [
+        "Japan",
+        "China",
+        "Korea",
+        "India"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Exterior_view_of_the_illuminated_facade_of_Maison_Herm%C3%A8s%2C_Ginza%2C_Tokyo%2C_Japan.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The Emmental cheese is known by this name in North America, Australia and New Zealand.",
+      "options": [
+        "Yellow cheese",
+        "Swiss cheese",
+        "All of these",
+        "Goats cheese"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7479/16321336801_cd19d50a16_b.jpg",
+      "imageAttribution": "\"'Swiss cheese limestone' (Pain Pond, San Salvador Island, Bahamas) 5\" by James St. John is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The European company Diesel, producing jeans and other clothing, was founded in which country?",
+      "options": [
+        "Albania",
+        "Spain",
+        "Sweden",
+        "Italy"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8443/7851642002_0645cb6328_b.jpg",
+      "imageAttribution": "\"Italy, Florence, Duomo, Basilica of Saint Mary of the Flower (2) August 2012\" by Smo_Q is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Framingham Heart Study concluded that moderate drinkers were 50 % less likely to die from coronary diseases than this group of people.",
+      "options": [
+        "Heavy drinkers",
+        "Drug addicts",
+        "Stressed persons",
+        "Non drinkers"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1113/552515870_9b00be8d73_b.jpg",
+      "imageAttribution": "\"Under 21 crowd and non-drinkers?\" by Thirteen Of Clubs is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Hobbies",
+  "theme": "Hobbies"
+}

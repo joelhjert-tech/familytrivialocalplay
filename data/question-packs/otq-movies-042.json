@@ -1,0 +1,666 @@
+{
+  "id": "otq-movies-042",
+  "title": "Movies — Pack 42",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "In the film Blood Diamond, this character, played by Djimon Hounsou, is the man who finds the enormous diamond.",
+      "options": [
+        "Solomon Vandy",
+        "Solomon Dia",
+        "Nabil Cullins",
+        "Cordell NDail"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Blood_Diamonds_%40_the_Aragon%2C_Chicago_11_8_2013_%2811003378916%29.jpg",
+      "imageAttribution": "swimfinfan from Chicago / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "In the film Cars, when Lightning McQueen first entered Radiator Springs, Filmore was staring at a stoplight with Sarge. Which blink did he say was slower?",
+      "options": [
+        "1st",
+        "3rd",
+        "4th",
+        "2nd"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2185/2258477735_c8016893d7_b.jpg",
+      "imageAttribution": "\"car\" by carolinqua is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the film Clueless, what country was the Horowitzs maid Lucy from?",
+      "options": [
+        "El Salvador",
+        "Mexico",
+        "Panama",
+        "Cuba"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Windows_Iglesia_de_El_Salvador_-_Santa_Cruz_de_La_Palma.jpg",
+      "imageAttribution": "H. Zell / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In the film Dead Presidents, what was the last name of Anthonys girlfriend, Juanita?",
+      "options": [
+        "Taylor",
+        "Benson",
+        "Smith",
+        "Miller"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7202/7067794953_d4ff20110f.jpg",
+      "imageAttribution": "\"Cochise County History On The Move, on display at Benson City Hall, Benson, Az, April, 2012\" by Crunchy Footsteps is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the film Dirty Dancing, Penny gets pregnant by Johnny.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the film Dog Day Afternoon, Sonny asked to see his wife and his wife came. Was her name Leon?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the film Eve of Destruction, this actor played the aging father of Eve, Bill Simmons, who was hunted down by the robot Eve because of the way he treated Eves mother.",
+      "options": [
+        "Kevin McCarthy",
+        "Abe Vigoda",
+        "Richard Crenna",
+        "David Wayne"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1120/1095412231_7ad9b1ddd7_b.jpg",
+      "imageAttribution": "\"Kevin McCarthy\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the film Fletch, Alan Stanwyk persuades Fletch to kill him by telling him that he is dying of cancer and wants to avoid a slow painful death. Fletch agrees to kill Alan for how much?",
+      "options": [
+        "$5,000",
+        "$10,000",
+        "$50,000",
+        "$100,000"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/72/186114596_cb0bdfd176.jpg",
+      "imageAttribution": "\"Fletching\" by David de Groot is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film Fletch, while trying to find out more about Alan Stanwyk, Fletch ends up in the morgue and passes out. He wakes up in the Records room and asks for what album?",
+      "options": [
+        "The Eagles - Hotel California",
+        "Cream - Wheels of Fire",
+        "AC/DC - Highway to Hell",
+        "The Beatles - White Album"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2531/3920632056_562728b4a6_b.jpg",
+      "imageAttribution": "\"The Beatles (White Album) 1998 30th Anniversary Limited Edition contents\" by randomduck is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film Freddy vs. Jason, Freddy Krueger wins the battle of slasher movie icons.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the film High School Musical, Ms. Darbus tells a seamstress to add what?",
+      "options": [
+        "shimmer",
+        "ribbon",
+        "gold",
+        "glitter"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/204/481599928_d3f365c2c7.jpg",
+      "imageAttribution": "\"Concurso High School Musical Concierto en América Latina\" by -fabio- is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the film Hoosiers, Myra Fleener does not want Jimmy to play basketball.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the film Hoosiers, the best basketball player in town hasnt played since his old coach died. He steps up for Coach Dale, saves Coach Dales job, and joins the team. What is his name?",
+      "options": [
+        "James Henrywood",
+        "Jimmy Chitwood",
+        "James Arrowood",
+        "Jimmy Tipwood"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the film Johnny Dangerously, what caliber was Danny Vermins pistol?",
+      "options": [
+        ".44 Magnum",
+        ".357 Magnum",
+        ".88 Magnum",
+        ".45 Long Colt"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2804/4140105081_a0dbf7be6a_b.jpg",
+      "imageAttribution": "\"25.11.2009 latest stuff\" by opethpainter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the film Little Miss sunshine, Uncle Frank considers himself to be Americas top scholar on which famous author?",
+      "options": [
+        "Dickens",
+        "Proust",
+        "Camus",
+        "Kafka"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Marcel_Proust_1895.jpg",
+      "imageAttribution": "Otto Wegener / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the film Lucky Number Slevin Morgan Freeman plays the Rabbi.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the film Major League, while trying to recruit players to come to spring training, General Manager Charlie Donovan calls Jake Taylor (played by Tom Berenger). Taylor thought it was a joke being played on him by a fellow player. What players last name did he use in the phone conversation?",
+      "options": [
+        "Torrance",
+        "Tolleson",
+        "Tolbert",
+        "Tomlin"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/William_R._Tolbert%2C_Jr._%28President_of_Liberia%29_on_September_23%2C_1976%2C_from-_CAC_CC_001_18_11_0000_1060_%28cropped%29.jpg",
+      "imageAttribution": "\"William R. Tolbert, Jr. (President of Liberia) on September 23, 1976, from- CAC CC 001 18 11 0000 1060 (cropped)\" by CarlAlbertArchives is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film My Girl, what did Vada swear was stuck in her throat?",
+      "options": [
+        "chewing gum",
+        "lemon seed",
+        "chicken bone",
+        "corn cobb"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3751/11657354443_c893b12f0d_b.jpg",
+      "imageAttribution": "\"My girl swaping sneakers\" by Tnisamante is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film Napoleon Dynamite, Pedro is Napoleon’s best friend. What was Pedros last name?",
+      "options": [
+        "Sanchez",
+        "Rodriguez",
+        "It is never mentioned",
+        "Gonzales"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3126/3247871189_f196eae706_b.jpg",
+      "imageAttribution": "\"MARIA JOSE MARTINEZ SANCHEZ\" by NAPARAZZI is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film Office Space the two Bobs asked Peter to walk through a typical day at work. Peter admitted he generally came in 15 minutes late and spaced out for about an hour before and after lunch each work day. He then told the two Bobs that in a given week, he only did about how many minutes/hours of real work?",
+      "options": [
+        "2 hours",
+        "1 hour",
+        "30 minutes",
+        "15 minutes"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3445/3221102322_b6619b8090_b.jpg",
+      "imageAttribution": "\"Office Space\" by steve-and-diane is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film Office Space, after being told he was getting fired, Michael Bolton, along with his friends Peter and Samir, decided to rip off the company they worked for. The plan involved embezzling a tiny amount of money from each financial transaction the company made. From what movie did Michael borrow this plan?",
+      "options": [
+        "Lethal Weapon II",
+        "Wall Street",
+        "War Games",
+        "Superman III"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3524/3199450490_24036a1fc4_b.jpg",
+      "imageAttribution": "\"superman iii\" by cdrummbks is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the film Point Break, during a stake out, agent Pappas orders Utah to get some take out food. What does he want him to get?",
+      "options": [
+        "Meatball sub",
+        "Hamburger, all the way",
+        "Meat loaf",
+        "Meat lovers pizza"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Mmm...meatball_sub_%285183008075%29.jpg",
+      "imageAttribution": "jeffreyw / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "In the film Point Break, in preparation for a raid on the house of the suspected bank robbers, Gary Busey pretends he is looking for a lost dog. What name does he use for the dog?",
+      "options": [
+        "Pluto",
+        "Scooby",
+        "Toto",
+        "Astro"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5052/5519733871_5986b8e8de.jpg",
+      "imageAttribution": "\"Scooby Doo Mystery Machine\" by luckylynda74 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the film Pretty Woman how much money does Edward Lewis pay Julia Roberts character to be his escort?",
+      "options": [
+        "$1,000",
+        "$8,000",
+        "$3,000",
+        "$5,000"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8421/7815552744_a5d2234f59_b.jpg",
+      "imageAttribution": "\"Pretty Woman, Birling Gap\" by flintman45 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film Pretty Woman, Edward Lewis takes the character portrayed by Julia Roberts to see which opera?",
+      "options": [
+        "La Traviata",
+        "MacBeth",
+        "Madame Butterfly",
+        "Rigoletto"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7241/7010671097_3ef51587ed_b.jpg",
+      "imageAttribution": "\"La Traviata\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film Pretty Woman, this character, portrayed by Julia Roberts, is a prostitute who meets Edward Lewis, after he asks her for directions.",
+      "options": [
+        "Vivian Ward",
+        "Vivian Vance",
+        "Vivian Brandt",
+        "Vivian Tyler"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/M._mirus_%26_M._eueu_distribution.jpg",
+      "imageAttribution": "\"M. mirus & M. eueu distribution\" by Vivian Ward is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film Red Dawn, during his lesson, the teacher said that the armies would form a semi-circle around their enemies, about the size of what U.S. state?",
+      "options": [
+        "Rhode Island",
+        "Delaware",
+        "Vermont",
+        "New Hampshire"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51312600445_910e910785_b.jpg",
+      "imageAttribution": "\"Pawtucket, Rhode Island\" by jjbers is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the film Sin City, Marv eats Kevin.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the film Sleepers, Father Robert Carillo revealed to Shakes that he, too, had spent time at the Wilkinson Home for boys.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the film Smokey and the Bandit, in order to do what cant be done, the Bandit and Cletus had to deliver the beer within how many hours?",
+      "options": [
+        "48",
+        "10",
+        "28",
+        "25"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the film St. Elmos Fire, Wendy tells Billy that she made what type of sandwich on her first night living alone?",
+      "options": [
+        "Ham and cheese",
+        "Peanut butter and jelly",
+        "Turkey",
+        "Tuna"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3205/3064965649_fafd6bc141_b.jpg",
+      "imageAttribution": "\"Peanut butter and jelly burger.\" by rjw1 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film St. Elmos Fire, for her marriage with Howie, Wendy received from her dad a car made by what company?",
+      "options": [
+        "Ford",
+        "Chevrolet",
+        "Chrysler",
+        "Toyota"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3220/3047034929_97eaf50ea3_b.jpg",
+      "imageAttribution": "\"Chrysler Reflect\" by remysharp is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film St. Elmos Fire, what is the major colour of Jules apartment?",
+      "options": [
+        "Orange",
+        "Yellow",
+        "Pink",
+        "Red"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4068/4398321372_cf6841b555_b.jpg",
+      "imageAttribution": "\"Pink Car - Nissan Figaro\" by Flottesen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film Superbad, Seth ended up getting an outfit from Evans dads closet for the party they were going to.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the film Superbad, when Seth leaves a party, he has these filled up with beer because they are easy to carry.",
+      "options": [
+        "Bleech Containers",
+        "Bubble Bath Bottles",
+        "Laundry Soap Containers",
+        "Shampoo Bottles"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5510/9167642940_26fd2c35b1_b.jpg",
+      "imageAttribution": "\"Fresh to Death\" by nan palmero is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the film The Big Lebowski, The Dude refers to a certain animal as a marmot.  What is the correct name for this creature featured in the movie?",
+      "options": [
+        "hedgehog",
+        "ferret",
+        "badger",
+        "mink"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2083/2364378947_5686fe5269.jpg",
+      "imageAttribution": "\"The Big Lebowski\" by Sleeper Cell is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film The Breakfast Club, Allison gives Bender one of her diamond earrings.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the film The Crow, Erics call sign is a stylized bird, presumably a crow. How did Eric make his call-sign after killing Tin-Tin?",
+      "options": [
+        "In blood, on the wall",
+        "Carving it into his chest",
+        "In blood, on the ground",
+        "In fire, on the ground"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2463/4023267194_18dfae3835_b.jpg",
+      "imageAttribution": "\"blood running down wall\" by Jo Naylor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the film The Crow, what is the relation between Top Dollar and Myca?",
+      "options": [
+        "Husband and wife",
+        "Brother and sister",
+        "Boss and employee",
+        "None"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Little_Brother_and_Little_Sister_-_Grimm.jpg",
+      "imageAttribution": "Jacob Grimm (1785–1863) and Wilhelm Grimm (1786–1859) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the film The Crow, what was in the snow-globe Top Dollar was looking at as he reminisced with Myca over their father?",
+      "options": [
+        "A large black cathedral, bearing gargoyles and spires",
+        "A miniature version of the city, dark with nightfall",
+        "A small cemetery, full of headstones and dead trees",
+        "A single stone cross, cracked and overgrown with moss"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3137/3660015367_abcd61d6c9_b.jpg",
+      "imageAttribution": "\"Langemarck\" by itmpa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film The Crow, what was the name of the detective officer, with whom  Albrecht had repeated conflicts?",
+      "options": [
+        "Torres",
+        "Thompson",
+        "Tandem",
+        "Terrance"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8437/7834310306_0e4bb58f9a_b.jpg",
+      "imageAttribution": "\"Igreja Matriz de Torre de Moncorvo - Portugal\" by Portuguese_eyes is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film The Da Vinci Code, when Sophie finds out that she is the heir to the royal blood, what miracle does she jokingly try to perform?",
+      "options": [
+        "Withering a fig tree",
+        "Walk on water",
+        "Turn water into wine",
+        "Part the sea"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8432/7757814304_602435db95_b.jpg",
+      "imageAttribution": "\"Walking on water, sea of Galilee\" by amira_a is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the film The Gold Rush, Georgia Hale plays the role of the showgirl, a role originally written for this actress.",
+      "options": [
+        "Lolita Parker",
+        "Lita Grey",
+        "Lillian McMurray",
+        "Edna Purviance"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Lita_Grey.jpg",
+      "imageAttribution": "studio work for hire / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the film The Good the Bad and the Ugly, Sentenza is also known as Angel Eyes.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the film The Goonies, what is the name of Mrs. Walshs Hispanic maid who doesnt speak a word of English?",
+      "options": [
+        "Selena",
+        "Maria",
+        "Rosalita",
+        "Rosanna"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3413/3606751029_164b65becf_b.jpg",
+      "imageAttribution": "\"The pink heart mausoleum, cemetery, overlooking the Sea of Cortez, San Rosalita, Baja California Sur, Mexico\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the film The Goonies, when Andy goes into one of the dark caves, who does she kiss?",
+      "options": [
+        "Mikey",
+        "Brand",
+        "Mouth",
+        "Data"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6205/6130286754_fe471e84cd_b.jpg",
+      "imageAttribution": "\"Mikey Dye Tribute\" by joncandy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film The Graduate, Benjamin and Elaine make their escape using this type of transportation.",
+      "options": [
+        "Benjamins Alfa Romeo",
+        "Bus",
+        "Helicopter",
+        "Taxi"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3626/3413618101_79261c9216_b.jpg",
+      "imageAttribution": "\"bus\" by fsse8info is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film The Hunt for Red October, Jack Ryan is asked to give a briefing at the White House. What is the name of the National Security Advisor who is leading the meeting?",
+      "options": [
+        "Richard Jordan",
+        "Donald Richardson",
+        "Jeffrey Pelt",
+        "Oliver Holmes"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3639/3280775269_45f8efc238_b.jpg",
+      "imageAttribution": "\"Exeter Guildhall\" by Reading Tom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the film The Lost Boys Michaels love interest also happens to be Davids girlfriend. What is her name?",
+      "options": [
+        "Sunbeam",
+        "Moonchild",
+        "Jami",
+        "Star"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8152/7271324448_cab1afb512_b.jpg",
+      "imageAttribution": "\"Star Trails\" by gfhdickinson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film The Lost Boys, where did Sam, Michael and their mother live before moving to Santa Carla?",
+      "options": [
+        "Austin, Texas",
+        "Phoenix, Arizona",
+        "Roswell, New Mexico",
+        "Cleveland, Ohio"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3362/3441030464_80dfa60e52_b.jpg",
+      "imageAttribution": "\"Arizona Diamondbacks 9, Los Angeles Dodgers 4, Chase Field, Phoenix, Arizona (3)\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

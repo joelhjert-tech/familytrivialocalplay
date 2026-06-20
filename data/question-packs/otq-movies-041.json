@@ -1,0 +1,648 @@
+{
+  "id": "otq-movies-041",
+  "title": "Movies — Pack 41",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "In the Disney animated feature Bambi, after the mother is shot, Bambis father leads him away into the thicker parts of the woods. What is  the name of Bambis father?",
+      "options": [
+        "The Prince of the Woods",
+        "Redding",
+        "The Stag",
+        "The Alpha Stag"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/The_Prince%2C_Wood_Green_doors_and_linen_2024-06-27.jpg",
+      "imageAttribution": "Tom Page / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "In the Disney movie Cars, Fred is amazed that Mario Andretti knows his name. How does he know it?",
+      "options": [
+        "They are related.",
+        "Its on his license plate.",
+        "They ran into each other before the race.",
+        "Fred told it to him earlier in the conversation."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5486/12095330864_faed679764_b.jpg",
+      "imageAttribution": "\"The Weatherboard Waterfall, Blue Mountains\" by Blue Mountains Library, Local Studies is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the Disney movie Princess Protection Program, Rosies first job was in a smoothie shop.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the Disney/Pixar film The Incredibles, Buddys computer password is Cronos.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the Earth-Two DC Universe, who does Batman partner with, and eventually marry?",
+      "options": [
+        "Catwoman, Kathy Kane",
+        "Alicia Frost",
+        "Cynthia Albert",
+        "Catwoman, Selina Kyle"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the Empire Strikes Back, Darth Vader captures Han Solo and Chewbacca on what planet?",
+      "options": [
+        "Alderaan",
+        "Hoth",
+        "Bespin",
+        "Tatooine"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4117/4892462036_99bf59de67_b.jpg",
+      "imageAttribution": "\"Slave Leia and Bespin Luke\" by Lunchbox Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the Hellraiser series, in order for Pinhead to be summoned, one should do what?",
+      "options": [
+        "dial a 7-digit number and say “I call you! Come now!”",
+        "spell out his name five times in front of a mirror",
+        "break the spell that keeps him in Hell",
+        "open a puzzle box"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Hellraiser_Puzzle_Box.jpg",
+      "imageAttribution": "Formanavt / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the James Bond movie You Only Live Twice, what is the name of the single-seat helicopter devised by gadget wizard Q, which manages to out-muscle opponents despite being outnumbered?",
+      "options": [
+        "Little Gaby",
+        "Little Suzie",
+        "Little Daisy",
+        "Little Nellie"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/41/83558754_c7c6bbbddd_b.jpg",
+      "imageAttribution": "\"James Bond's Little Nellie\" by Elsie esq. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the Knightfall storyline, Bruce Wayne finally meets his match in the hulking villain Bane, who fatally injures him, thus causing him to be replaced by Azreal, who becomes the new Batman.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the Movie Superman Returns, how does Lex Luthor plan to defeat Superman and kill billions of people?",
+      "options": [
+        "none of these",
+        "by shooting a Kryponite bullet at Superman",
+        "by using one of the stolen Kryptonian crystals",
+        "by blowing up the world"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the Rocky movie series, what was family name of Adrian and Rocky?",
+      "options": [
+        "Davino",
+        "Balboa",
+        "Cipriano",
+        "Corleone"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7411/12442960375_5630bd060b_b.jpg",
+      "imageAttribution": "\"Balboa, Newport Beach, May 1975\" by Orange County Archives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the Star Wars saga, there is a Tusken Raider who is a Jedi master.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the The Fellowship of the Ring movie, what is the name of Sams crush?",
+      "options": [
+        "Sally",
+        "Rosie",
+        "Suzie",
+        "Rubby"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7406/11958796586_b197b3439f_b.jpg",
+      "imageAttribution": "\"Rosie Girl to Start off 2014\" by Photography by Brian Lauer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the Topper movies, what was the last name of the married ghosts who haunted Topper?",
+      "options": [
+        "Kerby",
+        "King",
+        "Krammer",
+        "Kingston"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Sarah_Kerby_85.jpg",
+      "imageAttribution": "Schwede66 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In the Watchmen universe what war is Dr. Manhattan credited with winning?",
+      "options": [
+        "Vietnam War",
+        "The Battle of Bunker Hill",
+        "World War II",
+        "The Showdown of Antgio"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3174/2756504709_5350048ebb.jpg",
+      "imageAttribution": "\"Vietnam War\" by tonynetone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the Weird Al Yankovic movie UHF, what hand did Uncle Harvey win the TV station with?",
+      "options": [
+        "Full house",
+        "One pair of 7s",
+        "Two pair, aces high",
+        "One pair of 9s"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Another_pair_of_spectacles%3Ba_farce_in_one_act%2C_%28IA_anotherpairofspe00brid%29.pdf",
+      "imageAttribution": "Bridges, Victor / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the Woody Allen movie Vicky Cristina Barcelona, Scarlett Johanssons character is in Barcelona to complete her masters in Catalan identity.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the animated family movie Meet the Robinsons, what color were the gym teachers shorts?",
+      "options": [
+        "red",
+        "blue",
+        "green",
+        "pink"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1002/849886134_334d44061d_b.jpg",
+      "imageAttribution": "\"meeting\" by zagraves is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the animated movie Cars, Guido provided the voice of Guido.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the animated movie Meet the Robinsons, Lewis mother, when leaving him on the step, heard a noise which made her rush away. Later in the movie, we find out what caused this noise. What was it?",
+      "options": [
+        "A neighborhood kid",
+        "A rat",
+        "Lewis",
+        "Goob"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Edmonia_Lewis_by_Henry_Rocher.jpg",
+      "imageAttribution": "Henry Rocher / Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the beginning of  the movie Fear and Loathing in Las Vegas, the main characters pick up a hitch-hicker. He has a T-Shirt with artwork by the illustrator of the book, Ralph Steadman, printed on it. What is the drawing on his T-shirt of?",
+      "options": [
+        "Mickey Mouse",
+        "Bugs Bunny",
+        "Hunter S. Thompson",
+        "Donald Duck"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Earlypete.jpg",
+      "imageAttribution": "Walt Disney / Ub Iwerks / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the beginning of the movie Steel Magnolias, what was Drum shooting at?",
+      "options": [
+        "bees",
+        "birds",
+        "squirrels",
+        "moles"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7430/27493176676_e3dc496210_b.jpg",
+      "imageAttribution": "\"Steel Magnolias\" by otterbeintheatre is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the card counters system in the movie 21, a spotter plays a table just betting minimum. The spotter keeps track of the card count and when the count is favorable the spotter gives a signal to another person. What is this person referred to as?",
+      "options": [
+        "Big Man",
+        "Betting Man",
+        "Awesome Better",
+        "Big Player"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Cornell_2024_Big_Red_football_players.jpg",
+      "imageAttribution": "Kenneth C. Zirkel / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "In the classic movie High Society, what was the distinguished last name of the brides family?",
+      "options": [
+        "Lord",
+        "Cabot",
+        "Rockerfeller",
+        "Vanderbuilt"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2916/14691839831_8763abc6a2_b.jpg",
+      "imageAttribution": "\"Lord judges\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the classic western movie The Good, the Bad and the Ugly, when Tuco is about to be hung in the town of Valverde, the executioner reads out loud wanted in 15 counties of this state. Is there a factual error in his statement?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the comedy Adventures in Babysitting, Chris and the kids drive into Chicago to pick up Chris boyfriend.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the comedy Trading Places, how much money does Clarence Beeks give Ophelia the prostitute to have her talk dirty to Louis Winthorpe in front of his fiancée, Penelope?",
+      "options": [
+        "$100",
+        "$20",
+        "$500",
+        "$50"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5134/5437036418_938b853552_b.jpg",
+      "imageAttribution": "\"Aviation brigades trade places, continue mission in Iraq [Image 2 of 4]\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the comedy classic Napoleon Dynamite, what was the name of Napoleons high school?",
+      "options": [
+        "Preston High",
+        "Shermer High",
+        "Our Lady of Mercy",
+        "P.S. 52"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Preston_High_School_-_Cambridge%2C_ON.jpg",
+      "imageAttribution": "\"Preston High School - Cambridge, ON\" by JFVoll is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In the comedy film Office Space, what was the name of the favorite show that Peter and Joanna enjoyed watching together while they were dating?",
+      "options": [
+        "The Incredible Hulk",
+        "Kung Fu",
+        "The A-Team",
+        "Happy Days"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2474/3586321697_87ff6c722e_b.jpg",
+      "imageAttribution": "\"Art of Shaolin Kung Fu\" by kevinpoh is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the comedy film Superbad, Evan is going to attend Yale after he graduates from high school.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the comedy hit Anchorman, Ron Burgundy impressed Veronica Corningstone with his vast knowledge of the history of San Diego.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the comedy movie Anchorman, Ron and the news team get lost in a back alley after taking Bricks shortcut to the suit store.  They are soon surrounded by rival news teams looking for a fight.  Which of the following actors does not play a rival news anchor in this scene?",
+      "options": [
+        "Ben Stiller",
+        "Tim Robbins",
+        "Owen Wilson",
+        "Luke Wilson"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Owen_Wilson_Cannes_2011.jpg",
+      "imageAttribution": "\"Owen Wilson Cannes 2011\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In the comedy movie Dodgeball, Peter La Fleurs Average Joes Gymnasium dodgeball team won their regional qualifier by default because their opponent was disqualified. This default win allowed them to play in the dodgeball championship in Las Vegas. Why was Average Joes opponent disqualified?",
+      "options": [
+        "the opposing team did not wear the required matching uniforms",
+        "the opposing team failed to register for the regional qualifier",
+        "one of the opposing team members used profanity",
+        "one of the opposing team members tested positive for steroids"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Andrew_Ketchum_dodging_a_ball_at_the_World_Dodgeball_Championships_in_Los_Angeles_in_2018.jpg",
+      "imageAttribution": "Jwoodlee3 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In the comedy movie Norbit, the Latimores open a strip joint.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the comedy movie Norbit, what business are the Latimores in?",
+      "options": [
+        "Construction",
+        "FBI",
+        "Sports Agents",
+        "Banking"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3841/14624638249_f535847f7f_b.jpg",
+      "imageAttribution": "\"Construction\" by TriangleREVA is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the comedy movie Planes, Trains  Automobiles, what was the name of the car rental business that rented Steve Martins character a car at the St. Louis airport?",
+      "options": [
+        "Avis",
+        "Hertz",
+        "Acme",
+        "Marathon"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5529/11011750474_bcb5b54fb3_b.jpg",
+      "imageAttribution": "\"Phillipines Disaster Fund Raiser - East of Ireland Marathon Howth - November 2013\" by Peter Mooney is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the comedy movie Stripes, Winger and Ziskey are meeting with the army recruiter when he starts asking eligibility questions. Complete the following dialogue: Recruiter: Now, are either of you homosexuals? John Winger: [John and Russell look at each other] You mean, like, flaming, or... Recruiter: Well, its a standard question we have to ask. Russell Ziskey: No, were not homosexual, but we are ____________.",
+      "options": [
+        "*willing to learn*",
+        "*looking forward to it*",
+        "*happy to be here*",
+        "*curious*"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3834/12561460075_b00c406d77_b.jpg",
+      "imageAttribution": "\"Custom Stripes (2) By Alang7™\" by Alang7™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the drama film 21, after Professor Rosa leaves, what does the team do?",
+      "options": [
+        "Keep going",
+        "Return to Cambridge, Mass",
+        "Stay in Vegas and live there for the rest of their lives",
+        "Apologize and make up"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6200/6147756679_1785193890_b.jpg",
+      "imageAttribution": "\"Keep going and stay positive\" by JanetR3 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the drama movie 21, Ben is asked to join the card counting group and immediately agrees.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the dramedy Little Miss Sunshine, what is the major problem of Grandpa, played by Alan Arkin?",
+      "options": [
+        "Heroin addiction",
+        "Hes a drunk.",
+        "His granddaughter does not  love him.",
+        "He wants to live with his love interest, played by  Alicia Forbes."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3341/3420368839_2d0bbd635e_b.jpg",
+      "imageAttribution": "\"Heroine Addict...\" by Sailor Coruscant is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the end of the film The Big Lebowski, The Dude finally receives a replacement rug.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the epic movie Appaloosa, Viggo Mortensen displays considerable horseback riding skills. In what movie did he previously co-star with a wild mustang?",
+      "options": [
+        "Hidalgo",
+        "Carlitos Way",
+        "A Perfect Murder",
+        "The Lord of the Rings: The Fellowship of the Ring"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Hidalgo_County_Courthouse.jpg",
+      "imageAttribution": "\"Hidalgo County Courthouse\" by Danny20111993 at English Wikipedia is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In the epic movie Braveheart, William Wallace won his first major victory at what battle?",
+      "options": [
+        "The Battle of Yorkshire",
+        "The Battle of Falkirk",
+        "The Battle of Bannockburn",
+        "The Battle of Stirling Bridge"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48870878841_5449dcc60d_b.jpg",
+      "imageAttribution": "\"The Battle of Stirling Bridge plaque\" by IainCameron is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the famous James Bond movie, what part of Dr. Nos body is prosthetic?",
+      "options": [
+        "Arm",
+        "Foot",
+        "Leg",
+        "Hand"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3084/2678008142_f03f838313.jpg",
+      "imageAttribution": "\"Poker Hand Rankings\" by Blaine Rumsey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the famous movie, Casablanca, Ugarte is arrested at Ricks Cafe, but manages to escape.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the famous roulette scene in Casablanca, what number does Rick advise the young Hungarian man to bet on?",
+      "options": [
+        "22",
+        "17",
+        "11",
+        "34"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the film 12 Angry men, this actor played Juror #3, an emotionally distraught father whose son hadnt spoken to him in two years.",
+      "options": [
+        "Lee J. Cobb",
+        "Martin Balsam",
+        "E. G. Marshall",
+        "Jack Klugman"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8104/8458054928_84e7764a55.jpg",
+      "imageAttribution": "\"The Exorcist (1973)\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film Arsenic and Old Lace, Mortimer found out his aunts had been murdering gentlemen, who come to their house looking for a room to rent? How were they killing them?",
+      "options": [
+        "By asking them to help with dinner and striking them with a rolling pin when they arent looking",
+        "By feeding them poisoned angel food cake",
+        "By asking them to check the furnace in the basement and then have Teddy push them down the steps",
+        "By giving them poisoned Elderberry wine"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Wine%2C_the_vine%2C_and_the_cellar_%28IA_b21529954%29.pdf",
+      "imageAttribution": "Shaw, Thomas George\nUniversity of Leeds. Library / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the film Blazing Saddles, Governor Le Petomane receives an urgent telegram from the citizens of Rock Ridge requesting a new sheriff to replace the sheriff that had been murdered. The governor, who is in a meeting with his yes men, says, Holy underwear! Sheriff murdered! Innocent women and children blown to bits! We have to protect our phoney baloney jobs here, gentlemen! We must do something about this immediately! Immediately! Immediately! What does he tell his yes men to start saying?",
+      "options": [
+        "Justice! Justice! Justice!",
+        "Harrumph! Harrumph! Harrumph!",
+        "Bollocks! Bollocks! Bollocks!",
+        "Order! Order! Order!"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Harrumph_%2814768947801%29.jpg",
+      "imageAttribution": "micadew / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "In the film Blazing Saddles, after Sheriff Bart defeats Mongo (one of Taggerts henchmen) - and puts him in jail - Bart and Jim start asking Mongo questions about why he was sent to Rock Ridge to defeat Sheriff Bart. Mongo mentions something about Hedley Lamarr and how he cares about where the choo-choo go. Bart asks why Lamarr would care about where the choo-choo go. Complete Mongos line: Mongo: Dont know. Mongo only pawn in game of ______.",
+      "options": [
+        "Risk",
+        "Checkers",
+        "Life",
+        "Chess"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/HumanNewborn.JPG",
+      "imageAttribution": "Ernest F / Wikimedia Commons (CC BY-SA 3.0)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

@@ -1,0 +1,670 @@
+{
+  "id": "otq-history-003",
+  "title": "History — Pack 3",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "History",
+  "questions": [
+    {
+      "question": "What happened on July 4, 1826?",
+      "options": [
+        "Andrew Jackson resigned as President",
+        "Russia declared war on Turkey, starting the Crimean War",
+        "The Mexican army crossed into Texas",
+        "Both Thomas Jefferson and John Adams died"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3059/2812130342_cfd27067ec_b.jpg",
+      "imageAttribution": "\"Biography of Thomas Jefferson (Third President 1801-1809)\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year was slavery banned in the British colonies?",
+      "options": [
+        "1802",
+        "1833",
+        "1864",
+        "1865"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Slavery was outlawed in all British colonies in this year.",
+      "options": [
+        "1812",
+        "1912",
+        "1834",
+        "1738"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year was the first mass produced multishot pistol patented?",
+      "options": [
+        "1912",
+        "1835",
+        "1862",
+        "1879"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Samuel Colt patented his revolver in this year, and later built the first industrialized firearm factory.",
+      "options": [
+        "1855",
+        "1825",
+        "1845",
+        "1835"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "The Alamo mission was captured on this day in 1836.",
+      "options": [
+        "June 16",
+        "March 6",
+        "June 1",
+        "April 1"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/37/104134020_cf364c1a1e_b.jpg",
+      "imageAttribution": "\"'Crispus Attucks-First Patriot Killed in Boston Massacre, March 6, 1770' by Herschel Levit\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The first Dutch railway opened in this year -- the same year Belgian independence was recognized by the Dutch.",
+      "options": [
+        "1839",
+        "1870",
+        "1802",
+        "1895"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "This conflict ended in a humiliating defeat for China and forced the opening of 5 ports to international trade; Canton, Shanghai, Foochow, Ningpo, and Amoy. Which conflict was it?",
+      "options": [
+        "The 2nd Sin--Japanese War 1937 - 1945",
+        "The Korean War 1950 - 1953",
+        "The Vietnam invasion - 1979",
+        "The first Opium War 1839 - 1842"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/First_Opium_War_1839-42_Conflict_Overview_EN.svg",
+      "imageAttribution": "\"First Opium War 1839-42 Conflict Overview EN\" by Philg88 is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "This conflict, which lasted from 1839 to 1842, is regarded as a trade-inspired war between Great Britain and the Qing Empire in China.",
+      "options": [
+        "The War of the Roses",
+        "The First Opium War",
+        "The Shanghai Revolution",
+        "Boxer Rebellion"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/First_Opium_War_1839-42_Conflict_Overview_EN.svg",
+      "imageAttribution": "\"First Opium War 1839-42 Conflict Overview EN\" by Philg88 is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "On November 8, 1843 this ship left Lisbon, Portugal, with 84 convicts and headed for Goa, India. Near Cape of Good Hope the ship was taken by a strong current and was driven too close to the shore. She then struck the reef off Muli Island in Mulaku Atoll.",
+      "options": [
+        "The Empress of Ireland",
+        "Titanic",
+        "The Ravestein",
+        "The Prazer e Allegria"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "The United States gained almost half of the territory of Mexico after the Mexican War from 1846–1848.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "From 1847 to 1923, there were eight U. S. Presidents hailing from this state.",
+      "options": [
+        "Virginia",
+        "Ohio",
+        "New York",
+        "Maryland"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52454258533_9197ebd464_b.jpg",
+      "imageAttribution": "\"Ohio State Highway Patrol Chevrolet Tahoe\" by Seluryar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1847 Veracruz, one of the most important Mexican seaports, was besieged for 20 days. The beginning of the siege was marked when this country conducted its first large-scale amphibious assault on it.",
+      "options": [
+        "France",
+        "Argentina",
+        "Great Britain",
+        "The United States"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3509/3928496281_f906248523_b.jpg",
+      "imageAttribution": "\"Financial Responsibility in the United States\" by Bart Claeys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When was the first U.S. adhesive postage stamp sold?",
+      "options": [
+        "1747",
+        "1690",
+        "1847",
+        "1790"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Many people seeking an easy fortune emigrated to California, USA during the California Gold Rush (1848-1858). The gold rush was sparked by the discovery of gold near this city.",
+      "options": [
+        "San Francisco",
+        "San Diego",
+        "Los Angeles",
+        "Sacramento"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5170/5243113672_260dfd3094_b.jpg",
+      "imageAttribution": "\"Western Pacific #913 At Sacramento Museum.\" by Loco Steve is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "One of these historically influential political books was first published in February 1848. Its authors are Friedrich Engels and Karl Marx.",
+      "options": [
+        "The Holy Family",
+        "The Communist Manifesto",
+        "Revolution and Counter-Revolution in Germany",
+        "Das Kapital"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Communist-manifesto.png",
+      "imageAttribution": "Friedrich Engels, Karl Marx / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What Liberal statesman was Prime Minister of the Netherlands in the mid 19th century?  He drafted constitutional changes following the Paris Revolution of 1848.",
+      "options": [
+        "Anton Adriaan Mussert",
+        "Johan Rudolf Thorbecke",
+        "Henri Gerard Winkelman",
+        "Pieter Jelles Troelstra"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Gevelsteen_Johan_Rudolf_Thorbecke_Zwolle_Thorbeckegracht_11.jpg",
+      "imageAttribution": "\"Gevelsteen Johan Rudolf Thorbecke Zwolle Thorbeckegracht 11\" by Roger Veringmeier is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was sworn in as the 13th President on July 10, 1850 following the death of President Zachary Taylor?",
+      "options": [
+        "Franklin Pierce",
+        "James Buchanan",
+        "Millard Fillmore",
+        "James Polk"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/FILLMORE%2C_Millard-President_%28BEP_engraved_portrait%29.jpg",
+      "imageAttribution": "The Bureau of Engraving and Printing / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Great Exhibition, a symbol of the Victorian Age, was held in London in what year?",
+      "options": [
+        "1900",
+        "1862",
+        "1850",
+        "1851"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1853 the Crimean War began.  Which country was not part of the coalition against Russia?",
+      "options": [
+        "France",
+        "United Kingdom",
+        "Austria",
+        "Kingdom of Piedmont"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1383/5133313344_896d9264e2_b.jpg",
+      "imageAttribution": "\"Vienna - Austria\" by Emmanuel Dyan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What city opened the first Worlds Fair in the United States on July 14, 1853?",
+      "options": [
+        "St. Louis",
+        "Chicago",
+        "New York City",
+        "Boston"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/149/424710073_18f6701cea_b.jpg",
+      "imageAttribution": "\"New York City Public Library front\" by melanzane1013 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This city was besieged twice- once in 1854 by the Ottoman Empire and a second time in 1942 by Germany. During the second siege, the defenders were attacked by the largest gun ever to be completed. The Germans even used gas against the defenders of the city and yet it withstood the siege for 250 days.",
+      "options": [
+        "Paris",
+        "Sevastopol",
+        "Moscow",
+        "Warsaw"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Sevastopol.png",
+      "imageAttribution": "\"Sevastopol\" by PlatonPskov is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Muscogee, Florida was once a thriving village located 20 miles NW of Pensacola, Florida.  It was founded in 1857, yet by 1928 it was all but abandoned.  What was the cause of this towns demise?",
+      "options": [
+        "It was a haven for circus performers until 1925, when the circus left for Sarasota, and the performers followed.",
+        "It was a lumber mill town, and in 1928, the mills were sold.",
+        "It was a town largely dependent on the fishing industry, which experienced an economic downturn in the early 1920s.",
+        "It was flooded to make way for a canal which is part of the Inter - Coastal Waterway."
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Argosy_All-Story_Weekly_1928-09-01.pdf",
+      "imageAttribution": "Various authors / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This rebellion broke in 1857 in _____, fighting against the British colonial control over the country. It is sometimes referred to as the Sepoy Mutiny or the Sepoy Rebellion.",
+      "options": [
+        "Niger",
+        "Botswana",
+        "India",
+        "Australia"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/India_roadway_map.svg",
+      "imageAttribution": "This Image was created by User:PlaneMad.\nIf you are using the image under the creative commons share alike license please credit the photo CC-by-sa PlaneMad/Wikimedia and include a link to this page. No explicit permission is needed from me, but id appreciate an email if my work has been of help to you.\nIf you dont want to release your work under a creative commons license, please mail me at arun.planemad@gmail.com or catch me at my Website to negotiate a custom license as per your needs. / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What state became the 32nd state of the Union on May 11, 1858?",
+      "options": [
+        "California",
+        "Kansas",
+        "Minnesota",
+        "Oregon"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4118/4747680942_e1e6ece62c_b.jpg",
+      "imageAttribution": "\"Roller Skating at Izzy-Dorry's Roller Rink - New Ulm, Minnesota\" by Cardboard America Archives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Dixie was composed in 1859 by this man.",
+      "options": [
+        "Daniel Decatur Emmett",
+        "Jeff Davis",
+        "Joel Chandler Harris",
+        "Scott Joplin"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Sir Arthur Conan Doyle was born in this year, on May 22.",
+      "options": [
+        "1859",
+        "1861",
+        "1863",
+        "1865"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "The Colorado Gold Rush of 1859 was followed by a silver boom (a period of great silver mining).",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "When was the first internal combustion engine to run on a mixture of explosive gas and air designed?",
+      "options": [
+        "1876",
+        "1794",
+        "1859",
+        "1879"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Two months after South Carolina seceded from the Union on December 21, 1860, Mississippi, Florida, Alabama, Georgia, and North Carolina voted to secede as well.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "In 1861 Italy was finally (largely) unified with Victor Emmanuel II assuming the title of King of Italy. Who became the first Prime Minister of Italy?",
+      "options": [
+        "Camillo di Cavour",
+        "Giuseppe Garibaldi",
+        "Bettino Ricasoly",
+        "Giuseppe Mazzini"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2856/11891878304_ac210baeb3_b.jpg",
+      "imageAttribution": "\"Palazzo Medici-Riccardi\" by MCAD Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When did the American Civil War break out?",
+      "options": [
+        "1863",
+        "1862",
+        "1861",
+        "1860"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "During the American Civil War, in April 1862, Union Flag Officer David Farragut, who was in command of the West Gulf Blockading Squadron, took control of which vital port of the South?",
+      "options": [
+        "Tampa",
+        "New Orleans",
+        "Mobile",
+        "Charleston"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3653/3487653486_4e5958af5a_b.jpg",
+      "imageAttribution": "\"New Orleans Jazz Fest 2009\" by Ray Devlin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During the early months of 1862, General Stonewall Jackson led a successful campaign in which region?",
+      "options": [
+        "Red River Valley",
+        "The Shenandoah Valley",
+        "Tennessee Valley",
+        "The Peninsula"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8087/8597807855_80ffe1ce5b_b.jpg",
+      "imageAttribution": "\"A sample apple grown around Shenandoah Valley, Va.\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "It was on September 18,1862 that General Robert E. Lee and the Confederate Army of Northern Virgina battled General George McClellan on a cornfield near Sharpsburg, Maryland. What is the name of the battle that is often called the bloodiest single day of warfare in American history?",
+      "options": [
+        "Second Bull Run",
+        "Fredericksburg",
+        "Shiloh",
+        "Antietam"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Thure_de_Thulstrup_-_Battle_of_Antietam.jpg",
+      "imageAttribution": "Thure de Thulstrup / Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "When was the Battle of Antietam fought?",
+      "options": [
+        "August, 1862",
+        "October, 1862",
+        "September, 1862",
+        "December, 1862"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/475/20298366518_acca48c336_b.jpg",
+      "imageAttribution": "\"Letter, 30 September 1862, page 4 of 4\" by Archives Branch, USMC History Division is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "After the death of this Confederate general on on May 10, 1863, General Lee remarked, I have lost my right arm.",
+      "options": [
+        "Pickett",
+        "Jackson",
+        "Boregaurd",
+        "Armstrong"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3429/3710066082_9ff160b62a_m.jpg",
+      "imageAttribution": "\"michael-jackson (1)\" by kronic.it is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Battle of Gettysburg was fought on these dates.",
+      "options": [
+        "July 1-2-3, 1863",
+        "June 28-29-30, 1863",
+        "September 4-5-6, 1863",
+        "July 10-11-12, 1863"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Vicksburg_Campaign_April-July_1863.pdf",
+      "imageAttribution": "Hlj / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What Civil War battle ended on July 3, 1863 with a Union victory?",
+      "options": [
+        "Gettysburg",
+        "Appomattox Courthouse",
+        "Antietam",
+        "Second Bull Run"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+      "imageAttribution": "Thure de Thulstrup / Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which general commanded the Confederate forces at the Battle of Gettysburg, that started on July 1, 1863?",
+      "options": [
+        "George Meade",
+        "George Pickett",
+        "Robert E. Lee",
+        "James Longstreet"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2107/2121621282_154a3ca817_b.jpg",
+      "imageAttribution": "\"American Flag at Robert E. Lee's House\" by brittanylynae is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "On July 30, 1865 along the beaches of California, off Crescent City, a summer storm developed and this ship came across a submerged pinnacle known as The Dragons Teeth.",
+      "options": [
+        "Titanic",
+        "Saratoga",
+        "Queen Mary",
+        "Brother Jonathan"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "The Salvation Army, a world-wide charity organization, was established in what year?",
+      "options": [
+        "1835",
+        "1895",
+        "1865",
+        "1885"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Ever since the Napoleonic wars, conscript troops were blamed for a lack of professionalism and could not be trusted. However, this changed at the 1866 battle at...?",
+      "options": [
+        "Schleswig Holstein",
+        "Koniggratz",
+        "Palermo",
+        "Paris"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Hradec_Kr%C3%A1lov%C3%A9_hlavn%C3%AD_n%C3%A1dra%C5%BE%C3%AD_%281929%29.jpg",
+      "imageAttribution": "archive DPmHK / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "1867 was the year of the resignation of the last shogun. The emperor became once again the leader of Japan and in 1871 the privileges of the Samurai caste were taken away. This caused many social problems, because samurai warriors represented nearly 8% of the population of Japan at that time. What was the name of this famous, last shogun?",
+      "options": [
+        "Tokugawa Ieyasu",
+        "Takamori Saigo",
+        "Toyotomi Hideyoshi",
+        "Tokugawa Yoshinobu"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Tokugawa_Yoshinobu-1.jpg",
+      "imageAttribution": "\"Tokugawa Yoshinobu-1\" by 江戸村のとくぞう is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What state succeeded the Austrian Empire in 1867?",
+      "options": [
+        "Austria-Hungary",
+        "German Confederation",
+        "Archduchy of Austria",
+        "First Austrian Republic"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2768/4425947813_d6b59e1e45_b.jpg",
+      "imageAttribution": "\"AUSTRIA-HUNGARY, MARIA THERESIA 1764 ---UNKNOWN DENOMIATION b\" by woody1778a is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the title of Karl Marxs influential treatise on political economy, first published in 1867?",
+      "options": [
+        "Crime and Punishment",
+        "War and Peace",
+        "Capital",
+        "Communism"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Capital_of_the_cloister_of_Catedral_de_Girona_09.jpg",
+      "imageAttribution": "Kritzolina / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The first volume of this novel was published on September 30, 1868.",
+      "options": [
+        "The Pickwick Papers",
+        "Little Women",
+        "The Hunchback of Notre-Dame",
+        "Three Men in a Boat"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6/6142090_b1e2a37e0f_b.jpg",
+      "imageAttribution": "\"Little Women\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What president signed legislation providing for an 8-hour work-day applicable to federal employees on June 25, 1868?",
+      "options": [
+        "Ulysses S. Grant",
+        "Andrew Johnson",
+        "Abraham Lincoln",
+        "Andrew Jackson"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Andrew-johnson-house-tn1.jpg",
+      "imageAttribution": "\"Andrew-johnson-house-tn1\" by Brian Stansberry is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "The Great Chicago Fire, one of the worst disasters of the nineteenth century, started on October 8, 1871. The fire destroyed approximately 17,450 buildings, killed 250 people and left another 90,000 homeless, before it was extinguished on this date.",
+      "options": [
+        "October 24",
+        "October 10",
+        "October 14",
+        "October 18"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Natuurgebied_Petgatten_De_Feanhoop._19-10-2020._%28actm.%29_29a.jpg",
+      "imageAttribution": "Agnes Monkelbaan / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What did Levi Strauss receive a patent for on May 20, 1873?",
+      "options": [
+        "Steam Engine with Coal-Fired Pistons",
+        "Ballpoint Pen with Replaceable Cartridges",
+        "Denim Pants with Copper Rivets",
+        "Sewing Machine with Foot Pedals"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Census_of_Manufactures._1909._Classification_by_industries_%28IA_censusofmanufact1909unse%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    }
+  ],
+  "subcategory": "History",
+  "theme": "History"
+}

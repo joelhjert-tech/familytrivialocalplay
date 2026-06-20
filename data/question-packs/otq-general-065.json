@@ -1,0 +1,698 @@
+{
+  "id": "otq-general-065",
+  "title": "General Knowledge — Pack 65",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Who was the first mate of the fictional USS Stingray, commanded by Lieutenant Commander Thomas Dodge?",
+      "options": [
+        "E.T. Lovacelli",
+        "Martin T. Pascal",
+        "Yancy Graham",
+        "Jefferson Jackson"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who was the first non-Muslim to make the journey from mecca to Medina?",
+      "options": [
+        "Richard Burton",
+        "Robert Stanley",
+        "Ronald Kateman",
+        "Richard the Lion Hearted"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Richard_Burton_-_The_Robe.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who was the first official Postmaster General of the United States?",
+      "options": [
+        "Ulmer Pierce Smith",
+        "John Jay",
+        "Samuel Osgood",
+        "Ben Franklin"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://ids.si.edu/ids/deliveryService?id=NPG-NPG_81_M1268",
+      "imageAttribution": "\"Samuel Osgood\" by Mathew Brady Studio, active 1844 - 1894 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Who was the first performer to have both the Billboard number one and number two album?",
+      "options": [
+        "Willie Nelson",
+        "Frank Sinatra",
+        "Bob Newhart",
+        "Johnny Mathis"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Bob_Newhart_crop.jpg",
+      "imageAttribution": "Alan Light / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Who was the first person to  use the term atomic bomb?",
+      "options": [
+        "H.G. Wells",
+        "Robert Oppenheimer",
+        "Lise Meitner",
+        "Enrico Fermi"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3752/14269500851_f27dd8fa53_b.jpg",
+      "imageAttribution": "\"92002 passes the birthplace of H.G. Wells working Dollands Moor to Wembley 6B20 06:46 (6B41) Danone bottled mineral water (Evian, Badoit, Volvic) from Culoz France\" by train_photos is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the first person to be crowned Czar of Russia?",
+      "options": [
+        "Nicholas III",
+        "Alexander IV",
+        "Ivan the Terrible",
+        "Mikhail Romanov"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/156/336845518_5fee85c8a9.jpg",
+      "imageAttribution": "\"Ivan the Terrible and His Son Ivan on November 16, 1581.\" by Tschäff is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the first person to parachute?",
+      "options": [
+        "Leonardo Da Vinci",
+        "Andres-Jacques Garnerin",
+        "Lino LaCedelli",
+        "David Gaithier"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Aeronautics2.jpg",
+      "imageAttribution": "Warren, Ambrose William, 1781?-1856, engraver. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who was the first person to reach both the North and South Poles?",
+      "options": [
+        "Roald Amundsen",
+        "Robert Falcon Scott",
+        "Robert Peary",
+        "Ernest Shackleton"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Roald_Amundsen_Svalbard_1925.jpg",
+      "imageAttribution": "\"Roald Amundsen Svalbard 1925\" by Preus Museum Anders Beer Wilse is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the first person to show that blood moved from the heart  to the lungs and back?",
+      "options": [
+        "ibn-al-Nasif",
+        "Leonardo Da Vinci",
+        "William Harvey",
+        "William Herschel"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who was the first player for the Tampa Bay (Devil) Rays?",
+      "options": [
+        "Chuch LaMar",
+        "Tony Saunders",
+        "Wilson Alvarez",
+        "Larry Rothschild."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Tony_Saunders_03.jpg",
+      "imageAttribution": "\"Tony Saunders 03\" by tangobaby is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the first player selected by the Dallas Cowboys in the football draft?",
+      "options": [
+        "Bedford Wynne",
+        "Bob Lilly",
+        "Abner Haynes",
+        "Don Meredith"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Bob_Lilly_signs_autographs_Jan_2014.jpg",
+      "imageAttribution": "\"Bob Lilly signs autographs Jan 2014\" by EricEnfermero is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the first professional athlete in baseball history to hit a home run and score a touchdown in the same week?",
+      "options": [
+        "Bo Jackson",
+        "Mel Hubbard",
+        "Deion Sanders",
+        "Jim Thorpe"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1614/24655499834_36e63ee5d1_b.jpg",
+      "imageAttribution": "\"20150901 19 Inn at Jim Thorpe\" by davidwilson1949 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the first singer to get a Gold Record for a single?",
+      "options": [
+        "Tex Beneke",
+        "Perry Como",
+        "Elvis Presley",
+        "Frank Sinatra"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7351/27583874230_13b415e764_b.jpg",
+      "imageAttribution": "\"TV-Radio ANNUAL (1958) - Perry Como\" by BudCat14/Ross is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the first vice president from the Republican Party?",
+      "options": [
+        "Thomas Jefferson",
+        "John Tyler",
+        "Hannibal Hamlin",
+        "John Adams"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2466/3620235130_db6eea37c9_b.jpg",
+      "imageAttribution": "\"Hannibal Hamlin\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the first woman to have a gold record?",
+      "options": [
+        "Teresa Brewer",
+        "Connie  Francis",
+        "Judy Garland",
+        "Shirley Temple"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4064/4396794716_9778d77d6e_b.jpg",
+      "imageAttribution": "\"The Ruby Slippers / Judy Garland\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the fourth US president?",
+      "options": [
+        "James Madison",
+        "James Monroe",
+        "John Quincy Adams",
+        "Thomas Jefferson"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/251/460335768_1db60d48bd_b.jpg",
+      "imageAttribution": "\"Madison's Copy Of Volume 3 Of Jean Nicolas Démeunier's Économie Politique Et Diplomatique, As Depicted By Sculptor Walter Kirtland Hancock In The Library Of Congress James Madison Memorial Hall (Washington, DC)\" by takomabibelot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the fourth baseball player to hit 600 home runs in the US major leagues (Babe Ruth, of course, was the first)?",
+      "options": [
+        "Ken Griffey, Jr.",
+        "Barry Bonds",
+        "Willie Mays",
+        "Sammy Sosa"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/BarryBonds1993.jpg",
+      "imageAttribution": "Jim Accordino at https://www.flickr.com/photos/jimmyack205/ / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Who was the long-suffering character from the Bibles Old Testament?",
+      "options": [
+        "Zeb",
+        "Job",
+        "Set",
+        "Uri"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5477/9031591759_b628a5751a_b.jpg",
+      "imageAttribution": "\"Employment Advancement Right Now Job Training Initiative\" by MDGovpics is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the most villainous cat in the film Cats and Dogs?",
+      "options": [
+        "Mr. Tinkles",
+        "Mrs. Catamaran",
+        "Mr. Bojangles",
+        "Mrs. Gato"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Have_you_seen_Mr_Tinkles%5E_-_geograph.org.uk_-_5169549.jpg",
+      "imageAttribution": "\"Have you seen Mr Tinkles^ - geograph.org.uk - 5169549\" by Neil Owen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the only American President to be elected to office in the Confederacy ?",
+      "options": [
+        "John Tyler",
+        "Zachary Taylor",
+        "Andrew Jackson",
+        "Millard Fillmore"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3011/2847524764_82f066da1b_b.jpg",
+      "imageAttribution": "\"John Tyler, 10th Union President, Confederate Congressman\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the only US President to have never married?",
+      "options": [
+        "Buchanan",
+        "Cleveland",
+        "McKinley",
+        "Taft"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8486/8205639036_1e6941044a_b.jpg",
+      "imageAttribution": "\"Chuck Buchanan\" by MikeKalasnik is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the second Republican US President?",
+      "options": [
+        "Andrew Johnson",
+        "Ulysses Grant",
+        "Abraham Lincoln",
+        "Rutherford B. Hayes"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ulysses_S._Grant_1870-1880.jpg",
+      "imageAttribution": "Brady-Handy Photograph Collection, Library of Congress / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who was the second US President  to face impeachment?",
+      "options": [
+        "William Blount",
+        "Andrew Johnson",
+        "Richard Nixon",
+        "William Clinton"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/196/493759219_0677eef9c0.jpg",
+      "imageAttribution": "\"Public Domain: President William Clinton and President Boris Nikolayevich Yeltsin, 1995 (NARA)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Who was the second host of the Tonight Show?",
+      "options": [
+        "Johnny Carson",
+        "Steve Allen",
+        "Jay Leno",
+        "Jack Paar"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49807481052_6f3d7dd7e1_b.jpg",
+      "imageAttribution": "\"PS Jack Paar, an Entertainment\" by hannibal1107 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the top prosecutor, before Jack McCoy got the first chair in the top cases on Law and Order?",
+      "options": [
+        "Benjamin Stone",
+        "Paul Moriarty",
+        "Paul Robinette",
+        "Bill Flynn"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5547/11168861693_b0fc3185d7_b.jpg",
+      "imageAttribution": "\"Hurricane Profile A and B camo copy 4 mp78\" by wbaiv is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was/were the first passenger/s on a hot air balloon?",
+      "options": [
+        "s rooster",
+        "all of these",
+        "a duck",
+        "sheep"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who were the feuding enemies of the McCoys?",
+      "options": [
+        "Earps",
+        "Harrisons",
+        "Daltons",
+        "Hat fields"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/Woman_in_sun-hat%2C_Bondi_Beach_%2831668995355%29_%28cropped%29.jpg",
+      "imageAttribution": "State Library of New South Wales collection / Wikimedia Commons (No restrictions)"
+    },
+    {
+      "question": "Who were the legendary founders of  the city of Rome?",
+      "options": [
+        "Romulus and Remus",
+        "Castor and Pollux",
+        "Troilus and Cressida",
+        "Damon and Pythias"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3343/3515289116_281376d8e2.jpg",
+      "imageAttribution": "\"Statue of Romulus and Remus and the Wolf, Aosta\" by tm-tm is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who were the star-crossed lovers from West Side Story ?",
+      "options": [
+        "Nardo and Anita",
+        "Juan and Juanita",
+        "Tony and Maria",
+        "Jose and Jorge"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Maria_magdalena_osdorfer_born.jpg",
+      "imageAttribution": "Dirtsc / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Who were the two teenagers who were transported into various time periods in a series of movies?",
+      "options": [
+        "George and Henry",
+        "Bill and Ted",
+        "Joe and Tom",
+        "Archie and Reggie"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5788/30547535334_d43df0c6d8_b.jpg",
+      "imageAttribution": "\"Be Excellent to Each Other - from Bill and Ted's Excellent Adventure?\" by Dai Lygad is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who won the first chess tournament in the USA?",
+      "options": [
+        "Adolph Anderssen",
+        "John Marshall",
+        "Paul Morphy",
+        "Henry  Bird"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8183/8133853381_f84249b9ba_b.jpg",
+      "imageAttribution": "\"Paul Morphy Memorial Chess Tournament_2012_30\" by Derek Bridges is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who wrote Jude the Obscure, The Mayor of Casterbridge, and Far From the Madding Crowd?",
+      "options": [
+        "Thomas Hardy",
+        "William Shakespeare",
+        "Walter Scott",
+        "Matthew Arnold"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4031/4577200019_5cd64d3501_b.jpg",
+      "imageAttribution": "\"Thomas Hardy's Ale 2004\" by Bernt Rostad is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who wrote The Murders in the Rue Morgue, the book considered the first detective story?",
+      "options": [
+        "Charles Lennox",
+        "Edgar Allan Poe",
+        "Jules Verne",
+        "Sir Arthur Conan Doyle"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5149/5836045196_f7fb559051_b.jpg",
+      "imageAttribution": "\"Edgar Allan Poe\" by MEDIODESCOCIDO is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who wrote and performed a song featuring the lyrics: I just want your extra time and your kiss?",
+      "options": [
+        "Madonna",
+        "Michael Jackson",
+        "Kylie Minogue",
+        "Prince"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Latarnia_morska_w_Kolobrzegu.jpg",
+      "imageAttribution": "Jar.ciurus / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Who wrote the book The Color Purple that was adapted into a Broadway play?",
+      "options": [
+        "Betty Pierce",
+        "Alice Walker",
+        "C.S Lewis",
+        "Anne Rice"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Alice_Walker.jpg",
+      "imageAttribution": "\"Alice Walker\" by Virginia DeBolt is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who wrote the book To Kill a Mockingbird?",
+      "options": [
+        "James Baldwin",
+        "Harper Lee",
+        "Norman Mailer",
+        "Mark Twain"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/890/27248184498_2543080b7b_b.jpg",
+      "imageAttribution": "\"“Before I can live with other folks I’ve got to live with myself. The one thing that doesn’t abide by majority rule is a person’s conscience.” ―Harper Lee 🌸\" by anokarina is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who wrote the collection of 100 novellas known as The Decameron?",
+      "options": [
+        "Emperor Huizong",
+        "Eilhart von Oberge",
+        "Alfonso VII of León",
+        "Giovanni Boccaccio"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Accademia_-_Sposalizio_di_santa_Caterina_con_i_santi_Rosa%2C_Pietro_e_Giovanni_Battista_di_Boccaccio_Boccaccino.jpg",
+      "imageAttribution": "Didier Descouens / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who wrote the novel Young Lions which was adapted into a movie starring Marlon Brando, Montgomery Clift, and Dean Martin?",
+      "options": [
+        "Theodore Dreiser",
+        "Irwin Shaw",
+        "Truman Capote",
+        "Norman Mailer"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Irwin_Shaw_%281948%29.jpg",
+      "imageAttribution": "Willem van de Poll / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Who wrote the opera Mozart et Salieri?",
+      "options": [
+        "Berlioz",
+        "Bizet",
+        "Rimsky-Korsakov",
+        "Saint-Saiens"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Rimsky-Korsakov_Leningrad_1955.jpg",
+      "imageAttribution": "\"Rimsky-Korsakov Leningrad 1955\" by Liza starr is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who wrote the poem, In The Naked Bed, In Platos Cave",
+      "options": [
+        "Delmore Schwartz",
+        "Allen Ginsberg",
+        "Thilios Parmedes",
+        "Langston Hughes"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1177/5142325277_f0c97371f5_b.jpg",
+      "imageAttribution": "\"To Delmore Schwartz\" by quinn.anya is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Whose real name was Leonard Sly?",
+      "options": [
+        "Roy Rogers",
+        "Leonardo DiCaprio",
+        "Gerald Ford",
+        "Leonard Nimoy"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/72/210260024_10d5329ece_b.jpg",
+      "imageAttribution": "\"Roy Rogers\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Whose wife was Sarah according to the Hebrew Bible and the Quran?",
+      "options": [
+        "Ishmaels",
+        "Noahs",
+        "Isaacs",
+        "Abrahams"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Jon_Abrahams_%28cropped%29.jpg",
+      "imageAttribution": "Luisa Pisani / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Why are Charles Dickens books so wordy?",
+      "options": [
+        "He knew he had a short life and wanted to get everything on paper",
+        "He got paid by the word",
+        "That was the style of the day",
+        "He didnt want anyone to say Please Sir! More gruel!"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/The_price_she_paid%3B_a_novel_%28IA_priceshepaidnove00philrich%29.pdf",
+      "imageAttribution": "Phillips, David Graham, 1867-1911 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Why are Cipriano dela Valera and Casiodoro de Reina famous in the Spanish-speaking world?",
+      "options": [
+        "They are responsible for the first translation of  Don Quixote into English.",
+        "They are responsible for the most popular Spanish version of the Bible.",
+        "They are the publishers of the top-selling Spanish-language newspapers in  the USA.",
+        "They are the top stars of Spanish-language television in the USA."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why are portholes typically round?",
+      "options": [
+        "Because a circle gives you the most area for the least perimeter.",
+        "To spread out pressure on the the ships covering",
+        "For easier and smoother entering from the outside",
+        "They are circular by ancient tradition."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why couldnt the couple get a loan for a respectable home in one of the freecreditreport.com commercials?",
+      "options": [
+        "She defaulted on some old credit card.",
+        "Some punk opened a credit card in her name.",
+        "He had a poor credit score.",
+        "His credit was whack."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why did King Oedipus marry his mother according to the Greek legend?",
+      "options": [
+        "To keep their riches withing the family",
+        "Because he fell in love with her",
+        "He didnt known she was his mother.",
+        "Because the gods forced him to do it"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Abraham_Lincoln%2C_the_pioneer_boy_and_how_he_became_president_-_the_story_of_his_life_%281896%29_%2814593719340%29.jpg",
+      "imageAttribution": "Internet Archive Book Images / Wikimedia Commons (No restrictions)"
+    },
+    {
+      "question": "Why did the inventor of bubble gum make it pink?",
+      "options": [
+        "It was the only color he had left",
+        "He made it pink for his daughter",
+        "It was his favorite color",
+        "Pink reminded him of his mother"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8246/8639205152_0c8c944d7a_b.jpg",
+      "imageAttribution": "\"Contents from an old Tibetan Buddhist Trungwas, or protection amulets, dorje, bell, statue of Maitreya, the Buddha of the future seated, blessing cord, bag, Garden for the Buddha, Seattle, Washington, USA\" by Wonderlane is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Why do most fish, reptiles, amphibians, and birds appear green?",
+      "options": [
+        "They are able to change their color in order to camouflage themselves",
+        "Because most of them feed on green plants",
+        "Their skin contains a specific green pigment",
+        "Because of a reflection of blue light coming through an over-layer of yellow pigment"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why was Battery D, Harry Truman’s unit in World War I, so devoted to their Captain Harry?",
+      "options": [
+        "None of the men died because of a battle.",
+        "All of these.",
+        "Truman always kept his mens safety as primary goal.",
+        "Truman never asked them to do anything he wont do."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

@@ -1,0 +1,674 @@
+{
+  "id": "otq-animals-016",
+  "title": "Animals — Pack 16",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "This marine mammal is known as the pilot whale, but it is not actually a whale. What type of animal is it?",
+      "options": [
+        "Walrus",
+        "Seal",
+        "Dolphin",
+        "Otter"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Eilat_Dolphin_Reef_%283%29.jpg",
+      "imageAttribution": "טל שמע / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This member of the oceanic dolphin family, named for its versatile predatory habits, cannot be mistaken with any other sea creature, due to its distinctive coloration - black back, white chest, sides, and a patch above and behind each eye.",
+      "options": [
+        "Killer whale",
+        "Humpback dolphin",
+        "Pilot whale",
+        "Spinner dolphin"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Orcinus_orca_-_Loro_Parque_01.jpg",
+      "imageAttribution": "H. Zell / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This oceanic dolphin has distinctive yellow patches on its sides. It is mostly found in the northern latitudes of the Atlantic Ocean.",
+      "options": [
+        "Atlantic white-sided dolphin",
+        "Hector’s dolphin",
+        "Atlantic yellow-sided dolphin",
+        "Common dolphin"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Atlantic_white-sided_dolphin_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "imageAttribution": "\"Atlantic white-sided dolphin (cropped)\" by Anna is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This old breed of cat has long fur. It originated in the Middle East, and some of its representatives have a flat face.",
+      "options": [
+        "Siamese",
+        "Chinchilla",
+        "Himalayan",
+        "Persian"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Astrolabe-Persian-18C.jpg",
+      "imageAttribution": "Andrew Dunn / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "This old large cat breed occurred naturally in Europe. It has waterproof thick fluffy fur and can survive very cold weather.",
+      "options": [
+        "Norwegian Forest Cat",
+        "Persian",
+        "Squitten",
+        "Ragamuffin"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1238/572562559_ab0177c73b_b.jpg",
+      "imageAttribution": "\"sleeping norwegian forest cat in my room\" by mitsukuni is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This percentage of all snakes on Earth are lethal to humans.",
+      "options": [
+        "10%",
+        "20%",
+        "15%",
+        "25%"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2935/32995070824_07e34ccddf_b.jpg",
+      "imageAttribution": "\"Earth\" by kristian fagerström is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This popular dolphin often herds fish onto the beach in order to eat the stranded fish. As a result, the teeth on one side (usually the right) are worn down due to eating sand as well as the fish. Which is this dolphin?",
+      "options": [
+        "Stranded dolphin",
+        "Bottlenose dolphin",
+        "Right-sided dolphin",
+        "Spotted dolphin"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8144/29530040660_70f682fdd3_b.jpg",
+      "imageAttribution": "\"Atlantic Bottlenose Dolphins\" by btrentler is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This primitive shark, with a brown thin eel-like body, has six pairs of gill slits and trident-like teeth.",
+      "options": [
+        "Frilled shark",
+        "Tiger shark",
+        "Bull shark",
+        "Sharpnose seven-gill shark"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Chlamydoselachus_anguineus_head.jpg",
+      "imageAttribution": "This illustration was made by Citron\nYou must credit this : Citron / CC-BY-SA-3.0 / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This reef, that extends along the east coast of Australia, is home to countless animals and is considered one of the wonders of the natural world.",
+      "options": [
+        "Great Barrier Reef",
+        "Division Reef",
+        "Australia Reef",
+        "Surfer Reef"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7062/6811825816_8f8dcbb3f8_b.jpg",
+      "imageAttribution": "\"Great Barrier Reef, Eddy Reef off Mission Beach\" by Paul from www.Castaways.com.au is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This reptile, endemic to new Zealand, is the only surviving rhynchocephalian.",
+      "options": [
+        "Perisssodactyl",
+        "None of these",
+        "Kephalosaurus",
+        "Tuatara"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5168/5253662054_a7dfb54a44_b.jpg",
+      "imageAttribution": "\"Tuatara\" by SidPix is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This sea animal, widely considered the most valuable shellfish, is common in shallow, warmer waters of all oceans.",
+      "options": [
+        "Oyster",
+        "Shrimp",
+        "Scallop",
+        "Lobster"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Oysters_p1040741.jpg",
+      "imageAttribution": "David Monniaux / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This shark is considered a filter- feeder. Its diet consists mainly of plankton, krill, and macro-algae.",
+      "options": [
+        "whale shark",
+        "bull shark",
+        "great white shark",
+        "pygmy shark"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3125/3083332692_86a1aed533_b.jpg",
+      "imageAttribution": "\"Two straight men holding hands indicating its ok to be gay! Its ok to show natural affection!\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This sharks white belly and grey back make it difficult for prey to spot.",
+      "options": [
+        "hammerhead shark",
+        "tiger shark",
+        "great white shark",
+        "whale shark"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7326/10346101216_f55a3fbd70_b.jpg",
+      "imageAttribution": "\"Great White Shark in South Africa\" by travelbagltd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This small nocturnal animal, whose natural habitat are the deserts of Northern Africa, is known to jump not only for hunting or protection, but also for pleasure.",
+      "options": [
+        "Cape Fox",
+        "Red Fox",
+        "Bengal Fox",
+        "Fennec"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2345/2347093683_7ef78604d8_b.jpg",
+      "imageAttribution": "\"Fennec\" by kuribo is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This small, graceful member of the antelope family is an extraordinary jumper - while leaping, it touches the rocky terrain of its South African habitats only with the tip of its hooves, resembling a dance.",
+      "options": [
+        "Oribi",
+        "Roan Antelope",
+        "Scimitar Oryx",
+        "Klipspringer"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Klipspringer_%28Oreotragus_oreotragus%29_head.jpg",
+      "imageAttribution": "MONGO / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This snake, the only existing member of its family, can be found in Mexico and has a very muscular body and a shovel-shaped snout.",
+      "options": [
+        "All of these",
+        "Dwarf boa",
+        "Pipe snake",
+        "Loxocemidae bicolor"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/30079175/original.jpeg",
+      "imageAttribution": "\"chatilla, mexican burrowing python, spitzkopfpython\" by Israel Castorena Lemus is licensed under CC BY-SA 4.0. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This species of great apes with long arms and reddish hair suffer habitat destruction due to logging, mining and forest fires.",
+      "options": [
+        "Gorilla",
+        "Baboons",
+        "Orangutan",
+        "Chimpanzee"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1396/831341036_871c5c4699_b.jpg",
+      "imageAttribution": "\"baby orangutan\" by theseanster93 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This species, also known as Yaminon, is the largest wombat species on the planet.",
+      "options": [
+        "Northern Hairy-nosed Wombat",
+        "Northern Hairy-nosed Wombat",
+        "Common Wombat",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Northern_Hairy-nosed_Wombat_area.png",
+      "imageAttribution": "\"File:Northern Hairy-nosed Wombat area.png\" by Chermundy is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0. (BY-SA)"
+    },
+    {
+      "question": "This tiny frog is the smallest amphibian in the world.",
+      "options": [
+        "Monte Iberia Eleuth",
+        "Brazilian Gold Frog",
+        "Rana Minuscula",
+        "Small Frog"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8690/16799137717_b772660a07_b.jpg",
+      "imageAttribution": "\"Brazilian Golden Frog\" by Lina Trujillo (RedWine Photography) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This type of ant causes a lot of allergic reactions in the USA.",
+      "options": [
+        "Jack Jumper  ant",
+        "Bulldog ant",
+        "Western brown ant",
+        "Fire ant"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3230/3137874781_00889e2031_b.jpg",
+      "imageAttribution": "\"Fire Ants\" by Marufish is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This type of ant is considered the most venomous of all insects.",
+      "options": [
+        "Western brown ant",
+        "Bulldog ant",
+        "Jack jumper ant",
+        "Fire ant"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/224/511413126_ad49683173_b.jpg",
+      "imageAttribution": "\"Jack Jumper Ants\" by Shaan Hurley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This very old cat breed, which occurred naturally in Turkey, has a slender body with medium length fur, usually white.",
+      "options": [
+        "Ocicat",
+        "Cymric",
+        "Selkirk Rex",
+        "Turkish Angora"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Turkish_Angora_in_Ankara_Zoo_%28AO%C3%87%29.JPG",
+      "imageAttribution": "\"Turkish Angora in Ankara Zoo (AOÇ)\" by Ankarakediler is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Three of these Latin names are names of bears. Which is the odd one?",
+      "options": [
+        "Melursus ursinus",
+        "Helarctos malayanus",
+        "Ursus minimus",
+        "Felis silvestris catus"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Cat_November_2010-1a.jpg",
+      "imageAttribution": "Alvesgaspar / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Three of these animals hibernate. Which one does not?",
+      "options": [
+        "Mouse",
+        "Sloth",
+        "Frog",
+        "Snake"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bradypus.jpg",
+      "imageAttribution": "Stefan Laube (Tauchgurke) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Three of these species shed their skin. Which one does not?",
+      "options": [
+        "Penguins",
+        "Snakes",
+        "Insects",
+        "Crustaceans"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Sander-pinguins.jpg",
+      "imageAttribution": "Sander Spek / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Through what body part can an elephant NOT hear?",
+      "options": [
+        "feet",
+        "skin",
+        "trunk",
+        "ears"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Throughout the period from the 1970s to the end of the 20th century, the rhinoceros numbers declined by approximately what percentage?",
+      "options": [
+        "50%",
+        "90%",
+        "60%",
+        "75%"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/202/510412373_4acf3194b6_b.jpg",
+      "imageAttribution": "\"My favorite movies from the 90s 1\" by phunkstarr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Tiger sharks are know to eat garbage that is thrown in the water by humans.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Tiger sharks give birth to up to 12 live young at a time.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Tiger sharks usually hunt alone.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "To what continent are raccoons native?",
+      "options": [
+        "North America",
+        "South America",
+        "Australia",
+        "Both Americas"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/BK_North_America_%28orthographic_projection%29.png",
+      "imageAttribution": "\"BK North America (orthographic projection)\" by North_America_(orthographic_projection).svg: Heraldry derivative work: Jeremy (blah blah • I did it!) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "To what continent is the unique Maned Wolf endemic?",
+      "options": [
+        "Asia",
+        "Africa",
+        "South America",
+        "Europe"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/South_america_tr.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "To what country is the Rhinoderma rufum, a species of frog from the family Rhinodermatidae, endemic?",
+      "options": [
+        "India",
+        "United States",
+        "Chile",
+        "Brazil"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2034/2203871408_c81ec8d73d_b.jpg",
+      "imageAttribution": "\"Nuevo mapa de las 15 regiones administrativas de Chile (new map of the 15 administrative regions of Chile).\" by thejourney1972 (South America addicted) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "To what geographic area is the koala endemic?",
+      "options": [
+        "Tasmania",
+        "Australia and Tasmania",
+        "Australia",
+        "Australia and New Guinea"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7209/6972467028_4aafefc903_b.jpg",
+      "imageAttribution": "\"Bodypainting Sydney Australia\" by humanstatuebodyart is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "To what geographic area is the ostrich native?",
+      "options": [
+        "Asia",
+        "Africa",
+        "South America and Africa",
+        "Europe and Africa"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5515/10677199886_146792d40f_b.jpg",
+      "imageAttribution": "\"Satellite Captures Eclipse Passing Over Africa\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "To what geographical area is the Ctenomorphodes chronus, a species of stick insect, endemic?",
+      "options": [
+        "All of these",
+        "Madagascar",
+        "South America",
+        "Australia"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7209/6972467028_4aafefc903_b.jpg",
+      "imageAttribution": "\"Bodypainting Sydney Australia\" by humanstatuebodyart is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "To what geographical region is the Aye-aye indigenous?",
+      "options": [
+        "Madagascar",
+        "New Zealand",
+        "Tasmania",
+        "Hawaii"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Satellite_image_of_Madagascar_in_September_2003.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "To what group of dog breeds does the Beagle dog breed belong?",
+      "options": [
+        "Terrier group",
+        "Toy group",
+        "Herding group",
+        "Hound group"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2003/2262920615_8aa4ca4de8_b.jpg",
+      "imageAttribution": "\"Goguy watching the Borzoi, Champion Sunburst Huntsman at Mechta, in the Hound Group at Westminster\" by Ferlinka Borzoi (Deb West) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "To which Asian country is the Giant Panda native?",
+      "options": [
+        "Indonesia",
+        "India",
+        "Japan",
+        "China"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3275/2930064710_9b521bc06d.jpg",
+      "imageAttribution": "\"China - Great Wall\" by iNathan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "To which animal class do octopuses belong?",
+      "options": [
+        "Mollusk",
+        "Coleoid",
+        "Nautiloid",
+        "Cephalopod"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2788/4308566784_509bb9fe64.jpg",
+      "imageAttribution": "\"Spectacular Cephalopods\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "To which chinchilla species do most of the domestic chinchillas belong?",
+      "options": [
+        "None of these",
+        "Chinchilla lanigera",
+        "Giant Chinchilla",
+        "Chinchilla brevicaudata"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Chinchilla_lanigera1.jpg",
+      "imageAttribution": "Trurl66 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "To which of these geographical areas are hummingbirds indigenous?",
+      "options": [
+        "North and South America",
+        "Europe",
+        "Africa and Asia",
+        "Australia and Tasmania"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3484/3459618353_c58896df04_b.jpg",
+      "imageAttribution": "\"Brochures, From North to South America\" by Criterion is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Tomato Frogs existence is threatened due to what reason?",
+      "options": [
+        "Habitat destruction",
+        "Their legs are used for food in fine dining restaurants.",
+        "They are hunted for their oils that are used as a skin moisturizer.",
+        "Flooding"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/566/21429887344_b430ba8ded_b.jpg",
+      "imageAttribution": "\"Habitat Destruction, Uganda\" by Rod Waddington is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Tomato Frogs lay their eggs in the water during rainy seasons.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Tomato Frogs tend to hit sexual maturity in about 9-14 months.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Translated in English, what does the name of the chinchilla mean?",
+      "options": [
+        "Little Chilean",
+        "Little Chincha",
+        "Little Chile",
+        "Of Chincha"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Triceratops fossils have been found on three continents.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Triceratops is the official State Dinosaur of which state?",
+      "options": [
+        "Utah",
+        "Oregon",
+        "Wyoming",
+        "Nevada"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7467/15962371816_fb7372843c_b.jpg",
+      "imageAttribution": "\"The Oregon National Historic Trail in Wyoming - Poster\" by mypubliclands is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Triceratops was a voracious meat eater and would consume hundreds of pounds of meat a day.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Trilobites developed one of the first complex visual systems.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

@@ -1,0 +1,666 @@
+{
+  "id": "otq-general-030",
+  "title": "General Knowledge — Pack 30",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "On TV, what was the name of Sergeant Prestons horse?",
+      "options": [
+        "Videl",
+        "Rex",
+        "Max",
+        "Hopper"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3047/2861595002_a95b56f42b_b.jpg",
+      "imageAttribution": "\"Lilli Palmer & Rex Harrison by Toni Frissell, 1950\" by trialsanderrors is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "On average, a 4-year-old child asks approximately this number of questions a day.",
+      "options": [
+        "126",
+        "371",
+        "74",
+        "437"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "On average, how much water is used in the USA each day?",
+      "options": [
+        "About 100 Billion Gallons",
+        "About 200 Million Gallons",
+        "About 900 Million Gallons",
+        "About 340 Billion Gallons"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "On his third voyage to the Western hemisphere, Columbus wrote that he found where the Garden of Eden was. What do we now call the area which Columbus felt was the Garden of Eden ?",
+      "options": [
+        "Costa Rica",
+        "Nassau",
+        "Venezuela",
+        "Haiti"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Calle_en_centro_de_Maracaibo.jpg",
+      "imageAttribution": "Wilfredor / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "On the Apollo 8 space trip, the astronauts used silly putty to fasten objects.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "On the Canadian 2 dollar bill, what flag flies over the parliament building?",
+      "options": [
+        "US flag",
+        "British Flag",
+        "UN flag",
+        "French Flag"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4112/5061049945_3a185fc6ea_b.jpg",
+      "imageAttribution": "\"US Flag\" by jnn1776 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "On the popular TV show The Honeymooners, Ralph worked as a bus driver for this fictional company.",
+      "options": [
+        "Cityline Bus Company",
+        "Red and Tan Bus Company",
+        "Metro Bus Company",
+        "Gotham Bus Company"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7654/27977012842_6067c60dd1_b.jpg",
+      "imageAttribution": "\"British Bus Co 69288T1 v2\" by megabus13601 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "On the show Law and Order, Detective Lenny Briscoe was a New York City policeman for over 30 years. In that time, how many times did he shoot a person?",
+      "options": [
+        "76",
+        "0",
+        "1",
+        "13"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "On the sitcom Third Rock  from the Sun, John Lithgow plays Dick Solomon. What is his occupation on Earth?",
+      "options": [
+        "Advertising writer",
+        "Professor of Anthropology",
+        "Professor of Physics",
+        "Unemployed"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/A_F_M_Yousuf_Haider%2C_professor_of_physics_.jpg",
+      "imageAttribution": "\"A F M Yousuf Haider, professor of physics\" by Salim_Khandoker is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "On this TV show the lawyers shingle reads Attorney-at-Law, Ernest Frye - Where Winning Is Everything.",
+      "options": [
+        "Arrest and Trial",
+        "Amen",
+        "The Antagonists",
+        "Any Day Now"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Amen_%C3%A0_Nantes_le_3_mars_2020.jpg",
+      "imageAttribution": "Tilly antoine / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "On what game show did contestants receive unwanted joke prizes, called zonks?",
+      "options": [
+        "Family Feud",
+        "Lets Make a Deal",
+        "Check-Out",
+        "The Price is Right"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1027/1446349081_13c6d24b9b.jpg",
+      "imageAttribution": "\"let's make a deal!\" by Inha Leex Hale is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "On what island does King Kong live?",
+      "options": [
+        "The Island of no Return",
+        "The Forbidden Island",
+        "Skull  Island",
+        "Crater Island"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5095/5488220698_ae363e93d4_b.jpg",
+      "imageAttribution": "\"Skull Island\" by Prayitno / Thank you for (12 millions +) view is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "On which continent is the geographic region of Central America located?",
+      "options": [
+        "Central America",
+        "North America",
+        "South America",
+        "All of these"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/BK_North_America_%28orthographic_projection%29.png",
+      "imageAttribution": "\"BK North America (orthographic projection)\" by North_America_(orthographic_projection).svg: Heraldry derivative work: Jeremy (blah blah • I did it!) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Once occupied by the Romans and then later the Vikings, which Yorkshire city is said to be the most haunted in Europe if not the world?",
+      "options": [
+        "Kingston upon Hull",
+        "Ripon",
+        "Leeds",
+        "York"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Greetings_from_York%2C_Pennsylvania_-_Large_Letter_Postcard_%288277626584%29.jpg",
+      "imageAttribution": "Steve Shook from Moscow, Idaho, USA / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "One angstrom unit equal what length in meters?",
+      "options": [
+        "0.000001 meters",
+        "1,000,000,000 meters",
+        "0.0000000001 meters",
+        "0.001 meters"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Units_used_to_express_the_wave_lengths_of_electromagnetic_waves_%28IA_unitsusedtoexpre117unse%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "One of my companion animals entered the bathroom and brought about my ailurophobia. What was I afraid of?",
+      "options": [
+        "Ferrets",
+        "Birds",
+        "Dogs",
+        "Cats"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3415/4615217885_0bf565318f_b.jpg",
+      "imageAttribution": "\"cat\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "One of the US First Ladies was named Sarah Childress. Who was she married to?",
+      "options": [
+        "John Quincy Adams",
+        "John Tyler",
+        "Zachary Taylor",
+        "James K. Polk"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/34/92477340_101ea03447_b.jpg",
+      "imageAttribution": "\"President James K. Polk tomb, Nashville\" by SeeMidTN.com (aka Brent) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "One of the first known blondes was this Greek goddess, whose hair was described by Homer as golden.",
+      "options": [
+        "Demeter",
+        "Aphrodite",
+        "Hera",
+        "Medusa"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2723/4457281777_0956fc821c_b.jpg",
+      "imageAttribution": "\"Aphrodite\" by unukorno is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "One of the following pairs (month - the gem associated with it) is wrong.",
+      "options": [
+        "February - Peridot",
+        "December - Turquoise",
+        "March - Aquamarine",
+        "June - Pearl"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/WLA_hmns_Peridot_and_Diamond_Jewelry.jpg",
+      "imageAttribution": "\"WLA hmns Peridot and Diamond Jewelry\" by Wikipedia Loves Art participant 'Assignment_Houston_One' is licensed under CC BY-SA 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.5/. (BY-SA)"
+    },
+    {
+      "question": "One of the following statements concerning black tea is wrong.",
+      "options": [
+        "In Chinese, black tea is known as brown tea.",
+        "Its flavor is stronger than that of most other teas.",
+        "It is made from heavily oxidized leaves.",
+        "It contains more caffeine than other teas."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "One of the two species, comprising the chimpanzee genus, is the Common Chimpanzee. What is the name of the other species?",
+      "options": [
+        "Kalapuor chimpanzee",
+        "Lowland chimpanzee",
+        "Bonobo chimpanzee",
+        "Highland chimpanzee"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3246/3050418275_157d78c7a8_b.jpg",
+      "imageAttribution": "\"Bonobo chimpanzees\" by unfrenziedspace is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "One of these French Kings was not a founder of a royal dynasty.  Which one?",
+      "options": [
+        "Hugh Capet",
+        "Philip VI the Fortunate",
+        "Louis XIII the Well-Beloved",
+        "Charles the Bald"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cinq-Mars_or_A_conspiracy_under_Louis_XIII_%28IA_cinqmarsorconspi01vigniala%29.pdf",
+      "imageAttribution": "Vigny, Alfred de, 1797-1863 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "One of these four countries does not border the Red Sea.",
+      "options": [
+        "Jordan",
+        "Egypt",
+        "Oman",
+        "Sudan"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2707/4206047049_7ca32a3a29_b.jpg",
+      "imageAttribution": "\"Grand Mosque - Sultanate of Oman\" by Jhong Dizon | Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "One of these statements about the enigmatic number 23 is wrong.",
+      "options": [
+        "Each parent contributes 23 chromosomes to the DNA of a child.",
+        "Julius Caesar was stabbed 23 times when he was assassinated.",
+        "All statements are in fact true.",
+        "The Knights Templar had 23 Grand Masters, the last being Jacques de Molay."
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Automated_Fact_Checking-_Task_formulations%2C_methods_and_future_directions.pdf",
+      "imageAttribution": "James Thorne, Andreas Vlachos / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Orange Pekoe is a type of what?",
+      "options": [
+        "Tropical Fish",
+        "Gemstone",
+        "Tea",
+        "Wildflower"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3438/3315925213_e174023b19_b.jpg",
+      "imageAttribution": "\"Tea\" by trekkyandy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Orange and this color are the colors of  the holiday Halloween.",
+      "options": [
+        "White",
+        "Purple",
+        "Red",
+        "Black"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2129/2094032782_8f075ed396_b.jpg",
+      "imageAttribution": "\"hand in black\" by beegHead is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Orange is considered a safety color.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Organic chemistry is the scientific study of the organic compounds that by definition contain which element?",
+      "options": [
+        "Nitrogen",
+        "Carbon",
+        "Hydrogen",
+        "Oxygen"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7160/6839804377_f9ec7c5075.jpg",
+      "imageAttribution": "\"carbon-Credit-Card\" by charlesfettinger is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Over any given 400-year cycle the 13th day of the month occurs 4800 times. The 13th most often falls on this day of the week.",
+      "options": [
+        "Sunday",
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/574/23520725280_81bc08d2b6_b.jpg",
+      "imageAttribution": "\"Flickr Friday: Christmas Traditions\" by Flickr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Over the course of the complete works of William Shakespeare, the bard uses this many different words.",
+      "options": [
+        "29,066",
+        "101,009",
+        "3030",
+        "15,400"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Over the years we have become accustomed to hearing the train whistle. Who invented the train whistle?",
+      "options": [
+        "Thomas Jefferson",
+        "Edward Land",
+        "Thomas Alva Edison",
+        "George Washington Whistler"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/%27Major_George_Washington_Whistler%27_by_Henry_Inman%2C_Cincinnati_Art_Museum.JPG",
+      "imageAttribution": "\"'Major George Washington Whistler' by Henry Inman, Cincinnati Art Museum\" by Henry Inman is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en. (CC0)"
+    },
+    {
+      "question": "Overconsumption of sugar causes hyperactivity in children, manifested by increased movement, impulsiveness, distractibility, and mood swings.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Pamela Lillian Isley is Poisin Ivy.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Panama is located in South America.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Paul Ehrlich, Otto Diels, and Hans Fischer are known as what?",
+      "options": [
+        "German physicists",
+        "Austrian biologists",
+        "German biologists",
+        "German chemists"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49179158031_0196396a6e.jpg",
+      "imageAttribution": "\"Prof. Windaus, German Chemist 1927\" by quinet is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Paul Erdos (pronounced Irr-dish) was a Hungarian mathematician with a very peculiar trait. What is it?",
+      "options": [
+        "He memorized all the prime numbers from 2 through 5,986,771,223",
+        "He has said that he prefers mathematics to sex.",
+        "He is the only mathematician to have won an Oscar.",
+        "He is a self-taught mathematician - he wrote his Doctor thesis without ever taking a course in any college."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Pax Romana,  the long period of relative peace experienced by states within the Roman Empire took place between these years.",
+      "options": [
+        "27BC - 180",
+        "33 - 180",
+        "180 - 436",
+        "145 - 254"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Warsaw_2023_269_Wilanow_Palace_Pax_Statue.jpg",
+      "imageAttribution": "Scotch Mist / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Peladophobia is the fear of this type of people.",
+      "options": [
+        "balding people",
+        "sexual predators",
+        "gang members",
+        "trash collectors"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Clare_Balding_%2814075723663%29_%28cropped%29.jpg",
+      "imageAttribution": "Carine06 from UK / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "People fear Friday for many reasons. For example, Jesus Christ was crucified on Friday, the Great Flood began on Friday and Adam and Eve were banned from the Garden of Eden on Friday. Do you know what type of day Friday was in the pagan Roman empire?",
+      "options": [
+        "Parade day",
+        "Tax day",
+        "Execution day",
+        "Day for prayers"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7089/7268350988_2e265ceb01_b.jpg",
+      "imageAttribution": "\"2nd Annual Learning Leaders Conference at Harley-Davidson Museum®IMG_1946\" by learningexecutive is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "People suffering from graphophobia are afraid of what?",
+      "options": [
+        "Hair",
+        "Speaking",
+        "Animals",
+        "Writing"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3579/3463105160_9439706e58_b.jpg",
+      "imageAttribution": "\"Day 110: Student Writing on the Board\" by lorda is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "People suffering from pediophobia would be afraid of which of the following?",
+      "options": [
+        "Pregnant mothers",
+        "Foot doctors",
+        "Bicycles",
+        "Cabbage patch kids"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1403/631412138_adc227885a_b.jpg",
+      "imageAttribution": "\"Cabbage Patch Kid addiction\" by Anosmia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Periander of Corinth, Pittacus of Mitylene and Thales of Miletus have something in common. What is it?",
+      "options": [
+        "They are three of the most famous Greek characters.",
+        "They are three of the Seven mathematicians of Greece.",
+        "They are the Three princes of Greece.",
+        "They are three of the Seven Sages of Greece."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/The_seven_sages_of_Rome%3B_%28IA_sevensagesofrome00camp%29.pdf",
+      "imageAttribution": "Campbell, Killis, 1872-1937, ed / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Perry Mason won his cases. Week after week this D.A. lost to Perry on the TV show.",
+      "options": [
+        "Billy Flynn",
+        "Richard Brooks",
+        "Ted Buckland",
+        "Hamilton Burger"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3028/3009996744_fae083771f_b.jpg",
+      "imageAttribution": "\"burger\" by Geoff Peters 604 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Petite Danseuse de Quartorze Ans by Edgar Degas is a painting depicting a 14-year-old dancer.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Philip Bailey, Ronnie Laws, and Maurice White were members of what musical group?",
+      "options": [
+        "Earth, Wind, and Fire",
+        "The Temptations",
+        "The Doobees",
+        "INXS"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4568/39048756982_77f6c1091f_b.jpg",
+      "imageAttribution": "\"Earth, wind, and fire\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Pi Day, the day which honors the mathematical constant π (Pi), is celebrated on which date?",
+      "options": [
+        "August 25",
+        "March 14",
+        "February 25",
+        "January 14"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/March_14_2025_Total_Lunar_Eclipse.jpg",
+      "imageAttribution": "NuperSITE / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Pigs are known for their ability to smell what food really well?",
+      "options": [
+        "Potatoes",
+        "Peanuts",
+        "Truffles",
+        "Carrots"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2231/2455634657_3f876b3cd0_b.jpg",
+      "imageAttribution": "\"Dinner - Chicken and Vegetable Pasta Drizzled with White Truffle Oil\" by Merelymel13 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Pink is a line of lingerie by Victorias Secret.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Pink is a song by Guns N Roses.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Pink is the color of what ribbon?",
+      "options": [
+        "AIDS Awareness ribbon",
+        "Ovarian Cancer Awareness ribbon",
+        "Breast Cancer Awareness ribbon",
+        "Tuberculosis Awareness ribbon"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Breast_Cancer_Pink_Ribbon_Transparent.png",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (CC0)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

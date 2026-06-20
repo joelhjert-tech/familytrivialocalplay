@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dev.log
+.env
+C:Users*.json
+Ctemp*.json
+
+# Local tool configs (not project code)
+.claude/
+.codex/

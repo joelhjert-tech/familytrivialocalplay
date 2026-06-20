@@ -1,0 +1,660 @@
+{
+  "id": "otq-celebrities-038",
+  "title": "Celebrities — Pack 38",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "Mr. (or commonly referred to as Dr.) Spock, portrayed by Leonard Nimoy, puts his fingers into a certain position whenever he says, live long and prosper. Where did he get this gesture from?",
+      "options": [
+        "From a signal used by referees in ice hockey",
+        "From a gesture used by his acting teacher meaning, Slow!",
+        "From his religion",
+        "From the V for the victory signal of WWII"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3697/11022308573_d220c511ce_b.jpg",
+      "imageAttribution": "\"religion is a region with a li(e) in it\" by new 1lluminati is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Mr. T was not hired as a bodyguard for which of these stars?",
+      "options": [
+        "Steve McQueen",
+        "Muhammed Ali",
+        "Hugh Hefner",
+        "Diana Ross"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Hugh_Hefner_Glamourcon_2010.jpg",
+      "imageAttribution": "\"Hugh Hefner Glamourcon 2010\" by Toglenn is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Ms. Farrah Fawcett appeared in several commercials, including a campaign for what shampoo company?",
+      "options": [
+        "Pert",
+        "Vidal Sasoon",
+        "Wella Balsam",
+        "Noxema"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2262/2211505446_72aeae55dc_b.jpg",
+      "imageAttribution": "\"Wella Balsam Shampoo\" by twitchery is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Ms. Farrah Fawcett was born in Corpus Christi, Texas.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Ms. Halle Berry has been the executive producer on at least 2 projects.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Mulholland Drive in Beverly Hills, where Jack Nicholson, Marlon Brando and Warren Beatty lived, was given this nickname in their honor.",
+      "options": [
+        "Oscar Star Drive",
+        "Ladies Men Drive",
+        "Bad Boy Drive",
+        "Prince Charming Drive"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8195/8411852707_944cb51e8d_b.jpg",
+      "imageAttribution": "\"The 1972 Santa photo\" by epicharmus is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Multi award-winning pop singer Cher, who is known for her hairstyles, her huge wig collection and extravagant outfits, was one of the first women to expose this part of her body on television.",
+      "options": [
+        "Tongue",
+        "Derriere",
+        "Bust",
+        "Navel"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/26/90647866_15f7ffb5d6_b.jpg",
+      "imageAttribution": "\"Navel Appraisal\" by Orin Zebest is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Musician Steve Vai gave the name of this element to one of his children.",
+      "options": [
+        "Water",
+        "Earth",
+        "Air",
+        "Fire"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3098/2631989519_c0c44e1a14_b.jpg",
+      "imageAttribution": "\"Summer Festival and Fire Works in Adachi-ku\" by Marufish is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "My favorite health club is the International House of Pancakes. Because no matter how much you weigh there will always be someone there who weighs 150 pounds more than you will ever weigh. These words belong to what Jewish-American stand-up comedian, whose autobiography is entitled Nothings Sacred?",
+      "options": [
+        "Lewis Black",
+        "Jim Hannigan",
+        "Jeff Foxworthy",
+        "Chris Rock"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Edmonia_Lewis_by_Henry_Rocher.jpg",
+      "imageAttribution": "Henry Rocher / Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Name Buster Keatons third wife, who was 23 years his senior and appeared with him in the Cirque Medrano in Paris in the 1940s and 1950s.",
+      "options": [
+        "Charlie Chaplin",
+        "Marilyn Chastain",
+        "Eleanor Norris",
+        "Audrey Hepburn"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Brazilian_Aeronautical_Commission.JPG",
+      "imageAttribution": "\"Brazilian Aeronautical Commission\" by AgnosticPreachersKid is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Name Donald Trumps first wife.",
+      "options": [
+        "None of these",
+        "Melania Trump",
+        "Marla Naples",
+        "Ivana Trump"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ivana_Trump_cropped_retouched.jpg",
+      "imageAttribution": "\"Ivana Trump cropped retouched\" by By Christopherpeterson at English Wikipedia, CC BY 3.0, https://commons.wikimedia.org/w/index.php?curid=3071583 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the American TV and movie comedy star whose father was a prominent New York book editor and whose mother was descended from the Crane plumbing-fixture family.",
+      "options": [
+        "Chevy Chase",
+        "Goldie Hawn",
+        "Gilda Radner",
+        "Dan Ackroyd"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8101/8531414012_5fb307db7a_b.jpg",
+      "imageAttribution": "\"www.aadesignbuild.com, A&A Design Build Remodeling, Master Bathroom, Washington DC, Chevy Chase, Bethesda, Corner Shower, Silver Spring, Aging in Place\" by A&A Design Build Remodeling, Inc. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Name the Australian Prime Minister who was dismissed by Governor General Sir John Kerr?",
+      "options": [
+        "John Howard",
+        "Kevin Rudd",
+        "Malcolm Fraser",
+        "Gough Whitlam"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Gough_Whitlam_-_ACF_-_crop.jpg",
+      "imageAttribution": "Australian Conservation Foundation / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Name the Styx song which opens with the following lines: Its six oclock Good morning sounds are everywhere The warmth of spring, a gentle breeze blows through my hair?",
+      "options": [
+        "Morning Sounds",
+        "The Warmth of Spring",
+        "Eight Pieces",
+        "Pieces of Eight"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3394/3345362274_a27c218739_b.jpg",
+      "imageAttribution": "\"SPANISH PILLAR DOLLAR, PIECE OF EIGHT, CHARLES IV of SPAIN 1803 b\" by woody1778a is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the actor on Sanford and Son who played Freds friend, Grady Wilson?",
+      "options": [
+        "Wilson  Bexley",
+        "Don Bexley",
+        "Whitman Mayo",
+        "Bubba Bexley"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Name the actor who portrayed Dave Starsky in the original Starsky and Hutch TV series?",
+      "options": [
+        "Paul Michael Glaser",
+        "Billy Bob Thornton",
+        "Robert Curtis Brown",
+        "Mark Linn Baker"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Paul_Michael_Glaser_Starsky_and_Hutch_1976.JPG",
+      "imageAttribution": "ABC Television / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Name the film in which Renée Zellweger was the voice of Vanessa Bloom.",
+      "options": [
+        "Bee Movie",
+        "Shrek",
+        "Shark Tale",
+        "Finding Nemo"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2184/2499806825_d822279df6_b.jpg",
+      "imageAttribution": "\"Bee Movie Night\" by Eddie~S is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Name the first movie directed by Robert De Niro, in which he also starred as Lorenzo Anello.",
+      "options": [
+        "A Brooklyn Tale",
+        "A Bronx Tale",
+        "A Manhattan Tale",
+        "A Queens Tale"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/A_Bronx_Tale_Logo.png",
+      "imageAttribution": "\"A Bronx Tale Logo\" by Schreibwerkzeug is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the girl mentioned in the song Crocodile Rock. I remember when rock was young, Me and ________ had so much fun.",
+      "options": [
+        "Suzie",
+        "Sandy",
+        "Stacy",
+        "Silvia"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7243/7378208692_fa9c148a60_b.jpg",
+      "imageAttribution": "\"Suzie Plakson\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the lead singer of The Cardigans, who has also released a solo project, titled A Camp.",
+      "options": [
+        "Peter Svensson",
+        "Magnus Sveningsson",
+        "Lars - Olaf Johansson",
+        "Nina Persson"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Nina_persson_2014_hamburg_14.jpg",
+      "imageAttribution": "Alexander Siebelt / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Name the movie for which Albert Finney did NOT receive an Academy Award nomination.",
+      "options": [
+        "Tom Jones",
+        "Erin Brockovich",
+        "Big Fish",
+        "Murder on the Orient Express"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Arothron_hispidus_is_kissing_my_camera_at_Big_Island_of_Hawaii.jpg",
+      "imageAttribution": "Brocken Inaglory / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Name the movie for which Sean Connery received his first Academy Award.",
+      "options": [
+        "The Hunt for Red October",
+        "Indiana Jones and the Last Crusade",
+        "The Name of the Rose",
+        "The Untouchables"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3571/3494225990_def94bb199_m.jpg",
+      "imageAttribution": "\"Chicago Union Station: the baby carriage scene stairs from The Untouchables\" by TheSeafarer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Name the movie in which Robert De Niro portrays mercenary and slaver Rodrigo Mendoza.",
+      "options": [
+        "Brazil",
+        "The Mission",
+        "Godsend",
+        "Backdraft"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7739/18034205932_7807576c23_b.jpg",
+      "imageAttribution": "\"The Tin Mission Church, Watery Lane, Corley Moor\" by amandabhslater is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the movies in which Halle Berry has starred with Hugh Jackman.",
+      "options": [
+        "X-Men 1-3, Die Another Day",
+        "Catwoman, X-Men 1  3",
+        "Swordfish, X-Men 1-3",
+        "Monsters Ball, X-Men 1-2, Executive Decision"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Andrew_Castagne%2C_or%2C_Adventure_of_an_old_mariner_of_the_brigantine_Swordfish_wrecked_in_the_gulf_of_St._Lawrence_in_1867_%28microform%29_%28IA_cihm_00015%29.pdf",
+      "imageAttribution": "Thiboutot, A / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Name the radio countdown that Homer listens to in an episode of The Simpsons where a song by Vanessa Williams is included.",
+      "options": [
+        "Sign of Evil",
+        "Devils Music",
+        "Mushy and Gushy",
+        "Lovey-Dovey"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Welcome_to_Raccoon_City_sign_in_Resident_Evil_Requiem_trailer.png",
+      "imageAttribution": "Capcom France (Capcom Co., Ltd.) / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Name the song by Styx which opens with the following lyrics: You come to me girl tears are in your eyes Your head’s bowed in sorrow, you whisper your good-byes.",
+      "options": [
+        "Tears in Your Eyes",
+        "Goodbye",
+        "After You Leave Me",
+        "Where Can I Go"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Leave_Me_Alone_%2895288179%29.jpeg",
+      "imageAttribution": "Ricardo Costa / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Name the three John Wayne movies in which Ben Johnson played a supporting character.",
+      "options": [
+        "The Hellfighters, Big Jake, Chisum",
+        "Green Berets, Fort Apache, Train Robbers",
+        "Sands of Iwo Jima, Rio Grande, McClintock",
+        "Rio Lobo, She Wore a Yellow Ribbon, and The Undefeated"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Name the three movies in which John Wayne and Maureen OHara co-starred.",
+      "options": [
+        "McLintock, Big Jake, and Wings of Eagles",
+        "She Wore a Yellow Ribbon, Rio Grande, and Red River",
+        "The Hellfighters, The Quiet Man, and The Undefeated",
+        "Green Berets, Rio Lobo, and The Man Who shot Liberty Valance"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Nancy Cartwright, who voices Bart Simpson, played one of Danny Thomas children on TV.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Naomi Campbell made her debut appearance on the cover of this popular fashion magazine at the age of 15.",
+      "options": [
+        "Vogue",
+        "Elle",
+        "Harpers Bazaar",
+        "Glamour"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4845/45516710244_92a0d86a1d_b.jpg",
+      "imageAttribution": "\"Elle and Emily Kiddy Grade Shoot (part 1)\" by Barry Rothchild Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Naomi Judd, Ashley Judds mother mom, has stated that she doesnt like some of her daughters movies.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Natasha Richardson was an activist for raising awareness about this disease, as her father died from it.",
+      "options": [
+        "Heart disease",
+        "Cancer",
+        "AIDS",
+        "Alzheimers disease"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/America_living_with_AIDS_-_transforming_anger%2C_fear%2C_and_indifference_into_action_-_report_of_the_National_Commission_on_Acquired_Immune_Deficiency_Syndrome_%28IA_americalivingwit00unit%29.pdf",
+      "imageAttribution": "United States. National Commission on Acquired Immune Deficiency Syndrome\nNational Commission on AIDS / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Newfoundland is in what time zone?",
+      "options": [
+        "Atlantic Standard Time",
+        "Newfoundland Standard Time",
+        "Eastern Standard Time",
+        "Meridian Standard Time"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1914/43398882420_039e6d3eaf_b.jpg",
+      "imageAttribution": "\"Viking Ship at The Wharf -- SW Washington (DC) October 2018\" by Ron Cogswell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Nick Jonas starred in the Broadway plays Les Miserablesand Beauty and the Beast.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Nick Rhodes from Duran Duran plays what instrument?",
+      "options": [
+        "Keyboards",
+        "Tuba",
+        "Symbols",
+        "Drums"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg",
+      "imageAttribution": "W.carter / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Nicolas Cage co-starred in a movie opposite his then-wife, Patricia Arquette.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Nicolas Cage played one of the protagonists in the movie Fast Times at Ridgemont High.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Nicolas Cage plays Andrew Sterling in the movie Amos  Andrew.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Nicolas Cage won an Academy Award for his performance as a suicidal alcoholic in this movie.",
+      "options": [
+        "Wild at Heart",
+        "8mm",
+        "Leaving Las Vegas",
+        "Adaptation"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2414/2248086190_f999ebd2c9_b.jpg",
+      "imageAttribution": "\"Leaving Las Vegas\" by CloudsCarsCameras.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Nicole Kidman starred with Matt Dillon and Joaquin Phoenix in this novel-based movie about an older woman who seduces a teenage boy and convinces him to kill her husband.",
+      "options": [
+        "Eyes Wide Shut",
+        "Far and Away",
+        "The Human Stain",
+        "To Die For"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1949/44964881841_3a4a4dbaed_b.jpg",
+      "imageAttribution": "\"Die Maus und der Elefant\" by Astro_Alex is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "No part of Australia is further than 280 miles (450 kilometres) from the sea.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Not only did David Carradine do a lot of voice work but he also appeared in a couple of music videos by what 2 acts?",
+      "options": [
+        "Jonas Brothers, Backstreet Boys",
+        "NSync, Miley Cyrus",
+        "Chapel of Thieves, Jonas Brothers",
+        "Miley Cyrus, Hilary Duff"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Brother_Fabian%27s_manuscript_-_and_other_poems_%28IA_brotherfabiansma00evan%29.pdf",
+      "imageAttribution": "Evans, Sebastian, 1830-1909 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Not only did Marilyn Monroe star in 1953s Calamity Jane, but she was also an accomplished singer having several chart toppers.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Noticing  Jack Nicholsons talent, William Hanna and Joseph Barbera offered him this position at the MGM cartoon studio.",
+      "options": [
+        "All of these",
+        "Animation artist",
+        "Animation director",
+        "Voice actor"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Graphic_artist_Georg_Vietinghoff_%281905-1975%29_%26_graphic_artist_Ia_Mihraniants_%281908-1983%29.jpg",
+      "imageAttribution": "Alandislands / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Now aint nobody tell us it was fair No love from my daddy cause the coward wasnt there He passed away and I didnt cry, cause my anger Wouldnt let me ...",
+      "options": [
+        "feel for a stranger",
+        "feel like a stranger",
+        "be a Texas ranger",
+        "notice the danger"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Now heres a story bout a woman with dreams So picture perfect at thirteen, an ebony queen Beneath the surface it was more than just a crooked smile Nobody knew about her secret so ...",
+      "options": [
+        "she sent the file",
+        "she kept her style",
+        "it wasnt worthwhile",
+        "it took a while"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2723/4473109460_ed019785fa_b.jpg",
+      "imageAttribution": "\"so much for the smile\" by sharna.shumona (off for a while because of net pro is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Of all the movie stars Elvis Presley worked with, she was the only one to attend his funeral.",
+      "options": [
+        "Juliet Prowse",
+        "Ann-Margret",
+        "Stella Stevens",
+        "Shelly Fabares"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Of course, Will Lees most famous role was that of Mr. Hooper on Sesame Street. What was Mr. Hoopers first name?",
+      "options": [
+        "Hector",
+        "Harold",
+        "Herman",
+        "Henry"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5053/5428812275_6d50c96f80_b.jpg",
+      "imageAttribution": "\"Harold Clippinger -Ted Van Pelt\" by Ted Van Pelt is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Of what decent is model and actress Naomi Campbell?",
+      "options": [
+        "Brazilian",
+        "Jamaican",
+        "Filipino",
+        "Cuban"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Jamaican_Blackbird_2506114057.jpg",
+      "imageAttribution": "\"Jamaican Blackbird 2506114057\" by dominic sherony is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Of what descent is American singer, songwriter and producer Akon?",
+      "options": [
+        "Senegalese",
+        "Somalian",
+        "Ghanaian",
+        "Nigerian"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4044/4626521368_f03bff4229_b.jpg",
+      "imageAttribution": "\"Flintlock 10 - Senegalese and Malian soldiers train with U.S. special forces in Mali - May 2010\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

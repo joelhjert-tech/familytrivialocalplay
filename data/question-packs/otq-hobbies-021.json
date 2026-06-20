@@ -1,0 +1,708 @@
+{
+  "id": "otq-hobbies-021",
+  "title": "Hobbies — Pack 21",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Hobbies & Lifestyle",
+  "questions": [
+    {
+      "question": "What type of chicken is used for the preparation of the traditional French meal Coq au vin?",
+      "options": [
+        "Young rooster",
+        "Hen which has just begun to lay eggs",
+        "Older rooster",
+        "Older hen"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/572/32645237153_0035f84b4d_b.jpg",
+      "imageAttribution": "\"S&R 107 - #01\" by amira_a is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of dessert is the Boston cream pie?",
+      "options": [
+        "Ice cream",
+        "Tortellini",
+        "Biscuit",
+        "Cake"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/44/110294236_1f756b0839_b.jpg",
+      "imageAttribution": "\"Lemon Cake\" by Tracy Hunter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of domino game is Bergen?",
+      "options": [
+        "Both blocking and scoring domino game",
+        "Blocking domino game",
+        "Neither blocking nor scoring domino game",
+        "Scoring domino game"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5604/14942087794_854da3c68e_b.jpg",
+      "imageAttribution": "\"Grindavík vs Haukar\" by David Eldur is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of drink is the traditional Thai drink Kokkoh?",
+      "options": [
+        "Rice milk",
+        "Rice wine",
+        "Fermented coconut milk",
+        "Lemonade"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/A_glass_of_rice_milk.JPG",
+      "imageAttribution": "Spinoziano / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What type of fat is used for the preparation of the popular Chiffon cake?",
+      "options": [
+        "No fat is used",
+        "Vegetable oil",
+        "Butter",
+        "Palm oil"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2700/4107323382_5797b96520_b.jpg",
+      "imageAttribution": "\"Butter Face\" by mrdorkesq is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of fish is traditionally used for the making of the Spanish stew called Marmitako?",
+      "options": [
+        "Tuna",
+        "Pike",
+        "Carp",
+        "Mackerel"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7807/32245781307_9eb048c850_b.jpg",
+      "imageAttribution": "\"7e3_2230351-sfx-tuna\" by Wolfgang Lonien is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of fish may be consumed according to Jewish dietary laws?",
+      "options": [
+        "All of these",
+        "Shellfish",
+        "Marine fish",
+        "Fish with fins and scales"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2621/3812252646_818a749c86_b.jpg",
+      "imageAttribution": "\"Angler Fish Mask: fin and scales\" by Helder da Rocha is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of flour is used for the preparation of the Thai bread Khanom bueang?",
+      "options": [
+        "Potato flour",
+        "Corn flour",
+        "Wheat flour",
+        "Rice flour"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Two_kinds_of_rice_flour.jpg",
+      "imageAttribution": "FotoosVanRobin / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What type of flour is used for the preparation of the bread called Broa?",
+      "options": [
+        "Corn flour",
+        "Rice flour",
+        "Potato flour",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/50232367308_4dda4a42dd_b.jpg",
+      "imageAttribution": "\"OGÉ, Eugène. Advertising for Maizena corn flour, c. 1900.\" by Halloween HJB is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What type of food is Pancetta?",
+      "options": [
+        "sausage",
+        "milk",
+        "bacon",
+        "small pepper"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3387/3242824038_0df48e4988_b.jpg",
+      "imageAttribution": "\"Risotto of pancetta, leek, Taleggio cheese and pear - Solarino AUD19.90\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of food is Pate de coing, which is traditionally served at Christmas in the French region of Provence?",
+      "options": [
+        "Quince jelly",
+        "Goose pate",
+        "Goat milk cheese",
+        "Mashed potatoes"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7509/15615288480_768ea611fe_b.jpg",
+      "imageAttribution": "\"Quince jelly\" by eric.rayner@btinternet.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of food is the French delicacy called Andouillette?",
+      "options": [
+        "Cheese",
+        "Salted fish",
+        "Mussel soup",
+        "Sausage"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2287/2440906416_663830da68_b.jpg",
+      "imageAttribution": "\"Grilled Thai Sausage - Kao Gang\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of food is the Indonesian dish called Klepon?",
+      "options": [
+        "Soup",
+        "Salad",
+        "Dessert",
+        "Main dish"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7515/16278703472_178ee74750_b.jpg",
+      "imageAttribution": "\"dessert\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of food is the Spanish dish called Escalivada, which originated in Catalonia, Spain?",
+      "options": [
+        "Dessert",
+        "Soup",
+        "Salad",
+        "Boiled meats"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7026/6477974999_aafc7940bc_b.jpg",
+      "imageAttribution": "\"2011-10 Jellyfish and cucumber salad\" by C John Thompson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of food is the popular Arab dish called baklava?",
+      "options": [
+        "Baked lamb",
+        "Dessert",
+        "Soup",
+        "Stew"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7515/16278703472_178ee74750_b.jpg",
+      "imageAttribution": "\"dessert\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of food should be at least partly prepared by Jews to be considered suitable for consumption according to Jewish laws?",
+      "options": [
+        "Cheese",
+        "Bread",
+        "Wine",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of fragrance by standard consists of 10-20% aromatic compounds?",
+      "options": [
+        "Eau de Cologne",
+        "Eau de Toilette",
+        "After shave",
+        "Eau de Parfum"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/2023_Woda_perfumowana_Prada_Paradoxe_%281%29.jpg",
+      "imageAttribution": "Jacek Halicki / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What type of hairstyle is the so-called Fofa?",
+      "options": [
+        "A hairdo with sideburns",
+        "A frizzy perm",
+        "A tight bun",
+        "A hairstyle for balding men"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What type of jam is used for the preparation of the traditional South African dessert Malva Pudding?",
+      "options": [
+        "Strawberry jam",
+        "Apricot jam",
+        "Blueberry jam",
+        "Raspberry jam"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Fruits_jam_variants.jpg",
+      "imageAttribution": "毒島みるく / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What type of meal is the Native American dish called Alegria?",
+      "options": [
+        "Candy",
+        "Cake",
+        "Drink",
+        "Bread"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3009/3072352165_767a1d1e2d_b.jpg",
+      "imageAttribution": "\"Candy\" by merfam is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of meal is the Norwegian Omelette?",
+      "options": [
+        "Drink",
+        "Dessert",
+        "Salad",
+        "Soup"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7515/16278703472_178ee74750_b.jpg",
+      "imageAttribution": "\"dessert\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of meal is the bammy, which originates from Jamaica?",
+      "options": [
+        "Dessert",
+        "Bread",
+        "Boiled meat",
+        "Soup"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2180/2146342694_524b9199ae_b.jpg",
+      "imageAttribution": "\"Oatmeal Soda Bread\" by Bods is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of meal is the traditional Chinese Zha jiang mian dish?",
+      "options": [
+        "Fish soup",
+        "Ice cream dessert",
+        "Noodle dish",
+        "Pork meatballs"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2757/4249506123_3c6cc5ffdb_b.jpg",
+      "imageAttribution": "\"Rice and Noodle Dishes - Lunch Menu - The Bund\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of meal is the traditional Indonesian dish called Gado-gado?",
+      "options": [
+        "Dessert",
+        "Salad",
+        "Fried fish",
+        "Soup"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7026/6477974999_aafc7940bc_b.jpg",
+      "imageAttribution": "\"2011-10 Jellyfish and cucumber salad\" by C John Thompson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of meat is used for the making of the traditional South African dish Tomato bredie?",
+      "options": [
+        "Chicken",
+        "Lamb",
+        "None of these",
+        "Pork"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2191/2077104173_0bc1ba2459_b.jpg",
+      "imageAttribution": "\"Moroccan Lamb Burger - Grill'd\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of meat is used for the preparation of Basashi, a popular Japanese dish?",
+      "options": [
+        "Goat meat",
+        "Bear meat",
+        "Shark",
+        "Horse meat"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sate_Jaran_%28Horse_Satay%29.jpg",
+      "imageAttribution": "MakeLife2013Again / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What type of meat is used for the preparation of the Chinese meal called Char siu?",
+      "options": [
+        "Pork",
+        "Duck",
+        "Fish",
+        "Chicken"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/202/497786134_a63bf1a165.jpg",
+      "imageAttribution": "\"Julia's Yam and Roast Pork Stew\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of meat is used for the preparation of the French dish called Pot-au-feu?",
+      "options": [
+        "Beef",
+        "Pork",
+        "No meat is used",
+        "Duck"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6/10098413_8726aef228_b.jpg",
+      "imageAttribution": "\"Roast beef\" by adactio is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of meat is used for the preparation of the popular Arab meal called Shish taouk?",
+      "options": [
+        "Chicken",
+        "Beef",
+        "Lamb",
+        "Duck"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6071/6050446406_86f3b5bfa4_b.jpg",
+      "imageAttribution": "\"Basic Fried Chicken\" by Cooking With Lon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of meat is used for the preparation of the popular Thai soup called Tom yum?",
+      "options": [
+        "Prawns",
+        "Fish",
+        "Chicken",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of meat is used for the preparation of the traditional Indonesian dish called Betutu?",
+      "options": [
+        "Pork",
+        "Beef",
+        "Lamb",
+        "Chicken"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6071/6050446406_86f3b5bfa4_b.jpg",
+      "imageAttribution": "\"Basic Fried Chicken\" by Cooking With Lon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of meat is used for the preparation of the traditional Japanese meal Soki?",
+      "options": [
+        "Pork",
+        "Beef",
+        "Fish",
+        "Chicken"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/202/497786134_a63bf1a165.jpg",
+      "imageAttribution": "\"Julia's Yam and Roast Pork Stew\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of meat is used for the preparation of the traditional Native American soup called Pira caldo?",
+      "options": [
+        "Fish",
+        "Llama",
+        "Guinea pig",
+        "Duck"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2110/2456788026_f6c7d0709a_b.jpg",
+      "imageAttribution": "\"Fish\" by PhotogragherGirl is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of meat is used for the preparation of the traditional Spanish dish Cocido Madrileno?",
+      "options": [
+        "Chicken",
+        "Pork",
+        "Beef",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of meat is used in Chateaubriand?",
+      "options": [
+        "lamb",
+        "beef",
+        "pork",
+        "deer"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2727/4426222843_f3d06955b3_b.jpg",
+      "imageAttribution": "\"'Chateaubriand'.\" by Biblioteca Rector Machado y Nuñez is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What type of meat is used in the preparation of the Indian dish called Bombay duck?",
+      "options": [
+        "Fish",
+        "Chicken",
+        "Pork",
+        "Beef"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2110/2456788026_f6c7d0709a_b.jpg",
+      "imageAttribution": "\"Fish\" by PhotogragherGirl is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of milk is Brie cheese traditionally made of?",
+      "options": [
+        "Cows milk",
+        "Sheep milk",
+        "Goats milk",
+        "Buffalo milk"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Milk_under_the_microscope.webm",
+      "imageAttribution": "Miguel Angel Omaña Rojas / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What type of milk is Brussels cheese made of?",
+      "options": [
+        "Cows milk",
+        "Buffalo milk",
+        "Sheeps milk",
+        "Goats milk"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Milk_under_the_microscope.webm",
+      "imageAttribution": "Miguel Angel Omaña Rojas / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What type of milk is the Grana Padano cheese made from?",
+      "options": [
+        "Sheeps milk",
+        "Goats milk",
+        "Buffalos milk",
+        "Cows milk"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Milk_under_the_microscope.webm",
+      "imageAttribution": "Miguel Angel Omaña Rojas / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What type of milk is used for the preparation of the Manchego cheese?",
+      "options": [
+        "Cows milk",
+        "Sheeps milk",
+        "Goats milk",
+        "Buffalos milk"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Sheep_skeleton_at_MAV-USP.jpg",
+      "imageAttribution": "Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva, edited by Rodrigo Tetsuo Argenton / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What type of nuts is used for the preparation of the traditional Spanish pie Tarta de Santiago?",
+      "options": [
+        "Walnuts",
+        "Pistachio nuts",
+        "Peanuts",
+        "Almonds"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Almonds_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_blanched.jpg",
+      "imageAttribution": "Ivar Leidus / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What type of oil is used for the preparation of the bread variety called Tiger bread?",
+      "options": [
+        "Sesame oil",
+        "Olive oil",
+        "Almond oil",
+        "Palm"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Sesame_oil.jpg",
+      "imageAttribution": "\"Sesame oil\" by Mariko GODA is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of pasta is used for the making of the popular Spanish dish Fideua?",
+      "options": [
+        "Sheet noodles",
+        "Vermicelli",
+        "Rice noodles",
+        "Spaghetti"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1061/649376068_a1a1851879_b.jpg",
+      "imageAttribution": "\"Fish and Beef Ball Rice Vermicelli Soup\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of plant is the mulberry?",
+      "options": [
+        "Tree",
+        "None of these",
+        "Herb",
+        "Shrub"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7440/8838399307_9e9e9668f6_b.jpg",
+      "imageAttribution": "\"Tree\" by -epsilon- is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of rice is used for the preparation of the traditional Vietnamese dish Com tam?",
+      "options": [
+        "Brown rice",
+        "Long rice",
+        "Broken rice",
+        "Coarsely ground rice"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3048/3015036072_353be8a0fa_b.jpg",
+      "imageAttribution": "\"Special Broken Rice with Pork Chop, Shredded Pork Skin and Fried Egg - Thanh Ha\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of seafood is put in the center of the traditional Japanese dumplings called Takoyaki?",
+      "options": [
+        "Octopus",
+        "Squid",
+        "Shrimp",
+        "Seaweed"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Octopus_vulgaris_Merculiano.jpg",
+      "imageAttribution": "Comingio Merculiano (1845-1915) in Jatta Giuseppe (1860-1903) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What type of seafood is used for the making of the traditional Indonesian dish called Pempek?",
+      "options": [
+        "Shrimp",
+        "Fish",
+        "Oysters",
+        "Octopus"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2110/2456788026_f6c7d0709a_b.jpg",
+      "imageAttribution": "\"Fish\" by PhotogragherGirl is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of seafood is used in the making of the Korean salad Golbaengi muchim?",
+      "options": [
+        "Squid",
+        "Fish",
+        "All of these",
+        "Sea snails"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of soup is the popular Italian soup Minestrone?",
+      "options": [
+        "Cold soup",
+        "Fish soup",
+        "Vegetable soup",
+        "Lamb soup"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2263/2068637938_bb2d4377f6.jpg",
+      "imageAttribution": "\"Vegetable soup\" by buncheduptv is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of tea is the Chinese Gunpowder tea produced in Zhejiang Province of China?",
+      "options": [
+        "Black tea",
+        "It is actually cocoa",
+        "Green tea",
+        "It is not tea, it is coffee"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/107/297498668_d6fa84b01b_b.jpg",
+      "imageAttribution": "\"Green tea\" by Dano is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Hobbies",
+  "theme": "Hobbies"
+}

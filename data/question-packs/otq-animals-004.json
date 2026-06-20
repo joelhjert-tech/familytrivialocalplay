@@ -1,0 +1,582 @@
+{
+  "id": "otq-animals-004",
+  "title": "Animals — Pack 4",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "At birth, pandas weigh about 4 ounces and are the size of a stick of butter. Which of these is NOT true about a newborn panda?",
+      "options": [
+        "They are grey in color.",
+        "They nurse up to 14 times a day.",
+        "They are hairless.",
+        "They are blind."
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4360/36988192435_10f98eac9f_b.jpg",
+      "imageAttribution": "\"A birthday present from my friend Josh Shortridge . I had this tattooed on in black and grey. He colored the hand drawn flash.\" by Tobyotter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "At what age can grizzly bears start to mate?",
+      "options": [
+        "9 years",
+        "1 and a half year",
+        "7 weeks",
+        "4 and a half year"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5491/10444595656_d953ae64bb_b.jpg",
+      "imageAttribution": "\"4 and a half years of gunk in the fireplace\" by Teresa Trimm is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "At what age does a wolf usually leave its pack?",
+      "options": [
+        "5-6 years",
+        "2-3 years",
+        "1-2 years",
+        "3-4 years"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Park_of_300_Years_Spb_-_Baltic_Beach_03.jpg",
+      "imageAttribution": "A.Savin / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "At what time of the day are Tasmanian devils most active?",
+      "options": [
+        "At night",
+        "Early morning",
+        "At noon",
+        "During the daytime"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2395/2535656436_dbbedce134.jpg",
+      "imageAttribution": "\"Night flower\" by DBduo Photography is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Aztecs are known for wearing hummingbird talismans which symbolize which of the following?",
+      "options": [
+        "Skill at arms",
+        "Energy",
+        "Sexual potency",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Baby frogs are called pups.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Badgers like to use one den all year round.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Beagles are sometimes used for termite detection in Australia.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Beavers are the second largest rodents in the world after which animal?",
+      "options": [
+        "Muskrat",
+        "Mountain Marmot",
+        "Capybara",
+        "Sea Otter"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Capivara%28Hydrochoerus_hydrochaeris%29.jpg",
+      "imageAttribution": "Clodomiro Esteves Junior / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Both male and female reindeer grow antlers.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Box Turtles are solitary creatures who neither want nor need companions.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Box turtles are carnivores.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Box turtles are safe to eat.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Box turtles are the most common terrestrial turtle in the eastern United States.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Brown Bear/polar bear hybrids occur naturally in the wild.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Butterflies do not have lungs. They breathe trough this organ.",
+      "options": [
+        "The proboscis",
+        "The abdomen",
+        "The eyes",
+        "The legs"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4058/4484192937_5fbf37d318_b.jpg",
+      "imageAttribution": "\"Abdomen between pages 4 and 5\" by perpetualplum is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Butterflies need the warmth of the sun in order to fly. They cannot possibly fly if the temperature is below this.",
+      "options": [
+        "60 F (16 C)",
+        "80 F (27 C)",
+        "70 F (21 C)",
+        "50 F (10 C)"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Philon.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Butterflies taste their food through this organ.",
+      "options": [
+        "The wings",
+        "Their faceted eyes",
+        "The proboscis",
+        "The legs"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3436/3817513374_e710cc48cc_b.jpg",
+      "imageAttribution": "\"Legs\" by malias is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Can a beaver hold its breath underwater for more than 30 minutes?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Can a praying mantis change color?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Can a zebra be ridden if trained properly?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Can pangolins walk on their hind legs?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Can polar bears be other colors besides white?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Can skunks be trained to make good pets?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Can tigers live to be 20 years old?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Can tigers swim up to 4 miles?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Can you find badgers in Europe?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Captive raccoons are known for performing this vacuum activity.",
+      "options": [
+        "Dousing their food",
+        "Scratching their belly",
+        "Playing dead",
+        "All of these"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3246/3060371673_9707bde0b8_b.jpg",
+      "imageAttribution": "\"Turkish Apple Tea - Ottoman Cuisine\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Carpenter ants have become a problem because of the wood they eat.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Catfish are bony fish that are active in the nighttime. How did they get their interesting name?",
+      "options": [
+        "They have barbels that remind of cat whiskers.",
+        "They like to rub against objects like cats do.",
+        "They have cat eyes.",
+        "All of these"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Cats are so curious because they are always looking for food.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Cats generally purr when they are happy, but they can also be heard purring in what other situation?",
+      "options": [
+        "When they are distressed or in pain",
+        "When they are hunting or playing",
+        "When they are hungry or thirsty",
+        "When they are lonely or angry"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2906/14539713767_02ffab6773_b.jpg",
+      "imageAttribution": "\"STUFF HAPPENS....\" by summonedbyfells is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Cats have 517 of these in their entire body.",
+      "options": [
+        "Claws",
+        "Whiskers",
+        "Muscles",
+        "Bones"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Skeletal_muscle.jpg",
+      "imageAttribution": "Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Cats only purr when they are happy.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Cats twitch the tips of their tails slightly when hunting or when angry, while stronger twitching indicates what?",
+      "options": [
+        "Stress",
+        "Displeasure",
+        "Boredom",
+        "Playfulness"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Gender_Dysphoria_Flag.png",
+      "imageAttribution": "Chemballs / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Chameleons are lizards that can change their colour. What does Chameleon mean in Greek?",
+      "options": [
+        "Green melon",
+        "Karma lion",
+        "Colourful",
+        "Earth lion"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Lion_male.jpg",
+      "imageAttribution": "Byrdyak / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Cheetahs are only found in Africa.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Cheetahs have been domesticated and tamed.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Chihuahuas are prone to hypoglycemia (low blood sugar).",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Chihuahuas are the only dogs to be born with what?",
+      "options": [
+        "An extra leg tendon",
+        "Hairless inner ears",
+        "An incomplete skull",
+        "Two extra canine teeth"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Eustreptospondylus_skeleton_%28incomplete_skull%29.JPG",
+      "imageAttribution": "\"File:Eustreptospondylus skeleton (incomplete skull).JPG\" by Original uploader was Ballista at en.wikipedia is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Chihuahuas come in three colors: brindle, black, and camel.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Chinchillas are great pets for children - they are animals of very friendly nature and love to be held.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Chinchillas have a wide range of hearing - 5 Hz to 60 kHz",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Chinchillas should be bathed with warm water at least once a week.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Chinese Crested dogs are very suspicious of strangers and can make very good watchdogs.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Chipmunks are small squirrel-like rodents belonging to the genus Tamias. What does the Greek word tamias mean?",
+      "options": [
+        "Storer",
+        "Nibbler",
+        "Squirrel",
+        "Stripes"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7032/6531174529_6647d724cb_b.jpg",
+      "imageAttribution": "\"With every good wish for Xmas & the New Year from B. R. Storer* (1907)\" by pellethepoet is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Chocolate cannot kill a dog.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Clydesdale horses are known for having white fur covering their hooves on all four of their legs.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Cobras are venomous snakes of family Elapidae, that generally inhabit regions of these two continents.",
+      "options": [
+        "South America and Asia",
+        "Asia and Africa",
+        "Asia and Australia",
+        "South America and Australia"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5582/15291031486_5c4c51dd12_b.jpg",
+      "imageAttribution": "\"Trailing indigo. Indigofera hendecaphylla. A popular and showy cover crop, it controls erosion, smothers weeds, and fixes nitrogen. Native to Asia and Africa. Botanical Register, vol. 10- (1824) [M. Hart]\" by Swallowtail Garden Seeds is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Cockroaches are among the most resilient creatures on our planet. But how long can they survive without air?",
+      "options": [
+        "60 minutes",
+        "45 minutes",
+        "10 minutes",
+        "2 hours"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

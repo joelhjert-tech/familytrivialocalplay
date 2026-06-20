@@ -1,0 +1,574 @@
+{
+  "id": "otq-animals-003",
+  "title": "Animals — Pack 3",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "All pigs are classified as un-Kosher meaning they can not be eaten by Jewish people.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "All starfish have 5 arms.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "All tigers have stripes.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "All turtles withdraw their head into their shell by contracting their neck to the side.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Also called Sea Biscuit, this animal lives in deeper water half-buried in the sand.",
+      "options": [
+        "Sand Dollar",
+        "Star Fish",
+        "Scallop",
+        "Mussel"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1/416823_f8e3379e41.jpg",
+      "imageAttribution": "\"Sand Dollars, Gallery of Computation\" by jared is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Although jellyfish may seem to you calm and harmless, an encounter with some species may leave you in excruciating pain and even kill you in minutes. Which of the following species of jellyfish is venomous enough to kill a man?",
+      "options": [
+        "Sea nettle",
+        "Mastigias",
+        "Box jellyfish",
+        "Medusa Jellyfish"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1328/1285937237_82a5db4415_b.jpg",
+      "imageAttribution": "\"small box jellyfish (Chironex fleckeri, possibly yamaguchii)\" by gautsch. is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Although not all bear subspecies are vicious, there is a tendency for increase in bear attacks due to this factor.",
+      "options": [
+        "Destruction of bears natural habitat",
+        "Pollution",
+        "Genetical mutation of bears",
+        "Hunting"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49164285811_acf0db9a76_b.jpg",
+      "imageAttribution": "\"Tamanduá Bandeira / Giant Anteater (Myrmecophaga tridactyla)\" by Wagner Machado Carlos Lemes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Although the jumping viper, a chiefly nocturnal snake, is one of the most powerful jumpers of the snake family, capable of rising up to 1 meter (3 feet) during a strike, its poison is not lethal to humans.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Ammonites became extinct at the end of what geological period?",
+      "options": [
+        "Cretaceous",
+        "Jurassic",
+        "Triassic",
+        "Permian"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Reconstruction_of_Marsupites_testudinarius.png",
+      "imageAttribution": "BouNrYSiFErO / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Ammonites lived on the ocean floor.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "An elephants brain is half the size of the human brain.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "An elephants tusks grow continuously, about 7 inches a year.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Ancient Japanese thought this animal caused earthquakes.",
+      "options": [
+        "Birds",
+        "Spiders",
+        "Snakes",
+        "Frogs"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Clynotis_severus%2C_AF_2.jpg",
+      "imageAttribution": "JJ Harrison (https://www.jjharrison.com.au/) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Ants communicate through pheromones.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Apart from jumping, kangaroos are known for fleeing from predators using this tactic.",
+      "options": [
+        "All of these",
+        "Playing dead",
+        "Climbing",
+        "Swimming"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4346/36319606331_f4c659e364_b.jpg",
+      "imageAttribution": "\"2017-08-08-Matt_Duboff-Women's Swimming-49\" by 2017 Canada Games // Jeux du Canada 2017 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Apart from the American cockroach, what other cockroach species is among the best-known pests?",
+      "options": [
+        "Oriental cockroach",
+        "Asian cockroach",
+        "German cockroach",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Approximately how long ago did Smilodon become extinct?",
+      "options": [
+        "5,000 years",
+        "20,000 years",
+        "10,000 years",
+        "15,000 years"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7201/6948143025_5e673dccea_b.jpg",
+      "imageAttribution": "\"Smilodon at the Page Museum at the La Brea Tar Pits\" by Dallas Krentzel is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Approximately how long is a Red Foxs gestation period?",
+      "options": [
+        "89 days",
+        "55 days",
+        "40 days",
+        "34 days"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7132/8155961497_9a3f2bdf4f_b.jpg",
+      "imageAttribution": "\"Red Fox\" by AcrylicArtist is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Approximately how long is a lions gestation period?",
+      "options": [
+        "200 days",
+        "30 days",
+        "120 days",
+        "60 days"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Route_du_Rock_2007%2C_120_Days.jpg",
+      "imageAttribution": "\"Route du Rock 2007, 120 Days\" by Bertrand from Paris, France is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Approximately how many miles per year can the North American caribou travel?",
+      "options": [
+        "11,000",
+        "1,000",
+        "3,000",
+        "7,000"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Approximately how many reindeer live in Eurasia?",
+      "options": [
+        "10 million",
+        "5 million",
+        "15 million",
+        "1 million"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2377/5706581274_39866a8edd_b.jpg",
+      "imageAttribution": "\"Earth with only Eurasia\" by mlinksva is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Approximately how many species of trilobite existed over the duration of the Paleozoic?",
+      "options": [
+        "12,000",
+        "9,000",
+        "17,000",
+        "18,000"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Approximately how many wild polar bears are estimated to live across the Arctic?",
+      "options": [
+        "20,000",
+        "100,000",
+        "150,000",
+        "60,000"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Approximately how much does a typical female vampire bat weigh?",
+      "options": [
+        "8 oz.",
+        "1.5 oz.",
+        "5 oz.",
+        "1 lb."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/50439388356_d12c18f817.jpg",
+      "imageAttribution": "\"HALLOWEEN - Food - Mystifying Mints 1.5 oz - Metal Box - 4x2.5 in. - C\" by monstersforsale is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Approximately how tall is a grizzly bear when standing on its hind legs?",
+      "options": [
+        "9 feet (2.7 m)",
+        "7 feet (2.1 m)",
+        "6 feet (1.8 m)",
+        "8 feet (2.4 m)"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4098/4753114425_fa83c4cc0b_b.jpg",
+      "imageAttribution": "\"410 Bright Angel Trail - Plateau Point View\" by Grand Canyon NPS is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Approximately what amount of meat does an adult male lion’s diet require per day?",
+      "options": [
+        "10 lbs. (4.5 kg)",
+        "5 lbs. (2.2 kg)",
+        "15 lbs. (6.8 kg)",
+        "25 lbs. (11 kg)"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4597/24659337677_b207bf868f_b.jpg",
+      "imageAttribution": "\"German 77mm M1896 field gun\" by Falcon_33 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Approximately, how many species of dolphins exist?",
+      "options": [
+        "20",
+        "40",
+        "30",
+        "12"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are Red-eyed Tree Frogs carnivores?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are Thylacines marsupials?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are aardvarks an endangered species?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are aardvarks nocturnal animals?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are all bears omnivores?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are all dolphins considered whales?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are baby flamingos pink?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are badgers related to weasels?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are badgers the largest native carnivores found in the UK?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are beagles easy to housebreak?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are frogs reptiles?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are male hyenas the dominant members of their groups?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are male lions are generally stronger then female lions?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are pangolins related to anteaters and armadillos?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are reindeer antlers used as a food by humans?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are spotted hyenas considered an endangered species?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are their any complete dodo specimens anywhere in the world?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are there any complete dodo skeletons anywhere in the world?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are tigers known to kill more humans than any other cat?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Are wild turkeys very good fliers?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "As a general rule, the bigger a dog is the more it should be exercised (walks, playing fetch, etc.)",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "As far as disguising is concerned, octopuses are among the most proficient species in nature.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Aspen is beneficial to a horse that is nervous and anxious, shies at invisible objects in a familiar arena and bolts for no reason.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

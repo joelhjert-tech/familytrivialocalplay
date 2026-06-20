@@ -1,0 +1,680 @@
+{
+  "id": "otq-geography-006",
+  "title": "Geography — Pack 6",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "Pico da Bandeira, Pico do Cruzeiro and Pedra da Mina are three of the numerous mountains located in this South American country.",
+      "options": [
+        "Argentina",
+        "Chili",
+        "Brazil",
+        "Peru"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7324/14081736074_4345c03ece_b.jpg",
+      "imageAttribution": "\"Brazil-Guyana Border\" by D-Stanley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Pittsburgh is home to many universities and research facilities. One of them is described here: It is a private research university. It houses the first computer science school and the first drama school in the nation as well as one of the best engineering schools, and its public policy and business schools are consistently ranked among the best in the nation.",
+      "options": [
+        "University of Pittsburgh",
+        "Carnegie Mellon University",
+        "Duquesne University",
+        "Pittsburgh Institute of Aeronautics"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Carnegie_Mellon_University_as_seen_from_the_Cathedral_of_Learning.jpg",
+      "imageAttribution": "Dllu / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Popocatépetl, a volcano whose name means Smoking Mountain, is 70 km away from the capital of which American country?",
+      "options": [
+        "Mexico",
+        "Peru",
+        "Canada",
+        "Argentina"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8147/7176065195_0c814342a8_b.jpg",
+      "imageAttribution": "\"World Naked Bike Ride (Mexico City) 59\" by Carl Campbell is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Rangipo Desert in the central part of New Zealands North Island, does not have its barren and lifeless appearance because of the lack of rain, but rather, due to which of these?",
+      "options": [
+        "Intense use of pesticides",
+        "Constant powerful winds",
+        "Soil structure",
+        "Frequent destructive storms"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4084/5097122877_88029f1cbe_b.jpg",
+      "imageAttribution": "\"Subangular Soil Structure\" by SoilScience.info is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Rastafarianism is a religion that venerates Haile Selassie as a god. Haile Selassie was the emperor of the third most populous country in Africa. Name that country.",
+      "options": [
+        "Libya",
+        "Ethiopia",
+        "Mozambique",
+        "Gabon"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7147/6492198175_742ce8273f_b.jpg",
+      "imageAttribution": "\"Boys near Bahir Dar, Ethiopia\" by Rod Waddington is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Riga is the capital of which Baltic country?",
+      "options": [
+        "Estonia",
+        "Lithuania",
+        "Belarus",
+        "Latvia"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/House_of_Blackheads_and_St._Peter%27s_Church_Tower%2C_Riga%2C_Latvia_-_Diliff.jpg",
+      "imageAttribution": "Diliff / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Rotterdam, located in the province of South Holland, is a major Dutch port.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "Russia is the worlds largest country, with a land area of 17,098,242 square kilometers.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "Saint Paul is the capital city of what US state?",
+      "options": [
+        "Missouri",
+        "Minnesota",
+        "Mississippi",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4118/4747680942_e1e6ece62c_b.jpg",
+      "imageAttribution": "\"Roller Skating at Izzy-Dorry's Roller Rink - New Ulm, Minnesota\" by Cardboard America Archives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Six countries are located along the Black Sea border. Which one among them has the longest Black Sea coast line (not including the Sea of Azov coast line)?",
+      "options": [
+        "Romania",
+        "Turkey",
+        "Russia",
+        "Ukraine"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2924/14253434103_abe3a44f8d_b.jpg",
+      "imageAttribution": "\"What's in My Bag? Two weeks in Turkey\" by brewbooks is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "South Carolina is the state whose shape most closely resembles a triangle.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "Spain does not share a border with which one of these countries?",
+      "options": [
+        "Germany",
+        "Portugal",
+        "France",
+        "Andorra"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1355/1243968682_42adfa2a6c.jpg",
+      "imageAttribution": "\"Germany Lindau\" by Fr Antunes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Spanish painter and sculptor Pablo Picasso is known for co-founding what art movement?",
+      "options": [
+        "Cubism",
+        "Expressionism",
+        "Surrealism",
+        "Neorealism"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/29/101164507_a2a3349df6_b.jpg",
+      "imageAttribution": "\"Picasso - Cubism 1937\" by oddsock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Spiral Island, a small Mexican artificial floating island, was situated on the coast of which sea?",
+      "options": [
+        "The Black Sea",
+        "The Caribbean Sea",
+        "The Aegean Sea",
+        "The North Sea"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5231/5886689879_b3dacfc994_b.jpg",
+      "imageAttribution": "\"Caribbean, the Caribbean Sea, more than 7,000 islands, islets, reefs, and cays - the West Indies\" by Nouhailler is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Switzerland is often associated with this product which is produced at the highest quality in the country.",
+      "options": [
+        "Chocolate",
+        "Watches",
+        "All of these",
+        "Cheese"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Tegucigalpa is the capital and largest city of this country.",
+      "options": [
+        "Namibia",
+        "Honduras",
+        "Uzbekistan",
+        "Laos"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Flag_of_Honduras_%282022%E2%80%932026%29.svg",
+      "imageAttribution": "COAmaker17 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Tetris, the popular falling-blocks video game, was invented in Russia.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The African kingdom of Dahomey was powerful in the XVIII century. Which modern day country did it cover?",
+      "options": [
+        "Burma",
+        "Burkina Faso",
+        "Benin",
+        "DR Congo"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Fon_people%2C_Benin%2C_West_Africa.jpg",
+      "imageAttribution": "Dr. Ondřej Havelka (cestovatel) / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "The Arabic name of Mount Etna, the second-largest active volcano in Europe, was Jebel Utlamat. What does this mean in English?",
+      "options": [
+        "The Edge of the World",
+        "Mountain of Fire",
+        "Home of the Devil",
+        "Breathing Mountain"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3012/2942945071_07fbd52cc2_b.jpg",
+      "imageAttribution": "\"Mountain of Fire - Sesnon Road Porter Ridge Park\" by Chris Yarzab is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Atacama Desert of Chile and Peru is one of the driest and most lifeless places on Earth. This virtually rainless plateau is made up of sand, lava flows, and what other substance?",
+      "options": [
+        "Limestone",
+        "Salt",
+        "Clay",
+        "Ash"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/105/252462355_a76511a2c3_b.jpg",
+      "imageAttribution": "\"Rock salt crystals\" by włodi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Badwater basin, the lowest point in North America, is located in which US valley?",
+      "options": [
+        "Sun Valley",
+        "Death Valley",
+        "Big Smoky Valley",
+        "Hudson Valley"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/22/36007748_52a92fe5c2_b.jpg",
+      "imageAttribution": "\"Death Valley (II)\" by gamillos is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Bering Sea is a part of which ocean?",
+      "options": [
+        "The Arctic Ocean",
+        "The Pacific Ocean",
+        "The Indian Ocean",
+        "The Atlantic Ocean"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5499/9106136098_5f30fea941_b.jpg",
+      "imageAttribution": "\"Entrance to heaven, cloudscape over Oregon state and the Pacific Ocean, from Alaska Airlines jet, West Coast, USA\" by Wonderlane is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "The Beskidy (Beskydy) Euroregion is located in the west part of the Carpathian mountain range. Which three countries does it span?",
+      "options": [
+        "Hungary, Romania, Ukraine",
+        "Czech Republic, Poland, Slovakia",
+        "Czech Republic, Austria, Slovakia",
+        "Poland, Slovakia, Ukraine"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5764/21751088329_eabdce63dc_b.jpg",
+      "imageAttribution": "\"Подалирий / Iphiclides podalirius / Scarce Swallowtail / Лястовичата опашка / Segelfalter\" by katunchik is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Bible tells the story of a woman that was turned into a pillar of salt near the Dead Sea. Who was her famous husband?",
+      "options": [
+        "Issac",
+        "Abraham",
+        "Pharoah",
+        "Lot"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Parking_lot%2C_Gross-Gerau_%28P1090665%29.jpg",
+      "imageAttribution": "Matti Blume / Wikimedia Commons (CC BY-SA)"
+    },
+    {
+      "question": "The Big Smoky Valley, that runs between the Toiyabe Range and the Toquima Range, is located in which US state?",
+      "options": [
+        "Minnesota",
+        "Indiana",
+        "Oregon",
+        "Nevada"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/91/245234896_762044a415_b.jpg",
+      "imageAttribution": "\"MGM Grand Las Vegas, Las Vegas, Nevada\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Black Sea city of Sukhumi is the capital of this republic that proclaimed its independence from Georgia in the 90s.",
+      "options": [
+        "Ajaria",
+        "Iberia",
+        "Ossetia",
+        "Abkhazia"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Abkhazia_map-fr.svg",
+      "imageAttribution": "Sémhur / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "The Black Sea drains into the Atlantic Ocean via the Sea of Marmara and the Mediterranean Sea on the South West. On the other, North East side of the Black Sea, there is a small sea which is connected to the Black Sea via the Strait of Kerch. Name this sea.",
+      "options": [
+        "The White Sea",
+        "The Caspian Sea",
+        "The Aral Sea",
+        "The Sea of Azov"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Long_Spit_Sea_of_Azov2.jpg",
+      "imageAttribution": "AlixSaz / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The Black Sea reaches the maximum depth of 2,210 m. Its neighbor, the Sea of Azov, is unique in terms of sea depth for what reason?",
+      "options": [
+        "Its floor sinks constantly because it is located on a large basalt plate.",
+        "It is the shallowest sea in the world.",
+        "It has almost perfectly flat sea floor with a depth of 1370 m.",
+        "It has no established sea floor, it changes constantly with currents."
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4049/4464706027_a4228514db.jpg",
+      "imageAttribution": "\"Sea of Azov\" by eutrophication&hypoxia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Black Sea, whose waters are known to be meromictic, is the largest water basin in the world where water layers do not intermix, and, thus, lack the dissolved form of what?",
+      "options": [
+        "Salt",
+        "Nitrogen",
+        "Oxygen",
+        "Hydrogen Sulfide"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Periodic_table_large.svg",
+      "imageAttribution": "2012rc / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "The Cave of Melissani is among the most popular geological landmarks of which Greek island?",
+      "options": [
+        "Kefallonia",
+        "Lefkada",
+        "Mykonos",
+        "Samos"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Koutavos_Lagoon%2C_Argostoli%2C_Kefallonia.jpg",
+      "imageAttribution": "\"Koutavos Lagoon, Argostoli, Kefallonia\" by Matt Sims from St Albans, United Kingdom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Colorado River, the major river of the American southwest, flows through which national landmark?",
+      "options": [
+        "The Hoover Dam",
+        "The Grand Canyon",
+        "Arches National Park",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Corinth Canal separates this Greek peninsula from the mainland of Greece.",
+      "options": [
+        "Halkidiki",
+        "Mani",
+        "Elounda",
+        "Peloponnese"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Peloponnese_Middle_Ages_map-en.svg",
+      "imageAttribution": "\"Peloponnese Middle Ages map-en\" by Peloponnese_Middle_Ages_map-fr.svg: Eric Gaba (Sting - fr:Sting) derivative work: Constantine ✍ is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The Crimean peninsula has been under the control of multiple powers over the centuries. Although it is considered to be an autonomous republic, it is a part of this nation.",
+      "options": [
+        "Ukraine",
+        "Romania",
+        "Bulgaria",
+        "Russia"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/%D0%9D%D0%B0%D0%B9%D0%BA%D1%80%D0%B0%D1%89%D1%96_%D0%BC%D0%B8%D1%82%D1%96_%D0%B6%D0%B8%D1%82%D1%82%D1%8F.jpg",
+      "imageAttribution": "Misha Reme / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The Cross Channel Euroregion includes France, the UK and what other country?",
+      "options": [
+        "Belgium",
+        "Ireland",
+        "Spain",
+        "Netherlands"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7534/15530866609_fe4bff4a29_b.jpg",
+      "imageAttribution": "\"Gent, Belgium\" by Lex Kravetski is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Danube river flows through many Central European countries. Which of these statements concerning Slovakia and Slovenia is true?",
+      "options": [
+        "The Danube does not flow through either of the 2 countries.",
+        "The Danube originates in Slovakia and then enters Slovenia.",
+        "Of the two countries, only Slovakia has Danubian banks.",
+        "The Danube originates in Slovenia and then flows through Slovakia."
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "The Dead Sea Scrolls, found in caves at Qumran, are believed to have been made by a group of people called what?",
+      "options": [
+        "BHais",
+        "Sircurai",
+        "Essenes",
+        "Sarafai"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8804/17654094703_0241759d7a_b.jpg",
+      "imageAttribution": "\"ATT Essen - Europe's biggest Astronomy fair - Europas größte Astronomiebörse - 41\" by wrblokzijl is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Dead Sea is actually a lake.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Dead Sea is part of the Great Rift Valley. How far does this valley extend in length?",
+      "options": [
+        "6700 miles",
+        "697 miles",
+        "1697 miles",
+        "3700 miles"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/%D7%A2%D7%A5_%D7%A2%D7%9C_%D7%90%D7%99_%D7%9E%D7%9C%D7%97_%D7%91%D7%90%D7%9E%D7%A6%D7%A2_%D7%99%D7%9D_%D7%94%D7%9E%D7%9C%D7%97.jpg",
+      "imageAttribution": "ערן רזניק / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The Dead Sea, the lowest point on Earth, is how far below sea level?",
+      "options": [
+        "349  meters",
+        "418 meters",
+        "517  meters",
+        "2608 meters"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/%D7%A2%D7%A5_%D7%A2%D7%9C_%D7%90%D7%99_%D7%9E%D7%9C%D7%97_%D7%91%D7%90%D7%9E%D7%A6%D7%A2_%D7%99%D7%9D_%D7%94%D7%9E%D7%9C%D7%97.jpg",
+      "imageAttribution": "ערן רזניק / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The EU has been a western club for most of its history. But which of these western countries has stayed out of the EU?",
+      "options": [
+        "Belgium",
+        "Spain",
+        "Switzerland",
+        "Luxembourg"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4119/4882931163_838fc79992_b.jpg",
+      "imageAttribution": "\"Switzerland\" by Grzegorz Jereczek is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Eas a Chual Aluinn is the highest waterfall in this country.",
+      "options": [
+        "France",
+        "China",
+        "Sri Lanka",
+        "Great Britain"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/George-IV-of-Great-Britain-cropped.png",
+      "imageAttribution": "\"George-IV-of-Great-Britain-cropped\" by Wikimedia Commons is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "The Egyptian territory is calculated to be roughly twice as large as the territory of this European country.",
+      "options": [
+        "Poland",
+        "Spain",
+        "France",
+        "United Kingdom"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Palacio_Real_de_Olite%2C_Navarra%2C_Espa%C3%B1a%2C_2015-01-06%2C_DD_07-09_HDR.JPG",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The Filipino word Bulaklak means flower in English.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Filipino word maganda means beautiful in English.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Filipino word pangalan means name in English. What does the word pangngalan mean?",
+      "options": [
+        "address",
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3467/3195435737_f23c49924a_b.jpg",
+      "imageAttribution": "\"The Filipino Boy Vs. The Army Of Food\" by DaveFayram is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Ganges river is considered to be a holy in India. There is a Hindu legend that the river was created from the sweat of the feet of Vishnu, collected by Brahma. According to Hindu beliefs, if you bathe in the waters of Ganges, it will wash away your sins. However this is not very hygienic, as the river is badly polluted by cremated corpses, carcasses, waste from factories and more.  Where does this river empty?",
+      "options": [
+        "The Bay of Bengal",
+        "Lop Nur",
+        "The Quarry Bay",
+        "Kara Sea"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Banded_Bay_Cuckoo_in_Ajodhya_Hills_July_2024_by_Tisha_Mukherjee_01.jpg",
+      "imageAttribution": "Tisha Mukherjee / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The Grand Strand is a long stretch of sandy beach situated near which of the following?",
+      "options": [
+        "Hilton Head",
+        "Follie Beach",
+        "Myrtle Beach",
+        "Charleston"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3348/3417734651_1c341aa67f.jpg",
+      "imageAttribution": "\"Twenty Foot Long Chinese Dragon Mural, Kono Restaurant, Myrtle Beach\" by DesignFolly.com is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Grand Valley is an extended populated agricultural valley located along which US river?",
+      "options": [
+        "Alabama River",
+        "Mississippi River",
+        "Colorado River",
+        "Missouri River"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6188/6081023081_9a248b365d_b.jpg",
+      "imageAttribution": "\"Grand Canyon National Park: Colorado River 0061P\" by Grand Canyon NPS is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Great Pavement, a hidden, unknown to most tourists and seldom-displayed treasure, is located in which building in London?",
+      "options": [
+        "Buckingham Palace",
+        "Tate Gallery",
+        "St Jamess Palace",
+        "Westminster Abbey"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Westminster_Abbey_-_02.jpg",
+      "imageAttribution": "Carlos Delgado / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "The Himalayan range, part of which is Mount Everest, stretches across five different countries in Asia. Which of the following countries is not among them?",
+      "options": [
+        "Israel",
+        "Bhutan",
+        "Pakistan",
+        "India"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Gaza_envelope_after_coordinated_surprise_offensive_on_Israel%2C_October_2023_%28KBG_GPO05%29.jpg",
+      "imageAttribution": "Kobi Gideon / Wikimedia Commons (CC BY-SA 3.0)"
+    }
+  ],
+  "subcategory": "Geography",
+  "theme": "Geography"
+}

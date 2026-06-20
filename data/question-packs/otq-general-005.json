@@ -1,0 +1,682 @@
+{
+  "id": "otq-general-005",
+  "title": "General Knowledge — Pack 5",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Leo the Lion is the mascot of what Hollywood film studio, founded in 1924?",
+      "options": [
+        "MGM",
+        "Warner Bros.",
+        "Paramount Pictures",
+        "Dreamworks"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Circumcision_central_Asia2.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these important events in the history of Opel happened in 1924?",
+      "options": [
+        "Opel installed Germanys first car production line.",
+        "all of these",
+        "The company was destroyed by a fire.",
+        "Opel opened its first factory outside Germany."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/The_Bomber%27s_Baedeker_2.pdf",
+      "imageAttribution": "hochgeladen von Nightflyer / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Which statement about Gee Jon, who died on February 8, 1924, at the age of 29, is true?",
+      "options": [
+        "He was the last person released from an American internment camp",
+        "He was the first American who died in the Northern Expedition in China",
+        "He was the first identical twin to survive separation",
+        "He was the first person in the USA executed by lethal gas"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What did Erik Rotheim invent in 1926?",
+      "options": [
+        "saccharin",
+        "The aerosol spray can",
+        "The autopilot",
+        "chewing gum"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Charles Johnson was a pioneering United States aviator famous for piloting the first solo non-stop flight across the Atlantic Ocean in 1927.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "In 1927 Austrian baker and confectioner, Eduard Haas invented what?",
+      "options": [
+        "The electric mixer",
+        "AM radio",
+        "The CAT scan",
+        "PEZ candy"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/PEZ_Candy_Pieces.jpg",
+      "imageAttribution": "B9hetare / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "The 1927 movie Wings was the first winner of the Best Picture Oscar. Which of these actors was in it?",
+      "options": [
+        "Ray Milland",
+        "Gary Cooper",
+        "Brian Donleavy",
+        "Charlie Chaplin"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7342/9360916520_e617d942ac_b.jpg",
+      "imageAttribution": "\"Gary Cooper star - Ellen Theater - Bozeman Montana - 2013-070-09\" by Tim Evanson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these events happened on April 7, 1927?",
+      "options": [
+        "The first  long distance Television image was sent.",
+        "Adolph Hitler made his infamous first attempt to take over Germany.",
+        "The New York Stock Exchange fell 67 points (29% then)",
+        "The first Easter Parade in was held in New York  City."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "The invetor of the first marketed bubble gum, Walter Diemer, was actually an accountant at Fleer Chewing Gum Company in Philadelphia. He did various experiments in his free time. He invented bubble gum by accident, when one of his gum mixtures turned out to be less sticky than the usual chewing gum mixture and easily stretched.  When did he invent the bubble gum?",
+      "options": [
+        "1955",
+        "1915",
+        "1935",
+        "1928"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who provided the voices of the characters in the Radio Program Amos n Andy from 1928 to 1960?",
+      "options": [
+        "Pranklin Pierce and John Pierce",
+        "Amos Rogers and Andrew Brown",
+        "Freeman Gosden and Charles Correll",
+        "John Paul and George Ringo"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Charles_Correll_Freeman_Gosden_1939.JPG",
+      "imageAttribution": "Columbia Broadcasting System (CBS) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "On this day in 1929, a massacre of mob members outside a warehouse on Clark Street in Chicago occurred. As people walk the street at night they claim to hear the sounds of machine guns and screams.",
+      "options": [
+        "Christmas Day",
+        "Thanksgiving Day",
+        "Easter Sunday",
+        "Valentines Day"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2118/32773426111_2c1ab6d724_m.jpg",
+      "imageAttribution": "\"Valentine Day Picture\" by Sabine Mondestin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Italian manufacturer of sports cars was founded in 1929, and in 1947 it started producing street-legal vehicles.",
+      "options": [
+        "Maserati",
+        "None of these",
+        "Ferrari",
+        "Lamborghini"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8354/8254367277_452cb214cb_b.jpg",
+      "imageAttribution": "\"Ferrari California\" by PRodriguez- is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the host as well as the winner of the first Soccer World Cup which was was held in 1930?",
+      "options": [
+        "Brazil",
+        "Italy",
+        "Uruguay",
+        "Germany"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4014/4376519756_3f64e7826f_b.jpg",
+      "imageAttribution": "\"House in Cabo Polonio, Uruguay\" by iAudioguide is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the light trucks the Opel company began making in 1930?",
+      "options": [
+        "Man",
+        "Blitz",
+        "Magirus",
+        "Daimler"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Jeffrey_Blitz.jpg",
+      "imageAttribution": "\"Jeffrey Blitz\" by sagindie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What German car make, founded in 1931, is famous for its high performance luxury automobiles?",
+      "options": [
+        "Volkswagen",
+        "Mercedes-Benz",
+        "BMW",
+        "Porsche"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7387/27460777763_48062d49f9_b.jpg",
+      "imageAttribution": "\"Porsche\" by enneafive is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What company bought Opel in 1931?",
+      "options": [
+        "FIAT",
+        "Darracq S.A.",
+        "Chrysler",
+        "General Motors"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/1975_to_2010_Automobile-Manufacturer_Quality_Ranks_by_Overall_Reliability_for_Ford_Motor_Company_and_General_Motors_Corporation_and_Chrysler_Group.png",
+      "imageAttribution": "James Benjamin Bleeker, Web Master of http://CarsOnInfo.net and http://www.AutoOnInfo.net / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which river in China caused a flood of mammoth proportions in 1931?",
+      "options": [
+        "Pearl",
+        "Red",
+        "Yellow",
+        "Tumen"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/63/178199167_ba4c4be6a8_b.jpg",
+      "imageAttribution": "\"Hills, grain elevator, and little yellow plane (really)\" by walla2chick is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who directed the 1931 musical comedy Le Million, in which the storyline centers on a lottery ticket?",
+      "options": [
+        "Ernest Lubitsch",
+        "Josef von Sternberg",
+        "Charlie Chaplin",
+        "Rene Clair"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4637/27394726889_a47e2cc0f6_b.jpg",
+      "imageAttribution": "\"RUE RENE CLAIR\" by marsupilami92 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When did a war start over a postage stamp?",
+      "options": [
+        "1833",
+        "1896",
+        "1932",
+        "1847"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "The Olivieri brothers, Pat and Harry, are given credit  for inventing this in 1933.",
+      "options": [
+        "The Philly cheesesteak",
+        "Dental floss",
+        "The jet engine",
+        "The McDonald quarter-pounder"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4068/4509207806_41f5d001b6_b.jpg",
+      "imageAttribution": "\"Philly Cheesesteak Sammich\" by jeffreyw is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The exchange of letters between these two people was published in 1933 under the title Why War?.",
+      "options": [
+        "Hitler and Mussolini",
+        "Einstein and Freud",
+        "Stalin and Lenin",
+        "Franklin and Eleanor Roosevelt"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Image_2_of_Sigmund_Freud_Papers_-_Family_Papers%2C_1851-1978.tif",
+      "imageAttribution": "Sigmund Freud / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The weekly news magazine Newsweek was launched in 1933. It has a worldwide circulation of over 4 million, and is printed in Japanese, Korean, Arabic, English, Polish, Russian, and Spanish. Where is the magazine published?",
+      "options": [
+        "London",
+        "New York City",
+        "Chicago",
+        "Washington, D.C.,"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/149/424710073_18f6701cea_b.jpg",
+      "imageAttribution": "\"New York City Public Library front\" by melanzane1013 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This NFL team, established in 1933, plays its home games in Heinz Field. In 2008, ESPN.com ranked this teams fans as the best in the NFL partly due to their sellout streak of 299 consecutive games.",
+      "options": [
+        "Chicago Bears",
+        "Dallas Cowboys",
+        "New York Giants",
+        "Pittsburgh Steelers"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2732/4251830510_a49f7a57c0_b.jpg",
+      "imageAttribution": "\"- Cincinnati Bengals Bernard Scott 28 - Pittsburgh Steelers Ryan Clark\" by Jack Kurzenknabe is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "How many men held the title King of England in 1936?",
+      "options": [
+        "1 - George V",
+        "3 -  George V, Edward VIII, and George VI",
+        "2 -  Albert II and George VI",
+        "0 - There was a queen"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/King_George_VI_%288542081207%29.jpg",
+      "imageAttribution": "Thomas's Pics / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "The first passenger car of this Japanese car make was built in 1936. The brand also operates Lexus and Scion.",
+      "options": [
+        "Honda",
+        "Toyota",
+        "Nissan",
+        "Yamaha"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/23/89070418_a0cda5da64.jpg",
+      "imageAttribution": "\"2007 Toyota Yaris\" by idalingi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This novella by H.P. Lovecraft was published in 1936 and is about a hybrid race of human/ fish/ frog people who inhabit a small town in Massachusetts.",
+      "options": [
+        "Something Wicked This Way Comes",
+        "The Deep Ones",
+        "The Shadow Over Innsmouth",
+        "The Gods of Pegana"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/The_Shadow_over_Innsmouth_by_Mushstone.jpg",
+      "imageAttribution": "\"The Shadow over Innsmouth by Mushstone\" by Taeyeon Kim (Mushstone) mushstone.deviantart.com, mushstone.tumblr, behance.net/mushstone is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of Margaret Mitchell’s only book written in 1936?",
+      "options": [
+        "Death on the Nile",
+        "Double Indemnity",
+        "Inherit The Wind",
+        "Gone With The Wind"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2191/1545206317_389fd02fbd.jpg",
+      "imageAttribution": "\"Gone With The Wind\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "On May 6, 1937 the Hindenburg exploded as it tried to dock in the Lakehurst Naval Station in New Jersey. Out of the 97 people on the Zeppelin, how many died?",
+      "options": [
+        "35",
+        "90",
+        "96",
+        "97"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "This actor, whose autobiography was called My Wicked Wicked Ways, starred in the movies Adventures of Robin Hood (1938), Istanbul (1957) and They Died with Their Boots On (1941).",
+      "options": [
+        "Claude Rains",
+        "Errol Flynn",
+        "Anthony Quinn",
+        "George Reeves"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2057/1546035358_829307de31_b.jpg",
+      "imageAttribution": "\"Errol Flynn\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "My source of income is from an inheritance and the Defense industry. Im worth $6.5 billion and first appeared in comic books in 1939.",
+      "options": [
+        "Bruce Wayne",
+        "Lex Luther",
+        "Tony Starks",
+        "Peter Parker"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3052/2593478599_c331016ef1_b.jpg",
+      "imageAttribution": "\"Bruce Wayne has nothing on this kid.\" by Banjo Brown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Shortly after WWII, the Centers for Disease Control and Prevention was founded in this city that hosted the 1939 premiere of Gone With the Wind.",
+      "options": [
+        "Atlanta, GA",
+        "Nashville, TN",
+        "Birmingham, AL",
+        "Raleigh, NC"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/398/32727241345_dd96a58587_b.jpg",
+      "imageAttribution": "\"NASA Satellite Captures Super Bowl Cities - Atlanta, GA\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This actress and singer, who performed her first adult on-screen kiss in the 1940 movie Little Nelly Kelly, wrote a love poem containing the lines: For twas not into my ear you whispered But into my heart Twas not my lips you kissed But my soul.",
+      "options": [
+        "Liza Minneli",
+        "Ava Gardner",
+        "Judy Garland",
+        "Lauren Bacall"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4064/4396794716_9778d77d6e_b.jpg",
+      "imageAttribution": "\"The Ruby Slippers / Judy Garland\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This town in Illinois became the site of the first Dairy Queen in 1940. It is the hometown of singer Lionel Richie, basketball star George Mikan, and actors Mercedes McCambridge and Anthony Rapp. It is also home to a famous federal prison.",
+      "options": [
+        "Joliet",
+        "Ganamorra",
+        "Chicago",
+        "Springfield"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49844707621_0bb5dc5397_b.jpg",
+      "imageAttribution": "\"Joliet, Illinois, USA\" by pom'. is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the British Prime Minister on February 14th 1940?",
+      "options": [
+        "Chamberlain",
+        "Callaghan",
+        "Churchill",
+        "Canning"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Bundesarchiv_Bild_183-R03618%2C_Locarno%2C_Gustav_Stresemann%2C_Chamberlain%2C_Briand.jpg",
+      "imageAttribution": "\"File:Bundesarchiv Bild 183-R03618, Locarno, Gustav Stresemann, Chamberlain, Briand.jpg\" by Unknown is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/de/deed.en. (BY-SA)"
+    },
+    {
+      "question": "Titanium melts at 1941° on what temperature scale?",
+      "options": [
+        "Kelvin",
+        "Newton",
+        "Fahrenheit",
+        "Celsius"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/CelsiusKelvinThermometer.jpg",
+      "imageAttribution": "Martinvl / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Who was the only congressman to vote against going to war against Japan on December 8, 1941?",
+      "options": [
+        "Forrest",
+        "Stewart",
+        "Rankin",
+        "Wilkie"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Jeannette_Rankin%2C_Bain_News_Service%2C_facing_front.jpg",
+      "imageAttribution": "Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This bloody battle, a turning point in World War II, was won by the Soviets in 1943.",
+      "options": [
+        "Battle of Leningrad",
+        "Battle of Stalingrad",
+        "Battle of Moscow",
+        "Battle of Kiev"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/GSh-18_pistol_at_Celebration_of_70th_anniversary_of_the_Victory_in_the_Battle_of_Stalingrad_in_TSNIITOCHMASH.jpg",
+      "imageAttribution": "\"GSh-18 pistol at Celebration of 70th anniversary of the Victory in the Battle of Stalingrad in TSNIITOCHMASH\" by Vitaly V. Kuzmin is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What did  engineer James Wright  invent in 1943?",
+      "options": [
+        "The oral polio vaccine",
+        "Silly Putty",
+        "The first chemical to repel sharks",
+        "Acetate cartoon cells"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2268/5822821483_a14202a630_b.jpg",
+      "imageAttribution": "\"salt and pepper silly putty\" by jetheriot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "D-Day refers to one of the biggest military operations in history that took place on June 6, 1944. What was the pass word used by the Allied Forces on that day?",
+      "options": [
+        "Mickey Mouse",
+        "Overlord",
+        "Sceptre",
+        "Ike"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Earlypete.jpg",
+      "imageAttribution": "Walt Disney / Ub Iwerks / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What did Benjamin Green invent in 1944?",
+      "options": [
+        "Kevlar",
+        "The garage door opener.",
+        "Coppertone",
+        "TiVo"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Coppertone_sign_miami.jpg",
+      "imageAttribution": "Alexf / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the name of the historic attack on Normandy on June 6, 1944, which was part of World War II military operations of the Allied Powers against Nazi Germany?",
+      "options": [
+        "Operation Overlord",
+        "Operation  Belgrani",
+        "Operation Barbarosa",
+        "Operation Neptune"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+      "imageAttribution": "Chief Photographer's Mate (CPHoM) Robert F. Sargent / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "For which of these achievements did Sir Alexander Flemming win the Nobel Prize in Physiology or Medicine in 1945?",
+      "options": [
+        "the discovery of penicillin",
+        "the discovery of the enzyme lysozyme",
+        "the introduction of the smallpox vaccine",
+        "developing a process which slows microbial growth in foods"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What famous news reporter was honored with the Purple Heart after he was killed by a Japanese sniper in 1945?",
+      "options": [
+        "Ernie Pyle",
+        "Jack Harrison",
+        "Roger Vanderbilt",
+        "Mason Hall"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8154/7203719348_ee2f48e07e_b.jpg",
+      "imageAttribution": "\"Ernie Pyle Grave Site, Memorial Day, 1950\" by Archives Branch, USMC History Division is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the US Army Air Force B-29 bomber, that dropped the atomic bomb on Nagasaki, Japan on August 9, 1945?",
+      "options": [
+        "Enola Gay",
+        "Bocks Car",
+        "General Belgrano",
+        "Memphis Belle"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Bocks-Car-enlisted-flight-crew.png",
+      "imageAttribution": "ASAF / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which battleship of the Imperial Japanese Navy was sent on a suicide mission in 1945, during the invasion of Okinawa?",
+      "options": [
+        "Yamato",
+        "Kamikaze",
+        "Tojo",
+        "Noh"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5211/5489167679_f2d289d838.jpg",
+      "imageAttribution": "\"YAMATO TRAIN STATION 1963 JAPAN 日本\" by roberthuffstutter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What did French engineer Louis Reard invent in 1946 ?",
+      "options": [
+        "the first complete fossil of a triceratops",
+        "the oversized catchers mitt",
+        "the chemical test for prostate cancer (The PSA test)",
+        "the Bikini"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "The Roswell UFO incident involves the discovery of debris of an alleged extraterrestrial space ship, which had crashed into a field near Roswell, New Mexico, USA. In which year did this happen?",
+      "options": [
+        "1956",
+        "1947",
+        "1973",
+        "1968"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Three of these statements are urban legends. Which is the true statement?",
+      "options": [
+        "Jackie Robinson was court-martialed because he would not sit in the back of a military bus.",
+        "The life span for a tiger in captivity is the same as it is in nature.",
+        "Based on the writings in his diaries, Abner Doubleday is given credit for inventing the rules of modern baseball.",
+        "Jackie Robinson won the first Rookie of the year Award in 1947."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these commercial organisations was founded in 1947?",
+      "options": [
+        "Microsoft",
+        "Indian Railways",
+        "Intel",
+        "China Petroleum"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/WAP-7_class_electric_locomotive_of_Indian_Railways.jpg",
+      "imageAttribution": "\"WAP-7 class electric locomotive of Indian Railways\" by Shan.H.Fernandes is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1948 several cities in the USA had comic books burnt publicly.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

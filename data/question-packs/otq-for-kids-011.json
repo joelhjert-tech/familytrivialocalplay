@@ -1,0 +1,692 @@
+{
+  "id": "otq-for-kids-011",
+  "title": "For Kids — Pack 11",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Kids",
+  "questions": [
+    {
+      "question": "What happened to Nicole on the TV show Zoey 101?",
+      "options": [
+        "She went to an all girls school.",
+        "She got expelled.",
+        "She moved away.",
+        "She went to home school."
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4153/5051157647_7050f25281_b.jpg",
+      "imageAttribution": "\"Kids heart OLPC (no matter what the critics say)\" by Tim & Selena Middleton is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What happens to Eustace as a result of Jills showing off at the edge of the cliff in the book The Silver Chair?",
+      "options": [
+        "Jill gives him a hug",
+        "He looses his balance and falls",
+        "He is attacked by a lion",
+        "Nothing"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What happens to Eustace, Jill and Puddleglum in The Silver Chair, when they knock on the gate of the Giant city of Harfang?",
+      "options": [
+        "They are captured by the Giants and thrown into cages.",
+        "They are turned away by the Giants that live there and forced to sleep out in the cold.",
+        "Nobody answers.",
+        "They are allowed entry and are given food, warm drink and beds."
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What happens to the beautiful garden of the giant when he builds a wall to keep children off in Oscar Wildes fairy tale The Selfish Giant?",
+      "options": [
+        "There is no more sunshine in the garden, only darkness",
+        "The small pond dries up and the fish dies",
+        "All the flowers wither and the birds die",
+        "Eternal winter sets in the garden"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Love_eternal_%28IA_loveeternal00hagg%29.pdf",
+      "imageAttribution": "Haggard, H. Rider (Henry Rider), 1856-1925 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What happens to the pea after the prince marries the princess in the fairy tale The Princess and the Pea?",
+      "options": [
+        "They put it in the Royal Museum",
+        "They split it and eat it",
+        "An anger takes it to Heaven",
+        "A dove eats it"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%27Put_put%27_accumulator_trolley%2C_Royal_Air_Force_Museum%2C_Hendon._%2824110998671%29.jpg",
+      "imageAttribution": "Roland Turner from Birmingham, Great Britain / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What is Albus Dumbledores favorite flavor of jam as revealed in Harry Potter and the Half-Blood Prince?",
+      "options": [
+        "Raspberry",
+        "Blueberry",
+        "Blackberry",
+        "Strawberry"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Raspberry_-_halved_%28Rubus_idaeus%29.jpg",
+      "imageAttribution": "Ivar Leidus / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is Bellatrix Lestranges wand made of?",
+      "options": [
+        "Pine",
+        "Walnut",
+        "Oak",
+        "Chestnut"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5339/7190204844_1d2400cccf_b.jpg",
+      "imageAttribution": "\"Grilled Chicken Salad with Strawberries, Apples, and Walnuts\" by emmadiscovery is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is Elisa forbidden to do until she finishes knitting the eleven nettle shirts in Hans Christian Andersens fairy tale The Wild Swans?",
+      "options": [
+        "Smile",
+        "Cut her hair",
+        "Go out in the sunlight",
+        "Speak"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7184/6820796178_9d187e6f12_b.jpg",
+      "imageAttribution": "\"Taylor Swift Speak Now Tour\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is Harrys first line in the book Harry Potter and the Deathly Hallows?",
+      "options": [
+        "Whats this doing here?",
+        "Ouch!",
+        "Hush up Hedwig",
+        "What the?"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4038/4548610892_1b8c629494_b.jpg",
+      "imageAttribution": "\"What I got to do to make you love me?\" by VanessaO is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is Jimmys dads favorite food on The Adventures of Jimmy Neutron: Boy Genius?",
+      "options": [
+        "pie",
+        "cookies",
+        "pizza",
+        "cake"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7290/8810641927_3f08ed4933_b.jpg",
+      "imageAttribution": "\"Jimmy, baring his teeth, feigning a grin...Unwavering in his seemingly ongoing, illimitable but faulted endeavor to spawn a consummated bar mitzvah...This being perhaps his seventh or eighth\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is Jimmys dads name on The Adventures of Jimmy Neutron: Boy Genius?",
+      "options": [
+        "Robert",
+        "James",
+        "Joseph",
+        "Hugh"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6108/6217384844_083e7df944_m.jpg",
+      "imageAttribution": "\"Hugh Jackman\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is Lord Voldemorts real first name?",
+      "options": [
+        "John",
+        "Michael",
+        "Tom",
+        "Ron"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2366/2478514667_c11f906e33_b.jpg",
+      "imageAttribution": "\"Doctor Tom Saves The Day!\" by aeu04117 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is Lord Voldemorts real name?",
+      "options": [
+        "Tom Voldemort Riddle",
+        "Tom Marvolo Riddle",
+        "Tom Marvolo Gaunt",
+        "Voldemort Tom Riddle"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/644/22483385460_b3f5374db8_b.jpg",
+      "imageAttribution": "\"Bellatrix y Tom Marvolo Riddle.\" by Bego* is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is NOT one of Strong Bads favorite bands in the Internet cartoon Homestar Runner?",
+      "options": [
+        "sloshy",
+        "Peter Frampton",
+        "Limozeen",
+        "Taranchula"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is Ravenclaws symbol in the Harry Potter series?",
+      "options": [
+        "Snake",
+        "Bear",
+        "Eagle",
+        "Elephant"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Kaiseradler_Aquila_heliaca_2_amk.jpg",
+      "imageAttribution": "user:AngMoKio / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "What is Rons full name?",
+      "options": [
+        "Ronald Perkins Weasley",
+        "Ronald Arthur Weasley",
+        "Ronald J. Weasley",
+        "Ronald Bilius Weasley"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3848/14766452082_973244b1bf_b.jpg",
+      "imageAttribution": "\"Harry Potter and the Deathly Dysons\" by Trev Grant is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is Zoeys last name on the TV show Zoey 101?",
+      "options": [
+        "Brocks",
+        "Books",
+        "Brooks",
+        "Brakes"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6209/6089540791_349e7750e1_b.jpg",
+      "imageAttribution": "\"Stickney Brook Yoga 149\" by raganmd is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is it called when you hit a baseball out of the park?",
+      "options": [
+        "Home Run",
+        "Stolen Base",
+        "Hat Trick",
+        "3 Pointer"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3707/9373545847_dae4135e20.jpg",
+      "imageAttribution": "\"I cannot for the life of me remember this gentleman's name. He was sitting outside under the mermaid at TCC in downtown Norfolk, VA. He lives in a retirement home run by the Hunter Foundation. Anyway, he was very kind and I am very thankful to have met hi\" by Magnate Lab is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the 105th to last word in Diagon Alley, a chapter in Harry Potter and the Sorcerers/Philosophers Stone?",
+      "options": [
+        "Happy",
+        "Hedwig",
+        "Great",
+        "Hagrid"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/GreatBarrierReef-EO.JPG",
+      "imageAttribution": "NASA, by MISR / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the 120th word in Grim Defeat, a chapter of Harry Potter and the Prisoner of Azkaban.",
+      "options": [
+        "Sirius",
+        "Grim",
+        "Send",
+        "Letter"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/M%C3%BCnster%2C_Send_--_2018_--_1756.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the 150th to last word in Harry Potter and the Deathly Hallows?",
+      "options": [
+        "Ginny",
+        "Both",
+        "Harry",
+        "Said"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7452/15738415444_27419bc325_b.jpg",
+      "imageAttribution": "\"Stringing Lights Both Near And Far\" by Ian Sane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the Minister of Magics name in book six?",
+      "options": [
+        "Scrimgeour",
+        "Weasly",
+        "Umbridge",
+        "Fudge"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49305385971_f73a46e40d_b.jpg",
+      "imageAttribution": "\"Ethan Scrimgeour\" by mark6mauno is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the address of the Order of the Phoenix headquarters in the Harry Potter novels?",
+      "options": [
+        "number 19, Grimmauld place",
+        "number 15, Grimmauld place",
+        "number 13, Grimmauld place",
+        "number 12, Grimmauld place"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1784/42614349624_f10e5db2b1_b.jpg",
+      "imageAttribution": "\"Kreacher\" by HarshLight is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the answer to the following: (2*5)-5",
+      "options": [
+        "0",
+        "5",
+        "10",
+        "2"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the answer to the riddle the sphinx gives to Harry Potter in the maze for the third task of of the Triwizard Tournament?",
+      "options": [
+        "spider",
+        "spyglass",
+        "spyer",
+        "spurr"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/140/330598503_6d2efab149_m.jpg",
+      "imageAttribution": "\"harry-potter-book7\" by Colin ZHU is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the beautiful Star-Child transformed into in Oscar Wildes fairy tale The Star-Child?",
+      "options": [
+        "A cross between a snake and a toad",
+        "A flower",
+        "Vapor",
+        "A black dove"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the birth name of the author who penned The English Roses, a childrens book that follows the lives of four girls?",
+      "options": [
+        "Theodor Seuss Geisel",
+        "Helen Beatrix Potter",
+        "Madonna Louise Ciccone",
+        "Dorothy Gladys Smith"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2339/1919980224_b52bbda4d4_b.jpg",
+      "imageAttribution": "\"Madonna\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the color of a traditional American football?",
+      "options": [
+        "Brown and white",
+        "Green and yellow",
+        "Pink and purple",
+        "Blue and red"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7598/16646081299_a4665f7acb_b.jpg",
+      "imageAttribution": "\"Acineta superba. Fragrant, long-lasting, 3 inch flowers in blended shades of red, brown, and white. Grows in the canopy of mountain forests of Venezuela, Colombia, Ecuador and Peru.\" by Swallowtail Garden Seeds is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What is the correct solution to this problem: 16 - 4 + 3 =?",
+      "options": [
+        "14",
+        "15",
+        "13",
+        "16"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the device that Hermione uses to travel back in time in Harry Potter and the Prisoner of Azkaban?",
+      "options": [
+        "Time Turner",
+        "Hourglass",
+        "Changer of Time",
+        "Time Stopper"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4565/38557740656_3ebb8de809_b.jpg",
+      "imageAttribution": "\"Time-Turner\" by foilman is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the final result of the following equation: 3 X 6 X 9 X 0 X 12 X 32 X 2 = ?",
+      "options": [
+        "124,416",
+        "9999999",
+        "0",
+        "124,934"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the first Horcrux found in Harry Potter and the Deathly Hallows?",
+      "options": [
+        "Hufflepuffs cup",
+        "The locket",
+        "None of these",
+        "Nagini"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8612/15206453783_96a75e41f5_b.jpg",
+      "imageAttribution": "\"Recovered Locket and Envelope\" by West Midlands Police is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the first name of Harry Potters mother?",
+      "options": [
+        "Pearl",
+        "Hermione",
+        "Lily",
+        "Angel"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1815/41187088220_78c5f1b9ea_b.jpg",
+      "imageAttribution": "\"Lily\" by enneafive is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the form into which Harry Potters godfather transforms in the book Harry Potter and the Prisoner of Azkaban?",
+      "options": [
+        "A dog",
+        "A snake",
+        "A bird",
+        "A cat"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Human%E2%80%93canine_friendship_-_girl_hugging_her_dog_tightly_at_golden_hour_in_Laos.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the full name of Harry Potters Headmaster, as revealed in the 5th book?",
+      "options": [
+        "Albus Abelforth Wulfric Brian Dumbledore",
+        "Albus Nicholas Abelforth Dumbledore",
+        "Albus Percival Wulfric Brian Dumbledore",
+        "Albus Wulfric Nicholas Dumbledore"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/803/41341353651_efef399577_b.jpg",
+      "imageAttribution": "\"Harry Potter Book Night February 2018 6\" by Javcon117* is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the gift of the third fairy in the Disney movie Sleeping Beauty?",
+      "options": [
+        "She makes Aurora able to live for 500 years.",
+        "She weakens the curse so Aurora will only fall into a deep sleep.",
+        "She curses Maleficent with death.",
+        "She makes a valiant prince fall in love with Aurora."
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Morah%3B_or%2C_The_Indian_wife%3B_a_moral_tale-_also%2C_Songs_and_ballads%3B_and_The_apparition%3B_a_tale_of_Hereford%2C_founded_upon_fact_%28IA_morahorindianwif00vaug%29.pdf",
+      "imageAttribution": "Vaughan, Thomas, d. 1863 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the language of snakes, spoken by some of the characters in the Harry Potter books?",
+      "options": [
+        "parseltongue",
+        "none of these",
+        "parsellanguage",
+        "parselspeak"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/140/330598503_6d2efab149_m.jpg",
+      "imageAttribution": "\"harry-potter-book7\" by Colin ZHU is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the last line of the Infanta from Oscar Wildes story The Birthday of the Infanta?",
+      "options": [
+        "Its a shame Ive forgotten who I was, so let the people decide my fate.",
+        "For the future, let those who come to play with me have no hearts.",
+        "Little people will never know what its like being a princess.",
+        "Justice shall reign one day when I sit on the throne."
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/For_remembrance%2C_soldier_poets_who_have_fallen_in_the_war%2C_Adcock%2C_1920.djvu",
+      "imageAttribution": "Arthur St. John Adcock / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the main method of scoring in American football?",
+      "options": [
+        "Touchdown",
+        "Three Pointer",
+        "Home Run",
+        "Hat Trick"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7505/15159896594_0a3901767f_b.jpg",
+      "imageAttribution": "\"First touchdown\" by europeanspaceagency is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the meaning of a falling star according to the late grandmother in Andersens The Little Match Girl?",
+      "options": [
+        "Someone is dying",
+        "God is crying",
+        "Someone is born",
+        "An angel is coming to earth from Heaven"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Someone_Dies_Tonight_Poster.jpg",
+      "imageAttribution": "Vjekoslav Katusin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the missing number? 2,4,7,11,?,22",
+      "options": [
+        "16",
+        "17",
+        "14",
+        "15"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of Harry Potters cousin who often teases and bullies him?",
+      "options": [
+        "Malfoy",
+        "Hagrid",
+        "Dudley",
+        "Ronald"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5130/5328543468_83695e5eb8_b.jpg",
+      "imageAttribution": "\"Town Hall, Priory Street, Dudley\" by ell brown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of Luna Lovegoods father in the Harry Potter books?",
+      "options": [
+        "Xewartqwe",
+        "Piilotorpho",
+        "Xenophilius",
+        "Lenopillius"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/556/32247669595_763528fb7e_b.jpg",
+      "imageAttribution": "\"Harry Potter and the Deathly Hallows 11 – Xenophilius Lovegood’s Home\" by Umm, Who? is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of Ronald Weasleys younger sister in the Harry Potter books?",
+      "options": [
+        "Hermione",
+        "Ginny",
+        "Penelope",
+        "Petunia"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/PIA23882-MarsHelicopterIngenuity-20200429_%28trsp%29.png",
+      "imageAttribution": "NASA/JPL-Caltech / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of Zoeys brainiac friend on the sitcom Zoey 101?",
+      "options": [
+        "Quinn",
+        "Nicole",
+        "Ginger",
+        "Gretchen"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8159/7571105650_d5cfc4f57b.jpg",
+      "imageAttribution": "\"Harley Quinn, At CTCon 2012\" by JeepersMedia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of Zoeys high school on Zoey 101?",
+      "options": [
+        "ACP",
+        "PAC",
+        "PCA",
+        "CAP"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/PCAS-TC_logo.png",
+      "imageAttribution": "\"PCAS-TC logo\" by Trabajo digital is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the Hogwarts house where Harry Potter stayed?",
+      "options": [
+        "Slytherin",
+        "Gryffindor",
+        "Ravenclaw",
+        "Hufflepuffs"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8147/7119120939_89c025a1fd_b.jpg",
+      "imageAttribution": "\"Fat Lady painting on entrance to Gryffindor Common Room\" by Rob Young is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the actor who portrayed Harry Potter?",
+      "options": [
+        "Daniel Fancliff",
+        "Daniel Radcliffe",
+        "None of these",
+        "Wayne Knight"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6019/6345945115_23c85a9358_b.jpg",
+      "imageAttribution": "\"Daniel Radcliffe\" by ellasportfolio is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the anti-Ministry of Magic radio station in Harry Potter and the Deadly Hallows?",
+      "options": [
+        "none of these",
+        "Potterwatch",
+        "The Daily Prophet",
+        "The Quibler"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of the chapter in Harry Potter and the Goblet of Fire in which Cedric Diggory dies?",
+      "options": [
+        "The Death Eaters",
+        "Prior Incantatem",
+        "The Third Task",
+        "Flesh, Blood, and Bone"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Scovill%27s_compound_syrup_of_sarsaparilla_and_stillingia%2C_or%2C_Blood_and_liver_syrup_-_for_the_cure_of_scrofula_and_all_diseases_of_the_blood_and_liver_%28IA_101620239.nlm.nih.gov%29.pdf",
+      "imageAttribution": "A.L. Scovill &amp; Co / Wikimedia Commons (Public domain)"
+    }
+  ],
+  "subcategory": "For Kids",
+  "theme": "For Kids"
+}

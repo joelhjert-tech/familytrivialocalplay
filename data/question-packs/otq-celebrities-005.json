@@ -1,0 +1,682 @@
+{
+  "id": "otq-celebrities-005",
+  "title": "Celebrities — Pack 5",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "In 1956, Elizabeth Montgomery married which actor?",
+      "options": [
+        "Frankie Avalon",
+        "Troy Donahue",
+        "Rock Hudson",
+        "Gig Young"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Gig_Young_-_1953.jpg",
+      "imageAttribution": "Talbot photography / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 1956, James Browns group signed a contract with what famous record company?",
+      "options": [
+        "Motown",
+        "AM Records",
+        "King/Federal Records",
+        "Chess Records"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Civil_Rights_March_on_Washington%2C_D.C._%28Dr._Martin_Luther_King%2C_Jr._and_Mathew_Ahmann_in_a_crowd.%29_-_NARA_-_542015_-_Restoration.jpg",
+      "imageAttribution": "Rowland Scherman / Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In this 1956 movie Gregory Peck plays an ex-soldier who must support his family and make ethical choices.",
+      "options": [
+        "A Soldiers Story",
+        "The Man in the Gray Flannel Suit",
+        "Captain Newman",
+        "True Days"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5506/9158499372_666840afc4_b.jpg",
+      "imageAttribution": "\"Mothra T. Cat finds the nicest thing to call his own\" by wbaiv is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what year did Steve Allen introduce the First Tonight Show?",
+      "options": [
+        "1956",
+        "1952",
+        "1972",
+        "1960"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What famous painter did Kirk Douglas portray in the 1956 movie Lust for Life?",
+      "options": [
+        "Rembrandt",
+        "Vincent Van Gogh",
+        "Paul Gauguin",
+        "Pablo Picasso"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4140/4830790769_c83db8cfed.jpg",
+      "imageAttribution": "\"Vincent van Gogh\" by KUUNSTKUULTUR is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "When was Rupert Jee born?",
+      "options": [
+        "1976",
+        "1956",
+        "1966",
+        "1986"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "When was actor Tom Hanks born?",
+      "options": [
+        "June 14, 1948",
+        "July 9, 1956",
+        "December 8, 1951",
+        "August 4, 1960"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/07-09-1956_14000A_Wateroverlast_na_stortbui_%2812671750175%29.jpg",
+      "imageAttribution": "IISG / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Which statement concerning Jerry Lewis is incorrect?",
+      "options": [
+        "After their breakup in 1956, Jerry Lewis and Dean Martin never appeared together.",
+        "Every Muscular Dystrophy Telethon has raised at least $1,000,000",
+        "One of Jerrys sons had a top ten hit with This Diamond Ring.",
+        "The character of Professor Frink on The Simpsons is based on Jerry Lewis."
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Los_Angeles_%28California%2C_USA%29%2C_Hollywood_Boulevard%2C_Jerry_Lewis_--_2012_--_4973.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In October, 1957 this famous singer cancelled a tour because he found religion. James Brown took over the tour for him.",
+      "options": [
+        "Ike Turner",
+        "Little Richard",
+        "Chuck Berry",
+        "Bo Didley"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Little_Richard_in_2007_%28cropped%29.jpg",
+      "imageAttribution": "Anna Bleker / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Marlon Brando starred in the 1957 film Sayonara as Maj. Lloyd Ace Gruver. What does the Japanese word sayonara mean?",
+      "options": [
+        "Forever",
+        "Love",
+        "Goodbye",
+        "Impossible"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/The_Unspoken_Goodbye_%2821Sept09%2C_J132178%2C_copy_A%29.webm",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Stephen Fry was born in 1957 to an English father and an Austrian-Jewish mother. Which borough of London was he born in?",
+      "options": [
+        "Richmond upon Thames",
+        "Wandsworth",
+        "Harrow",
+        "Camden"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/732/22480660306_e1382c269a_b.jpg",
+      "imageAttribution": "\"Camden, Maine\" by Me in ME is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What legendary actress starred alongside Fred Astaire in the 1957 musical movie Funny Face?",
+      "options": [
+        "Audrey Hepburn",
+        "Grace Kelly",
+        "Marilyn Monroe",
+        "Ginger Rogers"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2630/3677047191_119fe97bae.jpg",
+      "imageAttribution": "\"Audrey Hepburn\" by ElizaPeyton is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the cause of American actor, Oliver Hardys death on August 7, 1957?",
+      "options": [
+        "Stroke",
+        "Tuberculosis",
+        "Cancer",
+        "Heart attack"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/961/42040557522_36917c922c_b.jpg",
+      "imageAttribution": "\"Stroke Demonstration\" by Chris Hunkeler is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Cat on a Hot Tin Roof (1958) was Paul Newmans first movie.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Elizabeth Taylors third husband, Mike Todd, won a Best Picture Oscar when he produced Around the World in Eighty Days. Elizabeth Taylor was devastated at his death when his private plane crashed on March 22, 1958. What was the name of Mike Todds plane?",
+      "options": [
+        "Liz  Liza",
+        "Todd-O",
+        "Lucky Liz",
+        "The Liza"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6048/6259521286_30ecd72e41.jpg",
+      "imageAttribution": "\"Hot Wheels\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1958 Sammy Davis Jr. made this film about a woman of ill-repute.",
+      "options": [
+        "Anna Lucasta",
+        "Porgy and Bess",
+        "Carmen Jones",
+        "Of Love and Desire"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Madonna Louise Ciccone, known as simply Madonna, was born on August 16, 1958 in this country.",
+      "options": [
+        "Italy",
+        "the United States",
+        "Mexico",
+        "Spain"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3509/3928496281_f906248523_b.jpg",
+      "imageAttribution": "\"Financial Responsibility in the United States\" by Bart Claeys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Michael Jackson was born in this US state on August 29, 1958.",
+      "options": [
+        "Virginia",
+        "Louisiana",
+        "Maryland",
+        "Indiana"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/4228682331_b58410df92_b.jpg",
+      "imageAttribution": "\"Ruins of St. Margaret's Catholic Church, 1910 - Lake Station / East Gary, Indiana\" by Shook Photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Paul Newman appeared in 13 films with his wife Joanne Woodard, starting in 1958.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Sid Haig had been out of high school one year when he and his band signed a recording contract. The next year in 1958 they released the single Full House which hit #4 on the charts. What was the name of Sids band?",
+      "options": [
+        "The T-Birds",
+        "Glenwood Falling",
+        "The Sale",
+        "The Olive Branch"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3633/3319804699_7723038f08_b.jpg",
+      "imageAttribution": "\"T-Birds\" by acebal is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This series, that ran on CBS from 1958-1961, was one of Lloyd Bridges biggest TV hits.",
+      "options": [
+        "Sea Hunt",
+        "Platoon",
+        "Sea Explorer",
+        "Combat"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Hunt_Cliff%2C_Saltburn-by-the-Sea_-_geograph.org.uk_-_3599645.jpg",
+      "imageAttribution": "Richard Cooke / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What 1958 movie marked Jack Nicholsons debut as an actor?",
+      "options": [
+        "Little Shop of Horrors",
+        "Psych Out",
+        "The Shooting",
+        "The Cry Baby Killer"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/The_fool_killer_%28IA_foolkiller00makk%29.pdf",
+      "imageAttribution": "Mak, Klarenc Wade, 1861- [from old catalog] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "When was Sharon Stone born?",
+      "options": [
+        "March 10, 1956",
+        "March 10, 1958",
+        "March 10, 1957",
+        "March 10, 1960"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3398/3594792061_b8b3c347f2_b.jpg",
+      "imageAttribution": "\"CAF Camarillo\" by tkksummers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these was William Shatner’s first major film?",
+      "options": [
+        "Oedipus Rex with Christopher Plummer, 1959",
+        "The Intruder with James Mason, 1962",
+        "The Hunter with lee Marvin,1960",
+        "The Brothers Karamazov with Yul Brenner, 1958."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement concerning Bernie Mac is true?",
+      "options": [
+        "Bernie was born October 5 1963 in Compton, California.",
+        "Bernie was born October 5 1958 in Chicago, Illinois.",
+        "Bernie was born October 5 1962 in Oakland, California.",
+        "Bernie was born October 5 1960 in Philadelphia, Pennsylvania."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1959 Gregory Peck starred in this anti-war movie.",
+      "options": [
+        "A Walk in the Sun",
+        "Troopers",
+        "Hamburger Hill",
+        "Pork Chop Hill"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/45th_infantry.jpg",
+      "imageAttribution": "Oklahoma Legislative Service Bureau created digital version of R.T. Foster painting / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 1959 Gregory Peck starred in this movie about nuclear war which is often remade.",
+      "options": [
+        "North by Northwest",
+        "The New Eden",
+        "Beloved Infidel",
+        "On the Beach"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Havelock_Island%2C_Mangrove_tree_on_the_beach%2C_Andaman_Islands.jpg",
+      "imageAttribution": "Vyacheslav Argenberg / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What was the name of the TV special in which the Marx Brothers last appeared together in 1959?",
+      "options": [
+        "The Incredible Jewel Robbery",
+        "The Show of Shows",
+        "The Incredible Brothers",
+        "The New Cocoanuts"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Harpo_and_Chico_Marx_General_Electric_Theater_1959.JPG",
+      "imageAttribution": "CBS Television / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What year was Vincent DOnofrio Born?",
+      "options": [
+        "1962",
+        "1960",
+        "1959",
+        "1961"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "A working girl needs her beauty sleep. According to the title of this 1960 Greek film starring Melina Mercouri, one could kiss her any day of the week EXCEPT on her day of rest. What day of the week was Mercouris day of rest?",
+      "options": [
+        "Friday",
+        "Monday",
+        "Saturday",
+        "Sunday"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3808/9765554042_e6f2aa9b33_b.jpg",
+      "imageAttribution": "\"258/365 Sunday Morning Dog Walk\" by ruthlesscrab is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "From 1960- 1992, Sid Haig was in almost 350 TV episodes. In which of these TV series did Sig Haig NOT star?",
+      "options": [
+        "The A-Team",
+        "Dragnet",
+        "Get Smart",
+        "Mission: Impossible"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Dee_Pollock_in_Dragnet_%28The_Big_War%29.jpg",
+      "imageAttribution": "NBC / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In his first major role, actor Jerry Orbach played El Galo, in which 1960 musical comedy?",
+      "options": [
+        "Scuba Duba",
+        "The Fantasticks",
+        "The Cradle Will Rock",
+        "Carnival"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7576/16017750236_6a06e8025e_b.jpg",
+      "imageAttribution": "\"Fantasticks\" by otterbeintheatre is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When was actor Antonio Banderas born?",
+      "options": [
+        "January 11, 1955",
+        "August 10, 1960",
+        "May 28, 1956",
+        "June 17, 1950"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Federal_Register_1960-08-10-_Vol_25_Iss_155_%28IA_sim_federal-register-find_1960-08-10_25_155%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Actor and director George Clooney was born on May 6, 1961 in this US state.",
+      "options": [
+        "Ohio",
+        "Delaware",
+        "Kentucky",
+        "Kansas"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Handling_serpents_at_the_Pentecostal_Church_of_God._%28Kentucky%29_by_Russell_Lee._-_NARA_-_541335.jpg",
+      "imageAttribution": "Russell Lee / Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "I was born February 28, 1961 in Edmonton, Alberta. My father is Chinese and Scotch-Irish while my mother is African American and Cherokee. My 2nd husband was actor C. Thomas Howell and we divorced in 1990.  Who am I?",
+      "options": [
+        "Rosario Dawson",
+        "Tonya Pinkins",
+        "Demi Moore",
+        "Rae Dawn Chong"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Rae_Dawn_Chong.jpg",
+      "imageAttribution": "\"Rae Dawn Chong\" by Eastern Video Productions (credit at 18:56) is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "In 1961 Gregory Peck acted in this war movie which co-starred  David Niven, Anthony Quinn, Stanley Baker, Irne Pappas, James Robertson Justice, and Richard Harris.",
+      "options": [
+        "The Guns of the Navarone",
+        "The Day That Never Ended",
+        "Captain Nye",
+        "Quo Vadis"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Tutte_Lemkow_The_Guns_of_Navarone_%281961%29.jpg",
+      "imageAttribution": "Columbia Pictures / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Meg Ryan was born on this date in Fairfield, Connecticut.",
+      "options": [
+        "November 18, 1961",
+        "October 19, 1961",
+        "November 19, 1961",
+        "November 19, 1962"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Ettelaat13400828.pdf",
+      "imageAttribution": "Ettela'at (newspaper) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The 44th President of the United States Barack Obama was born on August 4, 1961 in this US state.",
+      "options": [
+        "California",
+        "Hawaii",
+        "Florida",
+        "Texas"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4037/4272952887_b628af5646_b.jpg",
+      "imageAttribution": "\"Hawaii - Group\" by Drregor is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This 1961 Western is the only movie directed by Marlon Brando. He also portrayed the lead character in the movie.",
+      "options": [
+        "The Fugitive Kind",
+        "The Chase",
+        "The Wild One",
+        "One-Eyed Jacks"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4/4007648_5a5f139052.jpg",
+      "imageAttribution": "\"one-eyed jack\" by emdot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What were the charges on which Lenny  Bruce was arrested in San Francisco in 1961?",
+      "options": [
+        "Obscenity",
+        "Assaulting a policeman",
+        "Narcotics violations",
+        "Assaulting a policewoman"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7431/26748685494_937fc280ea_b.jpg",
+      "imageAttribution": "\"Obscene Color\" by S.A. Street Photographer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1962, John Cazale starred in which short film?",
+      "options": [
+        "The Way",
+        "The way to Success",
+        "The American Way",
+        "The Conversation"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8051/8147700813_d9552a7e4b_b.jpg",
+      "imageAttribution": "\"There's no way like the American Way (colorized)\" by whitewall buick is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In how many movies did Sean Connery portray the legendary agent James Bond between 1962 and 1983?",
+      "options": [
+        "Five",
+        "Seven",
+        "Nine",
+        "Eleven"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3602/3300564928_3a183c7a92_b.jpg",
+      "imageAttribution": "\"Seven\" by morberg is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what 1962 movie did Marlon Brandos character, Lt. Fletcher Christian, deliver the following line: One more order, Mr. Bligh, and Ill have your head on this deck. By Heaven, I swear it!?",
+      "options": [
+        "Mutiny on the Bounty",
+        "The Young Lions",
+        "The Appaloosa",
+        "The Missouri Breaks"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7514/15933818577_611b641615_b.jpg",
+      "imageAttribution": "\"1962 Mutiny On The Bounty Movie Advertisement Life Magazine December 21 1962\" by SenseiAlan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year did Ed McMahon and Johnny Carson join The Tonight Show?",
+      "options": [
+        "1957",
+        "1960",
+        "1955",
+        "1962"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Tom Cruise was born on July 3rd of this year.",
+      "options": [
+        "1962",
+        "1971",
+        "1964",
+        "1959"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What year was Steve Carell born?",
+      "options": [
+        "1972",
+        "1959",
+        "1960",
+        "1962"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "When was actor Jim Carrey born?",
+      "options": [
+        "January 17, 1962",
+        "October 2, 1965",
+        "February 21, 1970",
+        "June 15, 1960"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Ettelaat13401027.pdf",
+      "imageAttribution": "Ettela'at (newspaper) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "It Happened at the Worlds Fair (1963) stars Elvis and this beauty.",
+      "options": [
+        "Elsa Cardenas",
+        "Ursula Andress",
+        "Joan OBrien",
+        "Ann-Margret"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "This rockin guitarist, nicknamed Slowhand, started his career in 1963 and has been a member of such bands as The Roosters, Cream and The Yardbirds.",
+      "options": [
+        "Ginger Baker",
+        "Eric Clapton",
+        "Peter Frampton",
+        "Jeff Beck"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Eric_Clapton_1.jpg",
+      "imageAttribution": "\"Eric Clapton 1\" by Majvdl is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What legendary queen did Elizabeth Taylor portray in a 1963 movie?",
+      "options": [
+        "Queen Victoria of the United Kingdom",
+        "Queen Nefertiti",
+        "Queen Cleopatra",
+        "Queen Elizabeth I of England"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4505/23679870588_e106b2c59b_b.jpg",
+      "imageAttribution": "\"Cleopatra's Gate, a city gate named after the Egyptian queen Cleopatra VII, it was built either in the Byzantine or Abassid period on the site of an earlier one, Tarsus\" by Following Hadrian is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

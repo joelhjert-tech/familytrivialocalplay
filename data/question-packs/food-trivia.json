@@ -1,0 +1,290 @@
+{
+  "id": "food-trivia",
+  "title": "Food Trivia",
+  "description": "From street food to Michelin stars — test your culinary knowledge! 20 questions spanning food history, famous brands, exotic ingredients, and delicious facts from around the world. Images via Wikimedia Commons (freely licensed).",
+  "category": "Hobbies & Lifestyle",
+  "questions": [
+    {
+      "question": "Which fast food chain guards its fried chicken recipe as a trade secret, claiming it contains a special blend of 11 herbs and spices?",
+      "options": [
+        "Popeyes",
+        "Chick-fil-A",
+        "KFC",
+        "Church's Chicken"
+      ],
+      "correctIndex": 2,
+      "category": "Fast Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/KFC_Logo.svg"
+    },
+    {
+      "question": "Which classic Italian dessert is made from layers of espresso-soaked ladyfinger biscuits and mascarpone cream, dusted with cocoa powder?",
+      "options": [
+        "Panna cotta",
+        "Cannoli",
+        "Tiramisu",
+        "Zeppole"
+      ],
+      "correctIndex": 2,
+      "category": "Desserts",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Tiramisu_dessert.jpg"
+    },
+    {
+      "question": "Guacamole, the popular Mexican dip served with tortilla chips, is primarily made from which creamy green fruit?",
+      "options": [
+        "Lime",
+        "Kiwi",
+        "Avocado",
+        "Tomatillo"
+      ],
+      "correctIndex": 2,
+      "category": "World Cuisine",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Avocado_Hass_-_single_and_halved.jpg"
+    },
+    {
+      "question": "What sweet, jam-like condiment made from red berries is a traditional fixture on the American Thanksgiving dinner table?",
+      "options": [
+        "Lingonberry jam",
+        "Cranberry sauce",
+        "Redcurrant jelly",
+        "Cherry compote"
+      ],
+      "correctIndex": 1,
+      "category": "Food Traditions",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Ocean_Spray_agricultural_Cooperative_Cranberries.jpg"
+    },
+    {
+      "question": "The advertising catchphrase 'Where's the beef?', coined in a 1984 TV commercial, belonged to which fast food chain?",
+      "options": [
+        "McDonald's",
+        "Burger King",
+        "Wendy's",
+        "Jack in the Box"
+      ],
+      "correctIndex": 2,
+      "category": "Fast Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Whataburger_hamburger_and_fries.jpg"
+    },
+    {
+      "question": "The Scoville scale, invented by pharmacist Wilbur Scoville in 1912, is used to measure what property of chilli peppers and spicy foods?",
+      "options": [
+        "Their bitterness",
+        "Their acidity",
+        "Their heat level",
+        "Their sweetness"
+      ],
+      "correctIndex": 2,
+      "category": "Food Science",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Dried_Capsicum_annuum-Red_Chilli_Pepper_on_Nanglo.jpg"
+    },
+    {
+      "question": "Which breakfast cereal, featuring colourful marshmallow shapes mixed with oat pieces, famously advertises itself as 'magically delicious'?",
+      "options": [
+        "Froot Loops",
+        "Trix",
+        "Lucky Charms",
+        "Cap'n Crunch"
+      ],
+      "correctIndex": 2,
+      "category": "Food & Brands",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Skim_milk_poured_into_cereal_bowl.jpg"
+    },
+    {
+      "question": "Earl Grey tea, named after a 19th-century British Prime Minister, has its distinctive flavour from which citrus fruit's oil?",
+      "options": [
+        "Lemon",
+        "Orange",
+        "Bergamot",
+        "Grapefruit"
+      ],
+      "correctIndex": 2,
+      "category": "Drinks",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Black_Tea_3.jpg"
+    },
+    {
+      "question": "The Italian pasta shape 'farfalle' takes its name from the Italian word for which creature?",
+      "options": [
+        "Bow",
+        "Butterfly",
+        "Ribbon",
+        "Flower"
+      ],
+      "correctIndex": 1,
+      "category": "World Cuisine",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Farfalle_Pasta.JPG"
+    },
+    {
+      "question": "The spiky, powerfully pungent durian fruit from Southeast Asia is known by what regal nickname?",
+      "options": [
+        "The Emperor of Fruits",
+        "The King of Fruits",
+        "The Sultan of Fruits",
+        "The Prince of Fruits"
+      ],
+      "correctIndex": 1,
+      "category": "Exotic Foods",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Durian_%28Durio_zibethinus_L.%29%3B_flowering_and_fruiting_branch%2C_Wellcome_V0042690.jpg"
+    },
+    {
+      "question": "The name 'Toblerone' is a blend of the founder's surname 'Tobler' and 'torrone' — the Italian word for what key ingredient in the bar?",
+      "options": [
+        "Almonds",
+        "Caramel",
+        "Nougat",
+        "Marzipan"
+      ],
+      "correctIndex": 2,
+      "category": "Food & Brands",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Engadin_Switzerland_Toblerone_%28128217585%29.jpeg"
+    },
+    {
+      "question": "Nutella, the world's best-selling hazelnut chocolate spread, was invented in the 1940s by Pietro Ferrero. In which European country was it created?",
+      "options": [
+        "France",
+        "Switzerland",
+        "Belgium",
+        "Italy"
+      ],
+      "correctIndex": 3,
+      "category": "Food & Brands",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Hazelnuts.jpg"
+    },
+    {
+      "question": "What classic Middle Eastern dessert is made from layers of filo pastry filled with chopped nuts and soaked in honey or sugar syrup?",
+      "options": [
+        "Halva",
+        "Loukoumades",
+        "Baklava",
+        "Knafeh"
+      ],
+      "correctIndex": 2,
+      "category": "World Cuisine",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Baklava.jpg"
+    },
+    {
+      "question": "Canada's unofficial national dish, poutine, consists of French fries and gravy topped with what specific dairy product?",
+      "options": [
+        "Sour cream",
+        "Shredded cheddar",
+        "Mozzarella sticks",
+        "Cheese curds"
+      ],
+      "correctIndex": 3,
+      "category": "World Cuisine",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Poutine.JPG"
+    },
+    {
+      "question": "Henry Heinz claimed his famous '57 Varieties' slogan was inspired by an advertisement he saw while riding a New York elevated train. What product was being advertised that inspired the number?",
+      "options": [
+        "Watches",
+        "Cigars",
+        "Shoes",
+        "Hats"
+      ],
+      "correctIndex": 2,
+      "category": "Food History",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Heinz_Tomato_Ketchup%2C_Canada_%28front%29%2C_2026-02-19.jpg"
+    },
+    {
+      "question": "Grenadine, the sweet red syrup used in cocktails and mocktails such as the Shirley Temple, is traditionally made from the juice of which fruit?",
+      "options": [
+        "Cherry",
+        "Hibiscus",
+        "Pomegranate",
+        "Raspberry"
+      ],
+      "correctIndex": 2,
+      "category": "Drinks",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Pomegranate_fruit.jpg"
+    },
+    {
+      "question": "Founded in 1921 in Wichita, Kansas, which restaurant chain is widely regarded as the world's first fast food hamburger chain?",
+      "options": [
+        "McDonald's",
+        "Burger King",
+        "White Castle",
+        "In-N-Out Burger"
+      ],
+      "correctIndex": 2,
+      "category": "Fast Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/White_Castle_Building_8.jpg"
+    },
+    {
+      "question": "The flambéed dessert 'Baked Alaska' — ice cream on sponge cake encased in browned meringue — was named to celebrate which 1867 event in United States history?",
+      "options": [
+        "The completion of the Transcontinental Railroad",
+        "The US purchase of Alaska from Russia",
+        "Alaska achieving statehood",
+        "The discovery of gold in Alaska"
+      ],
+      "correctIndex": 1,
+      "category": "Food History",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Baked-Alaska.jpg"
+    },
+    {
+      "question": "In 2017, the Belgian-Swiss cocoa company Callebaut unveiled a fourth category of chocolate alongside dark, milk, and white. What is it called, named after its distinctive pink hue?",
+      "options": [
+        "Strawberry chocolate",
+        "Rose chocolate",
+        "Blush chocolate",
+        "Ruby chocolate"
+      ],
+      "correctIndex": 3,
+      "category": "Food Science",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Ruby_chocolate.jpg"
+    },
+    {
+      "question": "The English word 'companion' derives from the Latin 'com' (with) and 'panis' (bread), reflecting the ancient social act of doing what together?",
+      "options": [
+        "Farming",
+        "Travelling",
+        "Sharing bread",
+        "Trading goods"
+      ],
+      "correctIndex": 2,
+      "category": "Food History",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Fresh_made_bread_05.jpg"
+    }
+  ],
+  "subcategory": "Food & Drink",
+  "theme": "Food & Drink"
+}

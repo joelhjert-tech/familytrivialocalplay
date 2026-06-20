@@ -1,0 +1,306 @@
+{
+  "id": "age-of-mythology-trivia",
+  "title": "Age of Mythology",
+  "description": "20 questions about gods, myth units, and ancient civilizations at war. Images: CC-licensed photos via Wikimedia Commons/Openverse where available.",
+  "category": "Science, Tech & Gaming",
+  "subcategory": "Gaming",
+  "theme": "Age of Mythology",
+  "questions": [
+    {
+      "question": "Which three civilizations are playable in the original Age of Mythology release?",
+      "options": [
+        "Romans, Persians, Chinese",
+        "Greeks, Egyptians, Norse",
+        "Atlanteans, Greeks, Celts",
+        "Egyptians, Norse, Atlanteans"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Norse_mythology_%28IA_norsemythology00ande%29.pdf",
+      "imageAttribution": "Anderson, Rasmus Björn, 1846-1936 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In Age of Mythology, what do players call upon to grant powerful one-time effects like meteor storms or plagues of locusts?",
+      "options": [
+        "Hero units",
+        "God Powers",
+        "Relics",
+        "Myth units"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Gifty_Powers_on_NdaniTV_Nov_2018.png",
+      "imageAttribution": "NdaniTV / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Which mythological creature, often summoned as a powerful Myth unit, is a giant multi-headed serpent associated with the Greek civilization?",
+      "options": [
+        "Hydra",
+        "Manticore",
+        "Cyclops",
+        "Minotaur"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Lernaean_Hydra_fountain_in_the_Palestra_%28Herculaneum%29.jpg",
+      "imageAttribution": "Bernard Gagnon / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Which Age of Mythology expansion introduced the Atlantean civilization?",
+      "options": [
+        "Age of Chaos",
+        "Tale of the Dragon",
+        "The Titans",
+        "Lost Empires"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/65535/50350620677_92b2cc9fd1_b.jpg",
+      "imageAttribution": "\"Titan - Map Projected - July 25 2015\" by Kevin M. Gill is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What resource is gathered primarily from herding animals or hunting in Age of Mythology?",
+      "options": [
+        "Food",
+        "Stone",
+        "Favor",
+        "Gold"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/743/21749710009_451e29eaab_b.jpg",
+      "imageAttribution": "\"Food\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which Egyptian deity from the original game's campaign is the brother and rival of the gods Isis and Set?",
+      "options": [
+        "Osiris",
+        "Horus",
+        "Anubis",
+        "Ra"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/7581/15811486195_81ebde94b9_b.jpg",
+      "imageAttribution": "\"OSIRIS spots Philae drifting across the comet\" by europeanspaceagency is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What category of powerful units in Age of Mythology is particularly effective against Myth units?",
+      "options": [
+        "Archers",
+        "Siege units",
+        "Heroes",
+        "Cavalry"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/136/319501552_3515b05ca5_m.jpg",
+      "imageAttribution": "\"heroes\" by changeiam is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which building must civilizations typically use to advance to the next age in Age of Mythology?",
+      "options": [
+        "Armory",
+        "Temple",
+        "Town Center",
+        "Granary"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8446/7750197798_5dbb044189.jpg",
+      "imageAttribution": "\"Ulun Temple at blue hour\" by Jimmy McIntyre - Editor HDR One Magazine is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Who is the protagonist of the original Age of Mythology campaign, an Atlantean general?",
+      "options": [
+        "Arkantos",
+        "Chiron",
+        "Amanra",
+        "Ajax"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Medium",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which giant, one-eyed creature appears as a Myth unit shared in spirit by both Greek and Norse mythology?",
+      "options": [
+        "Cyclops",
+        "Scylla",
+        "Hydra",
+        "Fenris Wolf"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/2098/2093251882_02d726b1a3.jpg",
+      "imageAttribution": "\"Cyclops Frog\" by AZRainman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which resource is required specifically to use God Powers and train Myth units?",
+      "options": [
+        "Wood",
+        "Favor",
+        "Gold",
+        "Stone"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/8505/8522020221_210ea269d6_b.jpg",
+      "imageAttribution": "\"Minecraft Party Favors\" by Kid's Birthday Parties is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the title of the 2016 standalone expansion that added the Chinese civilization to Age of Mythology?",
+      "options": [
+        "The Titans",
+        "Lost Empires",
+        "Tale of the Dragon",
+        "Age of Chaos"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/5493/11090299093_70fa70945a_b.jpg",
+      "imageAttribution": "\"And the tree told the tale of the dragon...\" by Monika Kostera (urbanlegend) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which Greek major god is associated with the sea and often grants bonuses to naval units?",
+      "options": [
+        "Zeus",
+        "Poseidon",
+        "Apollo",
+        "Hades"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/1093/992631266_be64491c39.jpg",
+      "imageAttribution": "\"Poseidon\" by AZRainman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of the dragon-like flying Myth unit available to Norse players?",
+      "options": [
+        "Fafnir",
+        "Jormungandr",
+        "Nidhogg",
+        "Ratatoskr"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Hylestad_I%2C_right_-_Fafnir_and_Sigurd.jpg",
+      "imageAttribution": "\"Hylestad I, right - Fafnir and Sigurd\" by Jeblad is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+    },
+    {
+      "question": "Which type of military building is commonly used to train infantry units such as spearmen and swordsmen?",
+      "options": [
+        "Stable",
+        "Dock",
+        "Barracks",
+        "Armory"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/6022/5885514173_a944e5bded_b.jpg",
+      "imageAttribution": "\"Northern Barracks\" by JEMAW is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "In the Greek pantheon as depicted in Age of Mythology, which Titan-like figure represents the earth itself?",
+      "options": [
+        "Kronos",
+        "Oceanus",
+        "Atlas",
+        "Gaia"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    },
+    {
+      "question": "What is the name of the underworld realm referenced in Greek mythology and the game's campaign?",
+      "options": [
+        "The Underworld",
+        "Asgard",
+        "Elysium",
+        "Mount Olympus"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52043666576_c1327c9f43_b.jpg",
+      "imageAttribution": "\"underworld\" by Night Photo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which Norse minor god, when chosen, grants players access to the powerful Valkyrie Myth unit?",
+      "options": [
+        "Freyja",
+        "Loki",
+        "Heimdall",
+        "Thor"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/4069/4298595666_9880952485_b.jpg",
+      "imageAttribution": "\"Freyja - Angel\" by CevaloRidingAcademy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which basic infantry unit type is especially effective at countering enemy cavalry?",
+      "options": [
+        "Slingers",
+        "Hoplites",
+        "Archers",
+        "Spearmen"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/168/416240814_1e35258460_b.jpg",
+      "imageAttribution": "\"Romano British spearmen\" by robartesm is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Egyptian Town Centers and certain other Egyptian buildings are notable for having what unusual defensive ability?",
+      "options": [
+        "They can move slowly across the map",
+        "They can attack enemies with ranged shots",
+        "They can become invisible",
+        "They can heal nearby units"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Age of Mythology",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/2239/2213548580_083bb6337d_b.jpg",
+      "imageAttribution": "\"China-7009 - City Wall of Xian\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    }
+  ]
+}

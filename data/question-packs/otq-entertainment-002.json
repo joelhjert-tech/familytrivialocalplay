@@ -1,0 +1,598 @@
+{
+  "id": "otq-entertainment-002",
+  "title": "Entertainment — Pack 2",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "According to the Junkies, what is the practice of inebriated love making immediately followed by redistribution of wealth and treating your friends to breakfast called?",
+      "options": [
+        "the devil inside",
+        "escapade",
+        "barracuda",
+        "sturching"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Cowboy_Junkies_2015-10-02.jpg",
+      "imageAttribution": "3.26 / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Aquamans enemy the Ocean Master was his own father.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Archangel, a mutant and a member of the X-Men, was which horseman of Apocalypse?",
+      "options": [
+        "Death",
+        "Famine",
+        "Pestilence",
+        "War"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3322/3409697678_a2a7a48c93_b.jpg",
+      "imageAttribution": "\"The Dance of Death\" by Giles Watson's poetry and prose is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "As of the beginning of the new millenium, how many Miss America title holders were from New Jersey, the state that held the competitions?",
+      "options": [
+        "2",
+        "6",
+        "4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "At Wrestlemania 24, it came down to Y2J, Chris Jericho and CM Punk in the Money In The Bank ladder match and CM Punk won.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Bloom County character Opus has appeared in two other comic strips titled Neverland and Opus.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Captain America made his first appearance in what comic book?",
+      "options": [
+        "War Comics #1",
+        "Tales of Suspense #58",
+        "Captain America Comics #1",
+        "Whiz Comics #2,"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7510/15773164327_2efae428d1_b.jpg",
+      "imageAttribution": "\"The Court of Disney Captains\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Cartoon character Andy Capp has a son.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Cartoon character Calvin hates taking baths.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Cartoon character Strong Bad got this name because he can bench-press 125 pounds.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Choose the missing words in the following lyrics to get the name of a song from Guitar Hero 3: ___________ _____, if you know what I mean ___________ _____, she taught me everything This lady she asked me, if I would be her man You know that I told her, Id do what I can To keep her looking pretty Buy her dresses that shine",
+      "options": [
+        "Dance queen",
+        "Pretty woman",
+        "Mississippi queen",
+        "Gorgeous lady"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/USA-Delta_%26_Mississippi_Queen_2.JPG",
+      "imageAttribution": "\"USA-Delta & Mississippi Queen 2\" by Steve46814 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Comics superhero Aquaman was one of the founding members of The Justice League of America.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Dave Animal Batistas famous ending move is called the Batista Drop.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Did comics character Aquaman ever have a child?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "Dilbert from the self-titled comic strip is an engineer who graduated from MIT. What type of engineering degree does Dilbert have?",
+      "options": [
+        "Electrical",
+        "Chemical",
+        "Civil",
+        "Mechanical"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3/4384786_c187f802c4.jpg",
+      "imageAttribution": "\"Live Better Electrically Medallion\" by mrbill is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Does Andy and Rogers daughter get notes in her locker in FoxTrot?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does FoxTrot character Jason ever joke that it is 25 degrees out?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "During the talent portion of the Miss America competition the contestants perform on stage. What are the two most common talents that are exhibited?",
+      "options": [
+        "Cheer leading and speech",
+        "Piano and tap dancing",
+        "Acting and juggling",
+        "Singing and dancing"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7051/8689374590_8a6191e983_b.jpg",
+      "imageAttribution": "\"Women singing and dancing at a community meeting in Kananga, DRC\" by DFID - UK Department for International Development is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Emmett Kelly took a year off from the stage and circus to serve as mascot for which baseball team?",
+      "options": [
+        "Los Angeles Dodgers",
+        "Brooklyn Dodgers",
+        "Kansas City Royals",
+        "New York Mets"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2240/2528141999_b5d3ef0f3a_b.jpg",
+      "imageAttribution": "\"Jackie Robinson, Brooklyn Dodger, and the Peace Hat\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Emmett Kellys character, Weary Willie, always made fans burst out in laughter.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Fellow Justice League members Superman and Martian Manhunter have something in common. What is it?",
+      "options": [
+        "They are both reporters by day",
+        "They both grew up on a farm.",
+        "They both escaped from the phantom zone.",
+        "They are both aliens."
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1199/677032080_2e70e332ce.jpg",
+      "imageAttribution": "\"Borf's 'Consolation of Ruin' art show\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Fictional character Batman has a son.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "For a brief period during the 1970s, disillusioned by U.S. politics, Captain America changed his name to ...",
+      "options": [
+        "Wanderer",
+        "Exile",
+        "Nomad",
+        "Outsider"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4772/25933884487_78e4b4b462_b.jpg",
+      "imageAttribution": "\"Camp de nomades de Ginestous, 8 juillet 1975 – 9 février 1976, avant démolition. Baraquements et enfants.\" by AMToulouse is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Greta Garbo was successfully treated for this disease.",
+      "options": [
+        "Tuberculosis",
+        "Breast cancer",
+        "Hepatitis",
+        "Cirrhosis"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Breast_cancer_spheroids_with_aptamers.png",
+      "imageAttribution": "Frank H. T. Nelissen, Wenny J. M. Peeters, Timo P. Roelofs, Anika Nagelkerke, Paul N. Span, and Hans A. Heus / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Hagar the Horrible from the comic strip of the same name had his own short lived line of beer called Hagars Viking Beer which was pulled off the shelves due to lack of sales.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Has FoxTrot character Jason developed a plan for a Star Trek-themed amusement park?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "How does Calvins dad like to spend his vacation in the comic strip Calvin and Hobbes",
+      "options": [
+        "Going Camping",
+        "Going Sightseeing",
+        "Going to the Beach",
+        "Going Hiking"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3673/19533685942_15af00e3b6_b.jpg",
+      "imageAttribution": "\"Go Camping!\" by MIKI Yoshihito. (#mikiyoshihito) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How long could Aquaman survive out of water?",
+      "options": [
+        "Forever",
+        "One Hour",
+        "Half an Hour",
+        "2 Hours"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3194/2371119531_42a360cd25_b.jpg",
+      "imageAttribution": "\"Give one hour back to our earth\" by tammyjq41 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How many acres did Walt Disney purchase for Disney World to be built on?",
+      "options": [
+        "25,000",
+        "12,500",
+        "11,950",
+        "27,400"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many contestants are there in the Miss America competition each year?",
+      "options": [
+        "50",
+        "52",
+        "40",
+        "51"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many languages were the Hagar the Horrible comics printed in worldwide?",
+      "options": [
+        "9",
+        "13",
+        "24",
+        "20"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many resorts are there on the Disney World property?",
+      "options": [
+        "35",
+        "32",
+        "17",
+        "24"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many songs excluding the encores are there in Guitar Hero 3?",
+      "options": [
+        "32",
+        "16",
+        "27",
+        "30"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many times can a woman compete in the Miss America pageant?",
+      "options": [
+        "It is not specified.",
+        "3",
+        "2",
+        "1"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many years does the winner of the Miss America Pageant hold the Miss America title?",
+      "options": [
+        "2",
+        "4",
+        "1",
+        "She is Miss America for the rest of her life."
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "Hulk Hogan has played in several rock bands.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Hulk Hogans oldest daughter Cassidy refuses to be filmed on the familys reality show.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "If someone well-versed in Junkies Lingo says that someone or something is a show, it is a positive thing.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Bloom County, Milo Bloom was a 10-year-old reporter for The Bloom Chronicle.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Detective Comics #267, a magical Kobold from another dimension decides to help Batman fight crime--what was his name?",
+      "options": [
+        "Bat-Mite",
+        "Bat-Dwarf",
+        "Mr Mxyztplk",
+        "Martian Manhunter"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Varroa_destructor_on_honeybee_host.jpg",
+      "imageAttribution": "Courtesy, Eric Erbe, Christopher Pooley: USDA, ARS, EMU. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In Guitar Hero 3, “Bulls on Parade by Rage Against the Machine is the third encore song.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Homestar Runner, what power does the blue diamond on Strong Bads mask give him?",
+      "options": [
+        "He can hover about three inches off the ground.",
+        "He can make a black dot appear on walls.",
+        "He can mentally open Cold Ones.",
+        "He can change the color of his mask at any time."
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Cold-catching%2C_cold-preventing%2C_cold-curing_%28electronic_resource%29_%28IA_b21459022%29.pdf",
+      "imageAttribution": "Clarke, John H. (John Henry), 1852-1931\nUniversity of Glasgow. Library\nUniversity of Glasgow. Library / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In The New Batman Adventures episode Over the Edge, who does Commissioner Gordon hire to help him kill Batman?",
+      "options": [
+        "The Joker",
+        "Bane",
+        "Two-Face",
+        "Jack Napier"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bane_Velike_Lasce_Slovenia.jpg",
+      "imageAttribution": "Doremo / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In Warcraft III:The Frozen Throne, Illidan Stormrage works for?",
+      "options": [
+        "Tichondrius",
+        "Kiljaeden",
+        "Sargeras",
+        "Archimond"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "In addition to the sandy beach, Indiana Beach also has a large waterpark.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "In how many countries were the Hagar the Horrible comic strips strip distributed?",
+      "options": [
+        "32",
+        "58",
+        "120",
+        "84"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the Age of Apocalypse timeline, Wolverine, a member of the X-Men, is married to which female?",
+      "options": [
+        "Storm",
+        "Polaris",
+        "Jean Grey",
+        "Jubilee"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6029/5952134274_25152c15cf_b.jpg",
+      "imageAttribution": "\"Storm\" by raffaelesergi1977 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the Calvin and Hobbes comics, Hobbes is constantly sneaking up on Calvin and pouncing on him when he doesnt expect it.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the Homestar Runner cartoon, Strong Bad and Strong Sad co-author the Teen Girl Squad comic.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the Internet cartoon Homestar Runner, Strong Bad works with Homestar and The Cheat at an unnamed tech company, but what is his dream job?",
+      "options": [
+        "universal make-out helper for hot girls",
+        "2nd 2nd assistant space whale scrubber",
+        "death-defying juggling trapeze artist",
+        "supreme ultralord of the international gazebo"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Internet-problems.svg",
+      "imageAttribution": "الطنطاوي / Wikimedia Commons (CC BY 4.0)"
+    }
+  ],
+  "subcategory": "Entertainment",
+  "theme": "Entertainment"
+}

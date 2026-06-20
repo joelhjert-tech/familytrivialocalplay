@@ -1,0 +1,658 @@
+{
+  "id": "otq-for-kids-009",
+  "title": "For Kids — Pack 9",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Kids",
+  "questions": [
+    {
+      "question": "The first time Harry Potter encounters a little girl outside the room of requirement, she drops a bottle of what?",
+      "options": [
+        "Water",
+        "Dittany",
+        "Draught of Living Death",
+        "Toadspawn"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Toads_in_amplexus_with_strings_of_toadspawn.jpg",
+      "imageAttribution": "\"Toads in amplexus with strings of toadspawn\" by Ian Alexander is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "The lion that the children meet in the end of the movie The Lion, the Witch and the Wardrobeis called Aslan.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "The name of Harry Potters owl is Fawkes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "The opposite of major is minor.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "The opposite of open is closed.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "The path in which electricity travels is called an electric circuit.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "The reciprocal of 3/4 is 1 1/3.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "The show Blues Clues featured 2 different hosts during its run. What were their names?",
+      "options": [
+        "Stan and Stu",
+        "Steve and Joe",
+        "Larry and Jake",
+        "Jack and Jim"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Owner_The_Steve%2C_Joe_And_Steve_Syndicate.svg",
+      "imageAttribution": "JockeyColours / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "The show Dora the Explorer features a little girl who goes on all sorts of adventures with her friend, Tico the Dog.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "The three fairies in the animated film Sleeping Beauty decide to conceal Aurora in a cabin in the woods until her 16th birthday passes, but before the fairies take Aurora to the woods, what does the King do to stop the curse?",
+      "options": [
+        "locks Aurora in a tower",
+        "tries to have another witch remove the curse",
+        "commands all spinning wheels be destroyed",
+        "kills Maleficent"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2561/3774689077_5ec26b6f04_b.jpg",
+      "imageAttribution": "\"Sleeping beauty\" by Kain Kalju is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The witch in Hansel and Gretel was probably raised in this part of the world.",
+      "options": [
+        "England",
+        "Italy",
+        "Eastern Europe",
+        "The Middle East"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Eastern-Europe-map.svg",
+      "imageAttribution": "\"Eastern-Europe-map\" by CrazyPhunk is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The word effect is used as what part of speech in the following sentence?  Will lack of sleep have an effect on your performance at work?",
+      "options": [
+        "noun",
+        "adjective",
+        "adverb",
+        "verb"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "There are 4 basic conditions needed to produce an echo.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "There are three digits in this number. The first digit (of the hundreds) is 8. Divide it by two, that is your second digit, divide the result again by two, that is your third digit. What is the number?",
+      "options": [
+        "284",
+        "824",
+        "428",
+        "842"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "There comes a point when Peter, Susan, Edmund, and Lucy Pevensie are no longer allowed to visit Narnia because they are too old. So the lion calls their young cousin back to Narnia together with Jill, a fellow student of his. This happens in which book of The Chronicles of Narnia series?",
+      "options": [
+        "The Last Battle",
+        "Prince Caspian",
+        "The Voyage of the Dawn Treader",
+        "The Silver Chair"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/32/88791610_3891c722ed_m.jpg",
+      "imageAttribution": "\"Silver Chair Card\" by *ejk* is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "There were all types of enchantments guarding the Sorcerers Stone. Which teacher put the flying keys there to protect it in the first Harry Potter book?",
+      "options": [
+        "Professor Snape",
+        "Professor Sprout",
+        "Professor Quirrell",
+        "Professor Flitwick"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7125/6865912614_ed981b8066_b.jpg",
+      "imageAttribution": "\"Harry Potter studio tour: Professor Flitwick costume\" by Rev Stan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "These animals are long and slim. They creep. Most of them can go an entire year without eating at all!",
+      "options": [
+        "Snakes",
+        "Frogs",
+        "Fish",
+        "Eel"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/22/32689486_9c0666ca67_b.jpg",
+      "imageAttribution": "\"Robo-snakes\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "These animals live in the sea. They are very friendly to humans. Although they resemble fish, they will drown if kept underwater for too long.",
+      "options": [
+        "Mackerel",
+        "Dolphins",
+        "Salmon",
+        "Tuna fish"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3507/3952952164_f8514dfb75_b.jpg",
+      "imageAttribution": "\"Dolphins\" by ryn413 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This animal is similar to a mouse but it is bigger. It can give birth to more than 160 babies in a year.",
+      "options": [
+        "Cat",
+        "Anteater",
+        "Rat",
+        "Weasel"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/23/25189523_366dd3f7ef_b.jpg",
+      "imageAttribution": "\"Mama Rat\" by enlewof is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This animal lives in Africa. It has a really long neck and eats leaves. It produces almost no sounds.",
+      "options": [
+        "Giraffe",
+        "Elephant",
+        "Zebra",
+        "Camel"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Three_giraffes_01.jpg",
+      "imageAttribution": "Byrdyak / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This character is in a show with his two friends, Widget and Walden. He is yellow with a long, springy tail, and greets people by saying, Wow wow.",
+      "options": [
+        "Willard",
+        "Wanker",
+        "Hank",
+        "Wubbzy"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1364/982063715_2bf673d1e9.jpg",
+      "imageAttribution": "\"Wubbzy, unlit (2006)\" by oddharmonic is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This continent is where Canada, The United States of America, and Mexico are located.",
+      "options": [
+        "Europe",
+        "South America",
+        "North America",
+        "Africa"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/BK_North_America_%28orthographic_projection%29.png",
+      "imageAttribution": "\"BK North America (orthographic projection)\" by North_America_(orthographic_projection).svg: Heraldry derivative work: Jeremy (blah blah • I did it!) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This extraordinary strong, red-haired fictional character lives in Villa Villekula with a monkey, named Mr. Nilsson.",
+      "options": [
+        "Karlsson",
+        "Pippi",
+        "Ronia",
+        "Lucy Pevensie"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/194/497785582_9002e08abf.jpg",
+      "imageAttribution": "\"Kenny's Sambal Chilli Jam and Garlic Butter Grilled Pippies - before grilling\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This fictional character from the book Harry Potter and the Chamber of Secrets is a ghost ,who haunts the second floor girls lavatory at Hogwarts School for Witchcraft and Wizardry.",
+      "options": [
+        "Moaning Molly",
+        "Moaning Martha",
+        "Moaning Myrtle",
+        "Moaning Mary"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3323/3590703507_c8a98494b0_b.jpg",
+      "imageAttribution": "\"The Moaning Myrtles\" by pretendtious is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This fictional character suggests the name Dumbledores Army for the organization started by Harry, Hermione, and Ron in the book Harry Potter and the Order of the Phoenix.",
+      "options": [
+        "Luna Lovegood",
+        "Marietta Edgecombe",
+        "Cho Chang",
+        "Ginny Weasly"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "This fictional character, introduced in the book Harry Potter and the Chamber of Secrets, was teacher of the class called Defense Against the Dark Artsand five-time winner of Witch Weeklys Most Charming Smile Award.",
+      "options": [
+        "Lupin",
+        "Stan Shunpike",
+        "Gilderoy Lockhart",
+        "Rowling"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4131/5031954378_c63f61c192_b.jpg",
+      "imageAttribution": "\"Gilderoy Lockhart - Wizarding World of Harry Potter - Universal Studios - Islands of Adventure\" by hyku is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This flying machine was owned by Sirius Black and used by Hagrid in his first appearance on Privet Drive.",
+      "options": [
+        "Hydroplane",
+        "Motorcycle",
+        "Lamborghini",
+        "Hot air balloon"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Five_children_on_a_motorcycle.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This is Professor Umbridges middle name.",
+      "options": [
+        "Jane",
+        "Marie",
+        "Barbara",
+        "Mary"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jane_Addams_-_Bain_News_Service.jpg",
+      "imageAttribution": "Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This is a big and grey animal with wide ears and a trunk. It cannot hop.",
+      "options": [
+        "Elephant",
+        "Rabbit",
+        "Bear",
+        "Horse"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8362/8316352776_f1b5186b00_b.jpg",
+      "imageAttribution": "\"Elephant\" by Noveltyy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This is a fluffy dog. It has a black-black or purple tongue.",
+      "options": [
+        "Chow Chow",
+        "Pitbull",
+        "Hound",
+        "Setter"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8386/8573315697_3e552a73b3_b.jpg",
+      "imageAttribution": "\"Chow Chow\" by Prayitno / Thank you for (12 millions +) view is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This is a repulsive insect either black or brown. It can live a couple of weeks with its head cut off.",
+      "options": [
+        "Ant",
+        "Fly",
+        "Cockroach",
+        "Grasshopper"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Blatta_orientalis_-_Wilhelma_01.jpg",
+      "imageAttribution": "H. Zell / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This is word number 230 in the chapter Elf Tails in Harry Potter and the Half-Blood Prince.",
+      "options": [
+        "Anyone",
+        "Throat",
+        "Elf",
+        "Harry"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2274/1733201863_6a7be71401_b.jpg",
+      "imageAttribution": "\"I've got a horrible ulcer in my throat!\" by eyesnightclosed is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This ocean is bordered by North and South America on the west and Europe and Africa on the east.",
+      "options": [
+        "Indian",
+        "Atlantic",
+        "Arctic",
+        "Pacific"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1135/791711922_cc453daa4d.jpg",
+      "imageAttribution": "\"Atlantic Storm\" by Joe Thomissen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This person is Siriuss brother.",
+      "options": [
+        "Regulus",
+        "Tom",
+        "Ronald",
+        "Remus"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Goldcrest_1.jpg",
+      "imageAttribution": "Francis C. Franklin / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This potion from the Harry Potter books induces a deep dreamless sleep in the drinker.",
+      "options": [
+        "Sleeping Draught",
+        "Draught of Peace",
+        "Forgetfulness Potion",
+        "Calming Draught"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Robert_Smirke_-_Juliet_About_to_Take_her_Sleeping_Draught_-_B1977.14.3454_-_Yale_Center_for_British_Art.jpg",
+      "imageAttribution": "\"<div class='fn'> <div style='font-weight:bold;display:inline-block;'><div style='display:inline-block' dir='ltr' lang='en'><i>Juliet About to Take her Sleeping Draught <span class='mw-valign-text-top' typeof='mw:File/Frameless'><a href='https://www.wikidata.org/wiki/Q110210440#P1476' title='Edit this at Wikidata'><img alt='Edit this at Wikidata' src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png' decoding='async' width='10' height='10' class='mw-file-element' data-file-width='20' data-file-height='20'></a></span></i></div></div><div style='display: none;'>title QS:P1476,en:'Juliet About to Take her Sleeping Draught <span class='mw-valign-text-top' typeof='mw:File/Frameless'><a href='https://www.wikidata.org/wiki/Q110210440#P1476' title='Edit this at Wikidata'><img alt='Edit this at Wikidata' src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png' decoding='async' width='10' height='10' class='mw-file-element' data-file-width='20' data-file-height='20'></a></span>'</div> <div style='display: none;'>label QS:Len,'Juliet About to Take her Sleeping Draught <span class='mw-valign-text-top' typeof='mw:File/Frameless'><a href='https://www.wikidata.org/wiki/Q110210440#P1476' title='Edit this at Wikidata'><img alt='Edit this at Wikidata' src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png' decoding='async' width='10' height='10' class='mw-file-element' data-file-width='20' data-file-height='20'></a></span>'</div></div>\" by Robert Smirke is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "This potion is described by J.K. Rowling as so powerful that three drops would have you spilling your innermost secrets for the entire class to hear.",
+      "options": [
+        "Memory Potion",
+        "Veritaserum",
+        "Babbling Beverage",
+        "Polyjuice Potion"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1779/43181638725_d014f06a26_b.jpg",
+      "imageAttribution": "\"Veritaserum (VERI) Wallet\" by BeatingBetting is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This potion, mentioned in the Harry Potter books, allows the drinker to assume the appearance of another person.",
+      "options": [
+        "Befuddlement Draught",
+        "Swelling Solution",
+        "Skele-Gro",
+        "Polyjuice Potion"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51296750424_828d224109_b.jpg",
+      "imageAttribution": "\"76386 Hogwarts: Polyjuice Potion Mistake\" by Brickset is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This professor dislikes Harry Potter and unfairly punishes him while favouring Slytherin students.",
+      "options": [
+        "Professor Sprout",
+        "Professor Snape",
+        "Professor Dumbledore",
+        "Professor McGonagall"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4449/36810929334_619bf4ac2c_b.jpg",
+      "imageAttribution": "\"'No part of your body has permission to be in Hogsmeade' -Professor Snape October 5, 2017\" by James_Seattle is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This show centers around a young girl, who speaks English and Chinese, and teaches problem solving. Other characters featured on the show are the girls grandfather,  Ye Ye, and her friends Rintoo, Tolee, Hoho, and Lulu.",
+      "options": [
+        "Ni Hao, Kai-Lan",
+        "Ni Hao, Karen Chau",
+        "Ni Hao, Yeoh-La",
+        "Ni Hao, Shu-Shu"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Neues_Ni_hao%2C_Kai-lan_Logo.jpg",
+      "imageAttribution": "Nickelodeon / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This show features an active hero named Sportacus, who uses exercise and good nutrition to thwart the schemes of the slothful Robbie Rotten. Most of the characters in this show are puppets.",
+      "options": [
+        "Sleepy Town",
+        "Lazy Town",
+        "Active Town",
+        "Funky Town"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/LazytownLive.jpg",
+      "imageAttribution": "The original uploader was ChrisTheDude at English Wikipedia. / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This show features characters with offbeat names like Muno, Foofa, Brobee, Toodee, Plex, and DJ Lance.",
+      "options": [
+        "Yo Pinky Dinky!",
+        "Yo Diddle Diddle",
+        "Yo Mama Jama",
+        "Yo Gabba Gabba!"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8167/7657851900_8677ae19a4_b.jpg",
+      "imageAttribution": "\"Yo Gabba Gabba logo cloud hi resolution\" by Tate Nations is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This show follows Pablo the Penguin, Tyrone the Moose, Tasha the Hippopotamus, Austin the Kangaroo, and Uniqua on their imaginary adventures in the backyard.",
+      "options": [
+        "The Backyardamals",
+        "The Backyardigans",
+        "The Backyard Gang",
+        "The Backyard Band"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/The_Backyardigans_-_logo_%28Brazilian_Portuguese%29.png",
+      "imageAttribution": "Janice Burgess / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This was the password to the Griffindore Tower after Christmas break.",
+      "options": [
+        "abysmal",
+        "caput draconis",
+        "abstinence",
+        "abstraction"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4055/4719313275_d05a2e400c_b.jpg",
+      "imageAttribution": "\"griffindor\" by openfly is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This word is the 224th word of the chapter, titled The Midnight Duel in Harry Potter and the Sorcerers/Philosophers Stone.",
+      "options": [
+        "Snake",
+        "Filch",
+        "Malfoy",
+        "Everyone"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8487/8262056380_207e80efef_b.jpg",
+      "imageAttribution": "\"Everyone equal graphic\" by Department for Digital, Culture, Media and Sport is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This word is the 367th word of Hermiones Secret in Harry Potter and the Prisoner of Azkaban.",
+      "options": [
+        "It",
+        "The",
+        "By",
+        "Hermione"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Satellite_image_of_Belarus_in_December_2002.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This young boy started off in his cousin Dora the Explorers show, but soon received his own show. He is an animal rescuer, along with his sister, Alicia.",
+      "options": [
+        "Marco",
+        "Diego",
+        "Juan",
+        "Luis"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3401/3526237724_eff000d997.jpg",
+      "imageAttribution": "\"FUERTE DE SAN DIEGO\" by LALO VAZQUEZ is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Tom Riddle worked for Florrish and Blott after he left Hogwarts.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Two words can be brought together as a compound word.  They can be written together (one way), written as one word (hairstylist) or written with a hyphen (forty-two).  Which of the following sentences is a correct usage of a hyphen?",
+      "options": [
+        "Josh could only go one-way.",
+        "The cherries were chocolate-covered.",
+        "Edgar Allen Poe is well-known.",
+        "Josh was driving down a one-way street."
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Ursula, one of the characters in the Disney movie The Little Mermaid, is a cecaelia sea witch.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Was Albus Dumbledores sister named Areida?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "For Kids",
+  "theme": "For Kids"
+}

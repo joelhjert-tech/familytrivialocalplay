@@ -1,0 +1,702 @@
+{
+  "id": "otq-geography-013",
+  "title": "Geography — Pack 13",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "What is the official language spoken on the territory of Spain?",
+      "options": [
+        "All of these",
+        "Spanish and Galician",
+        "Spanish and Basque",
+        "Spanish"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Spanish_Civil_War_-_Mass_grave_-_Est%C3%A9par%2C_Burgos.jpg",
+      "imageAttribution": "Mario Modesto Mata / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the official language that is spoken in North Korea?",
+      "options": [
+        "All of these",
+        "Russian",
+        "Korean",
+        "Japanese"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3582/3291699016_f703892c6f_b.jpg",
+      "imageAttribution": "\"Korean Learning\" by samiq is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the official name of Luxembourg?",
+      "options": [
+        "The Peoples Republic of Luxembourg",
+        "Grand Duchy of Luxembourg",
+        "The Luxembourg Democratic Republic",
+        "The Kingdom of Luxembourg"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Emblem_of_the_Army_of_the_Grand-Duchy_of_Luxembourg.png",
+      "imageAttribution": "\"Emblem of the Army of the Grand-Duchy of Luxembourg\" by Armée du Grand-Duché de Luxembourg is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the old name of the country of Madagascar?",
+      "options": [
+        "Rhodesia",
+        "Mozambique",
+        "Malaysia",
+        "Malagasy Republic"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Seal_of_the_Malagasy_Republic.svg",
+      "imageAttribution": "\"Seal of the Malagasy Republic\" by Thommy is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "What is the popular Norwegian delicacy called Smalahove made from?",
+      "options": [
+        "Pork intestines",
+        "Fish liver",
+        "Chicken popes nose",
+        "Lamb head"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4092/5031582716_7f80e6ccc7_b.jpg",
+      "imageAttribution": "\"roasted lamb's head\" by fishermansdaughter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the popular name of the artificial island in Tokyo Bay, whose name is Yume No Shima in Japanese?",
+      "options": [
+        "Dream Island",
+        "Water Lilly",
+        "Wind Island",
+        "Sun Island"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Battle_for_Dream_Island_%28logo%29.svg",
+      "imageAttribution": "Cary and Michael Huang / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the predominant form of Christianity in Norway?",
+      "options": [
+        "Anglicanism",
+        "Eastern Orthodox Christianity",
+        "Roman Catholicism",
+        "Protestantism"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3054/2844362458_59455483ab_b.jpg",
+      "imageAttribution": "\"protestantism set in stone - farmhouses of læsø island, denmark\" by seier+seier is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the predominant religion in Luxembourg?",
+      "options": [
+        "Islam",
+        "Orthodox Catholic",
+        "Protestant",
+        "Roman Catholic"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3549/3830799150_eae59a77d9_b.jpg",
+      "imageAttribution": "\"B_15B College Hill - Prospect Terrace (1867) - 75 Congdon Street - St. John's Roman Catholic Church (1871) (Federal Hill) – 352 Atwells Avenue (at Sutton Street) Left of Center in the Distance - Arch with Roger Williams Statue (1939) on Right - Looking We\" by CthulhuWho1 (Will Hart) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the prevailing religion in Sweden?",
+      "options": [
+        "Lutheranism",
+        "Eastern Orthodoxy",
+        "Protestantism",
+        "Roman Catholicism"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Lutheran_church_in_Boian_%28Bonnesdorf%29.jpg",
+      "imageAttribution": "Pudelek / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the shape of the Italian Peninsula?",
+      "options": [
+        "Skull",
+        "Boot",
+        "Dog",
+        "Hand"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1043/1447521121_94a34fec32_b.jpg",
+      "imageAttribution": "\"Army boots\" by liftarn is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the state animal of Colorado and the symbol of Rocky Mountain National Park?",
+      "options": [
+        "Mustang",
+        "Big Horned Sheep",
+        "White Tailed Deer",
+        "Buffalo"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3905/15073124636_523cbca9a2_b.jpg",
+      "imageAttribution": "\"Big Horn Sheep Cliffwalking\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the state fish of Colorado?",
+      "options": [
+        "Rainbow Trout",
+        "Greenback Cutthroat Trout",
+        "Walleye",
+        "Salmon"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7318/11404854596_ed3953ecea_b.jpg",
+      "imageAttribution": "\"Volunteers Guy Turrenne and Scott Kemp, FWS Fish Biologist Chris Kennedy, and National Park Service employee Molly conduct electrofishing survey on greenback cutthroat trout population on the Big Thompson River within Rocky Mountain National Park.\" by USFWS Mountain Prairie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the state motto of Colorado?",
+      "options": [
+        "Nothing Without the Deity",
+        "The people rule",
+        "God enriches",
+        "We Dare Defend Our Rights"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/The_Modern_Deity_%28IA_moderndeity00malc%29.pdf",
+      "imageAttribution": "Malcolm, Thomas Walker / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the state sport of Maryland?",
+      "options": [
+        "Steeplechase",
+        "Jousting",
+        "Lacrosse",
+        "Horse racing"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Joust%2C_from_Thournier%2C_Kampff_unnd_Ritterspiel%2C_1550.svg",
+      "imageAttribution": "AnonymousUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the title of the national anthem of Madagascar, written by Norbert Raharisoa and composed by Rahajason?",
+      "options": [
+        "Dear Motherland",
+        "Blessed Island",
+        "Oh, Our Beloved Fatherland",
+        "Rise, Oh, Rise"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the title of the national anthem of Norway?",
+      "options": [
+        "Glory, Glory",
+        "Oh, Amazing Land",
+        "The Way North",
+        "Yes, We Love This Country"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4578/26516442349_fb587c144a_b.jpg",
+      "imageAttribution": "\"Remembrance Day\" by DaPuglet is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the title of the national anthem of Spain?",
+      "options": [
+        "My Precious Kingdom",
+        "God Save Spain",
+        "Proud Spain",
+        "The Royal March"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/96/256694184_2358a35178_b.jpg",
+      "imageAttribution": "\"Royal marching band, Kunglinga Slottet (royal palace), Gamla Stan, Stockholm 2\" by tuey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the title of the national anthem of Switzerland?",
+      "options": [
+        "Swiss Vow",
+        "Swiss Song",
+        "Swiss Anthem",
+        "Swiss Psalm"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg",
+      "imageAttribution": "Giles Laurent / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the title of the national anthem of the Italian Republic?",
+      "options": [
+        "The Italian Anthem",
+        "The Song of the Italians",
+        "Italia, Land of Glory",
+        "Italian Dream"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8741/16867188022_44a618a66d.jpg",
+      "imageAttribution": "\"Love Songs From The Italian Baroque Ensemble Aurora Classico\" by iClassicalCom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the unofficial national motto of Switzerland?",
+      "options": [
+        "Progress ans prosperity",
+        "In God we trust",
+        "One for all, all for one",
+        "Higher and stronger"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Church_of_All_Saints%2C_Odiham_1.JPG",
+      "imageAttribution": "Lewis Hulbert / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What island is shared by Indonesia and the nation of East Timor?",
+      "options": [
+        "Timor",
+        "New Guinea",
+        "Borneo",
+        "Flores"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Timor_island2.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What island is shared by the nations of Indonesia and Papua New Guinea?",
+      "options": [
+        "Bougainville",
+        "New Guinea",
+        "Timor",
+        "Borneo"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Indonesia_Maluku-Western_New_Guinea_location_map.svg",
+      "imageAttribution": "\"Indonesia Maluku-Western New Guinea location map\" by NordNordWest is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/de/deed.en/. (BY-SA)"
+    },
+    {
+      "question": "What island, located in the North Pacific Ocean, is also known as the Big Island?",
+      "options": [
+        "Cuba",
+        "Haiti",
+        "Hawaii",
+        "Maui"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4037/4272952887_b628af5646_b.jpg",
+      "imageAttribution": "\"Hawaii - Group\" by Drregor is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What islands are knows as “The beautiful garland in the Indian Ocean”?",
+      "options": [
+        "Aeolian Islands",
+        "Pontine Islands",
+        "Flegrean Islands",
+        "Maldives Islands"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/135/320658391_5fef38334b_b.jpg",
+      "imageAttribution": "\"Maldives island reflection in sea\" by Mark Hodson Photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of agreement is the Schengen Agreement?",
+      "options": [
+        "It is a visionary chapter about a further EU enlargement.",
+        "It allows EU citizens to travel without passports within the EU borders.",
+        "It regulates the relationships with non-EU countries, especially Russia.",
+        "It introduced a common currency - the Euro."
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "What kind of traditional ritual is the Famadihana, practiced by the Malagasy people in Madagascar?",
+      "options": [
+        "Circumcision",
+        "Introducing boys into manhood by tattooing and scarring them",
+        "Turning of the dead",
+        "Animal sacrifice"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/44/114378916_3c936c23bc_b.jpg",
+      "imageAttribution": "\"turn me on dead man at jackalope\" by charlie llewellin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What language is adopted as official for the territory of Switzerland?",
+      "options": [
+        "German",
+        "Italian",
+        "French",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What languages are spoken in Luxembourg?",
+      "options": [
+        "All of these",
+        "German",
+        "French",
+        "Luxembourgish"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What large mountain range is located entirely within the territory of Italy?",
+      "options": [
+        "Alps",
+        "Andes",
+        "Apennines",
+        "Carpathians"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Apennines.jpg",
+      "imageAttribution": "\"Apennines\" by M. Gålfalk, G. Olofsson, and H.-G. Florén; SIRCA camera is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What legendary American frontiersman commanded a major fort in Colorado?",
+      "options": [
+        "Daniel Boone",
+        "Kit Carson",
+        "Wild Bill Cody",
+        "Jim Bowie"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4513/36686596313_0a49c2e0bb_b.jpg",
+      "imageAttribution": "\"Kit Carson Scout, 1969\" by Archives Branch, USMC History Division is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What major geographical feature is located at 23.5 degrees North latitude?",
+      "options": [
+        "The Equator",
+        "The Arctic Circle",
+        "The Tropic of Capricorn",
+        "The Tropic of Cancer"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/World_map_with_tropic_of_cancer.svg",
+      "imageAttribution": "\"World map with tropic of cancer\" by WikiLaurent is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What motto do North Carolina license plates carry?",
+      "options": [
+        "The Old North State",
+        "First In Flight",
+        "Nothing Finer",
+        "Tarheel State"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3821/9631706311_0cb32a93f1_b.jpg",
+      "imageAttribution": "\"Drone First Test Flight\" by Richard Unten is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What mountain covers about 65% of the territory of Switzerland?",
+      "options": [
+        "the Apennines",
+        "the Andes",
+        "Ararat",
+        "the Alps"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Malojapass_B%C3%B6hringer_2018.jpg",
+      "imageAttribution": "Feel free to use my photos, but please mention me as the author and if you want send me a  message. or (rufre@lenz-nenning.at) / Wikimedia Commons (CC BY-SA 3.0 at)"
+    },
+    {
+      "question": "What nationality was Junko Tabei - the first woman to reach the peak of Mount Everest?",
+      "options": [
+        "Japanese",
+        "Chinese",
+        "Indian",
+        "Nepalese"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2156/2310076764_2b19495418_b.jpg",
+      "imageAttribution": "\"Seafood and Tofu Don - Uchiwa Japanese Cuisine\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What nationality was mathematician and surveyor Radhanath Sikdar, who was the first person to measure the height of Everest?",
+      "options": [
+        "Bengali-Indian",
+        "Chinese",
+        "Pakistani",
+        "Tibetan"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Boron_dala%2C_Boron_dala_is_an_element_for_traditional_Bengali_Indian_wedding_rituals_of_welcoming_or_blessing_the_groom.jpg",
+      "imageAttribution": "\"Boron dala, Boron dala is an element for traditional Bengali Indian wedding rituals of welcoming or blessing the groom\" by AnkitaaDeb is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What nickname has been given to the U.S. state of Oregon?",
+      "options": [
+        "All of these",
+        "Marmot State",
+        "Beaver State",
+        "Otter State"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Little_Beaver_State_Park_-_Dam.jpg",
+      "imageAttribution": "\"Little Beaver State Park - Dam\" by Brian M. Powell (user Bitmapped on en.wikipedia) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What nickname has been given to the U.S. state of Rhode Island?",
+      "options": [
+        "Ocean State",
+        "Marine State",
+        "Island State",
+        "All of these"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Rhode_Island_2003_Ocean_State_license_plate_512.jpg",
+      "imageAttribution": "\"Rhode Island 2003 Ocean State license plate 512\" by Ericci8996 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What ocean fish migrates from the Pacific Ocean to the Columbia River to spawn at the end of their life cycles?",
+      "options": [
+        "Steelhead salmon (Rainbow trout)",
+        "All of these",
+        "Coho salmon",
+        "Chinook salmon"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What other name is commonly used to refer to the Colorado River in North America?",
+      "options": [
+        "Black River",
+        "Yellow River",
+        "Blue River",
+        "Red River"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3290/3010231147_94b3bbe8ba_b.jpg",
+      "imageAttribution": "\"Plan of the Settlement on Red River as it was June 1816 (1820)\" by Manitoba Historical Maps is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What phrase means I love you in Russian?",
+      "options": [
+        "Eu te amo",
+        "Ya lyublyu tebya",
+        "Te iu besc",
+        "Volim te"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "What popular tourist destination stands at the foot of the Maritime Alps?",
+      "options": [
+        "Monte Carlo",
+        "Verona",
+        "Vatican City",
+        "Lisbon"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7200/6873302012_206290f191_b.jpg",
+      "imageAttribution": "\"View of Monte Carlo, Monaco\" by Artur Staszewski is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What port on the Atlantic Ocean is the capital and largest city of Guinea.",
+      "options": [
+        "Baku",
+        "Dhaka",
+        "Conakry",
+        "Bujumbura"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Un_aper%C3%A7u_de_la_ville_de_conakry.jpg",
+      "imageAttribution": "\"Un aperçu de la ville de conakry\" by Alpha hmd is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What portion of the Earth’s surface do oceans cover?",
+      "options": [
+        "More than two thirds",
+        "One third",
+        "Half of it",
+        "One fourth"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5072/5837032522_c0a0371c5b_b.jpg",
+      "imageAttribution": "\"Third Quarter\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What river flows through ten European countries and is the longest in the European Union?",
+      "options": [
+        "Rhine",
+        "Dnieper",
+        "Danube",
+        "Elbe"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Danube_in_Ritopek%2C_Serbia.jpg",
+      "imageAttribution": "Lošmi / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What river flows through the central part of the French capital, Paris?",
+      "options": [
+        "Seine",
+        "Loire",
+        "Charente",
+        "Rhine"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Seine_Pont_Royal_Louvre_Paris.jpg",
+      "imageAttribution": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract. / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What river in North America provides food for the largest wintering Bald Eagle population in the continental United States?",
+      "options": [
+        "Fraser",
+        "Skeena",
+        "St. Lawrence",
+        "Skagit River"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Skagit_River_8685.JPG",
+      "imageAttribution": "Walter Siegmund (talk) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What river is considered the longest river on the planet?",
+      "options": [
+        "The Nile",
+        "The Tigris",
+        "The Mississippi",
+        "The Amazon"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3954/15504926800_94d3c7bffc_b.jpg",
+      "imageAttribution": "\"Murchison Falls, Nile River, Uganda\" by Rod Waddington is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What river named after a mythological figure is the longest river of Great Britain?",
+      "options": [
+        "Trent",
+        "Great Ouse",
+        "Thames",
+        "Severn"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8644/16724606241_8575379b09_b.jpg",
+      "imageAttribution": "\"RAF A400M Atlas 'City of Bristol' Over the Severn Bridge\" by Defence Images is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What river rises in the northwestern Czech Republic, flows through Germany and into the North Sea?",
+      "options": [
+        "Elbe",
+        "Viskan",
+        "Morava",
+        "Oste"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4764/38797075970_7c3e47592b_b.jpg",
+      "imageAttribution": "\"Elbe + Paddle-Wheeler (zoom)\" by marcostetter is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What river that flows through Spain and Portugal is the longest river on the Iberian Peninsula?",
+      "options": [
+        "Guadiana",
+        "Duero",
+        "Guadalquivir",
+        "Tagus"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Geography",
+  "theme": "Geography"
+}

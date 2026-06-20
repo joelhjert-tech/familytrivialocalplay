@@ -1,0 +1,580 @@
+{
+  "id": "otq-animals-005",
+  "title": "Animals — Pack 5",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "Cockroaches belong to the order Blattaria. What is the meaning of the Latin word blatta?",
+      "options": [
+        "Cockroach",
+        "Annoying",
+        "Fast",
+        "Pest"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Blatta_orientalis_-_Wilhelma_01.jpg",
+      "imageAttribution": "H. Zell / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Crocodiles like to stay motionless in water and wait for the perfect time to strike. These powerful prehistoric creatures annually give what estimated number of fatalities?",
+      "options": [
+        "1000-1500",
+        "50-100",
+        "100-200",
+        "600-800"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ronald_Reagan_with_cowboy_hat_12-0071M_edit.jpg",
+      "imageAttribution": "Michael Evans / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Crocodiles sex is determined by the temperature of their nest.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Despite sharks’ bad reputation thanks to movies out of 300 species of sharks only this much are known to have attacked and killed a man.",
+      "options": [
+        "4",
+        "10",
+        "2",
+        "11"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Despite the myth that Chihuahuas were descendants of the royal dog of the Aztecs, it is also believed that Spanish trade merchants brought Chihuahuas to which of these countries?",
+      "options": [
+        "Venezuela",
+        "United States",
+        "Brazil",
+        "Mexico"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8147/7176065195_0c814342a8_b.jpg",
+      "imageAttribution": "\"World Naked Bike Ride (Mexico City) 59\" by Carl Campbell is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Devilfish, a large species of ray, also called manta, was named such due to which of these characteristic features?",
+      "options": [
+        "Its pointed tail",
+        "Two pointed lobes on each side of the head",
+        "Its hunting habits",
+        "Extended, winglike fins"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/On_the_functions_of_the_cerebrum-_the_occipital_lobes_%28IA_onfunctionsofcer00franiala%29.pdf",
+      "imageAttribution": "Franz, Shepherd Ivory, 1874-1933\nLafora, Gonzalo R. (Gonzalo Rodríguez), 1887-1971 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Did all Indian tribes of North America eat turkeys or consider them to be edible?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did some trilobites filter-feed as a means of obtaining food?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did the Stegosaurus have more bones in its tail than any other Jurassic Dinosaur?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Dinosaurs lived during which geologic era?",
+      "options": [
+        "Cretazoic",
+        "Protozoic",
+        "Holozoic",
+        "Mesozoic"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/The_Mesozoic_at_the_NMNH%2C_Bulgaria.jpg",
+      "imageAttribution": "Motekov / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Dinosaurs once roamed Colorado and Wyoming.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Do Giant Pandas hibernate?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Do adult jellyfish reproduce asexually?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Do all frogs live their whole life in water?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Do foxes hibernate in winter?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Do frogs have gills?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Do polar bears live in Antarctica?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Do vampire bats ever roost alone?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Do white lions exsist in the wild?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Do wolves have a social structure?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Dogs sweat through their skin, like humans.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Dolphins are considered some of the most intelligent animals on the planet. How are they classified according to their diet?",
+      "options": [
+        "They are specialized eaters.",
+        "They are carnivores.",
+        "They are herbivores.",
+        "They are omnivores."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2425/3789542952_737b6f8c54_b.jpg",
+      "imageAttribution": "\"Lily and the Carnivorous Carpet\" by Giles Watson's poetry and prose is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Dolphins are only found in the ocean.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Due to the presence of a specific protein in the blood plasma octopuses have this unusual blood color.",
+      "options": [
+        "Blue",
+        "Black",
+        "Bright green",
+        "Fluorescent pink"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2775/4177103525_865a276fb7.jpg",
+      "imageAttribution": "\"blue water texture\" by ErrorTribune is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "During what geological time period did the ammonites evolve?",
+      "options": [
+        "The Devonian period",
+        "The Silurian period",
+        "The Triassic period",
+        "The Carboniferous period"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Dechenella_fossil_from_the_Devonian_period%2C_Iran.jpg",
+      "imageAttribution": "\"Dechenella fossil from the Devonian period, Iran\" by Amir Ali Iranshahi 3 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Echidnas can swim.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Elephants always give birth to twins.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Elephants express joy by spinning in circles, trumpeting, roaring, screaming, urinating, and flapping their ears. In which of these cases will an elephant not act this way?",
+      "options": [
+        "when meeting a friend (elephant or human)",
+        "when playing games",
+        "after the death of an elderly elephant",
+        "after the birth of a new baby elephant"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Inch_tape.jpg",
+      "imageAttribution": "MJCdetroit at English Wikipedia / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Elephants intertwine their trunks with the trunks of other elephants, much like a handshake. What does an elephant not do with its trunk?",
+      "options": [
+        "caress a baby elephant",
+        "drink through it like through a straw",
+        "place food in their mouth",
+        "grab enemies and fling them away"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4038/4548610892_1b8c629494_b.jpg",
+      "imageAttribution": "\"What I got to do to make you love me?\" by VanessaO is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Elephants sometimes have stillborn births, but are not bothered by the loss since the baby was never alive.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Elephants spend 16 hours a day collecting and eating food, an average of 400 lbs of food a day. But their bodies do not digest 100% of the food. How much of the food does the elephants body digest?",
+      "options": [
+        "40%",
+        "80%",
+        "60%",
+        "20%"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Female Komodo Dragons can lay eggs without any contact with males.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Female Tomato Frogs are larger than male Tomato Frogs.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Female lions hunt in a group.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Female mantes (the plural for mantis) are larger than males.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Finish this old phrase: When you call a dog, he comes right over to you. When you call a cat, she________________.",
+      "options": [
+        "climbs the curtains",
+        "takes a message",
+        "thinks its dinner time",
+        "runs away from you"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/When_Johnny_Comes_Marching_Home%2C_1898.oga",
+      "imageAttribution": "Singer:John TerrellRecord Producer:Emile BerlinerComposers:Louis Lambert &amp; Patrick Gilmore / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Fireflies are known for their ability to produce light of this color.",
+      "options": [
+        "Yellow",
+        "All of these",
+        "Pale red",
+        "Green"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "For their size hippos are pretty fast runners and are much faster than humans.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "For which of these animals is the following description true: The gestation period lasts 35–58 days. Smaller species have 5-6 babies, and larger species - 3-4 babies. The young are born blind.",
+      "options": [
+        "Hedgehog",
+        "Lizard",
+        "Fox",
+        "Rabbit"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Erinaceus_europaeus_%28Linnaeus%2C_1758%29.jpg",
+      "imageAttribution": "Michael Gäbler / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Fossil records have shown a species of giant penguin that once stood 4 feet high.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Frogs can breathe underwater.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Geckos have immovable eyelids and cant blink. How do they keep their eyes clean?",
+      "options": [
+        "A tiny insect lives under their eyelids and cleans their eyes.",
+        "They lick their own eyes.",
+        "They dip their eyes in water.",
+        "They cover their eyes with their toes."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/The_Lick_Astronomical_Department_of_the_University_of_California_%28IA_lickastronomical00shin%29.pdf",
+      "imageAttribution": "Shinn, Milicent Washburn, 1858-1940 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Generally, how many times in an interval of 5 hours do lions mate?",
+      "options": [
+        "1",
+        "5",
+        "20",
+        "10"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Giant Pandas eat oranges and bananas.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Giant squids, for long believed to be mythical creatures, are a type of deep-ocean dwelling squid that can grow to a tremendous size. The giant squid also holds the record for the largest organ, in which of these bodily systems?",
+      "options": [
+        "Digestive system",
+        "Visual system",
+        "Auditory system",
+        "Reproductive system"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Human_visual_pathway.svg",
+      "imageAttribution": "Miquel Perello Nieto / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Giraffes need less sleep than nearly every other animal.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Giraffes sometimes use their extremely long blue tongues for this purpose.",
+      "options": [
+        "Cleaning insects from their face",
+        "Stealing eggs from birds nests",
+        "Playing games with other giraffes",
+        "All of these"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2939/14490437529_c02e668257_b.jpg",
+      "imageAttribution": "\"Orthonevra nitida engravers eye, face, pg county, md_2014-07-16-20.44.03 ZS PMax\" by Sam Droege is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Giraffes were once thought to be a cross between a camel and a leopard.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Goldfish are good parents. They nurse and protect their young until they grow up enough to defend themselves.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Goldfish can die from overeating.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

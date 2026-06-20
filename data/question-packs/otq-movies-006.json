@@ -1,0 +1,684 @@
+{
+  "id": "otq-movies-006",
+  "title": "Movies — Pack 6",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "What year was the movie Return of the Magnificent Seven released?",
+      "options": [
+        "1960",
+        "1966",
+        "1964",
+        "1965"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Ernest Borgnine played General Worden in this 1967 hit military movie.",
+      "options": [
+        "The Wild Bunch",
+        "The Dirty Dozen II",
+        "The Dirty Dozen",
+        "Bad Day At Black Rock"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Dirty_Dozen_Races_18K_%26_6K%2C_London_South%2C_September_2014_IMG_2578_%2815411382356%29.jpg",
+      "imageAttribution": "Funk Dooby from Kent, UK / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "In Son of Godzilla (1967) the Big Guy has an offspring who looks nothing like him; in fact, his son is cute and cuddly.  What is the name of Godzillas son?",
+      "options": [
+        "Gyaos",
+        "Jet Jaguar",
+        "Sonzilla",
+        "Minya"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Flag_of_Minya_Governorate.jpg",
+      "imageAttribution": "\"Flag of Minya Governorate\" by Faris knight is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In what 1967 movie did the pretty half of the duo announce as an introduction We rob banks?",
+      "options": [
+        "Frankie and Johnny",
+        "Harold and Maude",
+        "Bonnie and Clyde",
+        "Tango and Cash"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Bonnie_and_Clyde_fooling_around_Getty_514872400.jpg",
+      "imageAttribution": "Probably Buck Barrow, Clyde's brother. Published by the Joplin Globe, on Thursday, April 12, 1934, page 7. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In what structure are S.P.E.C.T.R.E.s headquarters located, in the 1967 movie, You Only Live Twice?",
+      "options": [
+        "Volcano",
+        "Pyramid",
+        "Monastery",
+        "Buddhist Temple"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7184/6785906060_8d214500fe_b.jpg",
+      "imageAttribution": "\"Volcano\" by dmsumon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year and season did the boys lives change forever in the movie Sleepers?",
+      "options": [
+        "Summer 1967",
+        "Fall 1968",
+        "Summer 1968",
+        "Fall 1967"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Lurens%27_summer_theatre_1967_%28JOKA%C3%96N3A_D11-3%29.tif",
+      "imageAttribution": "Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "In what year was the movie The Graduate released?",
+      "options": [
+        "1970",
+        "1969",
+        "1967",
+        "1971"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "James Bond is first to discover that which of these is Biofelds goal in the 1967 movie, You Only Live Twice?",
+      "options": [
+        "Cause a US - Soviet war",
+        "Halt the Japanese space program",
+        "Build missile launch site",
+        "Take control of  world economy"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7087/6878340202_13acaf3fed_b.jpg",
+      "imageAttribution": "\"Soviet WWII Fighter Aircraft Lavochkin La-5. 1942. Советский истребитель Лавочкина Ла-5.\" by Peer.Gynt is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This 1967 Roman Polanski film has been produced as a musical called  Dance of the Vampires.",
+      "options": [
+        "The Fearless Vampire Killers",
+        "Blood for Dracula",
+        "Repulsion",
+        "Blood and Roses"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5051/5456627700_a6e7dc5230_b.jpg",
+      "imageAttribution": "\"Project 365 Day 49: Fearless Vampire Killers\" by Peter O'Connor aka anemoneprojectors is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This 1967 comedy, which may be the Top Ten American movie with the lowest profile and one of the lowest budgets, starred a newcomer named Dustin Hoffman.",
+      "options": [
+        "The Graduate",
+        "Kramer Vs. Kramer",
+        "Tootsie",
+        "Marathon Man"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/La_Verne_United_Methodist_Church_%28featured_in_last_scene_of_The_Graduate%29.jpg",
+      "imageAttribution": "Christopher Eugene Lee / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This 1967 film starred Dustin Hoffman who asked the question: Mrs. Robinson, youre trying to seduce me. Arent you?.",
+      "options": [
+        "The Graduate",
+        "John and Mary",
+        "All the Presidents Men",
+        "Kramer vs. Kramer"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/La_Verne_United_Methodist_Church_%28featured_in_last_scene_of_The_Graduate%29.jpg",
+      "imageAttribution": "Christopher Eugene Lee / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What Academy Award-winning actor starred in the 1967 comedy movie The Graduate?",
+      "options": [
+        "Robert De Niro",
+        "All of these",
+        "Jack Nicholson",
+        "Dustin Hoffman"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Dustin_Hoffman_Quartet_avp_2013_2.jpg",
+      "imageAttribution": "Georges Biard / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What British James Bond ally, portrayed by actor Charles Gray, confirms Bonds suspicions about the involvement of an unknown organization, in the 1967 movie, You Only Live Twice?",
+      "options": [
+        "Blackwell",
+        "Palmer",
+        "Henderson",
+        "Toombs"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5231/7439145706_4c3c871f92_b.jpg",
+      "imageAttribution": "\"Angela Bishop, Florence Henderson\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What actress portrayed Bonnie Parker in the 1967 crime movie Bonnie and Clyde?",
+      "options": [
+        "Faye Dunaway",
+        "Diane Keaton",
+        "Jane Fonda",
+        "Meryl Streep"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/70/210604441_a3e122790c_b.jpg",
+      "imageAttribution": "\"Faye Dunaway and me\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What happens to Bonnie and Clyde at the end of the 1967 movie Bonnie and Clyde?",
+      "options": [
+        "They get married.",
+        "They get killed.",
+        "They manage to escape once again.",
+        "They get arrested."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4293/35214677023_d0e3271c49_b.jpg",
+      "imageAttribution": "\"I hope I dont get killed\" by Johnny Silvercloud is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of Dustin Hoffmans character in the 1967 movie The Graduate?",
+      "options": [
+        "Joseph Robinson",
+        "Carl Smith",
+        "Benjamin Braddock",
+        "Carter Robinson"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3291/2368563118_3772f03c6d_b.jpg",
+      "imageAttribution": "\"Smooth\" by Brett Jordan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the last name of Benjamin and his family in the 1967 movie The Graduate?",
+      "options": [
+        "Braddock",
+        "Bradley",
+        "Hoffman",
+        "Robinson"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3783/10446228633_b46f28d067_b.jpg",
+      "imageAttribution": "\"Liverpool Lime Street Station - bronze statues - Ken Dodd and Bessie Braddock MP\" by ell brown is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What year did the war film The Dirty Dozen hit the big screen?",
+      "options": [
+        "1968",
+        "1969",
+        "none of these",
+        "1967"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Charles Bronson, Claudia Cardinale and Henry Fonda starred in this western movie from 1968.",
+      "options": [
+        "Once Upon a Time in the West",
+        "Butch Cassidy and the Sundance Kid",
+        "The Man Who Shot Liberty Valance",
+        "The Treasure of the Sierra Madre"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/425/19249525889_7b99e32f87_b.jpg",
+      "imageAttribution": "\"2015-07-04 once upon a time in the west\" by Robert Couse-Baker is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "He played a tough judge in the Clint Eastwood flick Hangem High in 1968. He was also the businessman with the store of weapons in Stephen Kings Maximum Overdrive.",
+      "options": [
+        "Wally Cox",
+        "Richard Crenna",
+        "Pat Hingle",
+        "Dan Haggerty"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Claudia_Bryar-Pat_Hingle_in_The_Ballad_of_Andy_Crocker.jpg",
+      "imageAttribution": "\"Claudia Bryar-Pat Hingle in The Ballad of Andy Crocker\" by American TV movie screenshot (Spelling-Thomas Prod.) is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "How many Mel Brooks films, released in the period 1968-1995, were recast into Broadway musicals?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many films did Mel Brooks write and direct from 1968 to 1995?",
+      "options": [
+        "7",
+        "11",
+        "15",
+        "19"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In this 1968 film Maurice Evans portrays Dr. Zaius who thinks all humans must be exterminated.",
+      "options": [
+        "Casino Royale",
+        "Planet of the Apes",
+        "2001: A Space Odyssey",
+        "Goldfinger"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4218/35553248690_cb151a7e0d_b.jpg",
+      "imageAttribution": "\"War for the Planet of the Apes Review!\" by AntMan3001 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the difference between Felix and Oscar from the 1968 movie The Odd Couple?",
+      "options": [
+        "Oscar loves animals, and Felix loves hunting.",
+        "Felix is a playboy, and Oscar is very shy.",
+        "Oscar is wealthy, and Felix is dirt-poor.",
+        "Felix is a neatfreak, and Oscar is a pig."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of the paradisal land under the sea in the 1968 animated film Yellow Submarine?",
+      "options": [
+        "Pepperland",
+        "Paperland",
+        "Beatland",
+        "Merryland"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4038/4450224806_8d5d7cf69d_b.jpg",
+      "imageAttribution": "\"Casey in Pepperland\" by Tyler Merbler is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of food does Rosemary Woodhouse crave while she is pregnant with Satans child in the 1968 movie Rosemarys Baby?",
+      "options": [
+        "Raw meat",
+        "Human flesh",
+        "Cat meat",
+        "Lizard meat"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3109/4558690694_014902bc07_b.jpg",
+      "imageAttribution": "\"Raw Meat\" by Conanil is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the original title considered by director Stanley Kubrick for his 1968 movie 2001: A Space Odyssey, the greatest science fiction movie according to the American Film Institute?",
+      "options": [
+        "Space Mission",
+        "A Man and His Galaxy",
+        "Journey Beyond the Stars",
+        "Deep Space"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3022/2399136646_96fcae763c.jpg",
+      "imageAttribution": "\"beyond the dunes, jaisalmer\" by nevil zaveri (thank you for 20+M views:) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these quotes is from the 1968 science fiction movie Planet of the Apes?",
+      "options": [
+        "Take your stinking paws off me, you damned dirty ape!",
+        "Dont look at me like that, with those horrible black eyes, like dolls eyes!",
+        "I believe something smells here... I think thats you.",
+        "All of these"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who played Captain Lansen in the 1968 movie The Lost Continent?",
+      "options": [
+        "Ben Carruthers",
+        "Norman Eshley",
+        "Eric Porter",
+        "James Cossins"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/231/500128888_ee672c1e84_b.jpg",
+      "imageAttribution": "\"Eric, Porter, and Nancy\" by kimberlykv is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year was the movie The Wild Bunch released?",
+      "options": [
+        "1967",
+        "1971",
+        "1969",
+        "1968"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The Maysles Brothers captured on the film  Gimme Shelter   what many wrote was  the end of the  Woodstock Nation.  On December 6, 1969, the Rolling Stones played a free concert at the Altamont Speedway.  Unfortunately, the Hells Angels were asked to be in charge of security.  What song were the Stones singing when Meredith Hunter was stabbed and kicked to death by the Hells Angels?",
+      "options": [
+        "Sympathy for the Devil",
+        "Brown Sugar",
+        "Under My Thumb",
+        "Jumpin Jack Flash"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Rolling_Stones_audience_song_voting_options%2C_London_22_May_2018_%2842291976622%29.jpg",
+      "imageAttribution": "Raph_PH / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "This Academy Award-winning author and screenwriter is best known for his 1969 novel about the Mafia which he later co-adapted into a film directed by Francis Ford Coppola",
+      "options": [
+        "James Ellroy",
+        "Salvatore Quasimodo",
+        "Mario Puzo",
+        "Tony Ardizzone"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Bert_Fields_and_Mario_Puzo.jpg",
+      "imageAttribution": "\"Bert Fields and Mario Puzo\" by Heart Times Coffee Cup Studios is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What year did the movie Guns of the Magnificent Seven hit the screen?",
+      "options": [
+        "1968",
+        "1967",
+        "1969",
+        "1966"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What year was Butch Cassidy and the Sundance Kid released?",
+      "options": [
+        "1970",
+        "1967",
+        "1969",
+        "1968"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who portrays Ernst Stavro Blofeld in the 1969 movie On Her Majestys Secret Service?",
+      "options": [
+        "John Gielgud",
+        "Lorne Greene",
+        "Telly Savalas",
+        "Peter Graves"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7183/6938903355_bd98b22d91_b.jpg",
+      "imageAttribution": "\"1986 Bob Hope Classic, Telly Savalas\" by inkknife_2000 (11.5 million views) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "One can wonder where this actress and singer puts so many awards: she has won 4 Emmys, 9 Grammys, 2 Oscars and one Tony. Her 1970 Tony was given to her for being Star of the Decade. Lainie Kazan was her stand-in for “Funny Girl. Who is this American legend?",
+      "options": [
+        "Liza Minelli",
+        "Judy Garland",
+        "Eartha Kitt",
+        "Barbra Streisand"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/74/210266217_594d727360.jpg",
+      "imageAttribution": "\"Barbra Streisand\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1970 movie was honored with an Academy Award for Best Picture at the 43rd Academy Awards in 1971?",
+      "options": [
+        "Patton",
+        "Five Easy Pieces",
+        "Love Story",
+        "Airport"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/American_World_War_II_senior_military_officials%2C_1945.JPEG",
+      "imageAttribution": "Army; part of the collection of the Office of War Information / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What type of professionals does the 1970 comedy movie MASH describe?",
+      "options": [
+        "Doctors",
+        "Dancers",
+        "Cooks",
+        "Baseball players"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Typhoid_inoculation2.jpg",
+      "imageAttribution": "John Vachon(w) for the United States Farm Security Administration(w) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "He began as a top notch still photographer, specializing in  black and white  photojournalism. He is best known for his photo essays for Life magazine and for his 1971 film Shaft.",
+      "options": [
+        "Spike Jonze",
+        "Lee Grant",
+        "Spike Lee",
+        "Gordon Parks"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Gordon_Parks_-_American_Gothic.jpg",
+      "imageAttribution": "Gordon Parks / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In Godzilla vs. Hedorah (1971), a socially conscious entry in the series, what ecological problem was addressed by the storyline?",
+      "options": [
+        "Nuclear Power Accidents",
+        "Strip Mining",
+        "Deforestation",
+        "Pollution"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Pollution_in_the_Himalayas.jpg",
+      "imageAttribution": "Nirojsedhai / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In what way does Harold fake his death in the 1971 romantic comedy movie Harold and Maude?",
+      "options": [
+        "He slits his throat.",
+        "All of these",
+        "He drowns himself.",
+        "He hangs himself."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Sylvester Stallone made an appearance in this 1971 comedy movie directed by Woody Allen.",
+      "options": [
+        "Play It Again, Sam",
+        "Annie Hall",
+        "Whats Up, Tiger Lily?",
+        "Bananas"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Cavendish_banana_from_Maracaibo.jpg",
+      "imageAttribution": "Wilfredor / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "The horror movie Dr. Jekyll  Sister Hyde was released in 1971.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "This 1971 film is based on the novel I Am Legend by Richard Matheson.",
+      "options": [
+        "The Omega Man",
+        "Daughters of Darkness",
+        "Rabid",
+        "The Last Man on Earth"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3129/2385163179_a2d2c6e888.jpg",
+      "imageAttribution": "\"Omega Man\" by Damian Gadal is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 1971 film was the winner of the Pest Picture Oscar at the 44th Academy Award ceremony in 1972.",
+      "options": [
+        "The French Connection",
+        "The Last Picture Show",
+        "Fiddler on the Roof",
+        "Nicholas and Alexandra"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2414/1807011109_22647ae461_b.jpg",
+      "imageAttribution": "\"the French connection\" by e³°°° is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This movie, which tells the story of a black private detective, was released in 1971 and starred Richard Roundtree, Moses Gunn and Christopher St. John.",
+      "options": [
+        "Numbers",
+        "Seven",
+        "Shaft",
+        "Shafts Big Score"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/162/413565429_21b2f092d2_b.jpg",
+      "imageAttribution": "\"Feeling rather shafted\" by Soon. is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who directed the 1971 science fiction movie A Clockwork Orange, which voted the fourth best science fiction movie by the American Film Institute?",
+      "options": [
+        "Ridley Scott",
+        "Stanley Kubrick",
+        "Steven Spielberg",
+        "Martin Scorsese"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3020/3075592257_e8d39d15f0_b.jpg",
+      "imageAttribution": "\"Stanley Kubrick: Lingerie model smoking in an office, Chicago, 1949\" by trialsanderrors is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Although the movie My Girl was set in the summer of 1972, it was released in this year.",
+      "options": [
+        "1993",
+        "1990",
+        "1991",
+        "1992"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How does Vito Corleone die in the 1972 gangster movie The Godfather?",
+      "options": [
+        "He dies of a heart attack.",
+        "In an accident",
+        "He is killed.",
+        "He commits suicide."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2183/2329185243_aaa312b07c_b.jpg",
+      "imageAttribution": "\"Church of Sweden\" by Kathleen Tyler Conklin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Im gonna make him an offer he cant refuse is a quote from the 1972 movie The Godfather. What actor delivered the line?",
+      "options": [
+        "Robert De Niro",
+        "Marlon Brando",
+        "Robert Duvall",
+        "Al Pacino"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2145/1547763844_50fb9b0fba_b.jpg",
+      "imageAttribution": "\"Marlon Brando\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

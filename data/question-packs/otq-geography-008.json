@@ -1,0 +1,680 @@
+{
+  "id": "otq-geography-008",
+  "title": "Geography — Pack 8",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "The island of New Guinea was named after the country of Guinea. Which is Guinea located?",
+      "options": [
+        "Africa",
+        "In the Pacific Ocean",
+        "South America",
+        "Asia"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5515/10677199886_146792d40f_b.jpg",
+      "imageAttribution": "\"Satellite Captures Eclipse Passing Over Africa\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The island of Sebatik, located east of Borneo, is shared by Indonesia and what other nation?",
+      "options": [
+        "The Philippines",
+        "Singapore",
+        "Malaysia",
+        "Brunei"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3231/12979767424_f34fc10886_b.jpg",
+      "imageAttribution": "\"Personal Portrait | Malaysia | Mar 2014\" by Johnragai-Moment Catcher is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The islands of the Pacific are collectively termed Oceania. Oceania is divided into several sub-groupings. In which of these is New Guinea located?",
+      "options": [
+        "Polynesia",
+        "None of these",
+        "Melanesia",
+        "Micronesia"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Order_of_the_Star_of_Melanesia.png",
+      "imageAttribution": "\"Order of the Star of Melanesia\" by EricSerge is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The largest city in what US state hosts Summerfest, or The Worlds Largest Music Festival?",
+      "options": [
+        "New Jersey",
+        "Wisconsin",
+        "Kentucky",
+        "Maryland"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49066851898_917e050e57_b.jpg",
+      "imageAttribution": "\"20171002 20 Beloit, Wisconsin\" by davidwilson1949 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The largest natural karst crater on Earth - Ramon Crater, with a length of 40 km (25 miles) and width of 2 to 10 km (1.5 to 6 miles), is situated in the heart of this Middle East desert.",
+      "options": [
+        "Kyzyl Kum",
+        "Negev desert",
+        "Judean Desert",
+        "Mojave desert"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Israel-2013-Aerial_00-Negev-Makhtesh_Ramon.jpg",
+      "imageAttribution": "Godot13 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The locals of Nepal call the highest mount in the world - Mount Everest -  Sagarmatha. What is the meaning of this name in Sanskrit?",
+      "options": [
+        "Holy Mountain",
+        "Ice Zone",
+        "Leader Among the Others",
+        "Head of the Sky"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4633/39372806532_805a1ff683_b.jpg",
+      "imageAttribution": "\"Botanical fireworks! Arizona thistle, Cirsium arizonicum var. arizonicum, flowering head in the sky\" by Jim Morefield is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The longest river in Europe is Volga. But do you know which is the second longest one? It flows through several major European cities, such as Ulm, Vienna, Bratislava, Budapest and Belgrade. The river empties in the Black Sea on the terrirories of Romania and Ukraine.",
+      "options": [
+        "Don",
+        "Dniepr",
+        "Danube",
+        "Emba"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Danube_in_Ritopek%2C_Serbia.jpg",
+      "imageAttribution": "Lošmi / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "The name of this US state means flat water and is derived from the name of the Platte River that flows through the state.",
+      "options": [
+        "Montana",
+        "Nebraska",
+        "Utah",
+        "Oklahoma"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48004915551_d02f64d061_b.jpg",
+      "imageAttribution": "\"20170821 091 Swede's Bar, Paxton, Nebraska\" by davidwilson1949 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The name of this US state means great river and its symbol is the magnolia tree.",
+      "options": [
+        "Missouri",
+        "Massachusetts",
+        "Mississippi",
+        "Minnesota"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Rolling_Fork%2C_Mississippi_tornado_disaster_area_on_April_12%2C_2023_-_20230412-USDA-RD-MS-LSC-_-_27.jpg",
+      "imageAttribution": "USDAgov / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The name of this volcano, located on the Alaska Peninsula, means new eruption.",
+      "options": [
+        "Newatsa",
+        "Mount Rainier",
+        "Novarupta",
+        "Mount Hood"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5261/5638319996_3b13f4251c_b.jpg",
+      "imageAttribution": "\"Novarupta / Katmai Area\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The name of which American state means red people in the Choctaw language?",
+      "options": [
+        "Ohio",
+        "Oklahoma",
+        "North Dakota",
+        "Oregon"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Greetings_from_Oklahoma%2C_the_Sooner_State_-_Large_Letter_Postcard_%2814444360595%29.jpg",
+      "imageAttribution": "Steve Shook from Moscow, Idaho, USA / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "The name of which US state means large creek in the Seneca language?",
+      "options": [
+        "Idaho",
+        "Ohio",
+        "Texas",
+        "Wisconsin"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52454258533_9197ebd464_b.jpg",
+      "imageAttribution": "\"Ohio State Highway Patrol Chevrolet Tahoe\" by Seluryar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The name “Holland” is equivalent to the name the Netherlands.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The names of three large rivers flowing into the Black Sea begin with a letter D. Danube, the largest of the three, flows through ten European countries and enters the Black Sea in Romania. The other two end their flow in this country.",
+      "options": [
+        "Bulgaria",
+        "Turkey",
+        "Ukraine",
+        "Russia"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/%D0%9D%D0%B0%D0%B9%D0%BA%D1%80%D0%B0%D1%89%D1%96_%D0%BC%D0%B8%D1%82%D1%96_%D0%B6%D0%B8%D1%82%D1%82%D1%8F.jpg",
+      "imageAttribution": "Misha Reme / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The national motto of the Republic of Botswana is Pula. What does this mean in English?",
+      "options": [
+        "Rain",
+        "Strength",
+        "Wisdom",
+        "Sunshine"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8330/8102240427_80d3e71512_b.jpg",
+      "imageAttribution": "\"Rain\" by Heliophiliac, sentimental, nostalgic. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The national motto of the Republic of the Fiji Islands is Rerevaka na Kalou ka Doka na Tui. What does this mean?",
+      "options": [
+        "Fear God and honor the Queen",
+        "God bless our beautiful motherland",
+        "We kneel before you, blessed land",
+        "Hard work comes before prosperity"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Pasifae_toro_vilanova_geltru_78fotoestudio.jpg",
+      "imageAttribution": "\"Pasifae toro vilanova geltru 78fotoestudio\" by 78fotoestudio is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "The national motto of this Arabic country is God is the greatest.",
+      "options": [
+        "Morocco",
+        "Iran",
+        "Syria",
+        "Iraq"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "The national motto of this South American country is Libertad o muerte, Spanish for Liberty or Death.",
+      "options": [
+        "Peru",
+        "Uruguay",
+        "Argentina",
+        "Brazil"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4014/4376519756_3f64e7826f_b.jpg",
+      "imageAttribution": "\"House in Cabo Polonio, Uruguay\" by iAudioguide is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The national motto of what country is A Mari Usque Ad Mare, meaning From Sea to Sea in Latin?",
+      "options": [
+        "Jamaica",
+        "Spain",
+        "Canada",
+        "Haiti"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2110/13156906733_27e2f04f8b_b.jpg",
+      "imageAttribution": "\"Canada\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The national motto of what country is Peace at Home, Peace in the World?",
+      "options": [
+        "Afghanistan",
+        "Somalia",
+        "Nigeria",
+        "Turkey"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2924/14253434103_abe3a44f8d_b.jpg",
+      "imageAttribution": "\"What's in My Bag? Two weeks in Turkey\" by brewbooks is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The national motto of what island country is Ever Conscious of God We Aspire, Build and Advance as One People?",
+      "options": [
+        "Grenada",
+        "New Zealand",
+        "Papua New Guinea",
+        "Micronesia"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2335/2226573871_962bc6bc07_m.jpg",
+      "imageAttribution": "\"Grenada Before Hurricane Ivan\" by Mangrove Mike is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The nickname Queen State has been given to this U.S. state.",
+      "options": [
+        "West Virginia",
+        "Virginia",
+        "All of these",
+        "Maryland"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Flag_of_Maryland.svg",
+      "imageAttribution": "Michael Wheeler / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The official motto of this state in the Pacific Northwest of the United States comes from Chinook Jargon.",
+      "options": [
+        "Wisconsin",
+        "Washington",
+        "Pennsylvania",
+        "New York"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1660/25087548742_123af34854_b.jpg",
+      "imageAttribution": "\"Washington\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The ore and coal rich region of Silesia (pol.: Ślask, ger.: Schliesien, cz.: Slezsko) was ruled by Germans, Poles, Czechs and Austrians. To which country does it mostly belong today?",
+      "options": [
+        "Slovakia",
+        "Germany",
+        "Poland",
+        "Czech Republic"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5552/14231860348_95d2994579_b.jpg",
+      "imageAttribution": "\"Gdynia - Poland\" by altotemi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The region of Pomerania (ger.: Pomern, pol.: Pomorze) is located in north Germany and Poland. Which river divides the region into two parts?",
+      "options": [
+        "Vistula",
+        "Danube",
+        "Elbe",
+        "Oder (Odra)"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4011/4442321059_71eea21d5c_b.jpg",
+      "imageAttribution": "\"Orange sunset in Wroclaw\" by Yadis.pl is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The rivers - the Tajo, the Ebro, the Duero, and the Guadiana, are located in this country.",
+      "options": [
+        "Columbia",
+        "Portugal",
+        "Spain",
+        "Brazil"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Palacio_Real_de_Olite%2C_Navarra%2C_Espa%C3%B1a%2C_2015-01-06%2C_DD_07-09_HDR.JPG",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The slogan Sub Umbra Floreo, or Under the Shade I Flourish is the national motto of what Central American country?",
+      "options": [
+        "Costa Rica",
+        "Belize",
+        "Guatemala",
+        "Nicaragua"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2094/2213566977_965f12cb2c_b.jpg",
+      "imageAttribution": "\"Belize-0938 - Collared Aracari Toucan\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The smallest monkey on earth is found in the Philippines.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The southern region of what US state is known as Little Egypt?",
+      "options": [
+        "Virginia",
+        "Illinois",
+        "Ohio",
+        "Maryland"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51616208730_cf49e8f913_b.jpg",
+      "imageAttribution": "\"Chicago Illinois - Retro Parking Night Neon Sign - Park\" by Onasill - Bill Badzo - 149 Million Views - Thank Y is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "The state drink of this US state is milk, its state bird is the Western Meadowlark, its state flower is the Wild Prairie Rose, and its state slogan is Legendary.",
+      "options": [
+        "North Dakota",
+        "South Dakota",
+        "North Carolina",
+        "South Carolina"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Flag-map_of_North_Dakota.svg",
+      "imageAttribution": "\"Flag-map of North Dakota\" by Darwinek is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The state of Louisiana is bordered by the Gulf of Mexico on the south and three states. Which state does NOT border Louisiana?",
+      "options": [
+        "Oklahoma",
+        "Texas",
+        "Arkansas",
+        "Mississippi"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Greetings_from_Oklahoma%2C_the_Sooner_State_-_Large_Letter_Postcard_%2814444360595%29.jpg",
+      "imageAttribution": "Steve Shook from Moscow, Idaho, USA / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "The state with the largest area in the lower 48 is?",
+      "options": [
+        "California",
+        "Texas",
+        "Montana",
+        "Arizona"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/University_of_North_Texas_September_2015_40_%28pedestrian_bridge%29.jpg",
+      "imageAttribution": "Michael Barera / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The summit ridge of Mount Everest marks the border between which two Asian countries?",
+      "options": [
+        "India and China",
+        "Nepal and India",
+        "China and Georgia",
+        "China and Nepal"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/The_Friendship_Bridge_connecting_China_with_Nepal_cropped.jpg",
+      "imageAttribution": "\"File:The Friendship Bridge connecting China with Nepal cropped.jpg\" by Felix Dance is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The tallest mountain peak in the US is Mount McKinley. This is the second tallest.",
+      "options": [
+        "Mount Saint Elias",
+        "Glacier Peak",
+        "Mount Washington",
+        "Gannett Peak"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Mt_Saint_Elias%2C_South_Central_Alaska.jpg",
+      "imageAttribution": "Mr. David Sinson, NOAA, Office of Coast Survey / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The temperature at the North Pole is higher than the temperature at the South Pole.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The term Death Zone refers to what altitude?",
+      "options": [
+        "above 8,100 m",
+        "above 8,000 m",
+        "above 7,900 m",
+        "above 7,500 m"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4141/4902928244_da15fa5b8c_b.jpg",
+      "imageAttribution": "\"death zone\" by Matthias Rhomberg is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The term death zone refers to high altitudes, where the amount of oxygen cannot sustain human life and altitude acclimatization becomes impossible.  While this definition still applies, mount Everests death zone is significantly more difficult to survive.  Why?",
+      "options": [
+        "Visibility is decreased due to constant snowstorms",
+        "Extremely low temperatures result in quick freezing of body parts",
+        "High wind velocity causes deadly avalanches",
+        "Polar bears pose a serious threat to climbers"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "The tiny island of Märket / Märketin in the Baltic Sea is shared by these two nations.",
+      "options": [
+        "Sweden and Denmark",
+        "Finland and Estonia",
+        "Finland and Russia",
+        "Finland and Sweden"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7227/27018234786_68f221b6b5_b.jpg",
+      "imageAttribution": "\"The Flags of Finland, Norway, Sweden, Denmark, and Iceland Are on Display at a Working Luncheon Secretary Kerry Hosted in Honor of Nordic Leaders\" by US Department of State is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "The valleys of the Yellow River and the Pearl River are two of the seven main national valleys in this country.",
+      "options": [
+        "Burma",
+        "China",
+        "Thailand",
+        "India"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3275/2930064710_9b521bc06d.jpg",
+      "imageAttribution": "\"China - Great Wall\" by iNathan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The volcanoes - Akan, Aso, Mount Fuji and Rausu are located in this country.",
+      "options": [
+        "Japan",
+        "Malaysia",
+        "North Korea",
+        "Indonesia"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7428/11509008454_6f3d7f000b_b.jpg",
+      "imageAttribution": "\"Tokyo, Japan\" by Atif Johari is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The west half of the island of New Guinea is part of Indonesia, which comprises how many islands?",
+      "options": [
+        "4",
+        "8,407",
+        "17,508",
+        "247,542"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "The word volcano comes from the name of the Roman god of fire, Vulcan. Who is the analogue of Vulcan in Greek mythology?",
+      "options": [
+        "Hephaestus",
+        "Helios",
+        "Hermes",
+        "Zeus"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2615/3966345985_e8102c1342_b.jpg",
+      "imageAttribution": "\"Temple of Hephaestus (Theseion), Athens, Greece\" by Tilemahos Efthimiadis is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The word ‘ocean’ is of Greek origin.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "There is a city in Oklahoma called Moon.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "There is a town in Oklahoma called IXL.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "These islands were the original spice islands, which have drawn traders from all over the world for thousands of years, and were a major factor in causing the European age of exploration, as explorers set out to find the fabled East Indies.",
+      "options": [
+        "Ternate, Tidore and Banda",
+        "Timor, Flores and Sumba",
+        "Celebes and New Guinea",
+        "Sumatra and Borneo"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/COLLECTIE_TROPENMUSEUM_Het_Museum_Kedaton_voormalige_paleis_van_de_sultan_van_Ternate_TMnr_10016840.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "These knee-breeches made of leather are a traditional Bavarian garment.",
+      "options": [
+        "Kilt",
+        "Lederhosen",
+        "Kisen",
+        "Wrestlers"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8422/7876574418_5313a2039d_b.jpg",
+      "imageAttribution": "\"Lederhosen\" by louiscrusoe is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This African desert, famous for its enormous sand dunes, is considered the oldest desert in the world, having endured its current arid conditions for at least 80 million years.",
+      "options": [
+        "Libyan Desert",
+        "Kalahari Desert",
+        "Namib Desert",
+        "Kara Kum Desert"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3617/3398311871_a0306916ee_b.jpg",
+      "imageAttribution": "\"Namib Desert Deadvlei\" by sntgmdm is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This Australian desert of nearly 600,000 square kilometres is famous for its spectacular land and rock formations, such as Uluru and Kata Tjuta, its estimated 1,100 parallel dunes running north-south, and the fresh water lake, Rainbow Valley.",
+      "options": [
+        "Tanami Desert",
+        "Simpson Desert",
+        "Great Victoria Desert",
+        "Great Sandy Desert"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2416/1918688483_5517f80d43_b.jpg",
+      "imageAttribution": "\"Simpson Desert\" by tensaibuta is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This European Union member was once known for huge migration of its people, mainly to the US and UK. Nowadays, however, it attracts many immigrants from new EU members.",
+      "options": [
+        "Spain",
+        "Ireland",
+        "Italy",
+        "Germany"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Ireland_%28MODIS%29.jpg",
+      "imageAttribution": "Jeff Schmaltz / Wikimedia Commons (Public domain)"
+    }
+  ],
+  "subcategory": "Geography",
+  "theme": "Geography"
+}

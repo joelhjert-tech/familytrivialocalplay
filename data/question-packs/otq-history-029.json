@@ -1,0 +1,696 @@
+{
+  "id": "otq-history-029",
+  "title": "History — Pack 29",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "History",
+  "questions": [
+    {
+      "question": "What was the connection between James I of England and James VI of Scotland?",
+      "options": [
+        "Their boyish fight at St Andrews University sparked a war that eventually led to the unification of Scotland and England.",
+        "They were the same person.",
+        "James I was the great-grandfather of James VI.",
+        "They were both illegitimate sons of Elisabeth I."
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/935/40635654095_f7dd906309.jpg",
+      "imageAttribution": "\"I thought they were the same person\" by Daily LOL Pics is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the connection between Mary Stuart (Queen of Scots) and Bloody Mary (Queen of England)?",
+      "options": [
+        "Mary Stuarts grandmother, Margaret Tudor, was an aunt of the English Mary.",
+        "They were the same person.",
+        "Bloody Mary had the Scottish Mary beheaded",
+        "They were both daughters of Henry VIII (but had different mothers)."
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the dividing line between North and South Korea after World War Two?",
+      "options": [
+        "the 17th parallel",
+        "the 49th parallel",
+        "There was never any dividing line established.",
+        "the 38th parallel"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Roque_Cinchado_und_Teide.jpg",
+      "imageAttribution": "Thomas Wolf, www.foto-tw.de / Wikimedia Commons (CC BY-SA 3.0 de)"
+    },
+    {
+      "question": "What was the first civilization to make use of the alphabet that is believed to be the ancestor of all modern alphabets?",
+      "options": [
+        "Indus Valley Civilization",
+        "Sumer",
+        "Arab",
+        "Phoenicia"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Phoenicia%2C_New_York_%2851170647472%29.jpg",
+      "imageAttribution": "ajay_suresh / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What was the first state to secede from the Union?",
+      "options": [
+        "Virginia",
+        "South Carolina",
+        "Georgia",
+        "North Carolina"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7034/6659657127_3dbbe82c23_b.jpg",
+      "imageAttribution": "\"South Carolina Sunset\" by pfarrell95 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the importance of the Allied victory at Remagen during WW2?",
+      "options": [
+        "The allies showed that they could co-operate in unison, despite the many nationalities.",
+        "The allies were able to force large number of German forces to surrender.",
+        "The allies managed to get bridgeheads over the Rhine river.",
+        "The allies got hold of the Industrial Ruhr area."
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the language of science in the ancient world?",
+      "options": [
+        "Sumerian",
+        "Egyptian",
+        "Latin",
+        "Greek"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Greek-language_areas_in_Europe_v3.png",
+      "imageAttribution": "Pikkupapupata / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What was the language of the Inca Empire, used by the Catholic Church to preach to Indians in the Andes area?",
+      "options": [
+        "Sepik-Ramu",
+        "Mairasi",
+        "Quechua",
+        "Amto-Musan"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Quechua_climbing_shoes.jpg",
+      "imageAttribution": "This photo was taken by Przemysław JahrAutorem zdjęcia jest Przemysław JahrWykorzystując zdjęcie proszę podać jako autora:Przemysław Jahr / Wikimedia Commons / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the last state to secede from the Union?",
+      "options": [
+        "Tennessee",
+        "Louisiana",
+        "Arkansas",
+        "Texas"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52333254469_a93af04942_b.jpg",
+      "imageAttribution": "\"Gatlinburg ,Tennessee. 2022\" by RG in TLV is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the most contested (captured, recaptured) town in the U.S. Civil War?",
+      "options": [
+        "Bethesda",
+        "Richmond",
+        "Winchester",
+        "Hampton Roads"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5576/14287903110_c572efd5f8_b.jpg",
+      "imageAttribution": "\"Winchester Cathedral, Interior, Hampshire\" by JackPeasePhotography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of Caligulas pet horse?",
+      "options": [
+        "Succubus",
+        "Alemmani",
+        "Incitatus",
+        "Equus"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2FpYzExNDkxNy1pbWFnZS5qcGc.jpg",
+      "imageAttribution": "\"Caligula Appointing His Horse Incitatus\" by artinstitutechicago is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What was the name of the ancient Greek wrestling school, which was later used  for delivering lectures and conducting intellectual conversations?",
+      "options": [
+        "bouleuterion",
+        "corycelum",
+        "gymnasium",
+        "palaestra"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51816668322_315848da53_b.jpg",
+      "imageAttribution": "\"Sunset at Greek theater of Taormina\" by radkuch.13 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the bomb dropped over Nagasaki during WW II?",
+      "options": [
+        "None of these",
+        "Fat Man",
+        "Small Head",
+        "Little Boy"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65/230842373_550d940450_b.jpg",
+      "imageAttribution": "\"fat man near parking lot\" by Rosino is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the famous market place in Athens?",
+      "options": [
+        "Acropolis",
+        "Agora",
+        "Academia",
+        "Lyceum"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4174/34702474465_65ca129088_b.jpg",
+      "imageAttribution": "\"Israel-05687 - Agora\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the first jet-powered fighter used in World War II?",
+      "options": [
+        "P-51",
+        "Hurricane",
+        "Me-262",
+        "MIG-3"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Messerschmitt_Me_262_Schwalbe_3d_drawing.svg",
+      "imageAttribution": "\"Messerschmitt Me 262 Schwalbe 3d drawing\" by Voytek S is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the organization of Central and Eastern European communist states, established as a counterweight against NATO?",
+      "options": [
+        "Warsaw Pact",
+        "Paris Treaties",
+        "Council of Mutual Economic Assistance",
+        "National Peoples Army"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/NATO_and_the_Warsaw_Pact_1973.svg",
+      "imageAttribution": "\"NATO and the Warsaw Pact 1973\" by Blank_map_of_Europe_1956-1990.svg: *Blank_map_of_Europe.svg: maix¿? derivative work: Alphathon /'æɫfə.θɒn/ (talk) derivative work: Alphathon /'æɫfə.θɒn/ (talk) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the tough Colonel who commanded the Hessian Garrison during the Battle of Trenton?",
+      "options": [
+        "Heinrich Bannerman",
+        "Ernst Von Klieg",
+        "Johann Rall",
+        "Karl Stern"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8492/8321299055_c616de14da_b.jpg",
+      "imageAttribution": "\"The Old Barracks\" by Rob Shenk is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the nickname of Tom Cruises character in Top Gun?",
+      "options": [
+        "Goose",
+        "Iceman",
+        "Maverick",
+        "Viper"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Maverick_%28Cedar_Point%29_08.jpg",
+      "imageAttribution": "Coasterman1234 at English Wikipedia / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What was the nickname of the Italian Royal Army officer who led military expeditions in Africa during World War II?",
+      "options": [
+        "the Killer of Libya",
+        "the Butcher of Ethiopia",
+        "the Murderer of Ethiopia",
+        "the Slaughterer of Libya"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/61/215288276_62c8651abb_b.jpg",
+      "imageAttribution": "\"Harar market (Ethiopia) 4\" by Ahron de Leeuw is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the objective of Operation Sea Lion?",
+      "options": [
+        "The conquest of Britain",
+        "Mining of the Norwegian coast to avoid German invasion",
+        "Cutting British supplies at sea",
+        "Commando raid on Dieppe to test Atlantic Wall defenses"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the only major city in the Pacific theater of operations in which there was major urban warfare between US and Japanese forces?",
+      "options": [
+        "Beijing",
+        "Port Moresby",
+        "Manila",
+        "Taipei"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7550/15856102019_dd7385ecee_b.jpg",
+      "imageAttribution": "\"Tondo, Manila\" by travel oriented is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the original height of the Great Pyramid?",
+      "options": [
+        "481 feet",
+        "565 feet",
+        "380 feet",
+        "600 feet"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3616/3328543032_17491f81f6.jpg",
+      "imageAttribution": "\"The Great Pyramid & Sphinx, Cairo, Egypt\" by RussellHarryLee is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the original meaning of the term samurai in Japanese language?",
+      "options": [
+        "Those who are sons of the warrior dragon",
+        "Those who listen to the wind whispering in the trees",
+        "Those who follow the way of the sword",
+        "Those who serve in close attendance to nobility"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Samurai%2C_Asian_Museum_in_Corfu.jpg",
+      "imageAttribution": "\"Samurai, Asian Museum in Corfu\" by Lia Sofianopoulou is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the predominating religion in the Achaemenid Empire, one of the first Persian empires?",
+      "options": [
+        "Rastafarianism",
+        "Zoroastrianism",
+        "Hinduism",
+        "Shamanism"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2051/1875955195_aafb30e8dc_b.jpg",
+      "imageAttribution": "\"zoroastrian temple, isfahan oct. 07\" by seier+seier is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the real name of General Stonewall Jackson?",
+      "options": [
+        "Robert Edward Jackson",
+        "Thomas Jonathan Jackson",
+        "Henry David Jackson",
+        "Nathan Bedford Jackson"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3831/10483158193_189b9e3664_b.jpg",
+      "imageAttribution": "\"Manassas: Thomas Jonathan Jackson & His Virginians Stood Like a Stone Wall on this Spot\" by Gary Lee Todd, Ph.D. is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What was the relationship between Attila and Bleda who ruled the Huns together until 445?",
+      "options": [
+        "They were not related",
+        "They were cousins",
+        "They were brothers",
+        "They were father and son"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Cheetah_Brothers_AdF.jpg",
+      "imageAttribution": "Arturo de Frias Marques / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What was the result of the Athenian invasion of Syracuse during the Peloponnesian War?",
+      "options": [
+        "The Athenians were defeated.",
+        "Syracuse was destroyed and Sparta later surrendered.",
+        "The Romans defeated both sides and took over Sicily.",
+        "Carthage invaded and controlled western Sicily."
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2226/1540641476_55e72f6fcc.jpg",
+      "imageAttribution": "\"spartan\" by jhey is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the scene of the last major battle of the Peloponnesian War?",
+      "options": [
+        "Actium",
+        "Epirus",
+        "Aegospotami",
+        "Salamis"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Battle_of_Aegospotami.png",
+      "imageAttribution": "\"File:Battle of Aegospotami.png\" by FlankerFF is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What were Washingtons passwords for the crossing of the Delaware River and the attack on Trenton?",
+      "options": [
+        "Victory and Liberty",
+        "Liberty or Death",
+        "Victory or Death",
+        "Let Us Roll"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4583/38519602951_28bfcfc4f8_b.jpg",
+      "imageAttribution": "\"Literary Devices 11 of 12 Symbolism (The wreath symbolising victory over death)\" by Clive Varley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What word refers to the hundreds of flat-roofed Egyptian tombs built round the Pyramids of Giza?",
+      "options": [
+        "Pyramidions",
+        "Mastabas",
+        "Ben-bens",
+        "Stelas"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1135/530293104_09f22cdf33_b.jpg",
+      "imageAttribution": "\"Saqqara Mastabas 164\" by kairoinfo4u is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When America grew more entrenched in Vietnam and struggled with racial and economic problems at home, many voters and politicians alike believed the space program should be abandoned altogether.  Some of Richard Nixons closest advisors however, convinced him that the shuttle should be built.  They gave this as an example of how a reusable space vehicle would be used, and Nixon liked it.",
+      "options": [
+        "The Shuttle would launch nuclear missiles from space",
+        "The Shuttle would captire Soviet satellites",
+        "The Shuttle would spy on enemies",
+        "The Shuttle would help build a space station"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "When James, brother of king Charles II, married Mary of Modena, who was Catholic, the English Parliament wanted James to do what?",
+      "options": [
+        "Renounce his rights to the English throne",
+        "Force her to become Anglican or Presbyterian",
+        "Divorce her",
+        "Abstain from having sex with his wife"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "When did Boniface III, the first Bishop of Rome, begin to bear the title Pope?",
+      "options": [
+        "599 AD",
+        "617 AD",
+        "601 AD",
+        "607 AD"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Zengid_Atabegs_of_Sinjar._Qutb_al-Din_Muhammad_bin_Zengi._1197-1219._Sinjar_mint._Dated_AH_607_%28AD_1210-1%29.jpg",
+      "imageAttribution": "\"Zengid Atabegs of Sinjar. Qutb al-Din Muhammad bin Zengi. 1197-1219. Sinjar mint. Dated AH 607 (AD 1210-1)\" by CNG Coins is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "When did a pandemic, known as the Plague of Justinian, afflict the Byzantine Empire?",
+      "options": [
+        "548-549 AD",
+        "527-528 AD",
+        "535-536 AD",
+        "541-542 AD"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/L%27ALn_541_accantonata_presso_la_stazione_di_Riposto.jpg",
+      "imageAttribution": "\"L'ALn 541 accantonata presso la stazione di Riposto\" by VincentLR is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "When did the Christianisation of Germanic tribes begin?",
+      "options": [
+        "in the 5th century",
+        "in the 4th century",
+        "in the 7th century",
+        "in the 6th century"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3351/4612781826_689fbe7bde_b.jpg",
+      "imageAttribution": "\"Christianisation\" by Groume is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When did the West Roman Empire cease to exist?",
+      "options": [
+        "506 AD",
+        "458 AD",
+        "413 AD",
+        "476 AD"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/2022_11_13_-_Map_West_Germanic_%E2%80%93_cc._476_CE_-_final.png",
+      "imageAttribution": "DownUnder36 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "When did the earth form?",
+      "options": [
+        "12 billion years ago",
+        "3.8 billion years ago",
+        "4.5 billion years ago",
+        "250 million years ago"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6186/6098963730_2d0c6c4357_b.jpg",
+      "imageAttribution": "\"The rich history of the Brahin Pallasite\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When did the great migration of the Slavs begin?",
+      "options": [
+        "in the 7th century",
+        "in the 9th century",
+        "in the 8th century",
+        "in the 10th century"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4031/4710401639_cfa009c54a_b.jpg",
+      "imageAttribution": "\"Alphonse Mucha - A71 Poster for The Slav Epic, 1928.\" by K.G.23 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "When was the first pull-on mens underwear invented ?",
+      "options": [
+        "Around 7th century",
+        "Around 18th century",
+        "Around 15th century",
+        "Around 13th century"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/020210812_141656_Quarrels_and_arrowheads_of_Eurasia%2C_around_13th_century%2C_Mymo%C5%84%2C_Trepcza%2C_Krosno.jpg",
+      "imageAttribution": "Silar / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Where did General Mark Wayne Clark die?",
+      "options": [
+        "Charleston, South Carolina, USA",
+        "London, England",
+        "Munich, Germany",
+        "Naples, Italy"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1967/43433772990_b36ca68747_b.jpg",
+      "imageAttribution": "\"Charleston, South Carolina, USA\" by pom'. is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where did General Shermans March to the Sea begin and end?",
+      "options": [
+        "Atlanta to Savannah",
+        "Richmond to Savannah",
+        "Richmond to New Orleans",
+        "Charlotte to Savannah"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7464/27354546732_968d99cd41_b.jpg",
+      "imageAttribution": "\"Georgia - Atlanta to Savannah\" by exit78 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Where did Joseph Goebbels, one of Hitlers closest associates, earned his PH.D.?",
+      "options": [
+        "University of Basel",
+        "Berlin University",
+        "Heidelberg University",
+        "University of Rostock"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52242877405_127bbae7f2_b.jpg",
+      "imageAttribution": "\"SC 335287 - Yanks at Heidelberg: Three Yanks stroll through the grounds of one of the newer Heidelberg University buildings,\" by Signal Corps Archive is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Where did Scotland unsuccessfully try to establish a colony?",
+      "options": [
+        "Uganda",
+        "Panama",
+        "Kiribati",
+        "Alaska"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8471/8113394466_7cce48de6a.jpg",
+      "imageAttribution": "\"Single Family Home For Sale Panama Panama Panama\" by International Real Estate Listings is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where did an FBI investigator argue futilely with his bosses a month before 9/11, by saying: Im trying to keep someone from taking a plane and crashing into the World Trade Center.?",
+      "options": [
+        "Riyadh, Saudi Arabia",
+        "Washington, DC",
+        "Minneapolis",
+        "Baghdad, Iraq"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Downtown_minneapolis_kansas_2009.jpg",
+      "imageAttribution": "shannonpatric17 / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Where did the D-Day invasion occur?",
+      "options": [
+        "Normandy",
+        "Cherbourg",
+        "Minsk",
+        "Warsaw"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Where did the biggest amphibious operation during WW2 take place?",
+      "options": [
+        "Italy",
+        "Okinawa",
+        "Normandy",
+        "Africa"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Where did the pilgrims aboard the Mayflower intend to settle?",
+      "options": [
+        "in Virginia",
+        "in Pennsylvania",
+        "in Ohio",
+        "in New York"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Low-end_EF3_damage_to_a_home_in_Virginia_Beach%2C_Virginia.jpg",
+      "imageAttribution": "National Weather Service / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Where do the oldest rocks on Earth come from?",
+      "options": [
+        "Narryer Gneiss Terrane",
+        "None of these",
+        "The Nuvvuagittuq greenstone belt",
+        "Acasta Gneiss"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5556/15060583445_ba89963a40_b.jpg",
+      "imageAttribution": "\"Garnet paragneiss (Nuvvuagittuq Greenstone Belt, Eoarchean, 4.28 Ga; western Ungava Peninsula, eastern side of Hudson Bay, Quebec, Canada)\" by James St. John is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where in Egypt are the Pyramids of Giza situated?",
+      "options": [
+        "In Abu Simbel, Southern Egypt",
+        "Near the Gulf of Aqaba",
+        "In the very heart of Egypt",
+        "On the outskirts of Cairo"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7132/7453759886_cb9570b1c5.jpg",
+      "imageAttribution": "\"The Giza Necropolis is an archaeological site on the Giza Plateau, on the outskirts of Cairo, Egypt. #landmark #cairo #egypt #landmarks #architecture #pyramids #giza\" by iTripleM is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where is the Field of Lost Shoes located?",
+      "options": [
+        "Lynchburg",
+        "McDowell",
+        "Kernstown",
+        "New Market"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/New_Market%2C_VA.JPG",
+      "imageAttribution": "Eixo at English Wikipedia / Wikimedia Commons (Public domain)"
+    }
+  ],
+  "subcategory": "History",
+  "theme": "History"
+}

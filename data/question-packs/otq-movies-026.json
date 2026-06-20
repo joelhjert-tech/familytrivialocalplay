@@ -1,0 +1,696 @@
+{
+  "id": "otq-movies-026",
+  "title": "Movies — Pack 26",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "In the 2006 movie Superman Returns, opening titles reveal that Superman has been absent from Earth for five years. Where was he during this period?",
+      "options": [
+        "His hometown",
+        "The Sun",
+        "Krypton",
+        "College"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Krypton-glow.jpg",
+      "imageAttribution": "\"Krypton-glow\" by Jurii is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "In the end of the 2006 movie The Break-Up, Gary and Brooke finally get back together.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In what area is Garys occupation on the 2006 movie The Break-Up?",
+      "options": [
+        "Show business",
+        "Tour guide business",
+        "Art",
+        "Law"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/The_business_guide%3B_or%2C_Safe_methods_of_business_%28IA_businessguideors00hansuoft%29.pdf",
+      "imageAttribution": "J. E. (Jeffrey E.) Hansford / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In which country is Richard’s wife Susan shot in the 2006 movie Babel?",
+      "options": [
+        "Morocco",
+        "Mexico",
+        "Egypt",
+        "Guatemala"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Morocco_Africa_Flickr_Rosino_December_2005_84514010_edited_by_Buchling.jpg",
+      "imageAttribution": "Rosa Cabecinhas and Alcino Cunha / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Its not necessary to posses a point to have a point. is a quote from what 2006 movie?",
+      "options": [
+        "Animal House",
+        "Casablanca",
+        "We Are Marshall",
+        "The Point"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Ulysses_S._Grant_from_West_Point_to_Appomattox.jpg",
+      "imageAttribution": "Thure de Thulstrup / Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Jennifer Aniston starred alongside this actor in the 2006 romantic comedy drama The Break-Up.",
+      "options": [
+        "Vince Vaughn",
+        "Paul Rudd",
+        "Ron Livingston",
+        "Gary Cole"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Vince_Vaughn_in_Los_Angeles%2C_California_%282015%29_-_1.jpg",
+      "imageAttribution": "Gage Skidmore / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Name the 2006 movie that contains the quote: Your people asked our families to leave the towns, and you destroyed our homes. We went into the mines, you set off your bombs, and turned everything to ashes. You made us what weve become.",
+      "options": [
+        "House of Wax",
+        "The Amityville Horror",
+        "The Hills Have Eyes",
+        "The Grudge"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2624/3804589293_d9a1b09dbb.jpg",
+      "imageAttribution": "\"'The Hills Have Eyes'\" by SteveO526 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Name the 2006 movie that starred these actors voices: Paul Newman, Owen Wilson and Bonnie Hunt.",
+      "options": [
+        "Lion King",
+        "Finding Nemo",
+        "Cars",
+        "The Incredibles"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2185/2258477735_c8016893d7_b.jpg",
+      "imageAttribution": "\"car\" by carolinqua is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "One film from 2006 made The New Classics list at # 19. Who played Bond, James Bond?",
+      "options": [
+        "Viggo Mortensen",
+        "Daniel Craig",
+        "Roger Moore",
+        "Sean Connery"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Daniel_Craig_-_Film_Premiere_%22Spectre%22_007_-_on_the_Red_Carpet_in_Berlin_%2822387409720%29_%28cropped%29.jpg",
+      "imageAttribution": "\"Daniel Craig - Film Premiere 'Spectre' 007 - on the Red Carpet in Berlin (22387409720) (cropped)\" by www.GlynLowe.com from Hamburg, Germany is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The 2006 movie Little Miss Sunshine was co-produced by Marc Turtletaub. Which company did he found before becoming a movie producer?",
+      "options": [
+        "Wentworth Financial",
+        "Geek Squad",
+        "The Money Store",
+        "Ask Jeeves, Inc."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2165/1895902177_8d8b5355ce_b.jpg",
+      "imageAttribution": "\"Old Sacramento The Money Store 7-10-2007 6-55-58 PM\" by glenngould is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The action in the 2006 movie Babel takes place in four countries. Which of these countries is not featured in the movie?",
+      "options": [
+        "The United States",
+        "Japan",
+        "Morocco",
+        "Egypt"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4098/5396682516_4c2c538def_b.jpg",
+      "imageAttribution": "\"Photo Diary of #Egypt Revolution on 28 Jan 2011 by @SultanAlQassemi #Jan25\" by kentbye is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 2006 Milla Jovovich film uses the basic premise of John Cassavetess 1980 film Gloria.",
+      "options": [
+        "Ultraviolet",
+        "Doom",
+        "BloodRayne",
+        "Resident Evil"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3639/3474684668_da767d3cb7.jpg",
+      "imageAttribution": "\"New Blank Front - Ultraviolet (Organic)\" by ir0cko is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 2006 movie set at the Alpha Kappa Gamma sorority house is a remake of the 1974 film of the same name.",
+      "options": [
+        "When a Stranger Calls",
+        "Black Christmas",
+        "Halloween",
+        "Funny Games"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2227/2123962280_c2ebb9b482_b.jpg",
+      "imageAttribution": "\"Black Christmas Tree\" by Dr Stephen Dann is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This 2006 movie starred Jason Statham, Amy Smart and Efren Ramirez.",
+      "options": [
+        "Napoleon Dynamite",
+        "Crank",
+        "Mirrors",
+        "The Transporter"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1192/5119474042_8ee30b5c50_b.jpg",
+      "imageAttribution": "\"Cranking the Difference Engine\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 2006 movie starring Sissy Spacek, Donald Sutherland and James DArcy was based on actual events.",
+      "options": [
+        "Dark Waters",
+        "The Grudge",
+        "Amytiville Horror V",
+        "An American Haunting"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3926/15208370677_e345d726ed_b.jpg",
+      "imageAttribution": "\"Haunting Alien and Friends\" by Michel Curi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This exchange was heard in what 2006 movie? Shanti: Alright, Ill show you. The traditional view of time is linear, like a river, flowing from the past towards the future. Doug Carlin: But you can change the course of a river, right? Shanti: Exactly. Introduce a significant enough event at any point in this river and you create a new branch, still flowing toward the future, but along a different route. Changed. Denny: Yeah, but that river is the Mississippi and were lobbing what amounts to a pebble into it. Thats a very few tiny ripples in a kind of big body of water, dont you think?",
+      "options": [
+        "Manchurian Candidate",
+        "Hostel",
+        "Deja Vu",
+        "Final Destination 3"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2049/2273285287_7ef8b3fd52_b.jpg",
+      "imageAttribution": "\"deja vu\" by eye of einstein is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This film which opened on June 6th, 2006 is a remake of the 1976 British film of the same name.",
+      "options": [
+        "The Omen",
+        "Pulse",
+        "The Haunting",
+        "The Amityville Horror"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/20160330_MCDAAG_Omen_halftime_%282%29.jpg",
+      "imageAttribution": "TonyTheTiger / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What 2006 movie is this quote from: I always wanted to be a surgeon. But the boards would not pass me... So I went into business. But business is so boring.?",
+      "options": [
+        "Dr. Giggles",
+        "Hostel",
+        "Grindhouse",
+        "Nightmare of Elm Street"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Trossachs_Backpackers_Hostel_-_geograph.org.uk_-_173569.jpg",
+      "imageAttribution": "Eileen Henderson / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What Academy Award-winning actress voiced the Queen Ant in the 2006 animated movie The Ant Bully?",
+      "options": [
+        "Jane Fonda",
+        "Susan Sarandon",
+        "Kate Winslet",
+        "Meryl Streep"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Meryl_Streep_December_2018_%28cropped%29.jpg",
+      "imageAttribution": "Montclair Film / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What Chinese actor starred in the 2006 Chinese movie Curse of the Golden Flower, a.k.a. When Golden Armour Covers the Entire City?",
+      "options": [
+        "Jackie Chan",
+        "Jet Li",
+        "Chow Yun-Fat",
+        "All of these"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2123/2475300470_942fdf45a7.jpg",
+      "imageAttribution": "\"chow yun fat\" by maya-chow is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actor portrayed the leading character Trooper William Billy Costigan, Jr. in Martin Scorseses 2006 crime movie The Departed?",
+      "options": [
+        "Robert De Niro",
+        "Ben Affleck",
+        "Mel Gibson",
+        "Leonardo DiCaprio"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/201/514101827_38d6ab534d_b.jpg",
+      "imageAttribution": "\"Leonardo Dicaprio - cannes\" by tangi_bertin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What actor portrayed the popular superhero Superman in the superexpensive 2006 movie Superman Returns?",
+      "options": [
+        "Brandon Routh",
+        "Tobey Maguire",
+        "Matt Damon",
+        "Christian Slater"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Brandon_Routh_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg",
+      "imageAttribution": "Kevin Payravi / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What animal character did Bruce Willis voice in the 2006 animated movie Over the Hedge?",
+      "options": [
+        "RJ the Raccoon",
+        "Vincent the Bear",
+        "Verne the Turtle",
+        "Tiger"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What are the names of Vince Vaughn and Jennifer Anistons and characters on the 2006 film The Break-Up?",
+      "options": [
+        "Graham and Gwen",
+        "Glen and Glenda",
+        "Greg and Gina",
+        "Gary and Brooke"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2596/3738743069_694d608e25_b.jpg",
+      "imageAttribution": "\"Gary and Brooke\" by Dan Harrelson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What correctly describes the character of Chieko in the 2006 movie Babel?",
+      "options": [
+        "She is a musical prodigy.",
+        "She is the typical Tokyo teenager.",
+        "She is blind.",
+        "She is deaf and mute."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8628/15657075754_30fa851f02.jpg",
+      "imageAttribution": "\"Meet our new Healthcare volunteer Gabriella! She has spent her first week working with deaf and mute children and those affected with polio #frontierheroes #makeachange #volunteer #goodheart #madagascar #healthcare #dosomethinggood #frontiervolunteer\" by Frontierofficial is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does the Dead Mans Chest contain in the 2006 movie Pirates of the Caribbean: Dead Mans Chest?",
+      "options": [
+        "Pandoras box",
+        "A golden treasure",
+        "A skeleton",
+        "A heart"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4068/4397711604_2afe581dcc.jpg",
+      "imageAttribution": "\"heart\" by karen H. nickname.{ pooh} is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What happens to Tom Cruises character in the 2006 movie Mission: Impossible III?",
+      "options": [
+        "He becomes a father.",
+        "He accidentally kills his cat.",
+        "All of these",
+        "He gets married."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Father_Christmas_has_become_a_crowd_favorite._Here_he_performs_for_the_2004_Elizabethan_Madrigal_Feast._DSC01099_%281634210260%29.jpg",
+      "imageAttribution": "Thomas Fowler / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the Pink Panther from the 2006 comedy movie The Pink Panther?",
+      "options": [
+        "A private detective",
+        "The stage name of a female performer",
+        "A rare pink cat",
+        "A pink diamond"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Amaryllis_--_Hippeastrum_%E2%80%98Pink-Diamond%E2%80%99.jpg",
+      "imageAttribution": "Jim Evans / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the name of the fictional hotel that delinquents are sent to clean up in the 2006 movie See No Evil?",
+      "options": [
+        "Yorktown",
+        "Holsten",
+        "Blackwell",
+        "Seville"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3483/4042838703_828358da91.jpg",
+      "imageAttribution": "\"Blackwell Science Ltd., Osney Mead, Oxford, UK circa 1998\" by dullhunk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the popular ship from the ultraexpensive 2006 movie Pirates of the Caribbean: Dead Mans Chest?",
+      "options": [
+        "Old Ramshackle",
+        "Dead Mans Chest",
+        "Black Pearl",
+        "Sparrow"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/95/234285360_9fc559e1eb_b.jpg",
+      "imageAttribution": "\"The Black Pearl, LA California\" by Kevitivity is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the paperboys name in the 2006 movie The Benchwarmers?",
+      "options": [
+        "It wasnt mentioned",
+        "Bob",
+        "Billy",
+        "Clark"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51324185531_f4506cea1b_b.jpg",
+      "imageAttribution": "\"Los Angeles - Clark Hotel - Vintage Neon Sign\" by Onasill - Bill Badzo - 149 Million Views - Thank Y is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What name is given to Rockys new dog in the 2006 film Rocky Balboa?",
+      "options": [
+        "Looney",
+        "Punchy",
+        "Mickey",
+        "Bubkis"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Punchy_%28Somme%29_France.JPG",
+      "imageAttribution": "\"Punchy (Somme) France\" by APictche is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What popular comedian and actor voiced the characters Ramon and Lovelace in the 2006 animated movie Happy Feet?",
+      "options": [
+        "Martin Short",
+        "Will Smith",
+        "Robin Williams",
+        "Steve Martin"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2073/2071464195_a31265d73e_b.jpg",
+      "imageAttribution": "\"Robin Williams\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What reportedly happened to actress Halle Berry while shooting a fight scene for the 2006 movie X-Men: The Last Stand?",
+      "options": [
+        "She broke her wrist.",
+        "All of these",
+        "She vomited.",
+        "She fell down from a considerable height."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5004/5366845809_f1cc594900_b.jpg",
+      "imageAttribution": "\"Access to healthcare after the floods\" by DFID - UK Department for International Development is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of animated character, named Darlin, did Whoopi Goldberg voice in the 2006 animated movie Everyones Hero?",
+      "options": [
+        "Golf cart",
+        "Computer mouse",
+        "Baseball bat",
+        "Cat"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7099/6894830422_efdcdf11a9.jpg",
+      "imageAttribution": "\"Baseball Bats, MoMA 2, New York\" by Rod Waddington is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What year was the movie Lucky Number Slevin released to theaters?",
+      "options": [
+        "2004",
+        "2005",
+        "2007",
+        "2006"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which actor played Richard, the rich American whose wife is shot in the 2006 movie Babel?",
+      "options": [
+        "Ben Affleck",
+        "Jack Schaffer",
+        "Matt Damon",
+        "Brad Pitt"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4124/5072490175_c07741df5d.jpg",
+      "imageAttribution": "\"Brad Pitt\" by Perfect Boys is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which actress was nominated for a SAG Award for her part in the 2006 drama Babel?",
+      "options": [
+        "Adriana Barraza",
+        "Claire Danes",
+        "Dakota Fanning",
+        "Koji Yakamura"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Adriana_Barraza_adj.jpg",
+      "imageAttribution": "\"Adriana Barraza adj\" by Adriana_Barraza.jpg: Festival Internacional de Cine en Guadalajara derivative work: Tabercil (talk) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the characters in the 2006 film The Benchwarmers is portrayed by Rob Shneider?",
+      "options": [
+        "Gus",
+        "Tony",
+        "Carl",
+        "Phil"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Gus_River.jpg",
+      "imageAttribution": "Dr Jorgen / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Which of these female singers appeared in the 2006 film Eragon?",
+      "options": [
+        "Joss Stone",
+        "Fergie",
+        "Macy Gray",
+        "Shakira"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5596/15032088917_94a8b28dca_b.jpg",
+      "imageAttribution": "\"Joss Stone 02\" by GabboT is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who directed the 2006 movie Talladega Nights: The Ballad of Ricky Bobby?",
+      "options": [
+        "Will Smith",
+        "Paul Weitz",
+        "Will Ferrell",
+        "Adam McKay"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Adam_McKay-7784_%28cropped%29.jpg",
+      "imageAttribution": "\"Adam McKay-7784 (cropped)\" by Harald Krichel is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who directed the 2006 movie The Pursuit of Happyness?",
+      "options": [
+        "Will Wang",
+        "Gabriele Muccino",
+        "James Brooks",
+        "Tim Robbins"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Gabriele_Muccino.jpeg",
+      "imageAttribution": "\"Gabriele Muccino\" by Kaitlinwiggins is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who/what is the title character in the 2006 movie Eragon?",
+      "options": [
+        "A Boy",
+        "A City",
+        "A Warrior",
+        "A Dragon"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8098/8455295724_d694e79298_b.jpg",
+      "imageAttribution": "\"boy\" by Hà ron is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Why is the word happiness misspelled in the title of the 2006 movie The Pursuit of Happyness ?",
+      "options": [
+        "This is the way Chris wrote it on his sons wall.",
+        "This is the way Chris son spells it.",
+        "This is the way Chris wife spelled it in a letter.",
+        "It is written that way on the wall of the daycare center."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/THE_COST_OF_CRIME-_UNDERSTANDING_THE_FINANCIAL_AND_HUMAN_IMPACT_OF_CRIMINAL_ACTIVITY_%28IA_gov.gpo.fdsys.CHRG-109shrg42938%29.pdf",
+      "imageAttribution": "Committee on Judiciary / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Actor Nicholas Cage, who plays the role of Ghost Rider in the 2007 movie of the same name, has a Ghost Rider tattoo in real life.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Dreamgirls earned eight nominations in 2007, but not one for Best Picture. When was the last film before Dreamgirls with so many nominations that failed to also capture that top nomination?",
+      "options": [
+        "1984",
+        "1956",
+        "1927",
+        "1973"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "He played Dudley Frank in the 2007 movie, Wild Hogs and Tick Tock in the movie Seabiscuit.",
+      "options": [
+        "William H. Macy",
+        "Strothers Martin",
+        "Tim Allen",
+        "Martin Lawrence"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/William_H._Macy_%288195433387%29.jpg",
+      "imageAttribution": "\"William H. Macy (8195433387)\" by gdcgraphics is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 2007 Angelina Jolie received this award from the International Rescue Committee.",
+      "options": [
+        "Peace Award",
+        "Award for Raising Awareness",
+        "White Dove Award",
+        "Freedom Award"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Dmitry_Muratov_Four_Freedoms_Award_2010.jpg",
+      "imageAttribution": "\"Dmitry Muratov Four Freedoms Award 2010\" by Lymantria is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In 2007, William Friedkin directed Bug, a film based on the play by Tracy Letts. The Boston Heralds Stephen Schaefer called the movie One of the most disturbing horror movies imaginable. What actress starred in this movie?",
+      "options": [
+        "Naomi Watts",
+        "Ashley Judd",
+        "Nicole Kidman",
+        "Liv Tyler"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7036/13283654935_7bafd31bd9_b.jpg",
+      "imageAttribution": "\"Ashley Judd - DSC_0342 1\" by RedCarpetReport is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the 2007 movie Transformers, Bumblebee is an autobot, disguised as what kind of car?",
+      "options": [
+        "An 18 wheeler",
+        "A Volkswagen Beetle",
+        "A Corvette",
+        "A Camaro"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Chevrolet_Camaro_Z28_Hirschaid-20220709-RM-115030.jpg",
+      "imageAttribution": "Ermell / Wikimedia Commons (CC BY-SA 4.0)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

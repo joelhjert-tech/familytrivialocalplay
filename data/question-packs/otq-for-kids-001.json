@@ -1,0 +1,662 @@
+{
+  "id": "otq-for-kids-001",
+  "title": "For Kids — Pack 1",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Kids",
+  "questions": [
+    {
+      "question": "What year did Columbus first arrive on American land?",
+      "options": [
+        "1588",
+        "1498",
+        "1600",
+        "1763"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Founded in 1607, this was the first successful English settlement in what is now the United States.",
+      "options": [
+        "Jamestown in present day Virginia",
+        "Boston in present day Massachusetts",
+        "Providence in what is present day Rhode Island",
+        "Charlestown in present day South Carolina"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3228/2522865552_34c4d0eb73_b.jpg",
+      "imageAttribution": "\"Historic Jamestown Settlement, Virginia\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Up until 1763, the English and this other European nation fought a series of wars and smaller conflicts to see who would dominate what is now the US and Canada.",
+      "options": [
+        "Holland",
+        "France",
+        "Germany",
+        "Spain"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4855/45813049321_c56f3c6661_b.jpg",
+      "imageAttribution": "\"President Trump and First Lady Melania Trump's Visit to France\" by The White House is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "The seventh president of the United States was the first US president elected from a state west of the Appalachian Mountains (Tennessee). He was also the leader of the US forces who gained a major victory over the British at New Orleans in the War of 1812. Who was he?",
+      "options": [
+        "James Polk",
+        "Andrew Jackson",
+        "Thomas Jefferson",
+        "John Adams"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/11/14130889_c8197fce2e_b.jpg",
+      "imageAttribution": "\"Andrew Jackson\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "As a result of victory in the Mexican War of 1846-48, the United States gained all of the following states EXCEPT this one.",
+      "options": [
+        "Oregon",
+        "Arizona",
+        "California",
+        "Nevada"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1918/45037659032_0a80d52498_b.jpg",
+      "imageAttribution": "\"Fall color at Olallie Creek, Oregon\" by Bonnie Moreland (free images) is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "The Union victory in this battle, fought in July 1863, is generally considered the turning point of the American Civil War. After the battle President Lincoln made a memorable speech at the site of the battle. What was the battle?",
+      "options": [
+        "Gettysburg",
+        "Shiloh",
+        "Second Bull Run",
+        "Antietam"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+      "imageAttribution": "Thure de Thulstrup / Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the following is not a character from Lewis Carrolls 1865 novel Alices Adventures in Wonderland?",
+      "options": [
+        "the Queen of Hearts",
+        "the Mock Turtle",
+        "the March Hare",
+        "the Chief Weasel"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49335688248_de5f261844_b.jpg",
+      "imageAttribution": "\"Joseph Henry Sharp, Chief Weasel Bear, 1906 8/7/19 #philbrook #artmuseum #tulsa\" by Sharon Mollerus is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following is true about the United States in the period between the end of the Civil War in 1865 and the beginning of the 20th century?",
+      "options": [
+        "Blacks in the southern states were integrated into the southern population with very little conflict or discrimination.",
+        "Native Americans (Indians) were generally treated fairly and territorial disputes were settled.",
+        "US industrialization advanced rapidly.",
+        "Laws were passed that greatly restricted European immigration into the US."
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/The_Advanced_Research_Projects_Agency%2C_1958-1974_-_ADA154363.pdf",
+      "imageAttribution": "Richard J. Barber Associates, Inc. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 1889, this person founded the Hull House, one of the first settlement houses in the U.S.",
+      "options": [
+        "Jane Addams",
+        "Harriet Tubman",
+        "Betty Ross",
+        "Florence Nightingale"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1067/1356299306_34d55c6c87_b.jpg",
+      "imageAttribution": "\"Jane Addams' Hull House\" by reynolds.james.e is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year was the novel Anne of Green Gables published?",
+      "options": [
+        "1919",
+        "1908",
+        "1925",
+        "1955"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "The Wind in the Willows was first published in 1908. What Scottish-born writer and author of the story The Reluctant Dragon wrote this book?",
+      "options": [
+        "E. H. Shepard",
+        "A. A. Milne",
+        "Kenneth Grahame",
+        "James Blish"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8747/16760635367_e2a2215f5c_b.jpg",
+      "imageAttribution": "\"There is nothing - absolutely nothing - half so much worth doing as simply messing about in boats... Kenneth Grahame\" by Nick Kenrick.. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Wind in the Willows was published in 1908 without much notice. What famous author and playwright, best known for Winnie the Pooh, adapted part of the book for the stage in 1929, thus making the book famous?",
+      "options": [
+        "William Horwood",
+        "E. H. Shepard",
+        "Kenneth Grahame",
+        "A. A. Milne"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3948/33372764822_1a00fe8302_b.jpg",
+      "imageAttribution": "\"“Nobody can be uncheered with a balloon.” ― A.A. Milne, Winnie-the-Pooh\" by katerha is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1919 an amendment to the US Constitution (which was rescinded in 1933) prohibited which of the following?",
+      "options": [
+        "US joining any international organization",
+        "alcoholic beverages",
+        "prostitution",
+        "same sex marriages"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/82/219610243_79b89b5b12_b.jpg",
+      "imageAttribution": "\"The 15th Amendment to US Constitution\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Ole Kirk Christiansen, the founder of the LEGO Group, started producing wooden toys in what year?",
+      "options": [
+        "1939",
+        "1932",
+        "1934",
+        "1927"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1933 Franklin Roosevelt was elected president. He promised to bring a New Deal to Americans to bring recovery from the Great Depression and improve social conditions. Which of the following did his New Deal include?",
+      "options": [
+        "Programs to provide jobs by building roads, schools, dams, etc.",
+        "The Securities and Exchange Commission to regulate the stock market",
+        "Social Security that provided pensions for retired workers",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1934, Ole Kirk Christiansen named his toy-producing company LEGO, a word derived from the Danish phrase leg godt, which means what in English?",
+      "options": [
+        "Put Together",
+        "Play Well",
+        "Build Well",
+        "Stack Well"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5096/5476472873_40f934a344.jpg",
+      "imageAttribution": "\"Play Well – DonateGames.org\" by StickerGiant is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The action in the movie The Lion, the Witch and the Wardrobe begins in 1940 during a German bombing raid of London.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "During this year the Lego company, founded by Ole Kirk Christiansen, was devastated by a fire.",
+      "options": [
+        "1945",
+        "1944",
+        "1942",
+        "1940"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1949 Disney released their animated versions of The Wind in the Willows and this short story.",
+      "options": [
+        "Chicken Little",
+        "Rip Van Winkle",
+        "The Legend of Sleepy Hollow",
+        "Mickey and the Beanstalk"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/The_Legend_of_Sleepy_Hollow_by_E_Hull.jpg",
+      "imageAttribution": "Edward Hull / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In what year did Godtfred Kirk Christiansen become Junior Vice President of the LEGO company?",
+      "options": [
+        "1952",
+        "1949",
+        "1950",
+        "1947"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In The Voyage of the Dawn Treader, published in 1952, Edmund and Lucy Pevensie return to Narnia along with their younger cousin named what?",
+      "options": [
+        "Caspian",
+        "Telmar",
+        "Eustace",
+        "Digory"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51398429721_e9ec02aa44_b.jpg",
+      "imageAttribution": "\"Lake Placid New York - St. Eustace's Church - Exterior\" by Onasill - Bill Badzo - 149 Million Views - Thank Y is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The book Green Eggs and Ham was first published in 1952.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Based on Mr. Toads car driving in The Wind in the Willows, Mr. Toads Wild Ride was established in 1955. What is it?",
+      "options": [
+        "a ride at Disneyland",
+        "a brand of tennis shoes",
+        "a Wyoming state police manual",
+        "a board game"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/1955_Disneyland_Stagecoach.jpg",
+      "imageAttribution": "ljpelletier / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What is the name of the revolutionary LEGO series of 28 sets and 8 vehicles, launched in 1955?",
+      "options": [
+        "LEGO Building Set",
+        "LEGO Toy Set of Building",
+        "LEGO System of Play",
+        "LEGO System"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5001/5234329829_afcd696f25_b.jpg",
+      "imageAttribution": "\"Triple Suit\" by pasukaru76 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Sleeping Beauty was the last fairy tale produced by Walt Disney.  When was it released?",
+      "options": [
+        "May 25, 1944",
+        "January 29, 1959",
+        "August 1, 1966",
+        "February 14, 1951"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3416/3435861174_8f5315ed90_b.jpg",
+      "imageAttribution": "\"Robert Frost, 'The Road Not Taken', 1874 - 1963\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What are the names of the Princess and the Prince in the 1959 Disney animated feature, based on Charles Perrault classic tale Sleeping Beauty?",
+      "options": [
+        "The Princess is named Aurora, the Prince is anonymous.",
+        "Briar-Rose and Stefan",
+        "Aurora and Philip",
+        "They are anonymous."
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3500/4010130870_63e9257c71_m.jpg",
+      "imageAttribution": "\"Frances Jennings, Countess of Tyrconnel, sister of Sarah, Duchess of Marlborough\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Many think that the closest the world came to nuclear war was in 1962 when President Kennedy demanded that the Soviets remove nuclear missiles they had recently placed in this country.",
+      "options": [
+        "Germany",
+        "North Korea",
+        "China",
+        "Cuba"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3730/32451193790_d807e943b1_b.jpg",
+      "imageAttribution": "\"Cuba\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1963, the LEGO company replaced the building substance for the bricks, cellulose acetate with acrylonitrile butadiene stryrene, which improved the color quality.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "When was Anne of Green Gables - The Musical performed for the first time?",
+      "options": [
+        "1960",
+        "1964",
+        "1970",
+        "1972"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1967 this British rock band released their first album. It was titled after Chapter 7 of The Wind in the Willows: The Piper at the Gates of Dawn.",
+      "options": [
+        "The Doors",
+        "Jethro Tull",
+        "The Beatles",
+        "Pink Floyd"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Montage_du_d%C3%B4me_Pink_Floyd_Dark_Side_of_the_Moon_360.jpg",
+      "imageAttribution": "JeanPaulGRingault / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Sleeping Beauty was re-released theatrically in 1970, 1971, 1986, 1993, 1995, and 2008. How much did it gross in theatres in the period 1959-2009, when adjusted for ticket price inflation?",
+      "options": [
+        "$102.49 million",
+        "$478.22 million",
+        "$668.39 million",
+        "$309.2 million"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2561/3774689077_5ec26b6f04_b.jpg",
+      "imageAttribution": "\"Sleeping beauty\" by Kain Kalju is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year were the Blackstar animated series first broadcast on American television?",
+      "options": [
+        "1980",
+        "1981",
+        "1983",
+        "1979"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "This Emmy Award-winning actress played Marilla in the 1985 television production of Anne of Green Gables, written and directed by Kevin Sullivan.",
+      "options": [
+        "Colleen Dewhurst",
+        "Ellen Burstyn",
+        "Patricia Hamilton",
+        "Rosemary Radcliff"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1989, the LEGO company released a new series, named Pirates.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In what year did Disney release the film The Little Mermaid?",
+      "options": [
+        "1889",
+        "1985",
+        "1989",
+        "1885"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "When was the film The Little Mermaid released in Germany?",
+      "options": [
+        "Nov. 18 1989",
+        "Nov. 29 1990",
+        "Nov. 15 1989",
+        "Nov. 15 1990"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Kinderhuis_van_het_Leger_des_Heils%2C_NG-1990-22-29.jpg",
+      "imageAttribution": "Rijksmuseum / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Harry Potter and the Chamber of Secrets, the second book in the Harry Potter series, was published in what year?",
+      "options": [
+        "2000",
+        "1989",
+        "2001",
+        "1998"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 2000, this Mouseketeer became the youngest person to be both host and musical guest on Saturday Night Live.",
+      "options": [
+        "Nikki DeLoach",
+        "Britney Spears",
+        "Justin Timberlake",
+        "JC Chasez"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Britney_Spears%2C_Roundhouse_London_2016.jpg",
+      "imageAttribution": "Drew de F Fawkes / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "In what year did J.K. Rowling receive an OBE (Order of the British Empire) from the Queen of England?",
+      "options": [
+        "1999",
+        "None of these",
+        "2000",
+        "2001"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Where did Green Eggs and Ham rank according to Publishers Weekly 2001 list of best selling childrens books of all-time?",
+      "options": [
+        "Fourth",
+        "Second",
+        "First",
+        "Third"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2897/14389763077_fc2cd754e6_b.jpg",
+      "imageAttribution": "\"Happy Fourth of July 2014!\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "A TV show that debuted in 2002 features 2 bunnies. Max is a 3 year-old bunny that is always doing something to distract his sister, although he always manages to help her in the end. What is his sisters name?",
+      "options": [
+        "Pearl",
+        "Fluff",
+        "Louise",
+        "Ruby"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ruby_%28porn_star%29.jpg",
+      "imageAttribution": "Bob K (D.B)\" dirtybob@dirtybob.com / Wikimedia Commons (CC BY 2.5)"
+    },
+    {
+      "question": "What year did the animated series The Adventures of Jimmy Neutron: Boy Genius 1st air?",
+      "options": [
+        "2001",
+        "2000",
+        "2002",
+        "2003"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What year did the TV series Zoey 101 hit the airwaves?",
+      "options": [
+        "2006",
+        "2004",
+        "2005",
+        "2003"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "When did Zoey 101 end its original run?",
+      "options": [
+        "2009",
+        "2007",
+        "2006",
+        "2008"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How did actor Jim Broadbent describe his character, Horace Slughorn, from the sixth Harry Potter movie, Harry Potter and the Half-Blood Prince 2009?",
+      "options": [
+        "Comic character",
+        "Unique character",
+        "Tragic character",
+        "Ambiguous character"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3139/2673652570_6fa65c0ef8.jpg",
+      "imageAttribution": "\"B.C. COMICS characters ICE AGE COLLECTION 1970s - Anchor Hocking FIRE KING cereal bowl\" by EraPhernalia Vintage . . . [''playin' hook-y''] ;o is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This actress reportedly accepted the role of Narcissa Malfoy for the 2009 movie Harry Potter and the Half-Blood Prince, but her agent stated that the rumors were not true.",
+      "options": [
+        "Kate Winslet",
+        "Meg Ryan",
+        "Naomi Watts",
+        "Melanie Griffith"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4309/35439280943_687e555ae0_m.jpg",
+      "imageAttribution": "\"Naomi Watts smoking 2\" by Nicholas R. Andrew is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What are the differences between the original plot of the book and the script of 2009 movie Harry Potter and the Half-Blood Prince?",
+      "options": [
+        "Dumbledores funeral was not in the script.",
+        "Both the battle in the castle and Dumbledores funeral were not in the script.",
+        "The climactic battle in the castle was not in the script.",
+        "No changes were made."
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the nickname of Sirius Black, whose younger brother Regulus Black appears in a photograph owned by Horace Slughorn in the movie Harry Potter and the Half-Blood Prince 2009?",
+      "options": [
+        "Bagger",
+        "Padfoot",
+        "Mole",
+        "Dazzler"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3509/4566705562_92b114422d_b.jpg",
+      "imageAttribution": "\"Moony, Wormtail, Padfoot and Prongs\" by shikiro famu is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of character did actor Rupert Grint from the 2009 Harry Potter and the Half-Blood Prince depict in a play based on the story of Noahs Ark when he was little?",
+      "options": [
+        "One of Noahs sons",
+        "A lion",
+        "Noah",
+        "A fish"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2110/2456788026_f6c7d0709a_b.jpg",
+      "imageAttribution": "\"Fish\" by PhotogragherGirl is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these cast members of the 2009 movie Harry Potter and the Half-Blood Prince was born in Paris, France?",
+      "options": [
+        "Helena Bonham Carter",
+        "Jessie Cave",
+        "Bonnie Wright",
+        "Emma Watson"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "For Kids",
+  "theme": "For Kids"
+}

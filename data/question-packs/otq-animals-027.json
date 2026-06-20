@@ -1,0 +1,694 @@
+{
+  "id": "otq-animals-027",
+  "title": "Animals — Pack 27",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "Which of these statements is true about the mudpuppy?",
+      "options": [
+        "They are nocturnal.",
+        "They live in and out of the water.",
+        "They are poisonous.",
+        "Their lifecycle is divided into three stages."
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4038/4250392708_102a223341_b.jpg",
+      "imageAttribution": "\"Nocturnal Lines\" by Ian Sane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these statements is true about the parrots breeding habits?",
+      "options": [
+        "None of these",
+        "Parrots are polygamous.",
+        "Parrots are polyandrous.",
+        "Parrots are monogamous."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4365/36386482514_0dca35aa3c_b.jpg",
+      "imageAttribution": "\"DSC09858 - Sun Conure\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these statements is true about the reproduction of cockroaches?",
+      "options": [
+        "All of these",
+        "Male roaches use court rituals to attract the female.",
+        "A few species can reproduce through parthenogenesis, or without the need of fertilization.",
+        "Males and females attract each other through pheromones."
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these statements is true about the reproduction of the Aye-aye?",
+      "options": [
+        "None of these",
+        "The baby stays with its mother for a year.",
+        "Pregnancy lasts about 4 months.",
+        "It reaches reproductive age at 3 - 3.5 years."
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Piazza_Cavour%2C_urban_square_in_None%2C_Italy.jpg",
+      "imageAttribution": "K.Weise / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which of these statements is true about the slow loris, a primate which is both poisonous and venomous?",
+      "options": [
+        "All of these",
+        "It covers its young with a toxin to keep them from being eaten.",
+        "It has a venomous bite.",
+        "It secretes a toxin from the glands on the inside of its elbows."
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these statements is true about the tongue of the giraffe?",
+      "options": [
+        "The animal uses it as a tool to remove insects from its face.",
+        "All of these",
+        "It is about 18 inches (45 centimeters) long.",
+        "It is tough."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these statements is wrong about the Glass frogs from the amphibian family Centrolenidae?",
+      "options": [
+        "They are arboreal animals.",
+        "They are found mainly in Australia and Tasmania.",
+        "All of these",
+        "Their skin is transparent."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2753/4038602485_1e2760154a_b.jpg",
+      "imageAttribution": "\"Musk Lorikeet.\" by Kiwi-Steve is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these statements is wrong about the reproduction of scorpions?",
+      "options": [
+        "Most scorpions reproduce through parthenogenesis.",
+        "All of these",
+        "Most scorpion species are hermaphrodites.",
+        "Most scorpions reproduce asexually."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these statements is wrong?",
+      "options": [
+        "All of these",
+        "The giraffe is the largest ruminant.",
+        "The giraffe is the only surviving member of its family.",
+        "The giraffe is the only surviving member of its genus."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these things is something you should never feed your dog?",
+      "options": [
+        "Coconuts",
+        "Chocolate",
+        "Milk",
+        "Raw meat"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Piece_of_chocolate_cake_on_a_white_plate_decorated_with_chocolate_sauce.jpg",
+      "imageAttribution": "Daria YakovlevaMinor edits made by Subsidiary account / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Which of these tiny bugs is considered the smallest beetle in the world?",
+      "options": [
+        "None of these",
+        "Scydosella musawasensis",
+        "Nanosella",
+        "Vitusella fijiensis"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Scydosella_musawasensis.jpg",
+      "imageAttribution": "\"Scydosella musawasensis\" by Alexey Polilov is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "Which of these types of food do rabbits prefer to include  in their daily diet?",
+      "options": [
+        "Grass",
+        "Leafy weeds",
+        "Forbs (such as sunflowers)",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these types of frogs shares its name with an animal that is not a frog?",
+      "options": [
+        "horned frog",
+        "leopard frog",
+        "tree frog",
+        "arrow frog"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Argentine_Horned_Frog_%28Ceratophrys_ornata%291.JPG",
+      "imageAttribution": "\"Argentine Horned Frog (Ceratophrys ornata)1\" by Max is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these ways of defence and attack do ants use?",
+      "options": [
+        "All of these",
+        "Injecting or spraying chemicals",
+        "Stinging",
+        "Biting"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these white foxes populates the polar zone of the Northern Hemisphere?",
+      "options": [
+        "White Fox",
+        "Arctic Fox",
+        "All of these",
+        "Snow Fox"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these wombat species is also known as Coarse-haired Wombat?",
+      "options": [
+        "Southern Hairy-nosed Wombat",
+        "Northern Hairy-nosed Wombat",
+        "Common Wombat",
+        "None of these"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3490/3225727334_8ae4784882_b.jpg",
+      "imageAttribution": "\"Common wombat\" by Ryan Somma is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which one of these Australian reptiles is the largest living crocodile in the world?",
+      "options": [
+        "The thorny devil",
+        "The weedy sea dragon",
+        "The blue-tongued skink",
+        "The saltwater crocodile"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3756/10106344616_9931ee19be_b.jpg",
+      "imageAttribution": "\"Saltwater Crocodile (Crocodylus porosus)\" by berniedup is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which one of these dinosaurs was bigger than a dog?",
+      "options": [
+        "Saltopus",
+        "Parvicursor",
+        "Microraptor",
+        "Triceratops"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3386/3575048437_c7171454fb_b.jpg",
+      "imageAttribution": "\"Triceratops, Dinosaur Museum, Dorchester.\" by Jim Linwood is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which one of these dinosaurs was carnivorous?",
+      "options": [
+        "Eoraptor",
+        "Diplodocus",
+        "Maiasaura",
+        "Triceratops"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Eoraptor_Lunensis_20250105.jpg",
+      "imageAttribution": "Rjcastillo / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which one of these dinosaurs was herbivorous?",
+      "options": [
+        "Velociraptor",
+        "Protoceratops",
+        "Tyrannosaurus",
+        "Allosaurus"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Protoceratops_TD.png",
+      "imageAttribution": "TotalDino / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which one of these is NOT a type of wombat?",
+      "options": [
+        "Common",
+        "Southern Hairy Nosed",
+        "Arid Central",
+        "Northern Hairy Nosed"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5006/5319403295_8f7a0492c6_b.jpg",
+      "imageAttribution": "\"Berbers\" by 16:9clue is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which one of these is not a species of zebra?",
+      "options": [
+        "Savanna Zebra",
+        "Cape Mountain Zebra",
+        "Grevys Zebra",
+        "Plains Zebra"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/127/333863114_e24f57f5cb_b.jpg",
+      "imageAttribution": "\"Zebra\" by mape_s is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which one of these movies tells the story of Littlefoot, an Apatosaurus in search of the Great Valley where dinosaurs can live in peace?",
+      "options": [
+        "Walking With Dinosaurs",
+        "Jurassic Park",
+        "King Kong",
+        "The Land Before Time"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7635/16697633409_e5d42f4bfd_b.jpg",
+      "imageAttribution": "\"Land Before Time\" by Jonathan Miske is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which one of these sea mammals is not in the endangered species lists?",
+      "options": [
+        "Fin Whale",
+        "Pilot whale",
+        "Blue Whale",
+        "Humpback Whale"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/135/400626710_c5fe97c48d_b.jpg",
+      "imageAttribution": "\"Pilot whales\" by ahisgett is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which one of these statements about aardvarks is false?",
+      "options": [
+        "Aardvarks are hunted for meat.",
+        "Aardvarks are color blind.",
+        "Aardvarks are nocturnal.",
+        "Aardvarks only eat termites."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which one of these statements about the Seismosaurus, the Earth-shaking lizard, is wrong?",
+      "options": [
+        "It could reach 33 meters in length.",
+        "It was recognized as a species in 1991.",
+        "Its hind legs were shorter than its front legs.",
+        "It was herbivorous."
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/The_beaver_-_its_work_and_its_ways_%28IA_beaveritsworkits00warr%29.pdf",
+      "imageAttribution": "Warren, Edward Royal, 1860-1942 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which shark is the fastest swimmer?",
+      "options": [
+        "goblin shark",
+        "mako shark",
+        "nurse shark",
+        "sandtiger shark"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Isurus_oxyrinchus_Machoire.jpg",
+      "imageAttribution": "Didier Descouens / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which species of Smilodon was the largest?",
+      "options": [
+        "Smilodon fatalis",
+        "Smilodon populator",
+        "Smilodon locor",
+        "Smilodon gracilis"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Smilodon_populator_rec.jpg",
+      "imageAttribution": "\"Smilodon populator rec\" by Rom-diz is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which statement about ants is untrue?",
+      "options": [
+        "Anteaters prefer ants to any other type of food.",
+        "An ant colony will eat its own larvae if there is no other food around.",
+        "Bullet ants are considered to have the most painful sting.",
+        "Ants are sometimes put into Thai salads."
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/The_animal_kingdom%3B_based_upon_the_writings_of_the_eminent_naturalists%2C_Audubon%2C_Wallace%2C_Brehm%2C_Wood_and_others_%28IA_animalkingdombas02cra%29.pdf",
+      "imageAttribution": "Craig, Hugh / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which statement about elephants is untrue?",
+      "options": [
+        "Elephants sleep standing up",
+        "Elephants cry",
+        "There are some pink elephants in India",
+        "Elephants do not have great memories"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Pleasant_Memories_of_Pleasant_Lands.djvu",
+      "imageAttribution": "Lydia Sigourney / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which term refers to the group formed by frogs and amphibians?",
+      "options": [
+        "Drosophillia",
+        "Herps",
+        "Mollusks",
+        "Nematodes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/29/61026759_c14765d18e_b.jpg",
+      "imageAttribution": "\"Herpes Email - Look to the right!\" by greggoconnell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which term refers to the self-defense mechanism which allows lizards to break off their tails when captured?",
+      "options": [
+        "Apotemnophilia",
+        "Autonomy",
+        "Autotomy",
+        "Autism"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Fishing_spider_autotomy.jpg",
+      "imageAttribution": "Fir0002 / Wikimedia Commons (GFDL 1.2)"
+    },
+    {
+      "question": "Which type of cat is almost always female?",
+      "options": [
+        "Calico",
+        "White",
+        "Persian",
+        "Siamese"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Calico_cat%2C_-_Assisi%2C_Italy.jpg",
+      "imageAttribution": "Terragio67 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which whale expels a reddish-brown fluid when threatened, much like an octopus?",
+      "options": [
+        "Dwarf sperm whale",
+        "Pygmy sperm whale",
+        "Andrew’s beaked whale",
+        "Fin whale"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Kogia_breviceps.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which word refers to the sound peacocks make?",
+      "options": [
+        "Scream",
+        "Squill",
+        "Squeak",
+        "Squall"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7456/16490726822_04650f432c_b.jpg",
+      "imageAttribution": "\"Screaming Tree\" by ElleFlorio is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Whiteflies generally feed on what?",
+      "options": [
+        "Fruit",
+        "Insects",
+        "Leaves",
+        "Carrion"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3061/2663319459_5ae8b45382_b.jpg",
+      "imageAttribution": "\"Leaves\" by *0* PrincessCCCC is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Why are pigeon nests or eggs rarely seen?",
+      "options": [
+        "Pigeons are cliff dwellers and build their nests in high places.",
+        "Pigeons do their best to conceal nests.",
+        "Pigeons are picky and only build nests high up in certain types of trees.",
+        "Pigeons dont build nests."
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Nests_and_eggs_of_Australian_birds%2C_including_the_geographical_distribution_of_the_species_and_popular_observations_thereon_%28IA_nestseggsofaustr02camp%29.pdf",
+      "imageAttribution": "Campbell, Archibald James, 1853- / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Why do cats always want in when they are out, and out when thery are in?",
+      "options": [
+        "To re-mark their scent",
+        "To annoy you",
+        "Because they have pent-up energy",
+        "Because they are bored"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why do cats go crazy over catnip?",
+      "options": [
+        "Because it smells like a cat in heat",
+        "Because it smells like prey",
+        "Because it smells like tasty food",
+        "Because it is an aphrodisiac"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Eleanor_Gamble_-_The_Applicability_of_Weber%27s_Law_to_Smell.pdf",
+      "imageAttribution": "Eleanor Gamble / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Why do cats like to sleep in the sun?",
+      "options": [
+        "To make up for the drop in body temperature when they sleep",
+        "To keep from shedding so much",
+        "It reminds them of being kittens",
+        "Because they can hear better when they are warm"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Observations_on_the_temperature_of_the_body_in_the_insane_%28IA_b24762519%29.pdf",
+      "imageAttribution": "Clouston, T. S., (Thomas Smith), 1840-1915\nKing's College London / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Why do cats seem to be attracted to the one person who doesnt like cats?",
+      "options": [
+        "Kitty wants to annoy them",
+        "Kitty thinks that person has food",
+        "Kitty wants to win them over",
+        "Kitty sees that person as unintimidating"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why do cats suddenly race through the house?",
+      "options": [
+        "They feel a change in the weather.",
+        "They have an overflow of pent-up energy.",
+        "They want to get your attention.",
+        "They feel the presence of a ghost."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why do earthworms come to the surface after rainstorms?",
+      "options": [
+        "The temperature on the surface is cooler.",
+        "They cant take the acid rain.",
+        "They can drown if their holes fill up.",
+        "No one knows for sure but there are four theories trying to explain this behaviour."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why do flamingos often stand on one leg?",
+      "options": [
+        "To keep their feet from becoming waterlogged.",
+        "To keep feet from getting tired.",
+        "To stir up as little silt from bottom as possible.",
+        "Noone knows for sure."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8499/8322572581_108e1d8efd_b.jpg",
+      "imageAttribution": "\"Piccadilly Circus\" by epicharmus is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Why does a cat bury his/ her waste?",
+      "options": [
+        "To show their dominance",
+        "To protect their trail from predators",
+        "Because they are so territorial.",
+        "Because they are very clean animals."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5554/14558387859_4fe0389593_b.jpg",
+      "imageAttribution": "\"Home on the Range\" by U.S. Geological Survey is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Why does a cat rub against your leg?",
+      "options": [
+        "Because she/ he really likes you.",
+        "Because it feels good.",
+        "To mark you by depositing his/ her scent",
+        "To show he/ she trusts you"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why does your cat interrupt you and want petting when youre on the phone?",
+      "options": [
+        "your cat thinks you are talking to him/ her",
+        "to annoy you",
+        "to be a part of your telephone call",
+        "your cats is jealous that youre talking to someone else"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why is it not recommended to be keep raccoons as pets?",
+      "options": [
+        "They have and intense odor.",
+        "Their fur promotes allergies.",
+        "They transmit many diseases.",
+        "They can be aggressive."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Caution_-_Cows_with_calves_can_be_aggressive_-_geograph.org.uk_-_1764782.jpg",
+      "imageAttribution": "\"Caution - Cows with calves can be aggressive - geograph.org.uk - 1764782\" by Evelyn Simak is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Why isnt the baby elephant able to control its trunk?",
+      "options": [
+        "All of these",
+        "Because it is too heavy for it",
+        "Because it cannot feel it",
+        "Because it lacks muscle tone"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Vitamin_B_for_good_appetite_and_good_muscle_tone_%28IA_CAT31349593%29.pdf",
+      "imageAttribution": "Bureau of Home Economics, U.S. Department of Agriculture / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Why were Thylacines called Tigers?",
+      "options": [
+        "because of the vicious way in which they killed their prey",
+        "because they looked like cats",
+        "because of their mean disposition",
+        "because of the stripes on their back"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3591/3772826641_a854b0632b_m.jpg",
+      "imageAttribution": "\"Thylacines 04 (Wiki)\" by smiteme is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

@@ -1,0 +1,306 @@
+{
+  "id": "quake-trivia",
+  "title": "Quake",
+  "description": "20 questions about gothic horror, rocket jumps, and arena deathmatches. Images: CC-licensed photos via Wikimedia Commons/Openverse where available.",
+  "category": "Science, Tech & Gaming",
+  "subcategory": "Gaming",
+  "theme": "Quake",
+  "questions": [
+    {
+      "question": "What is the name of the primary antagonist that players ultimately confront at the end of the original Quake?",
+      "options": [
+        "Chthon",
+        "Death Knight",
+        "Cthulhu",
+        "Shub-Niggurath"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Quake",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Shub-Niggurath.jpg",
+      "imageAttribution": "\"Shub-Niggurath\" by Dominique Signoret is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+    },
+    {
+      "question": "What weapon in Quake is known for launching explosive projectiles that can also be used for 'rocket jumping'?",
+      "options": [
+        "Rocket Launcher",
+        "Grenade Launcher",
+        "Thunderbolt",
+        "Nailgun"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Quake",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/3238/2979210677_cb5cf3a23f_b.jpg",
+      "imageAttribution": "\"Mobile Robotic Rocket Launcher\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which multiplayer mode, popularized by Quake, involves players competing to be the last one standing in free-for-all combat?",
+      "options": [
+        "King of the Hill",
+        "Capture the Flag",
+        "Deathmatch",
+        "Domination"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Quake",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Steel_cage_deathmatch_with_200_fluorescent_light_tubes_-_Ryuji_Ito_vs._Yuko_Miyamoto_-_Big_Japan_Pro_Wrestling_-_May_4%2C_2010.JPG",
+      "imageAttribution": "\"Steel cage deathmatch with 200 fluorescent light tubes - Ryuji Ito vs. Yuko Miyamoto - Big Japan Pro Wrestling - May 4, 2010\" by User:2for6 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+    },
+    {
+      "question": "What is the name of the melee weapon that all players start with in the original Quake?",
+      "options": [
+        "Axe",
+        "Gauntlet",
+        "Knife",
+        "Chainsaw"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Quake",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/3141/3011770435_d52973d55c_b.jpg",
+      "imageAttribution": "\"Golden Axe girls on Igromir 2008\" by Sergey Galyonkin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Quake's game engine was notably one of the first to introduce what graphical technology to first-person shooters?",
+      "options": [
+        "Motion capture animation",
+        "True 3D polygonal environments",
+        "Ray tracing",
+        "Procedural terrain generation"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Quake",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    },
+    {
+      "question": "Which studio developed the original Quake, released in 1996?",
+      "options": [
+        "id Software",
+        "Epic Games",
+        "Valve",
+        "Raven Software"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Quake",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/228/487195918_3823b6a3ca.jpg",
+      "imageAttribution": "\"ID Software FTP server runs on MacOSX?\" by schoschie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the nickname commonly given to Quake's explosive dog-like enemy that lunges and detonates near players?",
+      "options": [
+        "Ogre",
+        "Fiend",
+        "Rottweiler",
+        "Shambler"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Quake",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3510/3874559142_c0c817c2f0.jpg",
+      "imageAttribution": "\"My Rottweiler\" by Kusadasi-Guy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which Quake weapon fires a continuous beam of electricity, useful but risky in water?",
+      "options": [
+        "Thunderbolt",
+        "Plasma Rifle",
+        "Railgun",
+        "Lightning Gun"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Quake",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8526/8679734934_5f008685da_b.jpg",
+      "imageAttribution": "\"The Thunderbolt at Kennywood\" by •tlc•photography• is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which official Quake expansion, developed by Rogue Entertainment, added new episodes and the Hipnotic-style weapons?",
+      "options": [
+        "Arcane Dimensions",
+        "Dissolution of Eternity",
+        "Scourge of Armagon",
+        "Quake Mission Pack 3"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Quake",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/3549/3881361353_297386979b.jpg",
+      "imageAttribution": "\"Being-End of life.\" by obvioustragedy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which Quake expansion, developed by Hipnotic Interactive, introduced the Proximity Grenade Launcher?",
+      "options": [
+        "Quoth",
+        "Dissolution of Eternity",
+        "Scourge of Armagon",
+        "The Reckoning"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Quake",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Budapest%2C_Retro_video-_%C3%A9s_kvarcj%C3%A1t%C3%A9k_ki%C3%A1ll%C3%ADt%C3%A1s_9%2C_2017%2C_tavasz%2C_3.jpg",
+      "imageAttribution": "Christo / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What term describes the movement technique of gaining extra speed through rapid directional input and rocket jumps?",
+      "options": [
+        "Double Jumping",
+        "Sliding",
+        "Wall Running",
+        "Strafe Jumping"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Quake",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Vue_Isom%C3%A9trique_3D_Tactical_RPG.png",
+      "imageAttribution": "Bouchette63 / Wikimedia Commons (GPL)"
+    },
+    {
+      "question": "Which Quake sequel shifted the setting to a sci-fi war against the cybernetic Strogg?",
+      "options": [
+        "Quake III Arena",
+        "Quake Champions",
+        "Quake II",
+        "Quake 4"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Quake",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Mvc-155s.yossman-at-quakecon99.03aug1999.huge-banner-for-quake-II-release.jpg",
+      "imageAttribution": "QuakeCon / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "In Quake, which armor type provides the highest level of protection to the player?",
+      "options": [
+        "Red Armor",
+        "Yellow Armor",
+        "Blue Armor",
+        "Green Armor"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Quake",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Military_Symbol_Armor_with_Vivid_Red_Field.png",
+      "imageAttribution": "Hungrydog55 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which pickup item in Quake grants the player temporary invulnerability to most damage?",
+      "options": [
+        "Biosuit",
+        "Pentagram of Protection",
+        "Ring of Shadows",
+        "Quad Damage"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Quake",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Pentagram_%28design_firm%29_logo.svg",
+      "imageAttribution": "™/®Pentagram (design studio) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which standalone competitive title evolved from Quake's deathmatch formula into a dedicated arena shooter esport?",
+      "options": [
+        "Quake III Arena",
+        "Quake II",
+        "Quake Wars",
+        "Quake 4"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Quake",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Quake_III_Arena_Duel_Finals_-_QuakeCon_2003_-_12.jpg",
+      "imageAttribution": "\"Quake III Arena Duel Finals - QuakeCon 2003 - 12\" by QuakeCon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What type of item is required to unlock certain locked doors and secret areas throughout Quake's levels?",
+      "options": [
+        "Sigils",
+        "Crystals",
+        "Runes",
+        "Keys"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Quake",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/97/210977249_da533e62a4.jpg",
+      "imageAttribution": "\"Keys.\" by Bohman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which heavily armored enemy in Quake wields a large sword and is considered a tough mid-game threat?",
+      "options": [
+        "Death Knight",
+        "Vore",
+        "Zombie",
+        "Ogre"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Quake",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/4160/33389713533_ddcea20e17_b.jpg",
+      "imageAttribution": "\"Poison Ivy, Death Knight, Robin cosplay\" by big-ashb is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What networking innovation, associated with Quake, greatly improved smooth online multiplayer play over the internet?",
+      "options": [
+        "QuakeWorld client-server netcode",
+        "Dedicated voice chat",
+        "Peer-to-peer LAN sync",
+        "Cloud save syncing"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Quake",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    },
+    {
+      "question": "Which Quake weapon fires explosive grenades that bounce before detonating after a delay?",
+      "options": [
+        "Rocket Launcher",
+        "Nailgun",
+        "Grenade Launcher",
+        "Super Nailgun"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Quake",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/4055/4375436094_e8f0398296_b.jpg",
+      "imageAttribution": "\"Izhmash Rifles - AK-103 with GP-34 Grenade Launcher and AK-104\" by Angad Singh | Zone 5 Aviation is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which item allows a player to breathe and move more easily underwater for an extended time?",
+      "options": [
+        "Biosuit",
+        "Pentagram of Protection",
+        "Quad Damage",
+        "Ring of Shadows"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Quake",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/240/524799444_5624c9d732_b.jpg",
+      "imageAttribution": "\"Biosuits\" by agius is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

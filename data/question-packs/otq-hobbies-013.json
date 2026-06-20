@@ -1,0 +1,672 @@
+{
+  "id": "otq-hobbies-013",
+  "title": "Hobbies — Pack 13",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Hobbies & Lifestyle",
+  "questions": [
+    {
+      "question": "The term Monopoly money has been used in popular culture to refer to which of these types of currencies?",
+      "options": [
+        "Currencies that cannot be used to purchase services on the free market",
+        "Currencies in which each paper bill is in different color",
+        "Currencies that cannot be used to purchase goods on the free market",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The term cenosillicaphobia, related to drinking beer and alcohol as a whole, means what?",
+      "options": [
+        "A fear of a falling glass",
+        "A fear of an empty glass",
+        "A fear of a broken glass",
+        "A fear of breaking a glass"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7050/6914482409_c99c6cfb3c_b.jpg",
+      "imageAttribution": "\"Minerva Cinema c.1937\" by Sydney Heritage is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The term espresso roast refers to what kind of bean?",
+      "options": [
+        "moderately dark with no visible oil on the surface of the bean",
+        "with a light cinnamon color",
+        "relatively dark but this varies greatly depending on personal tastes and the variety of bean used",
+        "very dark with a glossy sheen"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The term for the conclusive position in one of the worlds most popular board games - chess, comes from the Persian phrase Shah Mat, which means what?",
+      "options": [
+        "The king is captured.",
+        "The king is conquered.",
+        "The king is dead.",
+        "Surrender the king."
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/142/386178960_c768c5b978_b.jpg",
+      "imageAttribution": "\"The King is Dead!\" by Sister72 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The term roasting is often used interchangeably with this word.",
+      "options": [
+        "Basting",
+        "Baking",
+        "Braising",
+        "Broiling"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3541/4561130216_0cde414887_b.jpg",
+      "imageAttribution": "\"Cappuccinos and coffee cake, baked in capp cups\" by insidious_plots is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The terms sweating and steaming refer to one and the same method of cooking.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The title of Kurt Vonneguts book Breakfast of Champions is also the slogan of what famous American breakfast cereal?",
+      "options": [
+        "Honey Bunches of Oats",
+        "Krispies",
+        "Wheaties",
+        "Cheerios"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2449/3599466415_f2df29705c_b.jpg",
+      "imageAttribution": "\"Wheaties\" by jonolist is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The traditional Arab cookies, called Kleicha, are considered the national cookies of this Arab country.",
+      "options": [
+        "Libya",
+        "Iraq",
+        "Iran",
+        "Lebanon"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The traditional Czech farmhouse hard cheese, made in Karlovy Vary, is known by what name?",
+      "options": [
+        "Abertam",
+        "Goutu",
+        "Ambert",
+        "Brie"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Ple%C5%A1ivec_od_Abertam.jpg",
+      "imageAttribution": "\"Plešivec od Abertam\" by Lubor Ferenc is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "The traditional Malayan breakfast dish Nasi lemak includes soaking rice in what?",
+      "options": [
+        "Cow milk",
+        "Coconut cream",
+        "Coffee",
+        "Green tea"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Coconut_milk_from_can01.JPG",
+      "imageAttribution": "Meursault2004 / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "The traditional Thai tea, called cha-yen in Thailand, is made from this type of tea.",
+      "options": [
+        "All of these",
+        "White tea",
+        "Black tea",
+        "Green tea"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8198/8189272425_fd1809b1cf_b.jpg",
+      "imageAttribution": "\"black tea\" by Marntzu cook is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The trilby is an item which belongs to what clothing group?",
+      "options": [
+        "Dresses",
+        "Hats",
+        "Shoes",
+        "Pants"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1/55196_670e01f4b8_b.jpg",
+      "imageAttribution": "\"Cat hat.\" by sarah.c is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The winner of a chess game is usually the player who made the penultimate mistake.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The word absinthe comes from ancient Greek and means this.",
+      "options": [
+        "Magical",
+        "Hallucinogenic",
+        "Undrinkable",
+        "Tasty"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8078/8338214328_edb251e583_b.jpg",
+      "imageAttribution": "\"Nøgne Ø 100% Peated - 'Almost Undrinkable'\" by Bernt Rostad is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The word broccoli comes from the Italian expression piccoli bracci. What does this mean?",
+      "options": [
+        "Green meat",
+        "Little arms",
+        "Little trees",
+        "Green curls"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/The_Generals_Arms%2C_Little_Baddow_-_geograph.org.uk_-_3255907.jpg",
+      "imageAttribution": "Robin Webster / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "The word graffiti comes from this language.",
+      "options": [
+        "Spanish",
+        "Portuguese",
+        "Italian",
+        "French"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6042/6309091252_a91bf83d0b_b.jpg",
+      "imageAttribution": "\"LAVERDA 750. ITALIAN FOUR STROKE TWIN.1970s\" by ronsaunders47 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The words No thing more excellent nor more valuable than wine was ever granted mankind by God belong to this Greek philosopher.",
+      "options": [
+        "Heraclitus",
+        "Homer",
+        "Plato",
+        "Socrates"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+      "imageAttribution": "Raphael / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The worlds largest brewer is based in:",
+      "options": [
+        "Germany",
+        "The Netherlands",
+        "The USA",
+        "Belgium"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Durbuy_-_L%27Ourthe_et_le_ch%C3%A2teau.jpg",
+      "imageAttribution": "JackyM59 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The worlds strongest lager is named after Santa Claus.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The world’s most expensive coffee, Kopi Luwak, goes through a unique harvesting process. In Indonesian, “kopi” means coffee and “luwak” means what?",
+      "options": [
+        "Mountain",
+        "Lunar",
+        "Civet",
+        "Sea Water"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Large-spotted_Civet_area.png",
+      "imageAttribution": "\"Large-spotted Civet area\" by Chermundy is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "There are Lacoste boutiques in Europe.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "There are more ladles of broth to be added to risotto until the rice reaches the al dente state. You should add each ladle of broth when this happens.",
+      "options": [
+        "The rice absorbs the water",
+        "The rice becomes hard",
+        "The rice absorbs the previous one",
+        "The rice becomes soft"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "There are no stores of the clothing brand Lacoste in Canada.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "There are several renditions of the famed Long Island Iced Tea, but almost all of the recipes call for this carbonated drink.",
+      "options": [
+        "Sparkling Water",
+        "7-UP",
+        "Soda Water",
+        "Cola"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Cola_%28soft_drink%29_cropped.png",
+      "imageAttribution": "National Institute of Korean Language / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "There are several types of broccoli that are very common around the world. Which of these is one of them?",
+      "options": [
+        "Romanesco broccoli",
+        "Sprouting broccoli",
+        "All of these",
+        "Purple cauliflower"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "There are several variations of gin rummy commonly played. Which of the following is INCORRECT?",
+      "options": [
+        "In Knock Rummy, all face cards are worth 10, and all other cards are worth their face value.",
+        "In Oklahoma Gin the first up card determines the maximum knock value.",
+        "In Knock Rummy you can go out even though not all of your cards are used in melds.",
+        "In conventional Gin Rummy a Queen-King-Ace meld is worth more than a 4-5-6 meld."
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "There is no difference between blanching and parboiling.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "These agents are used to transport active ingredients through the skin and take them where they would be most effective.",
+      "options": [
+        "Nanosomes",
+        "UV",
+        "Ceramides",
+        "THC"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Flower_and_bulb_leadership_-_fall_1937_-_Hosea_Waterer._%28IA_CAT31350412%29.pdf",
+      "imageAttribution": "Hosea Waterer (Firm) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "These ancient people drew graffiti on walls and monuments.",
+      "options": [
+        "Hindus",
+        "Romans",
+        "American Indians",
+        "Moguls"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3900/14965000476_e88422f0fc.jpg",
+      "imageAttribution": "\"Roman Theatre, Cartagena, Spain\" by KJGarbutt is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "These are people who do not eat anything that is derived from animals.",
+      "options": [
+        "Vegans",
+        "Lacto Vegetarians",
+        "Demi-Vegetarians",
+        "Fruitarians"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4134/4869832969_0bd11d84e0_b.jpg",
+      "imageAttribution": "\"Vegan Double Chocolate Brownie Chunk Ice Cream\" by Veganbaking.net is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "These are rectangular pasta sheets rolled with a savory stuffing and then covered with a sauce.",
+      "options": [
+        "manicotti",
+        "pantalone",
+        "pipe",
+        "cannelloni"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3724/11013323146_91b3d0ba40_b.jpg",
+      "imageAttribution": "\"Italian Cannelloni - Christmas lunch (In Explore 23-11-2013)\" by Giuseppe Milo (www.pixael.com) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "These are the four types of graffiti styles.",
+      "options": [
+        "Sentence, quote, movie, and stylish",
+        "Love, fame, simultaneous and generic",
+        "Dusty, reddish, round, and square",
+        "Tagging, hate, gang, and generic"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "These fruits of the Family Musaceae are a valuable source of Vitamin A, Vitamin C, and potassium and are highly recommended by doctors to patients, whose potassium levels are low.",
+      "options": [
+        "Pear",
+        "Strawberry",
+        "Apple",
+        "Banana"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Cavendish_banana_from_Maracaibo.jpg",
+      "imageAttribution": "Wilfredor / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "These fruits were used as wedding breakfast in France. Newlyweds had a soup of thinned sour cream, borage and powdered sugar, and these.",
+      "options": [
+        "Strawberries",
+        "Blackcurrant",
+        "Cherries",
+        "Peaches"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3113/2842525085_6bedcbe623_b.jpg",
+      "imageAttribution": "\"Strawberries\" by sanchom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "These substances act as moisturisers by attracting water to themselves, even from the air.  They are also used to prevent creams from drying out.",
+      "options": [
+        "Surfactants",
+        "Preservatives",
+        "Humectants",
+        "Antioxidants"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "These substances are added to lotions and creams because they smooth and soften the skin.  There are several hundred different kinds.",
+      "options": [
+        "Humectants",
+        "Solvents",
+        "Emollients",
+        "Lubricants"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5345/9508299333_4b84e922ea_b.jpg",
+      "imageAttribution": "\"Old Brown Windsor Soap, celebrated for nearly a century for its beautiful perfume and mile and emollient qualities. [back]\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This American fashion designer is widely recognized as the creator of the American Look.",
+      "options": [
+        "Elsa Schiaperelli",
+        "James Mainbocher",
+        "Claire McCardell",
+        "Hattie Carnegie"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Statue_of_Claire_McCardell_-_Frederick%2C_MD.jpg",
+      "imageAttribution": "\"Statue of Claire McCardell - Frederick, MD\" by Flygirlreg is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "This American state produces about 65% of the peaches grown for commercial production in the U.S.A.",
+      "options": [
+        "Texas",
+        "Colorado",
+        "Florida",
+        "California"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2796/4051232045_9220e349e6_b.jpg",
+      "imageAttribution": "\"Ventura, California (13)\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This German dish, whose name means sow’s stomach is popular in Palatinate, a region in south-western Germany.",
+      "options": [
+        "Saumagen",
+        "Eisbein",
+        "Bistec",
+        "Haggis"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Saumagen_mit_Sauerkraut.JPG",
+      "imageAttribution": "Claus Ableiter / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This Hungarian dish, meaning cowherd, is prepared with beef, onion, red peppers and paprika.",
+      "options": [
+        "Utopenec",
+        "Bramborak",
+        "Pljeskavica",
+        "Goulash"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8019/7624893908_cd27c32931_b.jpg",
+      "imageAttribution": "\"Goulash\" by moonlightbulb is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This London style porter has the flavor of chocolate and coffee incorporated into the brewing process for a unique tasting adventure.",
+      "options": [
+        "Blackhook",
+        "Bud",
+        "Winterhook",
+        "Copperhook"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/The_Army_priority_list_of_at-risk_species-_2009-2010_status_update_-_USACE-p266001coll1-3514.pdf",
+      "imageAttribution": "United States. Army. Corps of Engineers; Engineer Research and Development Center (U.S.); Construction Engineering Research Laboratory (U.S.) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This Moon sign characterizes the people under its rule as maternal. It is typical for them to hold firmly to the past, and to insist on the relation of the present with the past.  However, they are very romantic.",
+      "options": [
+        "Cancer",
+        "Aquarius",
+        "Leo",
+        "Virgo"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/746/20683459225_a7bcabab3a_b.jpg",
+      "imageAttribution": "\"Bone cancer cell\" by National Institutes of Health (NIH) is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This Philippine blood stew is made by using the heart and blood of a pig.",
+      "options": [
+        "Ngapi-jaw",
+        "Blazing curry",
+        "Diniguan",
+        "Durian"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "This Romanian dish, widely known around the world under the Italian name of polenta, is traditionally prepared of maize, cooked in an iron pot.",
+      "options": [
+        "Vesalica",
+        "Mămăligă",
+        "Hornazo",
+        "Pilaf"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://resource.culturalia.ro/public/2000/01/01/_SV-MB-validat_2019_12%20Decembrie%202019_Aurel%20Prepeliuc_docpatv494/Imagini/539B4F69D23F429C9501547A54B56DB7.TIF",
+      "imageAttribution": "\"Obiect de formă rotundă asemănător unui fund de mămăligă cu coadă. Piesa este ornamentată pe una din fețe cu motive geometrice. Partea propriu-zisă a tiparului este decorată pe întreaga față cu o rozetă cu 24 petale. Coada este ornamentată cu patru ramuri de brad dispuse în cruce și cu motivul „dinții de lup” ca o bandă continuă ce urmărește conturul cozii\" is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This Yin Sign associated with the Fire Element.  People born under that sign are genuinely nice people.",
+      "options": [
+        "Monkey",
+        "Tiger",
+        "Goat",
+        "Rat"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6101/7025571489_82be6705af_b.jpg",
+      "imageAttribution": "\"happy goat family\" by bagsgroove is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This agent was patented by LOreal.  It is stated to be the only sure UVA sun filter as its molecule remains unaffected by solar energy. Thus, it provides effective and long-lasting sun protection.",
+      "options": [
+        "Aminexil",
+        "Mexoryl SX",
+        "Adenosinetriphosphate",
+        "Ceramides"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/Ecamsule-3D-spacefill.png",
+      "imageAttribution": "Jynto (talk) / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "This agent, present in the skin of grapes, is one of the most important beneficiary agents in wine.  It has antioxidant, anticoagulant, anti-inflammatory and anti-cancer properties.",
+      "options": [
+        "Resveratrol",
+        "Caffeine",
+        "Flavonoids",
+        "Azulene"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Resveratrol-3D.png",
+      "imageAttribution": "0dorkmann / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "This aromatic perennial herb, that is native to Europe, North Africa and Asia, is widely used in many cuisines, especially in the Mediterranean.",
+      "options": [
+        "Poppy",
+        "Pepper",
+        "Thyme",
+        "Paprika"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Eristalinus_aeneus_on_Thymus_vulgaris%2C_S%C3%A8te_03.jpg",
+      "imageAttribution": "Christian Ferrer / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This astrological sign, ruled by Pluto, has the reputation of being highly sexual. Persons born under it, usually feel emotionally secure if they are financially settled.",
+      "options": [
+        "Aquarius",
+        "Scorpio",
+        "Sagittarius",
+        "Leo"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7611/16317145464_b8a8752f8e_b.jpg",
+      "imageAttribution": "\"Zodiac project: Scorpio\" by saikoxix is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This botanist taught former slaves farming techniques for self-sufficiency and is known for suggesting hundreds of uses for the peanut.",
+      "options": [
+        "Eli Whitney",
+        "Harriet Beecher Stowe",
+        "George Washington Carver",
+        "Abe Lincoln"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/George_Washington_Carver_c1910_-_Restoration.jpg",
+      "imageAttribution": "Adam Cuerden / Wikimedia Commons (Public domain)"
+    }
+  ],
+  "subcategory": "Hobbies",
+  "theme": "Hobbies"
+}

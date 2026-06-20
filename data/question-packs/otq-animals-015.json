@@ -1,0 +1,710 @@
+{
+  "id": "otq-animals-015",
+  "title": "Animals — Pack 15",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "These creatures look like flowers as they grow attached to rocks. Their tentacles open like fleshy petals and contract whenever danger is near.",
+      "options": [
+        "Kelp",
+        "Jellyfish",
+        "Sponges",
+        "Sea Anemones"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Actiniaria.jpg",
+      "imageAttribution": "Giacomo Merculiano / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "These parrots are believed to be the best at imitating sounds and human speech.",
+      "options": [
+        "Lory",
+        "Amazon Parrot",
+        "Cockatoo",
+        "African Grey Parrot"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7313/27365716724_1e70b94f2e_b.jpg",
+      "imageAttribution": "\"African Grey Parrot\" by Charles Patrick Ewing is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "These raptors are known for their unusually social behavior. They even hunt in groups while the majority of raptors are solitary hunters.",
+      "options": [
+        "Golden Eagle",
+        "Turkey Vulture",
+        "Spotted Owl",
+        "Harris Hawk"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Parabuteo_unicinctus_%28Temminck_1824%29.jpg",
+      "imageAttribution": "Michael Gäbler / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "These worms are not in fact worms, but bivalves. They enter wood as larvae, where they remain and grow, burrowing through the wood.",
+      "options": [
+        "Sea Mice",
+        "Ribbon Worms",
+        "Lugworms",
+        "Shipworms"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Teredo_Turu_Shipworm.jpg",
+      "imageAttribution": "\"Teredo Turu Shipworm\" by Deplewsk is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This Australian monotreme lays eggs and has a remarkable sense of electroception.",
+      "options": [
+        "Platypus",
+        "Red kangaroo",
+        "Dingo",
+        "Emu"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8499/8297323461_3bdb98e64b_b.jpg",
+      "imageAttribution": "\"Platypus\" by CazzJj is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This North American animal is at the top of the food chain in the arctic region.",
+      "options": [
+        "Walrus",
+        "Polar Bear",
+        "Arctic Fox",
+        "Penguin"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8361/8316390382_a363bdd40c_b.jpg",
+      "imageAttribution": "\"Polar Bear\" by Noveltyy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This animal can clean its own ears with its 21-inch tongue.",
+      "options": [
+        "Lizard",
+        "Elephant",
+        "Lion",
+        "Giraffe"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Three_giraffes_01.jpg",
+      "imageAttribution": "Byrdyak / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This animal is considered a marine mammal because it lives on the sea ice most of the year.",
+      "options": [
+        "Polar bear",
+        "All of these",
+        "Walrus",
+        "Polar fox"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8361/8316390382_a363bdd40c_b.jpg",
+      "imageAttribution": "\"Polar Bear\" by Noveltyy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This animal is the heaviest member of its family, and also one of the smallest marine mammals.",
+      "options": [
+        "Sea pig",
+        "Sea otter",
+        "Polar mouse",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8400/8669956137_dcb917a1b8_b.jpg",
+      "imageAttribution": "\"Women's Pro Cycling road race start Sea Otter Classic 2013\" by Richard Masoner / Cyclelicious is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This animal is the largest of the deer family and can be found in the northern parts of North America.",
+      "options": [
+        "Gazelle",
+        "Moose",
+        "White Tailed Deer",
+        "Elk"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3894/19185599569_d60622e719_b.jpg",
+      "imageAttribution": "\"Moose in McDonald Creek\" by GlacierNPS is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This animal is the second most expensive for zoos to maintain after the Giant Panda.",
+      "options": [
+        "Lion",
+        "Elephant",
+        "Giraffe",
+        "Bear"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8362/8316352776_f1b5186b00_b.jpg",
+      "imageAttribution": "\"Elephant\" by Noveltyy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This artiodactyl mammal is the closest surviving relative of the giraffe.",
+      "options": [
+        "Okapi",
+        "Tapir",
+        "Llama",
+        "Zebra"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Okapia_johnstoni_-Marwell_Wildlife%2C_Hampshire%2C_England-8a.jpg",
+      "imageAttribution": "Charles Miller / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "This bear, also known as a Silvertip bear, is native to North America.",
+      "options": [
+        "Panda Bear",
+        "Polar Bear",
+        "Red Panda Bear",
+        "Grizzly Bear"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2929/14220796022_97047c5fef_b.jpg",
+      "imageAttribution": "\"Grizzly bear north of Obsidian Cliff\" by YellowstoneNPS is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This bird is the fastest animal on the planet in its hunting method, the stoop.",
+      "options": [
+        "Bald Eagle",
+        "Red-tailed Hawk",
+        "Peregrine Falcon",
+        "Golden Eagle"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Peregrine_falcon_%28Falco_peregrinus%29_in_flight%2C_Cape_Baily%2C_Kamay_Botany_Bay_NSW_Jun_2022.jpg",
+      "imageAttribution": "Kytabu / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This breed of cat has a round head, large round eyes and very small ears bended forward and downward.",
+      "options": [
+        "American Curl",
+        "Scottish Fold",
+        "Toyger",
+        "Ussuri"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3675/13223591385_a93563797a_b.jpg",
+      "imageAttribution": "\"Scottish fold cat\" by be creator is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This cartoon Great Dane often needs his nephew headstrong nephew to protect him.",
+      "options": [
+        "Scooby",
+        "Odie",
+        "Scrappy",
+        "Snoopy"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5052/5519733871_5986b8e8de.jpg",
+      "imageAttribution": "\"Scooby Doo Mystery Machine\" by luckylynda74 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This cat breed has a wild markings and is a crossbreed between an Asian Leopard Cat and a domestic cat.",
+      "options": [
+        "Bengal",
+        "Ocicat",
+        "Savannah",
+        "California Spangled Cat"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg",
+      "imageAttribution": "Tisha Mukherjee / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This cat breed is believed to have developed naturally in China. It has short golden brown fur with the so-called broken striped pattern and a large strong body.",
+      "options": [
+        "Dragon Li",
+        "Oriental Bicolour",
+        "Korat",
+        "Cymric"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/%E7%8B%B8%E8%8A%B1%E7%8C%AB%EF%BC%88%E7%BA%A627%E5%A4%A9%EF%BC%89.jpg",
+      "imageAttribution": "蓝叶泛忆 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This cat breed occurred in Thailand, has very slim elongated body, short fur and very large ears.",
+      "options": [
+        "Oriental Shorthair",
+        "Selkirk Rex",
+        "Singapura",
+        "Siamese"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Oriental_Shorthair_Blue_Eyed_White_cat_%28juvenile%29.jpg",
+      "imageAttribution": "\"Oriental Shorthair Blue Eyed White cat (juvenile)\" by Cats rule is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This cat breed occurred naturally, most probably in Egypt. It has silky short fur with special ticked coloration.",
+      "options": [
+        "Korat",
+        "Sphynx",
+        "Abyssinian",
+        "Burmilla"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4090/4978886781_d9f51714bc_b.jpg",
+      "imageAttribution": "\"Abyssinian Cat\" by Le Ciel Azuré is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This cat breed originated in Russia and has a short fluffy tail.",
+      "options": [
+        "Kurilian Bobtail",
+        "Siberian",
+        "Russian Blue",
+        "Manx"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Kurilian_bobtail.JPG",
+      "imageAttribution": "Dushka / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This cat breed with curly hair appeared as a natural mutation in the United States.",
+      "options": [
+        "Selkirk Rex",
+        "LaPerm",
+        "Kurilian Bobtail",
+        "American Curl"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Laperm_LH_red_tabby.jpg",
+      "imageAttribution": "\"Laperm LH red tabby\" by Bebopscrx is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This cat breed, developed by American breeder Ann Baker, is large and has blue eyes and soft fluffy coat with point coloration.",
+      "options": [
+        "Ragdoll",
+        "LaPerm",
+        "Egyptian Mau",
+        "Savannah"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5082/5355139481_a1c2a37047_b.jpg",
+      "imageAttribution": "\"a Seal Lynx Mitted Ragdoll Kitten from AngelGirl Ragdolls\" by AngelGirl Ragdolls is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This cat breed, which appeared naturally in Thailand, has a slim body and short fur with point coloration.",
+      "options": [
+        "Himalayan",
+        "Siamese",
+        "Korat",
+        "Burmese"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5174/5433612017_2d908318d9_b.jpg",
+      "imageAttribution": "\"Siamese Crocodile\" by JustinJensen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This chemical is found in the venom of most ants and some other insects.",
+      "options": [
+        "Formaldehyde",
+        "Saxitoxin",
+        "Formic acid",
+        "Cyanic acid"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Formic_acid_85_percent.jpg",
+      "imageAttribution": "W. Oelen / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This crab is not really a crab, but an arthropod. Its closest relative is the spider.",
+      "options": [
+        "Fiddler Crab",
+        "Horseshoe crab",
+        "Spider Crab",
+        "Rock Crab"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Limules.jpg",
+      "imageAttribution": "Didier Descouens / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This creature belongs to the rodent family and is covered in sharp spines or quills.",
+      "options": [
+        "Nutria",
+        "Armadillo",
+        "Kiwi",
+        "Porcupine"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8399/8694630543_39a1709767_b.jpg",
+      "imageAttribution": "\"Porcupine fish (Okinawa tropical fish market)\" by lensonjapan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This dog breed was developed as a gun dog in Canada?",
+      "options": [
+        "Mountain Cur",
+        "Pharaoh Hound",
+        "Lakeland Terrier",
+        "Labrador Retriever"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3603/3695355537_ac9bc3d6a4_b.jpg",
+      "imageAttribution": "\"Labrador Retriever\" by Kevin Rodriguez Ortiz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This dog breed, considered one of the first sighthound dog breeds, has very long fur and is quite tall, with long legs and ears.",
+      "options": [
+        "Canadian Pointer",
+        "Bolognese",
+        "Afghan Hound",
+        "Airedale Terrier"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Afghan_Hound.jpg",
+      "imageAttribution": "\"Afghan Hound\" by Photo by Sannse at the City of Birmingham Championship Dog Show, 29th August 2003 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This dog breed, developed in England, has an egg-shaped head, small eyes, and very strong muscular body with smooth short fur and short legs.",
+      "options": [
+        "Bull Terrier",
+        "Cairn Terrier",
+        "English Shepherd",
+        "Wire Fox Terrier"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4154/5444145840_4b71da6d94_b.jpg",
+      "imageAttribution": "\"Day 42/365 2011 So You Think You Want a Bull Terrier?\" by fastapp69 ...there is hope in change. is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This dog breed, which originated in Mongolia and China, has very thick fluffy fur and a blue-black tongue.",
+      "options": [
+        "Chow Chow",
+        "Jonangi",
+        "Kai Ken",
+        "Hokkaido"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8386/8573315697_3e552a73b3_b.jpg",
+      "imageAttribution": "\"Chow Chow\" by Prayitno / Thank you for (12 millions +) view is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This dog, which was once used as a personal defense dog, police dog and war dog, is often mistakenly believed to be very aggressive.",
+      "options": [
+        "Field Spaniel",
+        "Doberman Pinscher",
+        "Elo",
+        "Finnish Spitz"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5513/9619608619_47df365b56_b.jpg",
+      "imageAttribution": "\"10 week old doberman pinscher\" by PupKatPhotography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This dog, who first showed up in a Bud Light Beer Super Bowl ad, had a black circle around one eye.",
+      "options": [
+        "Spuds MacKenzie",
+        "Blue MacKenzie",
+        "Long John",
+        "Spottie"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Spuds_Mackenzie.png",
+      "imageAttribution": "\"Spuds Mackenzie\" by Pmooney310 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This dog, whose name means barker in Russian, became the first living creature from Earth to enter orbit.",
+      "options": [
+        "Mandy",
+        "Laika",
+        "Lucky",
+        "Sporty"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/Laika_ac_Gaddafi_National_Mosque%2C_Kampala_%286693328097%29.jpg",
+      "imageAttribution": "\"Laika ac Gaddafi National Mosque, Kampala (6693328097)\" by Laika ac from USA is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This endangered turtle is the biggest of all living turtles, reaching a length of over 2.7 m (8.8 ft) and weight of 900 kg (2,000 lb).",
+      "options": [
+        "Leatherback Sea Turtle",
+        "Kemps Ridley Turtle",
+        "Hawksbill Sea Turtle",
+        "Mesoamerican River Turtle"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3538/5839996547_f95d7d56a5_b.jpg",
+      "imageAttribution": "\"Leatherback sea turtle/ Tinglar, USVI\" by USFWS/Southeast is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This exotic cat breed was developed in Kenya by crossbreeding between a Serval and a domestic cat.",
+      "options": [
+        "Bengal",
+        "Maine Coon",
+        "Egyptian Mau",
+        "Savannah"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Savannah_-_Thunderbird_Inn_sign.jpg",
+      "imageAttribution": "P. Hughes / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "This extraordinary marine mammal is often considered a whale, but it is actually a dolphin.",
+      "options": [
+        "All of these",
+        "Killer Whale",
+        "Blackfish",
+        "Seawolf"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This extremely large and tall German dog breed has a very short shiny coat and strong muscular body with a majestic posture.",
+      "options": [
+        "German Mastiff",
+        "Boarhound",
+        "Great Dane",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This family of cetaceans has representatives like the vaquita, the harbor, and spectacled type. They are shy and stay away from boats; however, they are particularly susceptible to fishing lines, nets, and other pollution. Which is the family?",
+      "options": [
+        "Pilot whales",
+        "River dolphins",
+        "Porpoises",
+        "Dolphins"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3094/2925650374_9cf1485336_b.jpg",
+      "imageAttribution": "\"Porpoise in Carlsbad, CA\" by beingzoe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This fish, which resembles the Angel fish, is recognized by its brightly coloured and patterned body, as well as by the dark band across its eyes.",
+      "options": [
+        "Butterfly fish",
+        "Purple queen",
+        "Cichlid",
+        "Clown fish"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Pacific_double-saddle_butterfly_fish_%28Chaetodon_ulietensis%29_Moorea.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This freshwater mammal, found only in the Yangtze River, is the most endangered (even possibly extinct) cetacean and one of the most endangered species in the world.",
+      "options": [
+        "Ganges River Dolphin",
+        "Chinese River Dolphin",
+        "La Plata Dolphin",
+        "Amazon River Dolphin"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Lipotes_vexillifer.png",
+      "imageAttribution": "Alessio Marrucci / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This hairless cat breed originated in Russia.",
+      "options": [
+        "Don Sphynx",
+        "Donskoy",
+        "Don Hairless",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This hairless cat has a dog-like face and folded ears.",
+      "options": [
+        "Sphynx",
+        "Donskoy",
+        "Peterbald",
+        "Ukrainian Levkoy"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Ukrainian_Levkoy_cat.jpg",
+      "imageAttribution": "Alena Ivanchuk / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This is the basic food of the sea. Billions upon billions of these organisms live in the sea.",
+      "options": [
+        "Seaweed",
+        "Plankton",
+        "Crabs",
+        "Shrimp"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Diatoms_through_the_microscope.jpg",
+      "imageAttribution": "Prof. Gordon T. Taylor, Stony Brook University / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This is the result of the gravitational pull from the moon and sun.",
+      "options": [
+        "Migration of certain species of whales",
+        "Tides",
+        "Shoreline",
+        "Waves"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Birdhouses_on_Sidney_Spit%2C_Sidney_Island%2C_British_Columbia%2C_Canada_05.jpg",
+      "imageAttribution": "Michal Klajban / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This is what mostly attracts a butterfly to a flower.",
+      "options": [
+        "The flowers nectar",
+        "The flowers color",
+        "The flowers shape",
+        "The flowers smell"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Macroglossum_stellatarum_on_flowers_-_nectaring_process.png",
+      "imageAttribution": "\"Macroglossum stellatarum on flowers - nectaring process\" by Koos Jol is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This is where the Cobras ribs are situated.",
+      "options": [
+        "Behind its head",
+        "In its chest, around the middle of the body",
+        "Cobras have no ribs",
+        "In its tale"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8281/7528111594_e10851fb8c_b.jpg",
+      "imageAttribution": "\"The Making of Harry Potter 29-05-2012\" by Karen Roe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This large cat breed, created in the United States, has rabbit-like fur of medium length, rectangular body, and a fatty pad in the lower abdomen.",
+      "options": [
+        "Balinese",
+        "California Spangled Cat",
+        "Munchkin",
+        "Ragamuffin"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3369/3442900500_ef7a3f9bf9.jpg",
+      "imageAttribution": "\"Ragamuffin and Classic Vanilla cupcakes\" by Ken's Oven is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This large cat was is the result of crossbreeding between a domestic cat and a Jungle Cat.",
+      "options": [
+        "All of these",
+        "Jungle Curl",
+        "Chausie",
+        "Mountain Cougar"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This mammal is known for its black fur with a white stripe and for its apparent odor.",
+      "options": [
+        "Sloth",
+        "Ferret",
+        "Skunk",
+        "Weasel"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Striped_Skunk_%28Mephitis_mephitis%29_DSC_0030.jpg",
+      "imageAttribution": "\"Striped Skunk (Mephitis mephitis) DSC 0030\" by Dan & Lin Dzurisin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

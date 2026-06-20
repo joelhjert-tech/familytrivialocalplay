@@ -1,0 +1,666 @@
+{
+  "id": "otq-movies-004",
+  "title": "Movies — Pack 4",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "What Hollywood actor and singer performed the song Singin in the Rain in the 1952 musical film Singin in the Rain?",
+      "options": [
+        "Frank Sinatra",
+        "Fred Astaire",
+        "Dean Martin",
+        "Gene Kelly"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Gene_kelly.jpg",
+      "imageAttribution": "Metro-Goldwyn-Mayer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "When was the western movie High Noon released?",
+      "options": [
+        "1939",
+        "1959",
+        "1942",
+        "1952"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Prewitt squares off with “Fatso” Borgnine in a back-ally knife fight and avenges Maggio’s murder in this 1953 movie.",
+      "options": [
+        "Bridge Over the River Kwai",
+        "The Hustler",
+        "From Here to Eternity",
+        "On the Waterfront"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3041/2948939929_b9e0fda876.jpg",
+      "imageAttribution": "\"From Here to Eternity (1953)\" by Susanlenox is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "War of the Worlds is the 1953 film adaptation of Orson Wells famous radio broadcast based on H. G. Wells popular novel.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "What California city is the setting for the 1953 Science Fiction classic Phantom from Space?",
+      "options": [
+        "San Diego",
+        "L.A.",
+        "Sacramento",
+        "Santa Monica"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3880/14568013365_f7c0f88f29_b.jpg",
+      "imageAttribution": "\"Santa Monica Summer\" by tdlucas5000 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What aristocratic title does Audrey Hepburns character have in the 1953 romantic comedy Roman Holiday?",
+      "options": [
+        "A countess",
+        "A duchess",
+        "A queen",
+        "A princess"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3381/3471555783_a51c27e57a.jpg",
+      "imageAttribution": "\"Elizabeth I as princess\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "How many Godzilla movies were produced in Japan from the movie’s debut in 1954 to 2007?",
+      "options": [
+        "28",
+        "12",
+        "20",
+        "36"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1954 a British group released a full length animated version of this George Orwell novel.",
+      "options": [
+        "Animal Farm",
+        "In the Trenches",
+        "Down and Out in London and Paris",
+        "1984"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4338/35790697043_ca4fba49bb_b.jpg",
+      "imageAttribution": "\"Pembrokeshire - Solva Woollen Mill -July 2017 - Animal Farm\" by Gareth1953 All Right Now is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year was the very first Godzilla movie produced?",
+      "options": [
+        "1954",
+        "1962",
+        "1960",
+        "1959"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "This Canadian, born in 1954, directed Terminator.",
+      "options": [
+        "Ridley Scott",
+        "John Carpenter",
+        "Brian de Palma",
+        "James Cameron"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7634/26312703233_d3184c5f79_b.jpg",
+      "imageAttribution": "\"Virtual filming Avatar 2 at James Cameron’s production studio\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What legendary Hollywood actress starred in Alfred Hitchcocks 1954 suspense movie Rear Window?",
+      "options": [
+        "Ingrid Bergman",
+        "Ginger Rogers",
+        "Grace Kelly",
+        "Katharine Hepburn"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2295/1539768580_ef44051903_b.jpg",
+      "imageAttribution": "\"Grace Kelly\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When was Denzel Washington born?",
+      "options": [
+        "December 28, 1954",
+        "September 24, 1952",
+        "December 15, 1956",
+        "March 7, 1958"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/ROC1954-12-28%E7%B8%BD%E7%B5%B1%E5%BA%9C%E5%85%AC%E5%A0%B1561.pdf",
+      "imageAttribution": "Office of the President, Republic of China / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How did Harry die in Alfred Hitchcocks 1955 movie The Trouble with Harry?",
+      "options": [
+        "Captain Albert Wiles shot him.",
+        "Miss Ivy Gravely killed him with her hiking boot.",
+        "He committed suicide.",
+        "From natural causes"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Natural_causes%5E_-_geograph.org.uk_-_3743048.jpg",
+      "imageAttribution": "Anthony O'Neil / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "How much per gallon was gasoline in 1955, as seen in the movie Back to the Future?",
+      "options": [
+        "22¢",
+        "15.5¢",
+        "29¢",
+        "19.5¢"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1899/44352822022_ba3c4dac0b_b.jpg",
+      "imageAttribution": "\"Light Reflections on Oily Back\" by elements_of_this_world is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1955, Doc Brown, one of the lead characters in Back to the Future lives on which street?",
+      "options": [
+        "Maplewood Ave",
+        "John F. Kennedy Drive",
+        "Pine St",
+        "Riverside Drive"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Riverside_and_108th_streets.jpg",
+      "imageAttribution": "R.F. Turnbull, New York / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 1955, Ernest Borgnine starred in Marty, which earned him an Academy Award for Best Actor.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In 1955, when trying to convince his teenage father George McFly to ask Lorraine out, Marty appears in a radiation suit and says his name is what?",
+      "options": [
+        "Mr. Spock",
+        "Captain Kirk",
+        "Luke Skywalker",
+        "Darth Vader"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4131/5046468772_c01b3f7ece_b.jpg",
+      "imageAttribution": "\"Doctor Doom vs. Darth Vader (275/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Back to the Future, November 5, 1955 is referred to as a red letter date in history because that is the day Doc hit his head and created time travel.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Back to the Future, what did Goldie Wilson do in 1955, before becoming mayor?",
+      "options": [
+        "Played in Marvin Berrys rock and roll group",
+        "He was a drifter",
+        "Pumped gas at the filling station",
+        "Worked in the diner"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3065/2864609387_10a449616b_b.jpg",
+      "imageAttribution": "\"Filled dining room - Tea Rooms of Yarck\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In Back to the Future, when Marty arrives in 1955, where is he?",
+      "options": [
+        "On railroad tracks",
+        "At George McFlys house",
+        "At the mall",
+        "Peabody Ranch"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49611619661_3a1a126b4b_b.jpg",
+      "imageAttribution": "\"Escalante-Western Railway, near Lee Ranch Jct., N.M.\" by chief_huddleston is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the film Back to the Future, in 1955 Martys parents were supposed to go  a school dance, named what?",
+      "options": [
+        "Enchantment Under the Sea",
+        "Enchanted Future",
+        "Sadie Hawkins Day Dance",
+        "Fish Under the Sea"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2208/2095981189_63f2fbfc3c_b.jpg",
+      "imageAttribution": "\"Enchantment Under the Sea\" by Chris Radcliff is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the film Back to the Future, the building where the diner was located in 1955, houses what type of studio in 1985?",
+      "options": [
+        "Art studio",
+        "Recording studio",
+        "None of these",
+        "Aerobics studio"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Aerobics_studio_at_Tata_Morocco.jpg",
+      "imageAttribution": "\"Aerobics studio at Tata Morocco\" by Bernhard Holub is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In the movie Back to the Future, Lous Cafe (from 1955) turns out to be an aerobics center in 1985.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the movie Back to the Future, Martys actions in 1955 change the name of the mall where he and Doc meet in 1985, to secretly  test the time machine.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the movie Back to the Future, when Marty is in the diner in 1955, he asks for what kind of drink?",
+      "options": [
+        "something without sugar",
+        "All of these",
+        "Tab",
+        "Pepsi free"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Rowan Sebastian Atkinson was born on the 6 January 1955, in what country?",
+      "options": [
+        "France",
+        "England",
+        "USA",
+        "The Republic of South Africa"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7501/16085205752_7e9b8bfab7_b.jpg",
+      "imageAttribution": "\"London, England\" by rick ligthelm is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 1955 Science Fiction film, directed by Joseph M. Newman, concerns aliens arriving on Earth to get some assistance in fighting their war.",
+      "options": [
+        "They Came as Zombies!",
+        "Forbidden Planet",
+        "This Island Earth",
+        "The Isle of Dr. Moreau"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8311/8072499628_73d274b683_b.jpg",
+      "imageAttribution": "\"Jeff MORROW (right) - THIS ISLAND EARTH - 1955\" by BudCat14/Ross is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1955 comedy movie features the iconic scene with Marilyn Monroes white dress lifted by the air draft?",
+      "options": [
+        "The Seven Year Itch",
+        "Were Not Married!",
+        "All About Eve",
+        "The Prince and the Showgirl"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Marilyn_Monroe_photo_pose_Seven_Year_Itch%2C_edit.jpg",
+      "imageAttribution": "Sam Shaw / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This actor, who won a Tony for Inherit the Wind in 1956, played the racist who was Juror #10 in 12 Angry Men.",
+      "options": [
+        "Ed Begley Sr.",
+        "Lee J. Cobb",
+        "E. G. Marshall",
+        "Henry Fonda"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What  year did Alfred Hitchcock become a US citizen?",
+      "options": [
+        "1956",
+        "He never became a citizen",
+        "1946",
+        "1965"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What 1956 movie is this dialog from? Christine Penmark: Rhoda, what happened to old Mrs. Post in Witchita? Rhoda: There was some ice on the stairs and I slipped and fell into her, that was all. Christine Penmark: Was that all, Rhoda? Rhoda: No, I slipped on purpose.",
+      "options": [
+        "The Bad Seed",
+        "Forbidden Planet",
+        "Lust for Life",
+        "Accused of Murder"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Nick_Cave_and_the_Bad_Seeds_-_Wild_God_cover.jpg",
+      "imageAttribution": "Nick Cave and the Bad Seeds / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What differs the Pod People from their human counterparts in the 1956 science fiction movie Invasion of the Body Snatchers?",
+      "options": [
+        "They dont blink.",
+        "They lack emotions.",
+        "They do not eat.",
+        "They dont sleep."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5732/23225792496_eb356b87c2_b.jpg",
+      "imageAttribution": "\"IMO Bravery Awards 2015\" by imo.un is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the fictional town, which is the setting of the 1956 movie Invasion of the Body Snatchers?",
+      "options": [
+        "Sierra Madre",
+        "Santa Maria",
+        "Santa Mira",
+        "Ponce De Leon"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Chiesa_di_Santa_Maria_Maddalena_%28Oriago%2C_Mira%2C_Italy%29_02.jpg",
+      "imageAttribution": "Threecharlie / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "When and where was Ron White born?",
+      "options": [
+        "November 20, 1960 in Oklahoma City, Oklahoma",
+        "December 18, 1956 in Fritch, Texas",
+        "September 4, 1958 in Kansas City, Kansas",
+        "October 18, 1955 in Amarillo, Texas"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year was fictional character Michael Myers born?",
+      "options": [
+        "1956",
+        "1954",
+        "1961",
+        "1957"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The Delinquents, released in 1957, was Robert Altmans first feature film. How long did it take to film it in Kansas City?",
+      "options": [
+        "two months",
+        "nine months",
+        "half a year",
+        "two weeks"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2508/3803924454_4d3d2daa0a_b.jpg",
+      "imageAttribution": "\"Delinquent Girl\" by asobitsuchiya is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The comedy movie Airplane! is a spoof of several movies including Airport 75 and Jaws, but which 1957 movie did the directors claim it most closely resembled?",
+      "options": [
+        "Spartacus",
+        "Twelve OClock High",
+        "Dr. Strangelove",
+        "Zero Hour"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5068/5566130843_83750b7de0_b.jpg",
+      "imageAttribution": "\"Zero Hour\" by Kazz.0 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1957 movie about a Venusian invader called Ymir, had special effects done by legend Ray Harryhausen?",
+      "options": [
+        "Robot Monster",
+        "First Spaceship on Venus",
+        "20 Million Miles to Earth",
+        "Forbidden Planet"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7451/9351236640_6390f068a2_b.jpg",
+      "imageAttribution": "\"View of Earth from Saturn [annotated]\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What educational, non-fiction full length animated film was released in 1957?",
+      "options": [
+        "Inside the Atom",
+        "Young Abe",
+        "George Washington and the Revolution",
+        "Hemo the Magnificent"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Steve McQueen played a bounty hunter in which popular western series that ran from 1958 to 1961?",
+      "options": [
+        "Sundance",
+        "Have Gun Will Travel",
+        "Rawhide",
+        "Wanted Dead or Alive"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4098/4908216336_3f2bcd40d9.jpg",
+      "imageAttribution": "\"Wanted - Dead or Alive\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What 1958 movie starring John Agar tells the story of a mad scientist who made a machine to shrink people?",
+      "options": [
+        "Planet of the Vampires",
+        "The Shrinking Gun",
+        "Land of the Giants",
+        "Attack of the Puppet People"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4916/31448519967_d1cfd88a17_b.jpg",
+      "imageAttribution": "\"Attack of the Puppet People\" by Shed On The Moon is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What event is taking place during the opening scene of the 1958 portion of the movie The Godfather Part II?",
+      "options": [
+        "Anthonys First Communion",
+        "Connies Wedding",
+        "Micheals Birthday",
+        "A Celebration of the Corleones receiving a Gambling license"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3376/3628488092_2983452d0b.jpg",
+      "imageAttribution": "\"With Father Anthony @ First Communion\" by steampig is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is Maggies nickname in the 1958 movie Cat on a Hot Tin Roof?",
+      "options": [
+        "The Bunny",
+        "The Tigress",
+        "The Swallow",
+        "The Cat"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3415/4615217885_0bf565318f_b.jpg",
+      "imageAttribution": "\"cat\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the year of the coin Chigurh tosses with the proprietor of the gas station in No Country for Old Men?",
+      "options": [
+        "1968",
+        "1958",
+        "1956",
+        "1966"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What phobia does Detective John Scottie Ferguson have in Alfred Hitchcocks 1958 masterpiece Vertigo?",
+      "options": [
+        "Arachnophobia",
+        "Bacteriophobia",
+        "Acrophobia",
+        "Claustrophobia"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3204/2964612443_60d91f499f_b.jpg",
+      "imageAttribution": "\"Hold on! (Acrophobia)\" by zoutedrop is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year did Attack of the Giant Leeches hit the movie screens?",
+      "options": [
+        "1955",
+        "1959",
+        "1953",
+        "1952"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The movie Grease, directed by Randal Kleiser, takes place in what year?",
+      "options": [
+        "1950",
+        "1954",
+        "1959",
+        "1956"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the nickname of Marilyn Monroes character in the 1959 film Some Like It Hot?",
+      "options": [
+        "Bubblegum",
+        "Candy",
+        "Sugar",
+        "Muffin"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3855/14322627830_43220d443e_b.jpg",
+      "imageAttribution": "\"Google Street View - Pan-American Trek - Sugar factory\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What year was Roy Del Ruths movie The Alligator People released?",
+      "options": [
+        "1959",
+        "1955",
+        "1957",
+        "1956"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who directed the 1959 mystery movie North by Northwest?",
+      "options": [
+        "Stanley Kubrick",
+        "None of these",
+        "Alfred Hitchcock",
+        "Milos Forman"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4088/4953288994_2c94775544.jpg",
+      "imageAttribution": "\"Alfred Hitchcock Presents\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

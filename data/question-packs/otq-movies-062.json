@@ -1,0 +1,656 @@
+{
+  "id": "otq-movies-062",
+  "title": "Movies — Pack 62",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Vanessa Hudgens, one of the stars in High School Musical, made her acting debut in the film Thirteen.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Veteran actor Danny Trejo made a cameo appearance  as the bartender in Anchorman. Trejo owes much of his success as an actor to this Mexican Desperado director since Trejo has appeared in several of his films.",
+      "options": [
+        "Quentin Tarantino",
+        "Guillermo Del Toro",
+        "Pedro Almodovar",
+        "Robert Rodriguez"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2919/14793396851_70fbdef576_b.jpg",
+      "imageAttribution": "\"Robert Rodriguez, Frank Miller, Rosario Dawson, Josh Brolin & Jessica Alba\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Vigo Mortensen plays a former gangster, who wants to escape his past and his brother in this thriller by David Cronenberg.",
+      "options": [
+        "Dead Ringers",
+        "Crimes of the Future",
+        "Crash",
+        "A History of Violence"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7790/26911668450_bb8f1f252b_b.jpg",
+      "imageAttribution": "\"A History of Violence\" by jijake1977 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Wait a minute, wait a minute, you aint heard nothin yet. is a quote from this first feature-length talkie, produced by Warner Bros.",
+      "options": [
+        "The Jazz Singer",
+        "Applause",
+        "Movietone",
+        "Blackmail"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2052/2346330640_32e95ca25b_b.jpg",
+      "imageAttribution": "\"The Jazz Singer\" by BdwayDiva1 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Warner Brothers approached many directors before signing William Friedkin to direct The Exorcist. Which of these directors was NOT approached?",
+      "options": [
+        "John Schlesinger",
+        "Peter Bogdanovich",
+        "Stanley Kubrick",
+        "Mike Nichols"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3686/11845408824_5fc1aa56d1_b.jpg",
+      "imageAttribution": "\"john schlesinger 5\" by Goosefriend is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Was Bernardo OReilly, played by Charles Bronson, one of the Banditos in The Magnificent Seven?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Was Broken Arrow a black-and-white movie?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Was Christina Applegate nominated for Best Female Performance for her role in the movie Dont Tell Mom the Babysitters Dead?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Was Dan Dreidberg the first Nite Owl in the Watchmen?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Was James Coburn in the movie The Magnificent Seven?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Was Kurt Russel the actor that played the part of the U.S. head coach in the movie Miracle?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Was The Breakfast Club character Allison a nymphomaniac?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Was the movie Lean on Me based on a true story?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "We learn from the film The Crow that Sarah likes her eggs done how?",
+      "options": [
+        "Hard-boiled",
+        "Over easy",
+        "Scrambled",
+        "Sunny side up"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Multicolored_aurora_borealis_pillar_over_Brastad.jpg",
+      "imageAttribution": "W.carter / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Wendy Beamish, a character from St. Elmos Fire, worked as a welfare counselor.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Were Jean and Billy in love with each other in the Billy Jack movie?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Were Tom Laughlin and Delores Taylor married when they starred in the Billy Jack movies?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Were going to need a bigger boat is a line delivered in what thriller?",
+      "options": [
+        "The Perfect Storm",
+        "Jaws",
+        "Speed 2 Cruise Control",
+        "Boat Trip"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7339/14183230803_2e7e881926_b.jpg",
+      "imageAttribution": "\"JAWS\" by Georgie Pauwels is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Wes Anderson has many actors that appear quite often in his films. Can you name the college friend of Wes Andersons that appeared in The Darjeeling Limited and co-wrote Rushmore with Anderson?",
+      "options": [
+        "Owen Wilson",
+        "Ben Stiller",
+        "Bill Murray",
+        "Luke Wilson"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Owen_Wilson_Cannes_2011.jpg",
+      "imageAttribution": "\"Owen Wilson Cannes 2011\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What  Dirty Dancing character delivered the line, Go back to your playpen...Baby.?",
+      "options": [
+        "Neil",
+        "Johnny",
+        "Penny",
+        "Lisa"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Edward_I_penny_%28FindID_491318%29.jpg",
+      "imageAttribution": "The British Museum, Michael Byard, 2012-02-28 17:47:26 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What Academy Award winning actress stars as Kelly Frears in the movie Cast Away?",
+      "options": [
+        "Meryl Streep",
+        "Helen Hunt",
+        "Susan Sarandon",
+        "Daryl Hannah"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7642/17186467642_d797d00a84_b.jpg",
+      "imageAttribution": "\"Helen Hunt at Seashore Galore\" by smokeonthewater. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Academy Award-winning actress is not correctly matched with the Woody Allen movie in which she appeared?",
+      "options": [
+        "Mira Sorvino - Mighty Aphrodite",
+        "Diane Keaton - Manhattan",
+        "Penélope Cruz - Vicky Cristina Barcelona",
+        "Meryl Streep - Hannah and Her Sisters"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What Academy Award-winning movie directed by Martin Scorsese ends with the Biblical quote All I know is this: Once I was blind, and now I can see?",
+      "options": [
+        "The Color of Money",
+        "Raging Bull",
+        "Cape Fear",
+        "The Aviator"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4137/4830257701_5a08cea929_b.jpg",
+      "imageAttribution": "\"Raging Bull\" by basheertome is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Academy Award-winning movie directed by Oliver Stone featured Kevin Costner, Tommy Lee Jones, Gary Oldman and Joe Pesci?",
+      "options": [
+        "Alexander",
+        "JFK",
+        "Heaven  Earth",
+        "World Trade Center"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/John_F_Kennedy_Official_Portrait.jpg",
+      "imageAttribution": "Aaron Shikler / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What Alfred Hitchcock movie starred Ingrid Bergman as the daughter of a convicted Nazi spy, and Cary Grant as government agent T.R. Devlin?",
+      "options": [
+        "Notorious",
+        "The Man Who Knew Too Much",
+        "Shadow of a Doubt",
+        "Vertigo"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/202/460090959_e0345a5fc6_b.jpg",
+      "imageAttribution": "\"The notorious Butterfat Gang\" by anyjazz65 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Alfred Hitchcock movie was voted the greatest thriller movie of all time, and the 14th best movie ever made, by the American Film Institute?",
+      "options": [
+        "The Birds",
+        "Strangers on a Train",
+        "Psycho",
+        "Rear Window"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/AnthonyPerkinsPsycho.jpg",
+      "imageAttribution": "Studio publicity still / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What American singer and actress performed the theme song of the James Bond movie You Only Live Twice?",
+      "options": [
+        "Mary Hopkin",
+        "Sylvia Anderson",
+        "Julie Driscoll",
+        "Nancy Sinatra"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What Animal House actor went on to co-star in numerous movies, including “Wildcats,” The Insider,” and My Cousin Vinny?",
+      "options": [
+        "Donald Sutherland",
+        "John Belushi",
+        "Tim Matheson",
+        "Bruce McGill"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Bruce_Mcgill_in_2017.jpg",
+      "imageAttribution": "\"Bruce Mcgill in 2017\" by Bob Watson is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What Blazing Saddles character got shot in the foot for using the cliche We will head them off at the pass?",
+      "options": [
+        "Lyle",
+        "Mongo",
+        "Bart",
+        "Taggart"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Tom_Taggart%2C_Indiana_LCCN2014691854.jpg",
+      "imageAttribution": "Bain News Service, publisher / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What Charleton Heston movie won Best Picture at the 32nd annual Academy Awards?",
+      "options": [
+        "The 10 Commandments",
+        "Earthquake",
+        "Ben Hur",
+        "Planet of the Apes"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Strobridge_%26_Co._Lith.-_Ben-Hur_-_Klaw_%26_Erlanger%27s_Stupendous_Production.jpg",
+      "imageAttribution": "Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What Dirty Dancing character said, Shes with me. She came with me.?",
+      "options": [
+        "Robbie",
+        "Billy",
+        "Neil",
+        "Johnny"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7171/6835311861_7565912d8d_b.jpg",
+      "imageAttribution": "\"Billy Ocean\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What Disney animated feature film is this quote from: Im telling you, you gotta help me! Dont leave me here! Im in hillbilly hell! My IQs dropping by the second! Im becoming one of them! ?",
+      "options": [
+        "Treasure Planet",
+        "Cars",
+        "The Aristocats",
+        "Toy Story"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2185/2258477735_c8016893d7_b.jpg",
+      "imageAttribution": "\"car\" by carolinqua is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Disney film are these lines from: Oh, that clock! Old killjoy. I hear you. Come on, get up, you say, Time to start another day. Even he orders me around. Well, theres one thing. They cant order me to stop dreaming.?",
+      "options": [
+        "Mulan",
+        "The Sword in the Stone",
+        "Cinderella",
+        "Oliver  Company"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8/7633302_ec5491eeac_b.jpg",
+      "imageAttribution": "\"cinderella ball\" by foreversouls is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What Disney film is this dialogue from: Uh-oh. Dont tell me. Were about to go over a huge waterfall. Yep. Sharp rocks at the bottom? Most likely. Bring it on?",
+      "options": [
+        "The Emperors New Groove",
+        "Mulan",
+        "A Goofy Movie",
+        "The Brave Little Toaster"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/70/156848275_2f8cb257dc_b.jpg",
+      "imageAttribution": "\"The Emperor's New Groove\" by mikegoren is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Disney film is this quote from: Now the snarfblatt dates back to prehysterical times when humans used to sit around and stare at each other all day. Got very boring. So they invented this snarfblatt to make fine music.?",
+      "options": [
+        "The Hunchback of Notre Dame",
+        "The Little Mermaid",
+        "Tarzan",
+        "Beauty and the Beast"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5328/17460454812_cbc7cffeb9_b.jpg",
+      "imageAttribution": "\"Melody Adult Disney Store Doll full repaint and full reroot hair - The Little mermaid\" by Vanessa Ariel Wonderland is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What Disney movie are the following lines from: In every job that must be done, there is an element of fun. You find the fun, and - SNAP - the jobs a game!?",
+      "options": [
+        "Mary Poppins",
+        "The Rescuers Down Under",
+        "Toy Story",
+        "Sleeping Beauty"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4078/4893191658_8f6b84dfa2_b.jpg",
+      "imageAttribution": "\"Vintage Disney Mary Poppins Plate by Sun Valley Melmac\" by GranniesKitchen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Disney movie contains the line, A fine conscience I turned out to be!?",
+      "options": [
+        "Lady and the Tramp",
+        "Petes Dragon",
+        "The Little Mermaid",
+        "Pinocchio"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Le_avventure_di_Pinocchio-pag146.jpg",
+      "imageAttribution": "Carlo Chiostri / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What Disney movie contains these lines: Twinkle twinkle, little bat / How I wonder what youre at? / Up above the world you fly / Like a tea tray in the sky?",
+      "options": [
+        "Fantasia",
+        "Robin Hood",
+        "Dumbo",
+        "Alice in Wonderland"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5221/5567131051_e8272c10d8_b.jpg",
+      "imageAttribution": "\"Alice in Wonderland\" by Tucia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Disney movie is this quote taken from: My little babys all grown up and...*sniff* ... and savin China. You have a tissue?",
+      "options": [
+        "Who Framed Roger Rabbit",
+        "The Emperors New Groove",
+        "The Sword in the Stone",
+        "Mulan"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8218/8286835729_414ded3666_b.jpg",
+      "imageAttribution": "\"Mulan by Missoni @ Harrods London\" by Loco Steve is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What Fight Club character utters the line, have you ever heard a death rattle?",
+      "options": [
+        "Tyler",
+        "Jack",
+        "Chloe",
+        "Marla"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2870/33797760152_3bd79eebd3_b.jpg",
+      "imageAttribution": "\"Marla\" by Nilsfried is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What Goonie character said Here he comes?",
+      "options": [
+        "Brand",
+        "Mrs. Walsh",
+        "Guard",
+        "Mama"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5142/5601652250_2fa9fa58c8_b.jpg",
+      "imageAttribution": "\"Mama\" by shkargot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What High School Musical character was the head of the science club?",
+      "options": [
+        "Sharpay",
+        "Ryan",
+        "Taylor",
+        "Chad"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7067/6820799756_8c3ef01322_b.jpg",
+      "imageAttribution": "\"Taylor Swift\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What Imperial machines are launched into space at the beginning of Episode V?",
+      "options": [
+        "X-Wing Fighter",
+        "Probe Droid",
+        "Tie Intercepter",
+        "Tie Fighter"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4096/4741421758_d1a694f081_b.jpg",
+      "imageAttribution": "\"R5-D4 vs. Probe Droid (178/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Japanese agent of the evil S.P.E.C.T.R.E. organization leads James Bond to S.P.E.C.T.R.E.s headquarters in the movie You Only Live Twice?",
+      "options": [
+        "Mr. Nagumo",
+        "Mr. Kirabuti",
+        "Mr. Osato",
+        "Mr. Taheshita"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What Katharine Hepburn movie was ranked number 5 in the American Film Institutes top 10 list of the greatest romantic movies of all time?",
+      "options": [
+        "Bringing Up Baby",
+        "Olly Olly Oxen Free",
+        "The Philadelphia Story",
+        "Woman of the Year"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Philadelphia_Story_%287030383943%29.jpg",
+      "imageAttribution": "\"Philadelphia Story (7030383943)\" by Otterbein University Theatre & Dance from USA is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What Morgan Freeman movie won Best Picture at the 62nd annual Academy Awards?",
+      "options": [
+        "Outbreak",
+        "Unforgiven",
+        "Glory",
+        "Driving Miss Daisy"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8086/8520312829_d6c5f7083e_b.jpg",
+      "imageAttribution": "\"Driving Miss Daisy\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What Police song does Reggie Hammond sing while he is in prison in the movie 48 Hrs.?",
+      "options": [
+        "Walking on The Moon",
+        "Roxanne",
+        "Every Breath You Take",
+        "Message in a Bottle"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6062/6157340056_0a18d521cc_b.jpg",
+      "imageAttribution": "\"Stranger #58/100: Roxanne\" by Nuno Bettencourt is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What Sin City character saves Hartigan from dying of multiple gunshot wounds?",
+      "options": [
+        "Becky",
+        "Nancy Callahan",
+        "Senator Roark",
+        "His partner, Bob"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/4_-_7_Logan_Circle.JPG",
+      "imageAttribution": "\"4 - 7 Logan Circle\" by APK is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What Soviet female agent falls in love with James Bond, instead of killing him, in From Russia With Love?",
+      "options": [
+        "Anya  Amasova",
+        "Nadezhda Krupskaya",
+        "Tatiana Romanova",
+        "Olga Milyukova"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Tatiana_Romanova_%28cropped%29.jpg",
+      "imageAttribution": "\"Tatiana Romanova (cropped)\" by Jeffrey Ng is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What Spin City star appeared in Rick Rosenthals movie Bad Boys?",
+      "options": [
+        "Michael J. Fox",
+        "Alan Ruck",
+        "Michael Boatman",
+        "Charlie Sheen"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Alan_Ruck_-_Corporate_Retreat_-_LA_Premiere-1.jpg",
+      "imageAttribution": "\"Alan Ruck - Corporate Retreat - LA Premiere-1\" by Kevin Paul is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

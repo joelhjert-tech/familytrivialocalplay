@@ -1,0 +1,648 @@
+{
+  "id": "otq-animals-007",
+  "title": "Animals — Pack 7",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "How many babies does the female wombat give birth to every spring?",
+      "options": [
+        "Three",
+        "Four",
+        "Two",
+        "One"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2413/2893549851_ef5121f78b_b.jpg",
+      "imageAttribution": "\"one\" by andrechinn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How many beats per minute does a chickens heart usually beat?",
+      "options": [
+        "100-234",
+        "147-189",
+        "280-315",
+        "95-124"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%D0%94%D0%90%D0%9A%D0%9E_280-2-315._1816._%D0%A0%D0%B5%D0%B2%D1%96%D0%B7%D1%8C%D0%BA%D1%96_%D0%BA%D0%B0%D0%B7%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BC%D1%96%D1%89%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D1%85_%D1%81%D0%B5%D0%BB%D1%8F%D0%BD_%D0%97%D0%B2%D0%B5%D0%BD%D0%B8%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%B2%D1%96%D1%82%D1%83.pdf",
+      "imageAttribution": "Державний архів Київської області / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How many bony plates did a Stegosaurus have embedded on its back?",
+      "options": [
+        "11",
+        "17",
+        "9",
+        "15"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many box turtle species are there in North America?",
+      "options": [
+        "4",
+        "1",
+        "9",
+        "2"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many cubs are usually in a tigers litter?",
+      "options": [
+        "1-6 cubs",
+        "3-4 cubs",
+        "1-2 cubs",
+        "2-4 cubs"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Cubs_Bullpen_3%2C_Chicago_Cubs_at_Los_Angeles_Angels%2C_August_23%2C_2025.jpg",
+      "imageAttribution": "Spatms / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "How many different species of dolphins are there in the world?",
+      "options": [
+        "15",
+        "48",
+        "32",
+        "12"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many different types of wolves including sub-species are there around the world?",
+      "options": [
+        "Over 100",
+        "44",
+        "9",
+        "3"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many different vocalization sounds does a cat make?",
+      "options": [
+        "100",
+        "200",
+        "50",
+        "150"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many eggs does a turkey usually lay?",
+      "options": [
+        "8-15",
+        "4-12",
+        "6-13",
+        "4-8"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51381341029_5393b72418_b.jpg",
+      "imageAttribution": "\"Jay Cooke State Park, Carlton 8/15/21\" by Sharon Mollerus is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How many fingers did the Tyrannosaurus rex have on its forelimbs?",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "2"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many hearts do most octopi have?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "0"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many hearts does a typical earthworm have?",
+      "options": [
+        "2",
+        "10",
+        "4",
+        "8"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many horns does the Indian Rhinoceros, found only in Asia, have on its snout?",
+      "options": [
+        "None",
+        "Two",
+        "Three",
+        "One"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2413/2893549851_ef5121f78b_b.jpg",
+      "imageAttribution": "\"one\" by andrechinn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How many hours of sleep do sloths normally need per day?",
+      "options": [
+        "20-22 hours",
+        "12-13 hours",
+        "Less than 10 hours",
+        "15-18 hours"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/In_use_for_less_than_10_hours_a_week%2C_Abergavenny_-_geograph.org.uk_-_8003814.jpg",
+      "imageAttribution": "\"In use for less than 10 hours a week, Abergavenny - geograph.org.uk - 8003814\" by Jaggery is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How many individual muscles are in an elephants trunk?",
+      "options": [
+        "2,000",
+        "10,000",
+        "40,000",
+        "500"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many known species of earthworm exist worldwide?",
+      "options": [
+        "3,000",
+        "2,500",
+        "5,500",
+        "1,000"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many legs do ants have?",
+      "options": [
+        "10",
+        "6",
+        "8",
+        "4"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many living species of bears are there?",
+      "options": [
+        "4",
+        "10",
+        "6",
+        "8"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many orders of trilobite are there?",
+      "options": [
+        "9",
+        "3",
+        "15",
+        "10"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many polar bear subspecies are there?",
+      "options": [
+        "0",
+        "3",
+        "5",
+        "1"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many pounds of leaves can a giraffe consume daily?",
+      "options": [
+        "60 pounds",
+        "100 pounds",
+        "140 pounds",
+        "210 pounds"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Bridge_140%2C_Lancaster_Canal_-_geograph.org.uk_-_1658048.jpg",
+      "imageAttribution": "Ian Taylor / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "How many recognized giraffe subspecies exist?",
+      "options": [
+        "6",
+        "7",
+        "9",
+        "5"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many species of Moa are known to have existed?",
+      "options": [
+        "3-5",
+        "5-7",
+        "10-13",
+        "11-15"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Giant_Haasts_eagle_attacking_New_Zealand_moa.jpg",
+      "imageAttribution": "\"Giant Haasts eagle attacking New Zealand moa\" by John Megahan is licensed under CC BY 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.5/. (BY)"
+    },
+    {
+      "question": "How many species of earthworm are native to Australia?",
+      "options": [
+        "650",
+        "450",
+        "250",
+        "850"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many species of elephant exist today?",
+      "options": [
+        "1",
+        "6",
+        "5",
+        "3"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many species of flamingo are native to the Americas?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many species of penguins live in warm or even tropical environments?",
+      "options": [
+        "0",
+        "3",
+        "2",
+        "4"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many species of pigeons and doves exist?",
+      "options": [
+        "200",
+        "375",
+        "300",
+        "250"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many species of rhinoceros survive in the wild?",
+      "options": [
+        "2",
+        "5",
+        "4",
+        "3"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many species of skunk exist?",
+      "options": [
+        "6",
+        "8",
+        "13",
+        "11"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many species of zebra are known to exist?",
+      "options": [
+        "6",
+        "4",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many stomachs does a starfish have?",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "5"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many subspecies of Red Fox are found in India?",
+      "options": [
+        "2",
+        "None. Red Fox are not native to India.",
+        "1",
+        "3"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many subspecies of the tiger are left nowadays?",
+      "options": [
+        "8",
+        "6",
+        "2",
+        "3"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many times per year is a healthy female guinea pig able to give birth?",
+      "options": [
+        "Twice",
+        "Seven times",
+        "Five times",
+        "Once"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3089/5860841566_47c214ef16.jpg",
+      "imageAttribution": "\"1969 - says Oldsmobile five times on the front of the building\" by Hugo-90 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How many toes do ostriches have?",
+      "options": [
+        "One toe",
+        "Two toes",
+        "Tree toes",
+        "Five toes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2436/3572747035_5c8ec02b10_b.jpg",
+      "imageAttribution": "\"two-toes\" by cristinabe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How many types of bats are there?",
+      "options": [
+        "900",
+        "700",
+        "500",
+        "200"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many years does a mother grizzly stay with her cubs?",
+      "options": [
+        "5 months to 10 months",
+        "1and a half to 3 and a half years",
+        "6 weeks to 1 year",
+        "7-8 years"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many young can an adult aardvark have at one time?",
+      "options": [
+        "6",
+        "up to one dozen",
+        "only 1",
+        "3"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7362/13896009837_93f83daed3_b.jpg",
+      "imageAttribution": "\"Chart of Foods eaten by the Longest Lived Okinawan Japanese Centenarians-98% Vegetarian 96% Vegan Diet-Only 1% Pork,Grain-based,Anti-Paleo,Anti-Lowcarb Diet-Scientific Study\" by Centenarian Diet Research is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How many young can an adult badger have at one time?",
+      "options": [
+        "1-8",
+        "just 1",
+        "1-5",
+        "1-2"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Henderson30_SUVLM06_5.jpg",
+      "imageAttribution": "Hanninen Markku / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "How many young pangolins can an adult pangolin have at one time?",
+      "options": [
+        "1-2",
+        "3-4",
+        "4-5",
+        "2-3"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5588/14974808856_71cdff54a7_b.jpg",
+      "imageAttribution": "\"France-000665B - Tapestry - 1-2-3\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How many young skunks can be born in one litter?",
+      "options": [
+        "1-10",
+        "1-5",
+        "1-7",
+        "1-4"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5102/5621623721_cf6d879307_b.jpg",
+      "imageAttribution": "\"April 1 - 7, 2011\" by osseous is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How much could a full-grown Smilodon weigh?",
+      "options": [
+        "525 lbs.",
+        "350 lbs.",
+        "450 lbs.",
+        "400 lbs."
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7201/6948143025_5e673dccea_b.jpg",
+      "imageAttribution": "\"Smilodon at the Page Museum at the La Brea Tar Pits\" by Dallas Krentzel is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How much is Triceratops thought to have weighed?",
+      "options": [
+        "Between 13,000 and 26,000 lbs",
+        "Between 1,000 and 9,000 lbs",
+        "Between 50,000 and 75,000 lbs",
+        "Between 110,000 and 140,000 lbs"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Memoranda_and_prospectus_of_the_North-West_Transportation_and_Land_Company_%28microform%29_%28IA_cihm_34577%29.pdf",
+      "imageAttribution": "North-West Transportation, Navigation and Railway Company / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How much of an effective range do skunks odor glands have?",
+      "options": [
+        "15 feet",
+        "10 feet",
+        "8 feet",
+        "20 feet"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5585/14883553543_71de01e714_b.jpg",
+      "imageAttribution": "\"15 feet wide\" by Eric Fischer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How tall is a typical zebra at the shoulder?",
+      "options": [
+        "4 feet (1.2 m)",
+        "6 feet (1.8 m)",
+        "5 1/2 feet (1.6 m)",
+        "3 feet (0.9 m)"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5212/5462321562_f2c2b75941_b.jpg",
+      "imageAttribution": "\"Poison Ivy (Toxicodendron radicans)\" by wallygrom is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Human beings have 23 pairs of  chromosomes. Which animal has the most chromosomes?",
+      "options": [
+        "minke whale",
+        "millipedes",
+        "elephants",
+        "hermit crabs"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7476/16162307230_ec1f9b507e_b.jpg",
+      "imageAttribution": "\"The Sky Tree which is twilight\" by sonica@2006 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Human skin has the unique ability to acquire a darker shade when exposed to UV-rays. What animals share this ability with us?",
+      "options": [
+        "Dolphins and seals",
+        "Chimpanzees and gorillas",
+        "Pigs and hammerhead sharks",
+        "All reptiles and anthropoid apes"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Humans and human descendants hunted dinosaurs for food.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Hummingbirds are the only birds on the planet to have this amazing ability.",
+      "options": [
+        "They can stay without water for as many as 30 days.",
+        "All of these",
+        "They can carry food that is 3 times heavier than their own weight.",
+        "They can fly backwards."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3911/14480698870_2ff84064e6_b.jpg",
+      "imageAttribution": "\"Mussel Rock, at the park that used to be the Colma dump. swa_DSC_0420_mussel_rock\" by wbaiv is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

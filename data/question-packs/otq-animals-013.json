@@ -1,0 +1,612 @@
+{
+  "id": "otq-animals-013",
+  "title": "Animals — Pack 13",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "The cobras most recognizable feature is its hood, a flap of skin and muscle behind the head, believed to serve this purpose.",
+      "options": [
+        "Balance control",
+        "Heat collection from sun rays",
+        "Camouflage",
+        "More threatening appearance"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7302/16405228018_461e54a752_b.jpg",
+      "imageAttribution": "\"Sea ice off western Alaska\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The coyote lives in North America and also goes by this name.",
+      "options": [
+        "Desert Dog",
+        "Prairie Wolf",
+        "Prairie Dog",
+        "Small Wolf"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8302/7843906800_232413a72d_b.jpg",
+      "imageAttribution": "\"Chou-Man-i-Case (Prairie Wolf)\" by Nationalmuseet is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The deaths caused by rhinos in India and Nepal exceed the total number of deaths caused by leopards and tigers.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The design of the Japanese fictional monster Godzilla was based on the characteristics of which dinosaur?",
+      "options": [
+        "Stegosaurus",
+        "All of these",
+        "Tyrannosaurus",
+        "Iguanodon"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The diet of most parrots consists of this type of food.",
+      "options": [
+        "Buds",
+        "Fruit",
+        "All of these",
+        "Seeds"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The diet of the koala consists mainly of what plant species?",
+      "options": [
+        "Eucalyptus",
+        "Bamboo",
+        "Willow",
+        "Cork Oak"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3908/32944409442_9b3a107380_b.jpg",
+      "imageAttribution": "\"Eucalyptus\" by docentjoyce is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The dodo was able to grow so large and become flightless because of the lack of natural predators on the island it inhabited.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The dodos other name was The Robert Don.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The does “cheetah” mean translated from Sanskrit?",
+      "options": [
+        "Fast",
+        "Spotted One",
+        "Lightning",
+        "Stealth cat"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Close_wing_position_of_Scobura_phiditia_%28Hewitson%2C_%281866%29%29_%E2%80%93_One-spotted_Forest_Bob_DSC_3743.jpg",
+      "imageAttribution": "Sandipoutsider / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The dogfish is actually a common species of small shark.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The echidnas diet consists mainly of this group of animals.",
+      "options": [
+        "Mammals",
+        "Insects",
+        "Fish",
+        "Birds"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3474/3360049018_857e5d92cb_b.jpg",
+      "imageAttribution": "\"The Insects' World\" by williamcho is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The endangered Komodo dragon is the largest living lizard in the world, growing to an average length of 2-3 meters (10 feet).",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The expression badgering someone” came from the cruel sport of badger baiting.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The expression social butterfly is often used to describe a woman. It means that she does this.",
+      "options": [
+        "Uses too much cosmetics",
+        "Behaves quite self-conceited",
+        "Flits from one person to another",
+        "Wears clothes with bright colors"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "The family “delphinidae” include which kind of cetacean?",
+      "options": [
+        "Rorqual whales",
+        "Southern right whales",
+        "Porpoises",
+        "Dolphins"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3507/3952952164_f8514dfb75_b.jpg",
+      "imageAttribution": "\"Dolphins\" by ryn413 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The family “phocoenidae” describe which group of cetacean?",
+      "options": [
+        "Indus and Ganges river dolphins",
+        "Porpoises",
+        "Beaked whales",
+        "Dolphins"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3094/2925650374_9cf1485336_b.jpg",
+      "imageAttribution": "\"Porpoise in Carlsbad, CA\" by beingzoe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The feathers of adult male ostriches are primarily of this color.",
+      "options": [
+        "White",
+        "Gray",
+        "Brown",
+        "Black"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2129/2094032782_8f075ed396_b.jpg",
+      "imageAttribution": "\"hand in black\" by beegHead is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The female of this species is sometimes called a Blue Flyer, because of its bluish coloration.",
+      "options": [
+        "white heron",
+        "emu",
+        "red kangaroo",
+        "kookaburra"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Eviction_Blues_flyer_%28Asian_American_Arts_Centre%29_pg_01.jpg",
+      "imageAttribution": "\"Eviction Blues flyer (Asian American Arts Centre) pg 01\" by Robert Eng Lee is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "The gestation period of a cheetah is about 90-95 days.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The giant four-legged dinosaurs such as Apatosauras and Diplodocus are known as Theropods.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The giant pandas diet is 99% this.",
+      "options": [
+        "bananas",
+        "fish",
+        "honey",
+        "bamboo"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8178/7988632041_d03b5c209b_b.jpg",
+      "imageAttribution": "\"Simplicity and Bamboo Forests\" by JFXie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The grizzly bear is a subspecies of the brown bear.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The guinea pig is unable to produce this substance in its own body and gets it from its food.",
+      "options": [
+        "Saliva",
+        "Vitamin C",
+        "Stomach acid",
+        "Digestive enzymes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3676/9600649333_5507f8d6b6_b.jpg",
+      "imageAttribution": "\"Vitamin C Forever\" by John Loo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The heaviest parrot species on the planet is the Kakapo. What is the average weight that a normal mature Kakapo can reach?",
+      "options": [
+        "1.5 to 2 kg",
+        "2 to 4 kg",
+        "2.5 to 3 kg",
+        "2 to 2.5 kg"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3744/18870387669_8c70295d8d_b.jpg",
+      "imageAttribution": "\"Wreck of the Kakapo\" by andryn2006 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The highest recorded speed a cheetah has obtained is 80 mph (130 km/h.)",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The horns of which giraffes are very often bald on top?",
+      "options": [
+        "Babies",
+        "Females",
+        "Males",
+        "Very old giraffes"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Male-total.jpg",
+      "imageAttribution": "Shahee Ilyas / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "The hummingbird is the worlds smallest bird.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The inner layer of the turtles shell contains 60 bones-- including parts of the turtles ribs and backbone.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The jaguar is the national animal of which of the following countries?",
+      "options": [
+        "Brasil",
+        "Nicaragua",
+        "Peru",
+        "Costa Rica"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Reflection_of_Parque_Cultural_Paulista_building_in_Avenida_Paulista%2C_Brazil.jpg",
+      "imageAttribution": "Wilfredor / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The jaguars extremely powerful bite, which can pierce through a turtles shell, makes it the mammal with the strongest jaw in the animal kingdom.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The koala is the only animal species on the planet to possess this quality.",
+      "options": [
+        "All of these",
+        "It sleeps with open eyes.",
+        "When its hungry, it starts sucking on its tail.",
+        "Its brain size is extremely reduced."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "The large tsetse fly, found in Africa, feeds on what?",
+      "options": [
+        "All of these",
+        "Blood",
+        "Carrion",
+        "Nectar"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7295/16342762789_06856ef16b_b.jpg",
+      "imageAttribution": "\"The Blood Stone\" by Mitah Val Karem is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The larger the penguin species, the colder the region in which it is found.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The largest ant colony is located on the Ishikari coast of Hokkaido. Approximately how many ants are there in this colony?",
+      "options": [
+        "300,000,000",
+        "30,000,000",
+        "700,000,000",
+        "1,500,000"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "The largest family of whales is the beaked whales (Ziphiidae). Most of the scarce information about this family has been found from dead specimens. Their teeth are the most distinctive aspect of these whales; most have only 2-4 oversized teeth. Which whale’s teeth erupt from bulges in the lower jaw?",
+      "options": [
+        "Stejneger’s beaked whale",
+        "Longman’s beaked whale",
+        "Blainville’s beaked whale",
+        "Arnoux’s beaked whale"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Beaked_Whale.jpg",
+      "imageAttribution": "NOAA Photo Library / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The largest penguin species on the planet is the Emperor Penguin. What is the smallest one?",
+      "options": [
+        "All of these",
+        "Blue Penguin",
+        "Little Penguin",
+        "Fairy Penguin"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The largest turtles are aquatic.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The life span of a Tomato Frog is 15-35 years.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The lion is the largest member of the cat species.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The lizards which do not have legs are commonly known by what name?",
+      "options": [
+        "Glass lizards",
+        "Monitor lizards",
+        "Skinks",
+        "Iguanas"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/MaleSlowwormInHabitat.JPG",
+      "imageAttribution": "Viridiflavus / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "The manatee has a tail similar in shape to that of the dolphin.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The manatee is a marine mammal.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The mudpuppy can produce noise.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The name Lumbriculus variegatus, or blackworm, refers to a few worm species. In what way do they reproduce?",
+      "options": [
+        "By parthenogenesis",
+        "With eggs",
+        "All of these",
+        "By regeneration"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8456/8004524262_946fb29bb9_b.jpg",
+      "imageAttribution": "\"Major Sport-Led Regeneration for Tottenham?\" by Alan Stanton is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The name brontosaurus is derived from the Greek words sauros, which means lizard, combined with another word. What does the word bronte mean?",
+      "options": [
+        "Large",
+        "Long neck",
+        "Poetic",
+        "Thunder or roar"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4122/4740115156_4963d21e37_b.jpg",
+      "imageAttribution": "\"A Rose from Venice to my eternal beloved Elsbeth Dyckhoff\" by gnuckx is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "The name of cobras, which are very venomous, comes from the Portuguese cobra de capello. What does this mean?",
+      "options": [
+        "Snake with hood",
+        "Poisonous hat",
+        "Poisonous nose",
+        "Snake with nose"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/621/21422268443_35e164f2eb_b.jpg",
+      "imageAttribution": "\"Movie Company on Mt. Hood Shooting - The Bend of the Snake, Mt. Hood NF, OR 1947\" by Forest Service Pacific Northwest Region is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "The name of the turtle-dove is derived from the sound it produces.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The natural habitat of the Chinchilla is this region in South America.",
+      "options": [
+        "Tierra del Fuego",
+        "The Atacama Desert",
+        "The Amazon River basin",
+        "The Andes"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Andes_mountains_panoramic_view.jpg",
+      "imageAttribution": "Paolo Costa Baldi / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "The nautilus is the closest living relative of the ammonite.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The nose pad of a cat is unique like the human fingerprint.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

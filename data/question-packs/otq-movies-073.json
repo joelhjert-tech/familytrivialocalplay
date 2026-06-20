@@ -1,0 +1,702 @@
+{
+  "id": "otq-movies-073",
+  "title": "Movies — Pack 73",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "What was Sally Fields character in Smokey and the Bandit wearing, when the Bandit picked her up on the side of the road?",
+      "options": [
+        "Short shorts and a halter top",
+        "A wedding dress and veil",
+        "Only a towel",
+        "A maids uniform"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/1885_Gladman_%26_Womack_wedding_dress_and_1890-1_Brussels_lace_wedding_veil.jpg",
+      "imageAttribution": "Elisa.rolle / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What was Steven Spielbergs debut theatrical feature film?",
+      "options": [
+        "Close Encounters of the Third Kind",
+        "The Sugarland Express",
+        "Duel",
+        "Jaws"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7221/7119399275_d10c67258f_b.jpg",
+      "imageAttribution": "\"Sugarland Express\" by Steve Snodgrass is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was ejected from the first Star Destroyer in The Empire Strikes Back?",
+      "options": [
+        "Nothing",
+        "Tie Fighter",
+        "Transport Pod",
+        "Imperial Probe Droid"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1209/1111870094_df37ab369c_b.jpg",
+      "imageAttribution": "\"Imperial Probe Droid\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was not part of Coach Dales practices in the movie Hoosiers?",
+      "options": [
+        "Defense",
+        "Passing",
+        "Running",
+        "Shooting"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Armed_Lukashenko_troopers_shooting_in_the_air.webm",
+      "imageAttribution": "Homoatrox / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What was the address of the museum in which Mickeys dad works in the movie The Goonies?",
+      "options": [
+        "448 -8th Street",
+        "444 -8th Street",
+        "442 -8th Street",
+        "441 -8th Street"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8339/8181984452_ac004f20c4_b.jpg",
+      "imageAttribution": "\"Headlines: Engrossed in the news\" by Johnragai-Moment Catcher is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the budget for the movie The Shawshank Redemption?",
+      "options": [
+        "$3,000,000",
+        "$ 100,000",
+        "$ 10,000,000",
+        "$ 25,000,000"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5081/5275114204_26f8d2f4a7_b.jpg",
+      "imageAttribution": "\"Scene 1/4 - Shawshank redemption\" by Cedric_Ramirez is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the code name of Captain Hilts, the fictional character portrayed by Steve McQueen in The Great Escape?",
+      "options": [
+        "The Forger",
+        "The Mole",
+        "The Cooler King",
+        "The Scrounger"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/129/371550056_95f1de031c_b.jpg",
+      "imageAttribution": "\"Castor bean plant\" by Dinesh Valke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the code name of fictional character Roger Bartlett, portrayed by Richard Attenborough in the movie The Great Escape?",
+      "options": [
+        "The SBO",
+        "The Surveyor",
+        "The Tunneler",
+        "Big X"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7034/6833707703_f67a0aa7df.jpg",
+      "imageAttribution": "\"Neal Stephenson and a Big X\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the first full length animated movie made by Disney?",
+      "options": [
+        "Academy Award Review of Walt Disney Cartoons",
+        "Cinderella",
+        "Snow White and the Seven Dwarfs",
+        "Rose Red"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Catalog_of_Copyright_Entries_1943_Art_Etc._New_Series_Vol_38_Pt_4_%28IA_catalogofcopyrig384libr%29.pdf",
+      "imageAttribution": "U.S. Govt. Print. Off. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the first movie directed by Oliver Stone to win the Academy Award for Best Picture?",
+      "options": [
+        "Heaven  Earth",
+        "Born on the Fourth of July",
+        "Platoon",
+        "JFK"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8161/7693505778_34118d3927_b.jpg",
+      "imageAttribution": "\"Australian soldiers train Afghan Heavy Weapons Platoon on mortar course [Image 9 of 25]\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the first movie for which Dustin Hoffman received an Academy Award for Best Actor?",
+      "options": [
+        "Tootsie",
+        "The Graduate",
+        "Rain Man",
+        "Kramer vs. Kramer"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Kevin_Kramer_%2851282869625%29_%28cropped%29.jpg",
+      "imageAttribution": "Jeffrey Hayes / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What was the first movie in color to win the Best Picture Academy Award?",
+      "options": [
+        "The Wizard of Oz",
+        "Gone with the Wind",
+        "The Color Purple",
+        "Singin in the Rain"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2191/1545206317_389fd02fbd.jpg",
+      "imageAttribution": "\"Gone With The Wind\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the first movie in which Butterfly McQueen appeared?",
+      "options": [
+        "Duel in the Sun",
+        "Serenade in Black and  Blue",
+        "Gone With the Wind",
+        "The Women"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1403/576608945_d0b717817e_b.jpg",
+      "imageAttribution": "\"Women\" by tangi_bertin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the first movie in which Denzel Washington starred?",
+      "options": [
+        "Cry Freedom",
+        "Glory",
+        "Malcolm X",
+        "Carbon Copy"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2202/2183366140_2d871c1d4e_b.jpg",
+      "imageAttribution": "\"Microcom Carbon Copy 6.1\" by Luigi Rosa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the first name of Napoleons Hispanic friend in the movie Napoleon Dynamite?",
+      "options": [
+        "Jesus",
+        "Paco",
+        "Jose",
+        "Pedro"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4875/45299451354_1458028fe3_b.jpg",
+      "imageAttribution": "\"San Pedro de Vilanova\" by Noel Feans is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the first question that Bruce asked God at the beginning of the movie ‘Bruce Almighty’?",
+      "options": [
+        "Are you there at all, Lord?",
+        "God, why do you hate me?",
+        "Are you kidding me?",
+        "Hello, God, do you copy me?"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Why_do_you_swear%3F_%28IA_whydoyouswearandr%29.pdf",
+      "imageAttribution": "Andrews, John Nevins, 1829-1883 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the full name of Demi Moores character in the film St. Elmos Fire?",
+      "options": [
+        "Jules Johnson",
+        "Jules Johannsen",
+        "Jules Jackson",
+        "Jules Jacoby"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Pamplona-Plaza-Castillo-jule_berlin-01.jpg",
+      "imageAttribution": "\"File:Pamplona-Plaza-Castillo-jule berlin-01.jpg\" by Jule_Berlin from Berlin, Germany is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the full name of the character played by Al Pacino in the movie Scarface?",
+      "options": [
+        "Tony Montana",
+        "Anthony Tony Montana",
+        "Ant Tony Montana",
+        "Antoino Tony Montana"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the importance of the actual crow in the movie The Crow?",
+      "options": [
+        "The crow was actually Erics soul.",
+        "The crow was his familys emblem.",
+        "The crow was Erics link between the land of the living and of the dead.",
+        "The crow was just a weird bird that followed him around."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the last movie for which Katharine Hepburn won an Academy Award for Best Actress?",
+      "options": [
+        "Guess Whos Coming to Dinner",
+        "The Lion in Winter",
+        "On Golden Pond",
+        "Morning Glory"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Domestic_duck_bathing_and_splashing_in_a_pond_at_golden_hour_in_Don_Det_Laos_-_side_view.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What was the last name of Clarks family in the National Lampoons Vacation series?",
+      "options": [
+        "Robinson",
+        "Griswold",
+        "Murry",
+        "Chase"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5064/5679571063_93156e14a7_b.jpg",
+      "imageAttribution": "\"Griswold Cast Iron Skillet Resto Project\" by Stockton350 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the last name of Lucie and her father in the movie A Tale of Two Cities?",
+      "options": [
+        "Jarvis",
+        "DeFarge",
+        "Alexander",
+        "Manette"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8575/15951129999_ebc683c827.jpg",
+      "imageAttribution": "\"minecraft manette x box 360\" by downloadsource.fr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the last name of Ralphies family in The Christmas Story?",
+      "options": [
+        "Cleveland",
+        "Parker",
+        "McGavin",
+        "Peterson"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8405/8640992395_871069825d_b.jpg",
+      "imageAttribution": "\"Parker Playing To The Camera\" by Tobyotter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the last name of Shirley MacLaines character in Terms of Endearment?",
+      "options": [
+        "Nicholas",
+        "Francini",
+        "Greenway",
+        "Williamson"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5016/5458676935_d72644b31f_b.jpg",
+      "imageAttribution": "\"Grand Canyon east of Pima Point as seen from the greenway\" by Grand Canyon NPS is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the last name of the famous husband and wife detective team from the series of Thin Man movies?",
+      "options": [
+        "Marple",
+        "Charles",
+        "Powell",
+        "Queen"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg",
+      "imageAttribution": "Étienne Carjat / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the musical performed by Frederick and the monster in the film Young Frankenstein?",
+      "options": [
+        "Puttin on The Ritz",
+        "Its Alive!",
+        "Frau Blucher",
+        "My Name is Frankenstein!"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7024/6787605953_74553be148_b.jpg",
+      "imageAttribution": "\"Puttin' on the Ritz\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of Craigs love interest in the movie Next Friday?",
+      "options": [
+        "Karla",
+        "Pinky",
+        "Lisa",
+        "Dwana"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Karla-biografen.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the name of Doc Browns dog in the film Back to the Future?",
+      "options": [
+        "Shep",
+        "Einstein",
+        "Edsel",
+        "Shaggy"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/77/167065699_5b25d67e29.jpg",
+      "imageAttribution": "\"einstein-chuza\" by dorfun is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What was the name of Eric and Shellys cat in the film The Crow?",
+      "options": [
+        "Atilla",
+        "Gabriel",
+        "Mystic",
+        "Felix"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2100/2448231616_dd3be08f19.jpg",
+      "imageAttribution": "\"standing in Gabriel's pool\" by pnoeric is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of Jafars parrot in the Disney movie Aladdin?",
+      "options": [
+        "Abu",
+        "Birdbrain",
+        "Pauly",
+        "Iago"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3749/11454700215_1d7fcd6bdf_b.jpg",
+      "imageAttribution": "\"The victorious 'New York,' returning from Sant[iago]\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of Jake LaMottas wife in the movie Raging Bull?",
+      "options": [
+        "Tracy Mc",
+        "Patty",
+        "Vicki",
+        "Jennifer"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1433/873344988_66e165fb71_b.jpg",
+      "imageAttribution": "\"Vicky walking down the thin blue line\" by Ed.ward is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of John Candys character in the movie Planes, Trains  Automobiles?",
+      "options": [
+        "Del Griffin",
+        "Del Griffith",
+        "Del Griffing",
+        "Dale Griffith"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7325/12307893165_6786bfbae6.jpg",
+      "imageAttribution": "\"Intolerance\" by www.brevestoriadelcinema.org is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What was the name of John Candys characters wife in the movie Planes, Trains  Automobiles?",
+      "options": [
+        "Lauren",
+        "Kathleen",
+        "Marie",
+        "Mary"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3343/3487798004_29386563f3.jpg",
+      "imageAttribution": "\"James Hepburn, 4th Earl of Bothwell, third husband of Mary, Queen of Scots\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What was the name of Kevins first byline in the film St. Elmos Fire?",
+      "options": [
+        "After College",
+        "Fluff nFold",
+        "Afraid of Russia",
+        "The Meaning of Life"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5017/5522413176_31dee568c0.jpg",
+      "imageAttribution": "\"The Meaning to Life\" by Lel4nd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of Leroys nemesis in the martial arts movie The Last Dragon?",
+      "options": [
+        "Shonuff",
+        "Johnny",
+        "Laura",
+        "Mr. Miyagi"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8348/8172580706_5449904bf8_b.jpg",
+      "imageAttribution": "\"Shonuff\" by 5goldpieces Photography is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of Liesls boyfriend who was Sixteen Going On Seventeen in the movie The Sound of Music?",
+      "options": [
+        "Georg",
+        "Hans",
+        "Rolf",
+        "Max"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Rolf_Liiv.JPG",
+      "imageAttribution": "Jaak Urmet / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What was the name of Lightning McQueens truck in the film Cars?",
+      "options": [
+        "Chevy",
+        "Mack",
+        "Red",
+        "Peterbuilt"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Mack_Sennett_1916.jpg",
+      "imageAttribution": "Fred Hartsook (1878-1930) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the name of Stella Adlers famous father?",
+      "options": [
+        "Jay Adler",
+        "Luther Adler",
+        "Jacob Adler",
+        "Charles Adler"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4124/4998008843_dc62b014ab_b.jpg",
+      "imageAttribution": "\"Jacob Adler, MW2010\" by MCNederland is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of Tony Maneros brother, portrayed by actor Martin Shakar in the movie Saturday Night Fever?",
+      "options": [
+        "Frank",
+        "Joey",
+        "Domenick",
+        "Johnny"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3768/10891994476_51eee52314_b.jpg",
+      "imageAttribution": "\"'Anne Frank portrait, in urban wall-painting on the corner Anjelierstraat and the canal Prinsengracht - Jordaan district Amsterdam, November 2013; photo Amsterdam city; Dutch photographer Fons Heijnsbroek, 2013\" by Amsterdam free photos & pictures of the Dutch city is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What was the name of Vadas uncle in My Girl, who had a steel plate put in his head?",
+      "options": [
+        "Dave",
+        "Archie",
+        "Les",
+        "Phil"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4380/36418758331_c1620d08be_b.jpg",
+      "imageAttribution": "\"Phil Moore\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the Amish Bowler in Kingpin that Roy recruited to play in the Reno Open?",
+      "options": [
+        "Ishmael Boorg",
+        "Hiram Miller",
+        "Max Yoder",
+        "Jonas Salk"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the name of the CIA operation in which Bourne was involved in the film The Bourne Identity?",
+      "options": [
+        "Taylor",
+        "Treadstone",
+        "Tyler",
+        "Treadwell"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the name of the Korean gangster that both Kirby and Billy worked for in St. Elmos Fire?",
+      "options": [
+        "Him Kung So",
+        "Kim Sung Ho",
+        "Sim Hung Ko",
+        "Kung Sim Ho"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7007/6518531821_5b503211e2_b.jpg",
+      "imageAttribution": "\"USFK welcomes new ambassador to Korea\" by U.S. Army Korea (Historical Image Archive) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the Warden in the hit movie The Shawshank Redemption ?",
+      "options": [
+        "Byron Hadley",
+        "Samuel Norton",
+        "Ellis Redding",
+        "Spencer Heywood"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3515/3222014017_8a1cc8273f_b.jpg",
+      "imageAttribution": "\"The Original Firestarter\" by spratmackrel is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the bartender at Martinis featured in the movie Its a Wonderful Life?",
+      "options": [
+        "Jim",
+        "Nick",
+        "Joe",
+        "Mac"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3180/2835970102_aaf9a56323_b.jpg",
+      "imageAttribution": "\"Actress Kat Dennings leaves the Tiff '08 screening of her new film, Nick and Norahs infinite playlist\" by christopherharte is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the beleaguered family in the horror movie Poltergeist?",
+      "options": [
+        "Wiseman",
+        "Lucus",
+        "Nelson",
+        "Freeling"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Freeling_Hotel_Exterior_20250102-142826.jpg",
+      "imageAttribution": "RegionVisitor90 / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What was the name of the character played by Dustin Hoffman in The Graduate?",
+      "options": [
+        "Benjamin Williams",
+        "Benjamin Billings",
+        "Benjamin Braddock",
+        "Benjamin Smith"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3291/2368563118_3772f03c6d_b.jpg",
+      "imageAttribution": "\"Smooth\" by Brett Jordan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the character portrayed by Nick Nolte in the hit movie 48 Hrs.?",
+      "options": [
+        "Jack Bates",
+        "Jack Cates",
+        "Jack Tors",
+        "Jack Lynsmith"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/42/84613311_79506e61ce_b.jpg",
+      "imageAttribution": "\"Scout Says These Photos Are My Most Interesting\" by Kris Krug is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the church in which the boys in the movie Sleepers spent a lot of time as kids?",
+      "options": [
+        "Holy Child",
+        "St. Anthony",
+        "Holy Angels",
+        "Our Lady Of  Perpetual sorrows"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Holy_Angels_Parish_St_Thomas2.jpg",
+      "imageAttribution": "Adam Bishop / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What was the name of the computer software company for which Peter, Michael and Samir worked in the movie Office Space?",
+      "options": [
+        "Interlode",
+        "Penetrode",
+        "Initrode",
+        "Initech"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/39/114975851_11d9ad3044_b.jpg",
+      "imageAttribution": "\"Initech building\" by thomascrenshaw is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

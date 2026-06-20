@@ -1,0 +1,592 @@
+{
+  "id": "otq-movies-034",
+  "title": "Movies — Pack 34",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Did Jack Ingram perform a song on the Black Dog soundtrack?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did Joanna Cassidy play the role of Rose Lindsey in Dont Tell Mom the Babysitters Dead?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did Mel Brooks play more than one role in the movie Blazing Saddles?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did Rosie, the protagonist of Princess Protection Program, leave her home country because someone attempted to assassinate her?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did Tanya Tucker perform the song Man with 18 Wheels for the Black Dog soundtrack?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did The Dirty Dozen star Jim Brown, the former football player?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did actor Al Pacino turn down the lead role in the film Pretty Woman?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did the character Enrico Pollini suffer from the medical condition narcolepsy in the move Rat Race?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Didnt I promise you fireworks? is a memorable quote from this sci-fi movie.",
+      "options": [
+        "War of the Worlds",
+        "Aliens II",
+        "Aliens",
+        "Independence Day"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8835/28697653420_fdc7684953_b.jpg",
+      "imageAttribution": "\"Mumbai Independence Day\" by Vidur Malhotra is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Director Bob Clark made a cameo in the film A Christmas Story.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Director James Cameron drew all the sketches in Jack Dawsons sketchbook, shown in the film Titanic.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Discredited NFL referee Owen Templeton ends up driving a bus full of Mae West look-alikes in the movie Rat Race.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Do Gary and his brothers provide services by sea in their business?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Do Robin of Loxley and Maid Marian get married at the end of Robin Hood: Men in Tights?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Do Troy and Gabriella go to prom together in High School Musical 3?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Doc Brown, the inventor in the movie Back to the Future, makes a time machine out of a Lamborghini.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Doctor John and Ricki Lee Jones sing this fun love song on the Sleepless in Seattle soundtrack.",
+      "options": [
+        "Lets Do It",
+        "Makin Whoopee",
+        "Cest Si Bon",
+        "Havana Hoochee"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1380/626550797_f6ebd56051_b.jpg",
+      "imageAttribution": "\"Makin' Whoopee\" by jackol is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Does Andy Dufresne escape in the movie The Shawshank Redemption?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Cal get a new nickname before he marries Carley in Talladega Nights?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Cal marry Carley in the movie Talladega Nights?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Carter from Princess Protection Program work at the bait shop?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Christopher Walker play Count Dooku in episodes 2 and 3 of Star Wars?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Epic Movie parody the movie Night at the Museum?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Lando make a threatening move toward Han Solo in Star Wars: Episode 5?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Rocky win the exhibition match in the film Rocky Balboa?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Rosie make a boat for Carter and her father in the movie Princess Protection Program?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does for rock and roll what The Sound of Music did for hills is the tag line from which movie?",
+      "options": [
+        "The School Of Rock",
+        "24hr Party People",
+        "Almost Famous",
+        "This Is Spinal Tap"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/41/74301085_469058eb40_b.jpg",
+      "imageAttribution": "\"Spinal Tap\" by quinet is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Donald Sutherland played Joseph T. Wladislaw in The Dirty Dozen.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Dont call me Shirley is a quote from this movie.",
+      "options": [
+        "Airplane!",
+        "The Terminal",
+        "Airport",
+        "Air Force One"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8775/17323618152_ef85a96ca1_b.jpg",
+      "imageAttribution": "\"Airplane\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Dr. Marvins family featured in the movie What About Bob? really likes Bob Wiley. What does Dr. Marvins daughter Anna invite Bob to do with her?",
+      "options": [
+        "go to a father-daughter dance",
+        "go to the zoo",
+        "go sailing with her and her friends",
+        "go to a fair"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/87/215279299_7a71090a3e_b.jpg",
+      "imageAttribution": "\"Ladies & Gentlemen, Introducing Marvin\" by cell105 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Dr. No is responsible for what evil deeds in the motion picture of the same name?",
+      "options": [
+        "Turn U.S. gold reserve at Fort Knox radio-active",
+        "Make U.S. missiles crash in the Brazilian rain forest",
+        "Spreading the Omega deadly virus",
+        "Abduct English, Soviet and U.S.nuclear submarines"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "During a scene of the movie Red Dawn, the Wolverines come across a downed American Air Force pilot. What type of aircraft does he say he flies?",
+      "options": [
+        "F-16",
+        "Stealth",
+        "F-14",
+        "F-15"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52020596965_ff86f17ee7_b.jpg",
+      "imageAttribution": "\"Lakenheath F-15 Strike CAD West Mach Loop\" by wallycacsabre is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During filming of The Exorcist, William Friedkin employed many D.W. Griffith-esque manipulations to get desired performances. What did Friedkin do to Reverend William OMalley before the take of him reading last rites to Father Karras?",
+      "options": [
+        "Slapped him in the face",
+        "Fired a gun without warning",
+        "Spun him around 20 times",
+        "Informed him that his dog had just passed away"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3236/2798388905_8b933877ea_b.jpg",
+      "imageAttribution": "\"And then I slapped him in the face with it\" by Buster Benson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "During the Bonnie Situation act in Pulp Fiction, Vincent and Jules have to wear Jimmys clothes after they clean up.  What is the name of the school on Vincents t-shirt?",
+      "options": [
+        "UCLA",
+        "UC Santa Barbara",
+        "UC Santa Cruz",
+        "Berkeley"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7640/16749866781_430a18572d_b.jpg",
+      "imageAttribution": "\"#1ReasonToBe Brenda Romero | Program Director/Game Developer, UC Santa Cruz/Romero Games Leigh Alexander | Editor at Large, Gamasutra Constance Steinkuehler | Professor, Universty of Madison Wisconsin Elizabeth LaPensee | Game Designer, Odaminowin\" by Official GDC is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During the infamous pool scene in the movie Fast Times at Ridgemont High involving Linda and Brad, what color is Lindas bikini?",
+      "options": [
+        "Red",
+        "Blue",
+        "White",
+        "Black"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1571/24691508856_f3d86af8e1_b.jpg",
+      "imageAttribution": "\"RED\" by fovallwilliam is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "During the movie Fast Times at Ridgemont High, Brad works at 2 different places.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "During the movie Fast Times at Ridgemont High, Linda becomes pregnant.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "During the sermon on the mount in the movie Monty Pythons Life of Brian, the characters mistake one of the beatitudes. According to them blessed are which of the following?",
+      "options": [
+        "Eunuchs",
+        "Cheesemakers",
+        "Cow milkers",
+        "Romans"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Goats_and_cheesemaking_workshop%2C_Maker_Faire_2011.jpg",
+      "imageAttribution": "\"Goats and cheesemaking workshop, Maker Faire 2011\" by Steven Walling is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "During their lightsaber duel, what does Darth Vader tell Luke Skywalker?",
+      "options": [
+        "He will kill him",
+        "Luke is his son",
+        "Leia was killed",
+        "The Rebellion is over"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1625/24719008095_5b1e89d682_b.jpg",
+      "imageAttribution": "\"Luke and his sons\" by brian.gratwicke is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Earl Holliman starred in a weekly western series titled Hotel de Paree.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Early in the movie Miracle, at the opening practice, how does coach Herb Brooks upset the U.S. ice hockey officials?",
+      "options": [
+        "By not showing up to practice",
+        "By bringing his wife to training",
+        "By already picking the squad of 26 players he wanted with no consultation from them",
+        "By refusing to pick a selectors son"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3031/2766973617_3d83242545_b.jpg",
+      "imageAttribution": "\"Quebec-6082 - Do you believe in miracles?\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Early in the movie The Pursuit of Happyness a woman steals something important from Chris. Who portrays this woman?",
+      "options": [
+        "Gabriel Union",
+        "Florence Mitchell",
+        "Martina Grayhurst",
+        "Joyful Raven"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/53715243540_95beaa9bac_b.jpg",
+      "imageAttribution": "\"Joyful Raven’s Breed or Bust!\" by veritatem is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Early on in the movie Walk the Line Johnny Cash enlists in what branch of the military?",
+      "options": [
+        "Marines",
+        "Army",
+        "Navy",
+        "Airforce"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8455/7911556440_fae517d109_b.jpg",
+      "imageAttribution": "\"Bangladesh Airforce F-7\" by Faisal Akram Ether is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Eddie Murphy plays a street hustler in the movie Trading Places.  What was his name in the movie?",
+      "options": [
+        "Moses Gunn",
+        "Malcolm Campbell",
+        "Billy Ray Valentine",
+        "Herschel Walker"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3006/2943767276_3c5aeaab5e_b.jpg",
+      "imageAttribution": "\"Billy Ray Valentine\" by A Continuous Lean is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Elizabeth Berkley starred in this movie with Campbell Scott, Jesse Eisenberg and Isabella Rosselini.",
+      "options": [
+        "Mrs. Parker and the Vicious Circle",
+        "Death Becomes Her",
+        "Roger Dodger",
+        "Showgirls"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3025/2835462189_af8b30e690.jpg",
+      "imageAttribution": "\"Roger Dodger\" by Steve @ the alligator farm is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Elvira Wayans was a writer on what Damon Wayans television show?",
+      "options": [
+        "My Wife and Kids",
+        "In Living Color",
+        "House of Payne",
+        "My Brothers Keeper"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2042/2065002490_1aa4086caa_b.jpg",
+      "imageAttribution": "\"I Hope They're Doing Okay, I Left My Wife And Kids Back In LA\" by Grahambones is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Emma Thompson won an Academy Award for the Sense and Sensibility screenplay based on the novel of the same name by this famous English writer.",
+      "options": [
+        "Charlotte Bronte",
+        "Jane Austen",
+        "Emily Bronte",
+        "George Eliot"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5136/5504224307_d4814f2d9b.jpg",
+      "imageAttribution": "\"The Jane Austen Argument\" by MandyHallMedia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Eric Dravens war paint in The Crow is stylized to look like the mask he and Shelly used to play with together.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Eric Liddell reassures his sister, who is fearful that he is neglecting his commitment to missionary work: “I believe that God made me for a purpose . . . but He also made me fast, and when I run, I feel His pleasure. What Best picture is this from?",
+      "options": [
+        "Chariots of Fire",
+        "Forrest Gump",
+        "African Queen",
+        "The Mission"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4818/45637794352_94bd5a14f2_b.jpg",
+      "imageAttribution": "\"Chariots of fire\" by Luis Alvarez Marra is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Ernest Borgnine debuted on Broadway playing a male nurse in what production?",
+      "options": [
+        "White Breath",
+        "Harvey",
+        "Annie Get Your Gun",
+        "Road to Hope"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Harvey_154th_%26_Center.jpg",
+      "imageAttribution": "davidwilson1949 / Wikimedia Commons (CC BY 2.0)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

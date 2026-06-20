@@ -1,0 +1,670 @@
+{
+  "id": "otq-movies-038",
+  "title": "Movies — Pack 38",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "How old was Anne Bancroft (Mrs. Robinson) during the filming of The Graduate?",
+      "options": [
+        "45",
+        "43",
+        "40",
+        "36"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How old was Drew Barrymore when she got engaged for the first time?",
+      "options": [
+        "Sixteen",
+        "Eighteen",
+        "Seventeen",
+        "Fourteen"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/The_Sixteen_BBC_Proms_2024_03.jpg",
+      "imageAttribution": "Cnbrb / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "How old was Dustin Hoffman at the time of filming of The Graduate?",
+      "options": [
+        "30",
+        "25",
+        "29",
+        "23"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How old was Stella Adler when she made her acting debut?",
+      "options": [
+        "4",
+        "11",
+        "14",
+        "1"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How old was Top Dollar from the movie The Crow, when his father told him that childhoods over the moment you know youre gonna die?",
+      "options": [
+        "Nine",
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Five_%281951_film%29_trailer_1.jpg",
+      "imageAttribution": "film trailer screenshot (Columbia Pictures) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How old was recent college graduate Benjamin at the beginning of The Graduate?",
+      "options": [
+        "20",
+        "22",
+        "23",
+        "25"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How was 007s car destroyed in Zukovskys caviar factory in the film The World Is Not Enough?",
+      "options": [
+        "It was burned by a flame thrower.",
+        "It was destroyed by a rocket fired from a Parahawk helicopter.",
+        "It was destroyed by a helicopters giant razor blade.",
+        "It was crushed by a Soviet tank."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How was the Genie set free in the Disney film Aladdin?",
+      "options": [
+        "Aladdin freed him with his final wish.",
+        "He made Aladdin wish him free.",
+        "He ran away.",
+        "Jafar set him free."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Huey Lewis made a cameo appearance in the movie Back to the Future.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "I decided to take the fate of human kind into my own hands. My rationale for the murders is to show people what the world is, as well as punish the wicked. I know I will be remembered for my work and people will thank me for ridding the world of those who commit sins.",
+      "options": [
+        "John Doe",
+        "Steven Davis",
+        "John Kramer",
+        "John Smith"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7032/6836746935_10a9f8fe8f_b.jpg",
+      "imageAttribution": "\"John does work.\" by JSFauxtaugraphy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "I escaped a giant rolling boulder by running through twenty feet of spider webs. Who am I?",
+      "options": [
+        "The Terminator",
+        "Indiana Jones",
+        "John McClane",
+        "Rambo"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5466/6908157840_31a9ebc4cb_b.jpg",
+      "imageAttribution": "\"old indiana jones\" by Mario A. P. is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "I killed a helicopter with a car. Who am I?",
+      "options": [
+        "Indiana Jones",
+        "John McClane",
+        "Rambo",
+        "The Terminator"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4168/34495960066_57150be2b5_b.jpg",
+      "imageAttribution": "\"Bruce Willis as John McClane\" by big-ashb is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "I sent a foul demon back to hell battling him through a seemingly infinite fall and lived to tell about it. Who am I?",
+      "options": [
+        "Aragorn",
+        "John Mcclane",
+        "The Terminator",
+        "Gandalf"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7063/6800673214_d011a5eb28_b.jpg",
+      "imageAttribution": "\"'Use the force, Harry' -Gandalf (HIGH RESOLUTION/DESKTOP BACKGROUND)\" by Anthony Crider is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "I shall call him squishy and he shall be mine and he shall be my squishy. is a quote from what Disney animated film?",
+      "options": [
+        "Pocahontas",
+        "Finding Nemo",
+        "The Fox and the Hound",
+        "A Bugs Life"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/62/191889263_9a81fad748_b.jpg",
+      "imageAttribution": "\"Finding Nemo 2\" by Arturo de Albornoz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "I shot a man at close range through his head with a bow and arrow. Who am I?",
+      "options": [
+        "John Mcclane",
+        "The Terminator",
+        "Rambo",
+        "Indiana Jones"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4067/4626129002_6b80089b31_b.jpg",
+      "imageAttribution": "\"Rocky vs. Rambo (140/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "I shot up an entire police station full of cops just to kill one woman for something she might have done in the future. Who am I?",
+      "options": [
+        "The Terminator",
+        "Rambo",
+        "John Mcclane",
+        "Indiana Jones"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3032/2865697714_b18659595a.jpg",
+      "imageAttribution": "\"APRA termination letter\" by jamtea is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "I think we need a bigger boat... is a phrase belonging to which of these films?",
+      "options": [
+        "Pirates of the Caribbean: Dead Mans Chest",
+        "Jaws",
+        "Open Waters",
+        "Pirates of the Caribbean: The Curse of the Black Pearl"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7339/14183230803_2e7e881926_b.jpg",
+      "imageAttribution": "\"JAWS\" by Georgie Pauwels is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "I wasnt speaking to you Mr. Krendler. When I speak to you, youll know it because Ill look at you is a line taken from which film?",
+      "options": [
+        "The Silence of the Lambs",
+        "The Red Dragon",
+        "Seven",
+        "Hannibal"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/602/32838577662_02d6f6f35d_b.jpg",
+      "imageAttribution": "\"Zuzanna and Hannibal ;-)\" by Marcin Krawczyk is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "I would do anything Tim Burton wanted me to. You know, have sex with an aardvark. Johnny Depp and Tim Burton have a mutual admiration society. In which of the following movies has Tim Burton NOT directed Johnny Depp?",
+      "options": [
+        "Sleepy Hollow",
+        "Edward Scissorhands",
+        "Ed Wood",
+        "Finding Neverland"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8727/28292851594_869a1faed1_b.jpg",
+      "imageAttribution": "\"Finding Neverland .\" by MNmagic is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In  Transformers 2, what is the name of the blue Chevrolet Volt (with the pair of electric whips)?",
+      "options": [
+        "Hit",
+        "Whip",
+        "Jolt",
+        "Hiss"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3013/2987210127_f32ab51d06.jpg",
+      "imageAttribution": "\"Jolt Cola Flavors at Jungle Jim's grocery store\" by Christopher Schmitt is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 3:10 to Yuma, how much money does Charlie Prince offer to anyone who shoots any member of the posse?",
+      "options": [
+        "1000 dollars",
+        "100 dollars",
+        "500 dollars",
+        "200 dollars"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4056/4406176047_646388bea0_b.jpg",
+      "imageAttribution": "\"Downtown Yuma, Arizona (3)\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 3:10 to Yuma, what is Ben Wades justification for shooting Tommy Darden?",
+      "options": [
+        "He was an undercover Pinkerton.",
+        "He was a thief.",
+        "He put the whole gang at risk.",
+        "He insulted his mother."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 55 Days at Peking, the diplomat from what country was slain by Chinese Boxer rebels, thus starting the siege of Peking?",
+      "options": [
+        "Japan",
+        "Germany",
+        "Great Britain",
+        "United States"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1355/1243968682_42adfa2a6c.jpg",
+      "imageAttribution": "\"Germany Lindau\" by Fr Antunes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In A Nightmare On Elm Street, Nancy lives on Elm Street, located in this fictional city in Ohio.",
+      "options": [
+        "Derry",
+        "Ambervale",
+        "Springwood",
+        "Blackwood County"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8103/8515388599_11cd8ef554_b.jpg",
+      "imageAttribution": "\"Breakfast nook in dining room - FDR National Historic Site - Springwood Estate - Hyde Park NY - 2013-02-17\" by Tim Evanson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In AFIs list of movies, the Top Ten were all made from the 1930s to the 1990s, however no film on the Top Ten list was made in the 1980s.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Animal House, before giving Larry and Kent their Delta names, Bluto gives names to two other pledges. What is the name of the guy just before Larry?",
+      "options": [
+        "Weiner",
+        "Stork",
+        "Jaybird",
+        "Mothball"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4083/5197308411_f59b27b960_b.jpg",
+      "imageAttribution": "\"Mothball Fleet - what's left of it\" by jitze is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Arsenic and Old Lace, John Alexanders character Teddy Brewster thinks he is who?",
+      "options": [
+        "Teddy Bear",
+        "Theodore Roosevelt",
+        "Abraham Lincoln",
+        "Jefferson Davis"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7660/17066245621_b9926ae4cd_b.jpg",
+      "imageAttribution": "\"USS Theodore Roosevelt IDF Officers visit Aircraft Carrier in Mediterranean\" by U.S. Embassy Jerusalem is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In Arsenic and Old Lace, what is the name of the book Mortimer was working on?",
+      "options": [
+        "Sex in the City",
+        "Till Death Do Us Part",
+        "Mind over Matrimony",
+        "Love and Lies"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Matrimony_%28IA_matrimony00henh%29.pdf",
+      "imageAttribution": "Henham, Ernest G. (Ernest George), b. 1870 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In Arsenic and Old Lace, what tune is Elaine whistling for Mortimer to come and get her?",
+      "options": [
+        "Happy Birthday",
+        "Hi, Ho, Hi, Ho, its off to work we go",
+        "Here Comes the Bride",
+        "Sixteen Tons"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7763/17814057232_8871b8c8d2_b.jpg",
+      "imageAttribution": "\"Here comes the bride...(and groom)\" by ^Joe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Back to the Future, Doc Brown asked Marty to meet him at the mall at what time?",
+      "options": [
+        "High Noon",
+        "1:15 am",
+        "2:15 am",
+        "Midnight"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1899/44352822022_ba3c4dac0b_b.jpg",
+      "imageAttribution": "\"Light Reflections on Oily Back\" by elements_of_this_world is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Back to the Future, Doc Brown invented this device, which in his words is what makes time travel possible.",
+      "options": [
+        "transference capacitor",
+        "jauntinator",
+        "transcendental tripometer",
+        "flux capacitor"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1899/44352822022_ba3c4dac0b_b.jpg",
+      "imageAttribution": "\"Light Reflections on Oily Back\" by elements_of_this_world is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Blade II, Blades enemies are the Daywalkers.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Blazing Saddles, the township finds out that Hedley Lamarr has gathered a group of ruthless thugs to destroy the town. What idea did the sheriff come up with to save the town?",
+      "options": [
+        "He formed his own army.",
+        "He rodes off into the sunset leaving the townsfolk to deal with the issue.",
+        "He asked Hedley Lamarr to stop.",
+        "He wanted to build a fake town"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/How_to_build_up_furnace_efficiency%3B_a_hand-book_of_fuel_economy_%28IA_howtobuildupfurn01hays%29.pdf",
+      "imageAttribution": "Hays, Jos. W. (Joseph Weller), b. 1868 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In Blazing Saddles, the townspeople of Rock Ridge did not want to give any land at first to which minority group?",
+      "options": [
+        "The Irish",
+        "The Italians",
+        "The Blacks",
+        "The Chinese"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Irish_peasant_farmer_smoking_pipe%2C_1890s.jpg",
+      "imageAttribution": "Photoglob Zürich, reprinted by Detroit Publishing Co. / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "In Blazing Saddles, what was the name of the man Bart got trapped in the quicksand with?",
+      "options": [
+        "Jim",
+        "Bill",
+        "Charlie",
+        "Mongo"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2341/2506047769_ac429f43ec_b.jpg",
+      "imageAttribution": "\"Berlin - Checkpoint Charlie (1963)\" by roger4336 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In Brooklyns Finest three policemen find themselves at the same homicide. Who are the three actors who play the cops? One has finished his Training Day, one is no longer Mr. Goodbar, and the third is no longer the manager of an African hotel.",
+      "options": [
+        "Ethan Hawke, John Travolta, Don Cheadle",
+        "Denzel Washington, Richard Gere, James McAvoy",
+        "Ethan Hawke, Richard Gere, Don Cheadle",
+        "Denzel Washington, John Travolta, Laurence Fishburn"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In Cairo, Indiana Jones is racing against the Nazis to find the Ark first. He enlists his Egyptian friend to help. What is his name?",
+      "options": [
+        "Sultan",
+        "Sallah",
+        "Sabre",
+        "Steve"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4132/4975410077_a3f77ef0a5_b.jpg",
+      "imageAttribution": "\"Sallah Mohammed Faisel el-Kahir vs. Lando Calrissian (252/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Carmen: A Hip Hopera , what do the tarot cards of the fortune teller read for Carmen?",
+      "options": [
+        "Death",
+        "Happiness",
+        "Tears",
+        "Fame"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3322/3409697678_a2a7a48c93_b.jpg",
+      "imageAttribution": "\"The Dance of Death\" by Giles Watson's poetry and prose is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In Casablanca, what is the last name of the character portrayed by actress Ingrid Bergman, Ilsa?",
+      "options": [
+        "Lund",
+        "Lang",
+        "Liszt",
+        "Lindstrom"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2585/4012295552_d49c561324_b.jpg",
+      "imageAttribution": "\"Big Johs Lunde Truck\" by L.C.Nøttaasen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Cast Away, what type of clothing does Chuck find in one of the packages?",
+      "options": [
+        "Party dress",
+        "Tuxedo",
+        "Kimono",
+        "Bathing suit"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1814/43275264984_ff3bbf6e26_b.jpg",
+      "imageAttribution": "\"pink party dress\" by Martina H. is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In Cheech and Chongs movie Up In Smoke, Cheech meets Chong and calls him Man because he doesnt know his name. What is the name of Chongs character?",
+      "options": [
+        "It is never mentioned",
+        "Alex Finklestein",
+        "Anthony Stoner",
+        "Ralph"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48840701671_d6c24c5521_b.jpg",
+      "imageAttribution": "\"191002-N-UB406-0142\" by CNE CNA C6F is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In Cheech and Chongs movie Up In Smoke, Tom Skerrit plays Cheechs cousin, Strawberry. What did Cheech tell Chong not to do, before he introduced him to Strawberry?",
+      "options": [
+        "Not to talk to the talking bird",
+        "Not to stare at his birthmark",
+        "Not to touch his bong collection",
+        "Not to mention Vietnam"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Dr._Heidegger%27s_experiment._The_birthmark%2C_Ethan_Brand%2C_Wakefield%2C_Drowne%27s_wooden_image%2C_The_ambitious_guest%2C_The_great_stone_face%2C_The_gray_champion.djvu",
+      "imageAttribution": "Nathaniel Hawthorne / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In Cuba, the terminally ill Hyman Roth brings up the issue of Moe Green’s hit, telling Michael, I didnt ask who gave the order, because it had nothing to do with business! Which movie is this from?",
+      "options": [
+        "Prizzi’s Honor",
+        "The Godfather II",
+        "Heaven Can Wait",
+        "Dog Day Afternoon"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/187/382116176_59d6b09f1f.jpg",
+      "imageAttribution": "\"the godfather II\" by candiche is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Diamonds are Forever, Bond encounters a villain named Bambi.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Epic Movie the character named Edward parodies the movie Nacho Libre.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Epic Movie, Edward and Jack Swallows first meet in the beavers house.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Epic Movie, the character Peter is a spoof of what popular movie?",
+      "options": [
+        "Batman",
+        "X-Men",
+        "None of these",
+        "Superman"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3321/3516008114_bd54764cd1_b.jpg",
+      "imageAttribution": "\"X-Men Special FX\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Evil Dead 2, the main character is spared no embarrassment. At a certain point he feels he is really losing his mind and sees what set-up animal laughing at him?",
+      "options": [
+        "Raven",
+        "Lion",
+        "Lynx",
+        "Moose"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3894/19185599569_d60622e719_b.jpg",
+      "imageAttribution": "\"Moose in McDonald Creek\" by GlacierNPS is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In Fast Times at Ridgemont High, Ridgemont played against which rival football team?",
+      "options": [
+        "Lincoln High",
+        "Hamilton High",
+        "Clairemont High",
+        "San Fernando Valley High"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5174/5433768260_60b5c4b4ab_b.jpg",
+      "imageAttribution": "\"Lincoln High School\" by Speaker Nancy Pelosi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Fast Times at Ridgemont High, character Jeff Spicoli rescues Brooke Shields from drowning and blows the reward money, hiring which band to play at his birthday party?",
+      "options": [
+        "Van Halen",
+        "KISS",
+        "Blue Oyster Cult",
+        "Cheap Trick"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/2078350560_771c1bfc2b_b.jpg",
+      "imageAttribution": "\"Eddie Van Halen\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

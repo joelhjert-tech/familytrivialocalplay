@@ -1,0 +1,646 @@
+{
+  "id": "otq-general-027",
+  "title": "General Knowledge — Pack 27",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Ink changes its color on different paper.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Internationally, blue is the color of these political parties.",
+      "options": [
+        "Labour parties",
+        "Liberal parties",
+        "Communist parties",
+        "Conservative parties"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3388/3205340858_0088e38fe0_b.jpg",
+      "imageAttribution": "\"Conservative Party propaganda\" by PabloBM is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Ireland and Nigeria are considered to be among the countries with most adults, regularly attending church services. The citizens of one of this country also go to church regularly.",
+      "options": [
+        "Finland",
+        "Russia",
+        "Poland",
+        "Japan"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5552/14231860348_95d2994579_b.jpg",
+      "imageAttribution": "\"Gdynia - Poland\" by altotemi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Ireland, New Zealand and Japan are three countries with very high consumption of this drink.",
+      "options": [
+        "Brandy",
+        "Coffee",
+        "Coca-cola",
+        "Tea"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3438/3315925213_e174023b19_b.jpg",
+      "imageAttribution": "\"Tea\" by trekkyandy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Iron makes up 35.1 % of Earth. 28.2 % is oxygen. What is the third leading element of Earths composition?",
+      "options": [
+        "silicon",
+        "magnesium",
+        "nickel",
+        "calcium"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2935/32995070824_07e34ccddf_b.jpg",
+      "imageAttribution": "\"Earth\" by kristian fagerström is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Ironically the song Video Killed the Radio Star by the Buggles was the first video played on MTV in the USA. Which was the second song aired on the Music Television?",
+      "options": [
+        "Madonna, Like a Virgin",
+        "Dire Straits, Money for Nothing",
+        "Michael Jackson, Thriller",
+        "Pat Benatar, You Better Run"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Southern_campus_%28IA_southerncampus1982univ%29.pdf",
+      "imageAttribution": "University of California (1868-1952). Southern Branch\nUniversity of California (1868-1952). Southern Branch. Associated Students\nAssociated Students of UCLA / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Is Aconcagua the tallest mountain in North America?",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Is New York City the capital of New York?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is Olympus Mons taller than Mt. Everest?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is Saint Nicolas the patron saint of sailors and merchants in Eastern Orthodox countries?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that starfish can see with the help of the two eyes at the end of each leg?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that the maximum score you can get on SAT is 2400?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is orange the national color of the Netherlands?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is the Edgar Allen Poe House in Baltimore supposedly haunted by the ghost of the eponymous author?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is the Pink Cadillac the trademark of Mary Kay beauty products?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is the diamond linked with a spring month?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is the word fish both a noun and a verb?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is there a difference between a poltergeist and a ghost?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "It can be shown that this President is related, either by blood or by marriage, to eleven other Presidents.",
+      "options": [
+        "Franklin D. Roosevelt",
+        "Benjamin Harrison",
+        "James Madison",
+        "Teddy Roosevelt"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5087/5278843891_af0f7dedac_b.jpg",
+      "imageAttribution": "\"Women surrounded by posters in English and Yiddish supporting Franklin D. Roosevelt, Herbert H. Lehman, and the American Labor Party teach other women how to vote, 1935\" by Kheel Center, Cornell University Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "It can reach an age far greater than that of any other living thing known - up to nearly 5,000 years.",
+      "options": [
+        "The Sequoia",
+        "Redwood",
+        "Western Mushroom",
+        "Bristlecone Pine"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Big_bristlecone_pine_Pinus_longaeva.jpg",
+      "imageAttribution": "Dcrjsr / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "It is believed that this was the smallest dinosaur.",
+      "options": [
+        "Brachiosaurus",
+        "Amphicoelias",
+        "Compsognathus",
+        "Argentinasaurus"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Compsognathus_BW.jpg",
+      "imageAttribution": "\"Compsognathus BW\" by Nobu Tamura (http://spinops.blogspot.com) is licensed under CC BY 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.5/. (BY)"
+    },
+    {
+      "question": "It is generally accepted that paper money was invented in this nation.",
+      "options": [
+        "India",
+        "The Netherlands",
+        "Japan",
+        "China"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3275/2930064710_9b521bc06d.jpg",
+      "imageAttribution": "\"China - Great Wall\" by iNathan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "It is generally accepted that the name of these islands of volcanic origin derives from a Latin term, meaning Island of the Dogs.",
+      "options": [
+        "The Canary Islands",
+        "The Galapagos Islands",
+        "Corn Islands",
+        "The Solentiname Islands"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4102/4897631523_f632a583bb_b.jpg",
+      "imageAttribution": "\"Cloud vortices off Madeira and Canary Islands\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "It is generally accepted that this was the first novel whose manuscript was typed on a typewriter.",
+      "options": [
+        "The Adventures of Huckleberry Finn",
+        "The Adventures of Tom Sawyer",
+        "The Great Gatsby",
+        "Moby Dick"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3618/3366467181_068573fde6_b.jpg",
+      "imageAttribution": "\"Adventures of Tom Sawyer by Mark Twain - 1898 edition\" by crackdog is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "It is one of the oldest religions. Most of its followers live in India, where it began. Adherents believe that each individual is responsible for his/her actions. They believe that each living thing has an eternal soul. What is this religion?",
+      "options": [
+        "Jensenism",
+        "Judaism",
+        "Jainism",
+        "Jarita Dharma"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/42/86746356_89cb55721a_b.jpg",
+      "imageAttribution": "\"india - jainism temple\" by Xuan Che is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "It was a war fought because a  Prussian prince was put on the Spanish throne.",
+      "options": [
+        "The  War of  Prussian Succession",
+        "The War of  Spanish Succession",
+        "The Iberian Campaign",
+        "The Franco-Prussian War"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Franco-Prussian-War_Phase_1_toSedan.svg",
+      "imageAttribution": "\"Franco-Prussian-War Phase 1 toSedan\" by Enyavar is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "It was after winning the California Democratic Primary that Robert Kennedy was shot at the Ambassador Hotel when he walked into a service area to greet supporters. Who was convicted for the assassination of Robert Kennedy?",
+      "options": [
+        "Jack Ruby",
+        "Lee Harvey Oswald",
+        "Sirhan Sirhan",
+        "James Earl Ray"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "It was one of the first TV shows for children.  It featured one human and many puppets, all worked by one man, Burr Tillstrom.  What was its name ?",
+      "options": [
+        "Howdy Doody",
+        "Kukla, Fran and Ollie",
+        "Crusader Rabbit and Rags the Tiger",
+        "Wonder-Rama"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1470/25872296672_9c073b4d91_b.jpg",
+      "imageAttribution": "\"'Kukla, Fran and Ollie' Poster -- Chicago (IL) Historical Society 2002\" by Ron Cogswell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "It was one of the longest running off-Broadway plays. Its orchestra consisted of a harp and a piano. It was written by Tom Jones and Harvey Schmidt.  It originally starred Rita Gardner, Thomas Bruce and Kenneth Nelson.",
+      "options": [
+        "Hair",
+        "When Tony Met Angela",
+        "Cats!",
+        "The Fantasticks"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7576/16017750236_6a06e8025e_b.jpg",
+      "imageAttribution": "\"Fantasticks\" by otterbeintheatre is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "It was the largest rough diamond ever found, weighing in at 3 106 carats.",
+      "options": [
+        "Koh-i-Nor",
+        "Malan",
+        "Cullinan",
+        "Elizabeth"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3912/14800332986_fdb67fa492_b.jpg",
+      "imageAttribution": "\"Kimberlite (Premier Kimberlite Pipe, Mesoproterozoic, ~1.2 Ga; Premier Mine, near Cullinan, northeastern South Africa)\" by James St. John is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "James Dean received the first official posthumous Academy Award nomination for Best Actor for his performance in this movie.",
+      "options": [
+        "East of Eden",
+        "Giant",
+        "Trouble Along the Way",
+        "Rebel Without a Cause"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4096/4925170298_4d744d727a_b.jpg",
+      "imageAttribution": "\"The Somewhere East of Eden Texture\" by Spektoral Addendum is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "James Madison was the 3rd U.S. President.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Jane Addams is the founder of this movement in the United States.",
+      "options": [
+        "Settlement House movement",
+        "Womens Rights movement",
+        "All of these",
+        "Womens Liberation movement"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2880/10429640985_6c7ecd0030_b.jpg",
+      "imageAttribution": "\"Speaking of Safety\" by Archives New Zealand is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Jane Fonda, Victoria Beckham and Whitney-Houston are celebrities who openly admit to have had this disorder.",
+      "options": [
+        "Dysthymic Disorder",
+        "Sleep Disorder",
+        "Seasonal Affective Disorder (SAD)",
+        "Eating Disorder"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7126/7555587050_bc9cb9c72f_b.jpg",
+      "imageAttribution": "\"Child and Adolescent Eating Disorder Service Petition / Deiseb Gwasanaeth i atal anhwylder bwyta ymysg plant a phobl ifanc\" by National Assembly For Wales / Cynulliad Cymru is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Jane Leeves, who is famous for her roles on Frasier and Seinfeld, first worked for which comedian?",
+      "options": [
+        "Tom Hendra",
+        "Jerry Lewis",
+        "Flip Wilson",
+        "Benny Hill"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3146/2601600179_ae5eb1c6d0_b.jpg",
+      "imageAttribution": "\"Benny Hill\" by liber is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Jane Marple, better known as Miss Marple, is a fictional amateur detective created by this famous author.",
+      "options": [
+        "Arthur Conan Doyle",
+        "Edgar Allan Poe",
+        "Raymond Chandler",
+        "Agatha Christie"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4797/38860259990_8d699c9e6d_b.jpg",
+      "imageAttribution": "\"London - Seven Dials - Jan 2018 - Whodunnit? - Wife & Daughter Posing with Agatha Christie\" by Gareth1953 All Right Now is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Jane Porter is the love interest of this fictional character.",
+      "options": [
+        "Batman",
+        "Superman",
+        "Tarzan",
+        "Spiderman"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1075/992078373_5cb688a4ef.jpg",
+      "imageAttribution": "\"Tarzan Blair\" by AZRainman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "John Adams was the second President of the United States. Who was the second Vice-President of the United States?",
+      "options": [
+        "Thomas Jefferson",
+        "John Hancock",
+        "John Quincy Adams",
+        "Ben Franklin"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3059/2812130342_cfd27067ec_b.jpg",
+      "imageAttribution": "\"Biography of Thomas Jefferson (Third President 1801-1809)\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "John Howard Lawson, Herbert Biberman, Albert Maltz, Adrian Scott, Sam Ornitz, Dalton Trumbo, Ed Dmytryk, Ring Lardner Jr, Alvah Bessie, and Lester Cole made short speeches to denounce McCarthyism. All of them belonged to a group, known by what name?",
+      "options": [
+        "The ten spies of the CIA",
+        "The ten players of Dr. James Naismith",
+        "The Hollywood Ten",
+        "The ten judges at the Nuremburg Trials"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2323/1539482344_3f9919b4bd_b.jpg",
+      "imageAttribution": "\"James Stewart\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "John Steinbeck wrote the highly acclaimed novel The Grapes of Wrath. Where does the title come from?",
+      "options": [
+        "The Battle Hymn of the Republic",
+        "A poem by Shakespeare",
+        "A famous sermon by Cotton Mather",
+        "The Bible"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/%22The_Battle_Hymn_of_the_Republic%22_US_Air_Force_Band.ogg",
+      "imageAttribution": "Composition: William Steffe; Performance: United States Air Forces in Europe Band, Concert Band; Recording: United States Air Force / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "John Travoltas mother appeared in the movie Grease.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Johnny Storm, a member of the Fantastic Four, goes by what moniker?",
+      "options": [
+        "Lava Man",
+        "The Human Torch",
+        "Sparky",
+        "Flash"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4133/5183324453_c852185afd_b.jpg",
+      "imageAttribution": "\"Flash vs. Human Torch (320/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Jonathan Larson based his rock musical on the opera La Boheme. What rock musical about young artists and musicians and their struggle, hopes and fears made it to # 2 on Entertainment Weeklys New Classics List?",
+      "options": [
+        "Hair",
+        "The Heidi Chronicles",
+        "Jersey Boys",
+        "Rent"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2613/3958110981_81471e378b_b.jpg",
+      "imageAttribution": "\"Rent or buy?\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Jose Raul Capablanca of Cuba was the first person from the Western Hemisphere to do what?",
+      "options": [
+        "Be President of the U.N. General  Assembly",
+        "Win the World Chess Championship",
+        "Win an Olympic  baseball game",
+        "Win the Nobel Prize for Literature"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/My_Chess_Career_%28Capablanca%29.djvu",
+      "imageAttribution": "José Raúl Capablanca / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Ketchikan, Alaska holds what distinction?",
+      "options": [
+        "the highest ratio of males to females of any American city",
+        "the highest amount of snow fall in an American city",
+        "the highest number of days of precipitation for any American city",
+        "the highest zip code for an American city"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "King Edward VIII abdicated the English throne for the woman I love. He later became the Gouverneur of what land ?",
+      "options": [
+        "Fiji",
+        "The  Bahamas",
+        "Jamaica",
+        "Barbados"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Sentinel-2_bahamas_%28cropped%29.jpg",
+      "imageAttribution": "European Union, Sentinel-2 Imagery / Wikimedia Commons (Attribution)"
+    },
+    {
+      "question": "King John Sobieski of Poland saved Vienna from Ottoman invaders. In his honor something new was invented.  What was it ?",
+      "options": [
+        "The Polish saddle",
+        "The  epee",
+        "Heeled boots",
+        "The bagel"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Discarded_bagels.jpg",
+      "imageAttribution": "Sachi Yoshitsugu / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "King Richard III killed his two nephews, which were later reported to have been seen as ghosts. What were their names?",
+      "options": [
+        "Michael of Knottinghamm and Richard of Shrewsbury",
+        "Edward V of England and Richard of Shrewsbury",
+        "Edward the V of England and Michael of Knottinghamm",
+        "Edward of Shrewsbury and Richard the V of England"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/King_Edward_V._and_his_younger_brother_Richard_of_Shrewsbury%2C_Duke_of_York.jpg",
+      "imageAttribution": "\"King Edward V. and his younger brother Richard of Shrewsbury, Duke of York\" by Creator: John Everett Millais is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Kurt Wagner is the alter ego of which character?",
+      "options": [
+        "Spawn",
+        "Mockingbird",
+        "Wonder Woman",
+        "Nightcrawler"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Nightcrawler_logo.svg",
+      "imageAttribution": "Bold Films / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Kurt Waldheims Nazi past was revealed as he ran for president of this country, but he still won.",
+      "options": [
+        "Germany",
+        "Austria",
+        "Canada",
+        "Sweden"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1383/5133313344_896d9264e2_b.jpg",
+      "imageAttribution": "\"Vienna - Austria\" by Emmanuel Dyan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

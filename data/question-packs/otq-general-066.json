@@ -1,0 +1,366 @@
+{
+  "id": "otq-general-066",
+  "title": "General Knowledge — Pack 66",
+  "description": "27 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Why was Nicolas Appert vital in the success of Napoleon?",
+      "options": [
+        "He became Field Marshall Ney, head of the Cavalry",
+        "He was Napoleons top spy",
+        "He was responsible for Napoleons favorite horse",
+        "He was one of Napoleons cooks"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Napoleon_Bonaparte%2C_was_he_the_man_of_popular_history%3F_%28IA_napoleonbonapart00edwa%29.pdf",
+      "imageAttribution": "Edwards, James Augustus. [from old catalog] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Why was the battle of Huai-Hai so important in world history?",
+      "options": [
+        "It was the  battle that gave control of China to the Mongols",
+        "It was the final battle that drove Japan out of China in WWII",
+        "It was the last major battle between Chinese Communists and Chinese Nationalists",
+        "It was the last major Chinese-aided attack of the Vietnam War"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/DA_Pamphlet_30-51_Handbook_on_the_Chinese_Communist_Army_7_Dece.pdf",
+      "imageAttribution": "U.S. military / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Why was the name Mercedes added to Benz?",
+      "options": [
+        "No one knows",
+        "To make it more appealing to the French",
+        "To make it more feminine",
+        "To make it compete with Ford"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1570/24686283311_02392ae9f1_b.jpg",
+      "imageAttribution": "\"Book of Hours, Binding, Walters Manuscript W.263, Lower board outside\" by Walters Art Museum Illuminated Manuscripts is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Why was there a mutiny on the Russian ship, The Potemkin?",
+      "options": [
+        "The sailors favored the Communists over the Tsar",
+        "The meat was not good",
+        "The sailors wanted to help put out a fire in town and the captain refused to let them",
+        "The sailors were paid a very low wage"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3228/4558426819_0929939474_b.jpg",
+      "imageAttribution": "\"Meat market, Market goods, Chaing Mai, Thailand\" by Doug Beckers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Why would mermaids drown humans according to popular belief and different stories?",
+      "options": [
+        "Because they forget humans cant breathe underwater",
+        "In attempts to rescue them from drowning",
+        "Out of spite",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Widely known as Crazy Bet, she was a famous Union spy in the American Civil War.",
+      "options": [
+        "Betty Carson",
+        "Elizabeth Jenkins",
+        "Elizabeth Garrison",
+        "Elizabeth Van Lew"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Shockoe_Hill_Cemetery_-_Elizabeth_Van_Lew.jpg",
+      "imageAttribution": "\"Shockoe Hill Cemetery - Elizabeth Van Lew\" by User:AlbertHerring is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Wilhelm Kolff invented what device?",
+      "options": [
+        "Dialysis machine",
+        "Football helmet",
+        "Linotype machine",
+        "PET scan"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Dialysis_Figure.png",
+      "imageAttribution": "Potcherboy / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "William Lioncheate is the name of the George W. Bush appointed Secretary of Housing and Urban Development.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "William McCord has a star on the Hollywood Walk of Fame. He appeared in the movie The Adventures of Buckaroo Banzai and the soap opera Days of Our Lives. With which singing group did he have his biggest hit?",
+      "options": [
+        "Billy Vera and the Beaters",
+        "The Remains",
+        "Dion and the Belmonts",
+        "The Hollies"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4413/23586012118_94130d337c.jpg",
+      "imageAttribution": "\"Brian May @ Lhasa Club, Hollywood - 1987\" by Comunità♔Queeniana is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "William Moulton Marston was the psychologist who invented the polygraph or lie detector. What else did he create?",
+      "options": [
+        "The Thematic Apperception test",
+        "Wonder Woman",
+        "The IQ Test",
+        "Behavior Therapy"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Clematis_%27Princess_Diana%27_02.JPG",
+      "imageAttribution": "Dominicus Johannes Bergsma / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "With what American city is the urban legend about the Sewer alligator mostly associated with?",
+      "options": [
+        "San Francisco",
+        "New York City",
+        "Los Angeles",
+        "Chicago"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/149/424710073_18f6701cea_b.jpg",
+      "imageAttribution": "\"New York City Public Library front\" by melanzane1013 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Wolverines real name is James Howlett.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Women who wear their purse straps across their chests are at risk of being beheaded by purse snatchers.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Woodrow Wilson (the USA), Georges Clemenceau (France) and David Lloyd George (Great Britain) signed a treaty of global importance. Which was the treaty?",
+      "options": [
+        "Treaty of Brest-Litovsk",
+        "Treaty of Berlin",
+        "Treaty of Versailles",
+        "Treaty of San Stefano"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2865/9153023407_38baa5a033_b.jpg",
+      "imageAttribution": "\"Delegates Leaving The Palace after Sigining the Treaty of Versailles\" by Archives New Zealand is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Woody and Buzz Light Year are characters from this video game based on a Disney movie.",
+      "options": [
+        "Jump In!",
+        "Toy Story",
+        "Camp Rock",
+        "Planet 51"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7003/6680960387_c747d9712d_b.jpg",
+      "imageAttribution": "\"Toy Story : The End\" by Dita *is Catching Up* Actor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Work expands to fill the time available for its completion. Under what name is this law known?",
+      "options": [
+        "Parkinsons Law",
+        "Atkinsons Law",
+        "Pattersons Law",
+        "Robinsons Law"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6032/6268785082_cca710bcc2_b.jpg",
+      "imageAttribution": "\"Police arrest man at Occupy Sydney\" by kateausburn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Wyoming was the first U. S. state to give women the right to vote.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "You are doing a handwriting analysis test. You choose green ink. What does this say about you?",
+      "options": [
+        "You are very friendly and spiritual.",
+        "You have a desire to stand out from the crowd.",
+        "You are adaptable and desire harmony.",
+        "You enjoy leadership and dominance."
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Burning_Desire.jpg",
+      "imageAttribution": "\"Burning Desire\" by Artist Mrinal Kanty Das is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "You are given a bag with 10 marbles, four red marbles and six blue marbles. You select one at random. What is the probability  that the marble you select is either blue or green?",
+      "options": [
+        "6 out of ten",
+        "0",
+        "4 out of ten",
+        "2  out of ten"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/%E5%B0%A4-seal.svg",
+      "imageAttribution": "Digital file creation, see the contributor names shown in the “User” column of the “File history” section below. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "You can fry an egg on a sidewalk when it reaches how many degrees Fahrenheit?",
+      "options": [
+        "143",
+        "158",
+        "167",
+        "172"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "You can get lead poisoning from a modern pencil.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "You go into a diner and  you hear the  waitress yell out Cats Eyes. What has someone just ordered?",
+      "options": [
+        "a breakfast of steak and two eggs",
+        "strawberries and cream",
+        "tapioca",
+        "sunny side eggs"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Tabby_cat_with_blue_eyes-3336579.jpg",
+      "imageAttribution": "AdinaVoicu / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "You know these lovers were fated to meet because Of all the gin joints, in all of the towns, in all of the world, she walks into mine. Rick remembers all the little details - The Germans wore gray, you wore blue. These star crossed lovers even had their song. What song did Sam play when Ilisa asked, Play it, Sam.?",
+      "options": [
+        "My Heart Will go On",
+        "Time in a Bottle",
+        "As Time Goes By",
+        "Time after Time"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6143/5933053057_de1b5212c8_b.jpg",
+      "imageAttribution": "\"Time goes by so fast 28/52 Multiple Exposure\" by JanetR3 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Youve been working on a job for quite a while and achieved a lot. But now fatigue has set in and you find that despite your best efforts, youre no longer getting the same high level of results. This effect is neatly expressed in which law?",
+      "options": [
+        "The law of diminishing returns",
+        "The law of deteriorating returns",
+        "The law of falling returns",
+        "The law of declining returns"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3303/3507476125_d1c38d84ea_b.jpg",
+      "imageAttribution": "\"The Law of Diminishing Returns\" by Neal. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Zoophobias are some of the most widespread abnormal fears. Which of the following is not a fear associated with animals?",
+      "options": [
+        "Neophobia",
+        "Entomophobia",
+        "Cynophobia",
+        "Felinophobia"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3131/2883754961_5879dc2781_b.jpg",
+      "imageAttribution": "\"Jukebox @ Neophobia\" by SanFranAnnie is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "“Appointing your grandmother to office for the good of the party” is the definition of which of these words in the satirical book by Ambrose Bierce The Devils Dictionary?",
+      "options": [
+        "Favoritism",
+        "Humanitarianism",
+        "Socialism",
+        "Nepotism"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Tesoretto_di_sovana_055_solido_di_giulio_nepote_%28474-5%29%2C_zecca_di_ravenna.JPG",
+      "imageAttribution": "\"Tesoretto di sovana 055 solido di giulio nepote (474-5), zecca di ravenna\" by Sailko is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "“The art of protecting flat surfaces from the weather and exposing them to the critic” is satirist Ambrose Bierce’s definition for which of these activities?",
+      "options": [
+        "Sculpturing",
+        "Repairing",
+        "Painting",
+        "Safeguarding"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6006/5990279708_b6ae289986_b.jpg",
+      "imageAttribution": "\"Light Painting\" by cabrera.photo is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

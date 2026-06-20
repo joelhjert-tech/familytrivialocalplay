@@ -1,0 +1,664 @@
+{
+  "id": "otq-movies-001",
+  "title": "Movies — Pack 1",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Did the action in the movie House of 1000 Corpses start on the night before Halloween of 1977?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the film House of 1000 Corpses, what were Grandpa and Otis watching on the TV when the police arrived?",
+      "options": [
+        "Roswell",
+        "Buffy the Vampire Slayer",
+        "The Munsters",
+        "Miami Vice"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Flag_of_Munster.svg",
+      "imageAttribution": "\"Flag of Munster\" by Caomhan27 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In the movie House of 1000 Corpses George Wydell interrogated Captain Spaulding.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "This movie character had a lot to say when he described the following: ...its like when youre a kid, the first time they tell you that the worlds turning and you just cant quite believe it cos everything looks like its standing still? I can feel it. The turn of the Earth. The ground beneath our feet is spinning at a 1000 miles an hour and the entire planet is hurtling round the sun at 67,000 miles an hour and I can feel it. Were falling through space, you and me, clinging to the skin of this tiny little world and if we let go — thats who I am. Now forget me. Go home.",
+      "options": [
+        "Exeter, This Island Earth",
+        "The Doctor, Doctor Who",
+        "James T. Kirk, Star Trek IV: The Voyage Home",
+        "Will Robinson, Lost In Space (1997)"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Doctor_Who_actors.png",
+      "imageAttribution": "Various / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What actor portrayed the T-1000 android in the 1991 movie Terminator 2: Judgment Day, directed by James Cameron?",
+      "options": [
+        "Michael Biehn",
+        "Robert Patrick",
+        "Arnold Schwarzenegger",
+        "Edward Furlong"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Robert_Patrick_2016.jpg",
+      "imageAttribution": "\"Robert Patrick 2016\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What cereal was Tiny eating in the horror film House of 1000 Corpses?",
+      "options": [
+        "Agatha Crispies",
+        "Coco Pops",
+        "Rice Crispies",
+        "Frosties"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What do customers get free when they filled up at Captain Spauldings in the horror film House of 1000 Corpses?",
+      "options": [
+        "Califlower",
+        "Crisps",
+        "Cheese",
+        "Chicken"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6071/6050446406_86f3b5bfa4_b.jpg",
+      "imageAttribution": "\"Basic Fried Chicken\" by Cooking With Lon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which character from the movie House of 1000 Corpses was made into Fish Boy?",
+      "options": [
+        "Brian",
+        "Barry",
+        "Bob",
+        "Bill"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/111/269158554_2cd53d86ca_b.jpg",
+      "imageAttribution": "\"Bill social network\" by Arenamontanus is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which film company released the movie House of 1000 Corpses?",
+      "options": [
+        "Paramount",
+        "MGM",
+        "Walt Disney",
+        "Lion Gate Films"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6100/6248821565_f0402c7c8d.jpg",
+      "imageAttribution": "\"Warrior Roadshow Films\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which one of the following happened to Tiny, a character from the movie House of 1000 Corpses?",
+      "options": [
+        "His dad ran away.",
+        "His dad killed him.",
+        "His dad beat him.",
+        "His dad set the house on fire."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who directed the horror film House of 1000 Corpses?",
+      "options": [
+        "Rob Schnider",
+        "Rob Reiner",
+        "Rob Zombie",
+        "Robbie Williams"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Rob_Zombie_Comiccon.JPG",
+      "imageAttribution": "\"Rob Zombie Comiccon\" by Lindsey8417 is licensed under CC BY 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.5/. (BY)"
+    },
+    {
+      "question": "On Empire Magazines 1001 Greatest Movie Moments list, # 242 through 188 was devoted to Star Style such as Marlon Brandos method, Jackie Chans stunts and John Travoltas dances. This star was cited for his zingers such as He had to split, uttered after chainsawing Buzzsaw or the advice Stick around, given while knifing a guerrilla to a wall. Who shoots his wife in the face while announcing Consider that a divorce.? PS: If you need a little longer to consider your answer, I have to go to the kitchen but Ill be back.",
+      "options": [
+        "Arnold Schwarzenegger",
+        "Jean Claude van Damme",
+        "Bruce Willis",
+        "Bill Murray"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Arnold_Schwarzenegger_by_Gage_Skidmore_4.jpg",
+      "imageAttribution": "Gage Skidmore / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "The plot of the movie The Da Vinci Code revolves around The Priory of Sion, a European secret society founded in 1099. Which of these people was not  mentioned as a member of that organization?",
+      "options": [
+        "Bezu Fache",
+        "Jacques Saunière",
+        "Sir isaac Newton",
+        "Leonardo Da Vinci"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In Star Wars Princess Leia is being held at what block on the Death Star?",
+      "options": [
+        "1553",
+        "1138",
+        "1838",
+        "1332"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which film does the following quote come from? Hey, I think I ran over some - I think I ran over a wookie back there on the expressway...",
+      "options": [
+        "THX 1138",
+        "Star Wars V: The Empire Strikes Back",
+        "Star Wars II: Attack of the Clones",
+        "Caravan of Courage: An Ewok Adventure"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The flip book was an early attempt at animation. It was a book of stills that, when flipped, showed motion. When was this book first patented?",
+      "options": [
+        "1868",
+        "1834",
+        "1899",
+        "1789"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Fill in the missing year in this dialogue from the movie Blazing Saddles: Hedley Lamarr: Its not Hedy, its Hedley. Hedley Lamarr. Gov. LePetomaine: What the hell are you worried about? This is ...........! Youll be able to sue her!",
+      "options": [
+        "1872",
+        "1874",
+        "1876",
+        "1870"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Where and when does the story in the movie Journey to the Center of the Earth begin?",
+      "options": [
+        "Stockholm, Sweden, 1890",
+        "London, England, 1900",
+        "Edinburgh, Scotland, 1880",
+        "Oslo, Norway, 1860"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8501/8339912312_cf6ffc33c5_b.jpg",
+      "imageAttribution": "\"Sgt Alexander Will - Sutherland Constabulary 1930s\" by conner395 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year is the movie Appaloosa set?",
+      "options": [
+        "1885",
+        "1882",
+        "1865",
+        "1901"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What type of people did Jack the Ripper, who inspired many film characters, kill in 1888?",
+      "options": [
+        "Adulterers",
+        "Drunkards",
+        "All of these",
+        "Prostitutes"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2642/4195006004_14b881ca93_b.jpg",
+      "imageAttribution": "\"Freelance prostitutes at the Thermae, Sukhumvit, Bangkok\" by Blemished Paradise is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Alfred Hitchcock was born in Leytonstone, London in what year?",
+      "options": [
+        "1911",
+        "1917",
+        "1899",
+        "1889"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "This First lady of the American stage lived 1900-1993. She won her first Oscar in 1932 (The Sin of Madelon Claudet.) Her first Tony came in 1947 for her work in Happy Birthday.” She won a 1952 Emmy and a 1976 Grammy.",
+      "options": [
+        "Helen Hayes",
+        "Katherine Hepburn",
+        "Audrey Hepburn",
+        "Jeanne Tierney"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1436/5115076861_a9e5c81bb9_b.jpg",
+      "imageAttribution": "\"Helen Hayes (Brown) - c. 1927 - by Alfred Cheney Johnston\" by ky_olsen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "One of the earliest movies ever made is A Trip to the Moon  ( 1902 ).  Who wrote and directed this landmark film?",
+      "options": [
+        "Thomas Dolby",
+        "Ranier Fassbinder",
+        "Thomas Edison",
+        "George Melies"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3410/4630262452_82a8424037_m.jpg",
+      "imageAttribution": "\"George Melies\" by tonynetone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This man lived from 1902-1979. He won a 1962 Emmy for his work on Winston Churchill: The Valiant Years.” and a 1945 Oscar for his work on State Fair. He received Grammys in 1960 and 1962. He won 6 Tonys including three special awards. Who was this great great American composer?",
+      "options": [
+        "William  Lowe",
+        "George Pivan",
+        "Richard Rogers",
+        "Oscar Hammerstein III"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3247/2614070200_96bc7560bf_b.jpg",
+      "imageAttribution": "\"Zip-Up House Model, Richard Rogers + Architects Exhibition, Design Museum\" by Loz Flowers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This British actor who lived 1904- 2000 won his first Special Tony Award for his one man show Ages of Man(1959.) He won a regular Tony in 1961 for his directorial work on Big Fish, Little Fish. Most people know him for his Oscar-winning role as a butler who ....will alert the media! in 1981’s Arthur.",
+      "options": [
+        "Richard Attenbourough",
+        "Alec Guiness",
+        "John Gielgud",
+        "Richard Harris"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/John_Gielgud_12._Allan_Warren.jpg",
+      "imageAttribution": "\"John Gielgud 12. Allan Warren\" by Allan warren is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "When was Butterfly McQueen born?",
+      "options": [
+        "1/7/1921",
+        "1/ 7/ 1911",
+        "1/7/1926",
+        "1/7/1930"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Butterfly_McQueen_in_Affectionately_Yours_trailer.jpg",
+      "imageAttribution": "Trailer screenshot / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Where and when does the opening scene of The Last Crusade take place?",
+      "options": [
+        "New Mexico, 1910",
+        "New Mexico, 1913",
+        "Utah, 1912",
+        "Utah, 1911"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Utah_Presidential_Election_Results_1912.svg",
+      "imageAttribution": "Astronorminal / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Without a Trace, a ful length animated film about a German ship sinking a ship of another nation, was released in 1918. In which country was the film made?",
+      "options": [
+        "Germany",
+        "Argentina",
+        "The USA",
+        "England"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Flag_map_of_the_Argentine_Republic_%28From_his_own_perspective%29.svg",
+      "imageAttribution": "Henrykez / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "When did fictional character Hyman Roth start loving baseball?",
+      "options": [
+        "Ever since he was a kid",
+        "Ever since he saw Ty Cobb spike a catcher in the face while stealing home",
+        "Ever since he saw Babe Ruth call his shot in 32",
+        "Ever since Arnold Rothstien fixed the series in 1919"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1921 George Melfords The Sheik debuted and established this star as the cinemas best known lover.",
+      "options": [
+        "Rudolph Valentino",
+        "George Waggner",
+        "Walter Long",
+        "Frank Butler"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2326/1548689508_fa149055dc_b.jpg",
+      "imageAttribution": "\"Rudolph Valentino\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This unlicensed version of Bram Stokers Dracula was so similar to the novel that it was ordered to be destroyed after Bram Stokers estate sued.",
+      "options": [
+        "Dracula (1931)",
+        "Blacula (1972)",
+        "Nosferutu (1922)",
+        "Vampyres (1974)"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Robert Altman was born on February 20th, 1925 in Kansas City, Missouri. What was the occupation of his father B.C. (Bernard Clement)?",
+      "options": [
+        "a policeman",
+        "a real estate agent",
+        "an insurance salesman",
+        "a pilot"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Robert_Altman_Cannes.jpg",
+      "imageAttribution": "\"Robert Altman Cannes\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This is one of the first times that the Scarlet Letter was put on film. This silent version released in 1926 brings all the heart-wrenching drama of Hawthornes story, and is perhaps even more poignant without sound. Name the 2 stars who play Hester and Reverend Dimmesdale..",
+      "options": [
+        "Douglas Fairbanks Sr and Mary Pickford",
+        "Lillian Gish and Lars Hanson",
+        "Dorothy Gish and John Gilbert",
+        "Louise Brooks and John Barrymore"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The 1927 movie The Jazz Singer, ranked #90 on the AFI list, is famous primarily for what?",
+      "options": [
+        "It co-starred Charlie Chaplin as himself.",
+        "None of these",
+        "It was the first talkie.",
+        "It was the first color film."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3811/11020552204_2f4a1028de_b.jpg",
+      "imageAttribution": "\"Alan Crosland 1922\" by puzzlemaster is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The only silent film to win an Oscar for Best Picture was Paramounts Wings (1927).",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "This 1927 movie featured a world where civilization was divided between the workers and the thinkers.  Its a silent sci-fi movie produced in Germany by Fritz Lang, and most of the original is permanently lost.",
+      "options": [
+        "That Certain Thing",
+        "Forbidden Planet",
+        "The Phantom of the Opera",
+        "Metropolis"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Bangkok_Night_Wikimedia_Commons.jpg",
+      "imageAttribution": "Benh LIEU SONG / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What are the popular final words of gangster Rico in the 1930 crime movie Little Caesar?",
+      "options": [
+        "Mother of mercy, is this the end of Rico?",
+        "Holy cow, is that a gun youre holding right there?",
+        "For Christs sake, shoot me like a man!",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "1931 saw the release of the first animated full length film with sound. In which country was it made?",
+      "options": [
+        "The USA",
+        "Germany",
+        "Japan",
+        "Argentina"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Flag_map_of_the_Argentine_Republic_%28From_his_own_perspective%29.svg",
+      "imageAttribution": "Henrykez / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "From what 1931 horror movie is the popular line Its alive! Its alive!?",
+      "options": [
+        "Childs Play",
+        "Frankenstein",
+        "Dracula",
+        "The Thing"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2319/1538943238_ed0c7ec660_b.jpg",
+      "imageAttribution": "\"Frankenstein\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1931, Fritz Lang directed this great movie about the lower level criminals of Germany and their world.",
+      "options": [
+        "Z",
+        "Breathless",
+        "Underground",
+        "M"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Name the 1931 movie that contains the quote,  Listen to them, the children of the night. What music they make.",
+      "options": [
+        "The Wolfman",
+        "Dracula",
+        "The Devils Castle",
+        "Curse of the Demon"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Bela_Lugosi_as_Dracula%2C_anonymous_photograph_from_1931%2C_Universal_Studios.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This 1931 German film by Fritz Lang starred Peter Lorre and Ellen Widmann.  Lorre plays a psychotic murderer of children and is marked by other criminals who are feeling the fallout for his crimes.  Lang based the movie on an article he read about the serial killer Peter Kuerten from Duesseldorf.",
+      "options": [
+        "I",
+        "X",
+        "R",
+        "M"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "This villain was chosen for position # 33 on the AFI’s list of the top movie villains. He has been in many movies but his appearance in a 1931 movie is regarded as the most memorable.",
+      "options": [
+        "Frankenstein",
+        "The Devil",
+        "Count Dracula",
+        "The Alien"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3161/2750067999_9519350f1c.jpg",
+      "imageAttribution": "\"Count Dracula\" by Helgi Halldórsson/Freddi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the physical disability of Virginia Cherrills character in the 1931 movie City Lights?",
+      "options": [
+        "She cant see.",
+        "She cant walk.",
+        "She cant talk.",
+        "She cant hear."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5473/10400074544_8a841a6d2b_b.jpg",
+      "imageAttribution": "\"bend it! 1992\" by Brett Jordan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of criminal does Tom Powers become in the 1931 crime movie The Public Enemy?",
+      "options": [
+        "Drug dealer",
+        "Bank robber",
+        "Bootlegger",
+        "Assassin"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52475734021_15d921ece3_b.jpg",
+      "imageAttribution": "\"Navajo Sandstone (Lower Jurassic) (north of Bootlegger Canyon, Utah, USA) 1\" by James St. John is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The 1932 movie Scarface: The Shame of the Nation was based on the life of this notorious gangster.",
+      "options": [
+        "All of these",
+        "Vito Corleone",
+        "Al Capone",
+        "Clyde Barrow"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8/10763206_05196d42e7_b.jpg",
+      "imageAttribution": "\"Al Capone's Cell In Eastern State Penitentiary\" by mikeg626 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What movie about side show performers, released in 1932, was banned from the UK for 30 years?",
+      "options": [
+        "Metropolis",
+        "Phantom of the Opera",
+        "Freaks",
+        "Scarface"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Poster_-_Freaks_02.jpg",
+      "imageAttribution": "Employee(s) of MGM / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which actor plays the main character Tony Camonte in the original Scarface movie, directed by Howard Hawks in 1932.",
+      "options": [
+        "Purnell Pratt",
+        "Vince Barnett",
+        "Edwin Maxwell",
+        "Paul Muni"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Paul_Muni_and_Victor_McLaglen_holding_an_Oscar_at_the_1937_Academy_Awards.jpg",
+      "imageAttribution": "\"Paul Muni and Victor McLaglen holding an Oscar at the 1937 Academy Awards\" by Los Angeles Daily News is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "The 1933 movie Duck Soup, starring the Marx brothers, was really about duck soup.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The following words were spoken by the character Carl Denham in which 1933 movie: Oh, no.  It wasnt the airplanes. It was Beauty killed the Beast?",
+      "options": [
+        "The Beast",
+        "King Kong",
+        "Beauty and the Beast",
+        "The Bride of the Beast"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Tsuen_King_Garden_%28Hong_Kong%29.jpg",
+      "imageAttribution": "Mk2010 / Wikimedia Commons (CC BY-SA 4.0)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

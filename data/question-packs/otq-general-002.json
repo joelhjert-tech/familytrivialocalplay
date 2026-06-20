@@ -1,0 +1,662 @@
+{
+  "id": "otq-general-002",
+  "title": "General Knowledge — Pack 2",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "In what year did the Great Fire of London occur?",
+      "options": [
+        "1866",
+        "1566",
+        "1766",
+        "1666"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "A 1672 painting in Dobarsko in this country depicts Jesus in a rocket ship.",
+      "options": [
+        "Croatia",
+        "Hungary",
+        "Estonia",
+        "Bulgaria"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2814/11046168224_86a92eac05_b.jpg",
+      "imageAttribution": "\"Bulgaria-02895 - Ivan Vazov National Theatre\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This statesman, born in Houghton Hall, Norfolk in 1676, is generally regarded as the first Prime Minister of Great Britain.",
+      "options": [
+        "David Gladstone",
+        "Henry Cavendish",
+        "Benjamin Disraeli",
+        "Robert Walpole"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Retuched_Painting_of_Robert_Walpole.jpg",
+      "imageAttribution": "Jean-Baptiste van Loo / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Handel, Bach and  Scarlatti were all born in what year?",
+      "options": [
+        "1685",
+        "1789",
+        "1785",
+        "1613"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Clocks made before 1687 had only one hand.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "What did Jethro Tull invent in 1701, while he was living in Crowmarsh Gifford, a village in Oxfordshire, England?",
+      "options": [
+        "The combine machine",
+        "The telescope",
+        "The first modern rifle",
+        "The seed drill"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Oliver_seed_drill_MD1.jpg",
+      "imageAttribution": "Acroterion / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Who was Captain James T. Kirks first mate on the USS Enterprise NCC-1701?",
+      "options": [
+        "Montgomery Scotty Scott",
+        "Dr. Leonard Bones McCoy",
+        "Hikaru Sulu",
+        "Mr. Spock"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4013/4658982704_1cd132f682_b.jpg",
+      "imageAttribution": "\"Mr. Spock vs. James T. Kirk (151/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "He reigned until 1725 and carried out a policy of Westernization and expansion, that transformed his country into a major European power.",
+      "options": [
+        "Peter the Great",
+        "Augustus II of Poland",
+        "Kemal Ataturk",
+        "Frederich the Great"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5337/31048338430_0463a0fced_b.jpg",
+      "imageAttribution": "\"Peter the Great Summer House Tallin Estonia\" by Leshaines123 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Five Positions, which are the basis of ballet, as well as the starting and ending points for ballet movements, were finally established by Pierre Rameau in what year?",
+      "options": [
+        "1800",
+        "1589",
+        "1725",
+        "1900"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What do historians call the period of 1730-1759 in American history?",
+      "options": [
+        "The Primitive Era",
+        "The Puritan Era",
+        "The Great Awakening",
+        "The Era of Good Feelings"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Tent_revival_during_the_Second_Great_Awakening.jpg",
+      "imageAttribution": "Kelloggs &amp; Comstock / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "September 3rd through 13th in the year 1752 did not exist.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "What crime was the famous Casanova imprisoned for in 1755?",
+      "options": [
+        "Theft",
+        "Witchcraft",
+        "Fraud",
+        "Adultory"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Shona_witch_doctor_%28Zimbabwe%29.jpg",
+      "imageAttribution": "Hans Hillewaert / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "German-born princess, Sophie Augusta Fredericka of Anhalt-Zerbst, reigned as Empress of what country, from June 28, 1762 until her death?",
+      "options": [
+        "France",
+        "England",
+        "Austria",
+        "Russia"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7498/29580038603_815e0c7f87_b.jpg",
+      "imageAttribution": "\"Autumn, Moscow, Russia\" by Lex Kravetski is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year did French mechanic Nicolas Joseph Cugnot invent the first self-propelled road vehicle?",
+      "options": [
+        "1891",
+        "1824",
+        "7874",
+        "1769"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year did Nicolas Cugnot invent the first successful steam-powered road vehicle?",
+      "options": [
+        "1842",
+        "1645",
+        "1769",
+        "1816"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these great books was first published in 1771?",
+      "options": [
+        "The Encyclopedia Britannica",
+        "Gullivers Travels",
+        "Roberts Rules of Order",
+        "Paradise Lost"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Shipping_box_for_the_encyclopedia_Britannica_2013-04-13_12-24.jpg",
+      "imageAttribution": "\"Shipping box for the encyclopedia Britannica 2013-04-13 12-24\" by User:Victorgrigas is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these accomplishments was not made by Captain James Cook, an English explorer, navigator and cartographer?",
+      "options": [
+        "He explored a group of small islands in the heart of Polynesia which were later named after him.",
+        "He was the first to map Newfoundland.",
+        "He was the first European to visit the Hawaiian Islands.",
+        "In 1774, he became the first explorer to sight Antarctica."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many colonies formed United States of America in 1776?",
+      "options": [
+        "51",
+        "50",
+        "13",
+        "7"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many people signed the US Declaration of Independence on July 4,1776?",
+      "options": [
+        "2",
+        "55",
+        "0",
+        "1"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "René Théophile Hyacinthe Laënnec (1781-1826) invented this important item, still in use today.",
+      "options": [
+        "The dental drill",
+        "The safety pin",
+        "The stethoscope",
+        "The chalkboard"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7325/10668832073_f0967e09cb.jpg",
+      "imageAttribution": "\"Littmann Stethoscope\" by medisave is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During the reign of George III, this British politician held the position of Prime Minister from 1783 to 1801, and again from 1804 until his death.",
+      "options": [
+        "Pitt the Younger",
+        "Pitt the Elder",
+        "Thatcher",
+        "Churchill"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Arms_of_Pitt_the_Younger.svg",
+      "imageAttribution": "\"Arms of Pitt the Younger\" by Jonas Magnus Lystad is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What discovery did Dr. Caspar Wistar make near his house in Gloucester County, New Jersey in 1787?",
+      "options": [
+        "The first dinosaur bones ever found in the USA.",
+        "A note containing a plot by France to conquer the newly formed USA.",
+        "The correct formula for methane gas.",
+        "The use of ether to anesthetize dental patients."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/A_new_ankylosaurine_dinosaur_from_the_Judith_River_Formation_of_Montana%2C_USA%2C_based_on_an_exceptional_skeleton_with_soft_tissue_preservation.pdf",
+      "imageAttribution": "Arbour, Victoria M.; Evans, David C. / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Which state was the first to ratify the Constitution of the United States in 1787?",
+      "options": [
+        "Massachusetts",
+        "Rhode Island",
+        "Delaware",
+        "Pennsylvania"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Washington_Crossing_the_Delaware_by_Emanuel_Leutze%2C_MMA-NYC%2C_1851.jpg",
+      "imageAttribution": "Emanuel Leutze / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "German chemist Martin Klaproth discovered uranium in what year?",
+      "options": [
+        "1891",
+        "1938",
+        "1789",
+        "678"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "The French Revolution broke out in 1789.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "This leader, who ruled the Holy Roman Empire from 1792 until 1806, is known as the last Holy Roman Emperor.",
+      "options": [
+        "Francis II",
+        "Wilhelm XII of Saxony",
+        "Francis Ferdinand I of Austria",
+        "Wilhelm I of Prussia"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Coat_of_Arms_of_Leopold_II_and_Francis_II%2C_Holy_Roman_Emperors-Or_shield_variant.svg",
+      "imageAttribution": "\"Coat of Arms of Leopold II and Francis II, Holy Roman Emperors-Or shield variant\" by Tom Lemmens (in collaboration with Heralder) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "When was the first Copper Penny created?",
+      "options": [
+        "1792",
+        "1794",
+        "1795",
+        "1793"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "When did the first balloon flight in the USA take place?",
+      "options": [
+        "1839",
+        "1793",
+        "1855",
+        "1903"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many US states were there in 1800?",
+      "options": [
+        "22",
+        "3",
+        "30",
+        "16"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "The Voltaic pile, known as the first modern electric battery, was invented by Alessandro Volta in what year?",
+      "options": [
+        "1459",
+        "1800",
+        "1890",
+        "1902"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which year is most significant to Napoleon Bonaparte?",
+      "options": [
+        "1700 AD",
+        "1600 AD",
+        "1800 AD",
+        "2525 AD"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Dish_with_Magu%2C_deity_of_longevity%2C_China%2C_Jingdezhen%2C_Jiangxi_province%2C_Qing_dynasty%2C_approx._1700-1800_AD%2C_porcelain_with_overglaze_polychrome_-_Asian_Art_Museum_of_San_Francisco_-_DSC01663.JPG",
+      "imageAttribution": "\"Dish with Magu, deity of longevity, China, Jingdezhen, Jiangxi province, Qing dynasty, approx. 1700-1800 AD, porcelain with overglaze polychrome - Asian Art Museum of San Francisco - DSC01663\" by Daderot is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "The Luddites were a social movement of English workers, who protested against industrial revolution, because they felt that their jobs were threatened.  The movement, which was named after a mythical leader began in this year.",
+      "options": [
+        "1756",
+        "1854",
+        "1811",
+        "1798"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Two earthquakes with epicenter in northeast Arkansas, caused landslides and geological changes along the Mississippi River. On what date did these two earthquakes take place?",
+      "options": [
+        "April 27, 1815",
+        "July 23, 1809",
+        "August 12, 1823",
+        "December 16, 1811"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Middelburgsche_courant_16-02-1811_%28IA_ddd_010256565_mpeg21%29.pdf",
+      "imageAttribution": "Callenfels, Mandelgreen en Taillefert / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which state is famous for being the site of a series of major earthquakes in 1811 and 1812?",
+      "options": [
+        "Hilo, Hawaii",
+        "New Madrid, Missouri",
+        "San Francisco, California",
+        "Trenton, New Jersey"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/New_Madrid_Missouri.jpg",
+      "imageAttribution": "\"New Madrid Missouri\" by en:User:Cngodles is licensed under CC BY 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.5/. (BY)"
+    },
+    {
+      "question": "What was the second war fought by the USA?",
+      "options": [
+        "The War against the Barbary Pirates",
+        "The Civil War",
+        "The War of 1812",
+        "The Mexican War"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7132/6902631854_f9bc4a8039_b.jpg",
+      "imageAttribution": "\"War of 1812 Committee\" by MDGovpics is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "One of the most important buildings in the US - the White House, was gutted in this year.",
+      "options": [
+        "1787",
+        "1814",
+        "1843",
+        "1912"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "After the battle of Waterloo, General Ney of the French army received a death sentence and was reportedly executed by firing squad on December 7th, 1815. However a gentleman called Peter Ney, who died in the year 1846, claimed to be the General.  It was never proven that he actually was the General. However, many things point towards the truth of his claim. Which of thes is not one of them?",
+      "options": [
+        "On the boat to the US he was spotted and recognized by a former soldier under his command",
+        "When he arrived in the US - safe from prosecution - he identified himself as the General, but he was not believed",
+        "A famous New York handwriting specialist identified his writing as that of the general",
+        "He had surprising knowledge of the family background and the military"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Bataille_Waterloo_1815_reconstitution_2011_cuirassier.jpg",
+      "imageAttribution": "Myrabella / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Since 1815, Switzerland has been involved in only a few wars because of its policy of neutrality.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Era of Good Feeling is generally applied to describe the national mood of the United States during which years?",
+      "options": [
+        "1783 - 1805",
+        "1805 - 1820",
+        "1825 - 1845",
+        "1815 - 1825"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/The_Jurassic_period_-_SUMPHG.jpg",
+      "imageAttribution": "Motekov / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This former baseball player, born in Donora, Pa, has 3630 hits in his career - 1815 hits at home and 1815 hits on the road.",
+      "options": [
+        "Frank Thomas",
+        "Ken Griffey, Jr.",
+        "Ken Griffey",
+        "Stan Musial"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7495/15819279457_a796bc93d8_b.jpg",
+      "imageAttribution": "\"1964 Afta After Shave Advertisement with Stan Musial Life Magazine April 17 1964\" by SenseiAlan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the chieftain, who in 1816, after the death of his father, seized power over the insignificant Zulu clan and transformed it into a nation?",
+      "options": [
+        "Dingiswayo",
+        "Senzangakhona",
+        "Shaka",
+        "Impis"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8408/8927216098_d253f2af25_b.jpg",
+      "imageAttribution": "\"Shaka Sign and Smile\" by Chris Hunkeler is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Two landmark works of horror released in the 19th century were Frankenstein (1818) by Mary Shelley and Dracula (1897) by this Irish author.",
+      "options": [
+        "Bram Stoker",
+        "W. H. Auden",
+        "Lord Byron",
+        "Robert Louis Stevenson"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7403/12278395906_5ec5478a12_b.jpg",
+      "imageAttribution": "\"Bram Stoker\" by steveczajka is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This cave located in Tennessee is said to be haunted by the ghost of a local witch, Kate Batt. Kate tormented and haunted the family that lived near this cave for years. The haunting continued until 1820 when the owner died. Many believed he was poisoned by the ghost of Kate. What is the name of this cave?",
+      "options": [
+        "Bull Cave",
+        "Blue Spring Cave",
+        "Rumbling Falls Cave",
+        "Bell Cave"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Maresha-bell-caves-b.jpg",
+      "imageAttribution": "\"Maresha-bell-caves-b\" by Mboesch is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This is a ground-breaking law of linguistics first formulated in 1822. It highlights in a most intriguing way how European languages may have evolved since ancient times.",
+      "options": [
+        "Grimms Law",
+        "Kissingers  Law",
+        "Einsteins  Law",
+        "Schwarzeneggers  Law"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/A_L_Grimms_Maerchenbuch.djvu",
+      "imageAttribution": "Albert Ludwig Grimm / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What happened in the pencil world in 1822?",
+      "options": [
+        "The eraser was put onto the pencil.",
+        "Pencils were made with clips to hold onto a  pocket.",
+        "Pencils that wrote in different colors were made.",
+        "The mechanical pencil was invented."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52567016722_21172bc3d0_b.jpg",
+      "imageAttribution": "\"Sharpener Mill - Spitzmühle\" by Welcome to Switzerland backstage! is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The French Foreign Legion was formed in 1831 to conquer which nation ?",
+      "options": [
+        "Algeria",
+        "Morocco",
+        "Tunisia",
+        "Vietnam"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/35/104879632_7d9ab63bb5_b.jpg",
+      "imageAttribution": "\"Floods in Sahrawi refugee camps in southwest Algeria\" by Saharauiak is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which word was coined by philosopher and theologian, William Whewell in 1833?",
+      "options": [
+        "holography",
+        "magenta",
+        "scientist",
+        "trastevere"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Statue_of_William_Whewell_at_Trinity_College%2C_Cambridge.jpg",
+      "imageAttribution": "\"File:Statue of William Whewell at Trinity College, Cambridge.jpg\" by Vysotsky is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1836, German-Dutch farmers in South Africa moved north east through South Africa to establish a colony.  What did they call this march?",
+      "options": [
+        "The March of the 14,000",
+        "The Dutch-Zulu War",
+        "The Boer War",
+        "The Great Trek"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Great_Trek_map_full.png",
+      "imageAttribution": "\"Great Trek map full\" by Discott is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "During what year did Samuel Morse come up with the idea of Morse Code?",
+      "options": [
+        "1838",
+        "1848",
+        "1818",
+        "1828"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1839, while spending the winter with George Sand in Majorca, this composer completed a work  consisting of 24 short preludes. Each prelude was in a different major or minor key.",
+      "options": [
+        "Schubert",
+        "Schumann",
+        "Chopin",
+        "Lizst"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6193/6098517460_acc513cd91.jpg",
+      "imageAttribution": "\"chopin study\" by jimmiehomeschoolmom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

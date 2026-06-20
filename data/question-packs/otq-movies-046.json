@@ -1,0 +1,654 @@
+{
+  "id": "otq-movies-046",
+  "title": "Movies — Pack 46",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "In the movie Mean Girls, Cadys family moved to Evanston, Illinois so Cadys mom could take on a new job. Where did Cady and her family use to live?",
+      "options": [
+        "Los Angeles, where her parents were actors",
+        "Africa, where her parents were anthropologists",
+        "Rome, where her parents were theologians",
+        "Australia, where her parents were aborigines"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the movie Mean Girls, what was the name of the academic club Ms. Norbury wanted Cady to join?",
+      "options": [
+        "The Mathletes",
+        "The Biomasters",
+        "The English Assassins",
+        "The Socialists"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5527/10454052006_5802e5251d_b.jpg",
+      "imageAttribution": "\"Mathlete Bulky\" by Brett Jordan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie Meet the Robinsons, what was the reasoning that the gym teacher had given for his being allowed to judge the science fair?",
+      "options": [
+        "He was forced to by the administration.",
+        "He fell in love with a student and needed to be near her.",
+        "He had always loved science.",
+        "It was his gym."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51577365604_f5119f2a7c_b.jpg",
+      "imageAttribution": "\"Ammon C. - Hauula, HI - Gym - A17-12x24\" by SteelMaster Buildings is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the movie Midnight Run, Jack Walsh is having trouble taking Jonathan Mardukas back to Los Angeles right away. Why is he having trouble taking him back?",
+      "options": [
+        "Mardukas is afraid of flying",
+        "Jack Walsh forgot his wallet and has no money to buy  airline tickets",
+        "Mardukas does not have identification to get on the plane",
+        "They miss their flight and are unable to get another one"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the movie Midnight Run, Jack used to be a detective. What police department did he work in?",
+      "options": [
+        "Chicago Police Department",
+        "The Philadelphia Police Department",
+        "New York City Police Department",
+        "Los Angeles Police Department"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8016/7411526016_a127e51f4f_b.jpg",
+      "imageAttribution": "\"Chicago Police Department\" by Dorsey Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie Midnight Run, how much money does Jonathan Mardukas embezzle from Las Vegas gangster Jimmy Serrano?",
+      "options": [
+        "15 million",
+        "50 million",
+        "1 million",
+        "23 million"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Toon_Bodyslam_at_Batman_V_Superman_Dawn_of_Justice_Midnight_Run_Bangkok.jpg",
+      "imageAttribution": "\"Toon Bodyslam at Batman V Superman Dawn of Justice Midnight Run Bangkok\" by Sry85 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In the movie Midnight Run, there was another bounty hunter aside from Jack Walsh who was also in heavy pursuit of Jonathan Mardukas. What was his name in the movie?",
+      "options": [
+        "Eddie Moscone",
+        "Chase Utley",
+        "Marvin Dorfler",
+        "Jerry Geisler"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the movie Midnight Run, what actor portrayed Law Vegas gangster Jimmy Serrano?",
+      "options": [
+        "Harvey Keitel",
+        "Dennis Farina",
+        "Kareem  Ofwheat",
+        "Dennis Franz"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2863/9344295201_02c0390757_b.jpg",
+      "imageAttribution": "\"Dennis Farina 2011 Shankbone\" by david_shankbone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie Miracle, at the opening game of the Olympics,  the U.S. team plays the third ranked team in the world and scores a last-minute goal to snatch a tie. Which was the nation the U.S. team played against?",
+      "options": [
+        "West Germany",
+        "Czechoslovakia",
+        "Romania",
+        "Sweden"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7420/14008959744_71c8ab757a_b.jpg",
+      "imageAttribution": "\"Sweden Flags By Alang7™\" by Alang7™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie Miracle, coach Herb Brooks had to cut a player just before the start of the Olympics. Who was the unfortunate player?",
+      "options": [
+        "Ralph Cox",
+        "Mark Johnson",
+        "Dave Christian",
+        "Steve Janaszak"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8679/16604728381_aed3be41ec_b.jpg",
+      "imageAttribution": "\"El Rodeo (1915) (42020)\" by Fæ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie Miracle, following a tie in an exhibition game in Norway, coach Herb Brooks got very angry by the attitude and poor showing of his players and decided to punish them. What was the punishment?",
+      "options": [
+        "He made them crawl hands and knees on the ice up and down 5 times.",
+        "He made them play 2 ten-minute halves amongst themselves.",
+        "He gave them a severe tongue lashing whilst making them watch the replay.",
+        "He made them do a punishing running drill and chastised them until they could barely walk."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3031/2766973617_3d83242545_b.jpg",
+      "imageAttribution": "\"Quebec-6082 - Do you believe in miracles?\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the movie Miracle, the U.S. team beat the second ranked team in the world. Which nation was this?",
+      "options": [
+        "Czechoslovakia",
+        "Romania",
+        "Russia",
+        "Sweden"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Czechoslovakia_Map.svg",
+      "imageAttribution": "Дмитрий-5-Аверин / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "In the movie Miracle, what causes Rob McClanahan and Jack O’Callahan to have a fight during an early practice?",
+      "options": [
+        "They were trying to impress Herb Brooks.",
+        "A lost bet",
+        "An old college rivalry",
+        "A woman"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7282/27769660925_cd6d8cf454_b.jpg",
+      "imageAttribution": "\"King's College\" by dgoomany is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the movie Monty Python and the Holy Grail, the word it, which is the word the Knights of Ni cannot stand to hear, is actually spoken on occasion (in front of them) without them making a big deal of it.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the movie Monty Pythons Life of Brian, how many people of Regs group wouldnt gladly give their lives to get rid of the Romans once and for all?",
+      "options": [
+        "Three",
+        "Two",
+        "None",
+        "One"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2413/2893549851_ef5121f78b_b.jpg",
+      "imageAttribution": "\"one\" by andrechinn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie Monty Pythons Life of Brian, what group are Brian, Reg and the others a part of?",
+      "options": [
+        "The Judean Popular Peoples Front",
+        "The Judean Popular Front",
+        "The Popular Front of Judea",
+        "The Peoples Front of Judea"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Amiens-_%22Portrail_de_la_Vierge%22_on_the_West_Facade_of_the_Cathedral_%28SM_stf45%29.png",
+      "imageAttribution": "\"File:Amiens- 'Portrail de la Vierge' on the West Facade of the Cathedral (SM stf45).png\" by Édouard Baldus is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In the movie Mrs. Doubtfire, Miranda decides to let the court overturn their decision on Daniel, which in turn, allows him to spend every day with his children. What drives her to this decision?",
+      "options": [
+        "He stops drinking and becomes a responsible parent.",
+        "He remarries and seems to have a better grip on life and his decision making",
+        "He gets a full time job as an airline pilot.",
+        "She sees him acting on a television show."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the movie My Girl, what was Thomas J. looking for in the woods when he died from an allergic reaction to bee stings?",
+      "options": [
+        "Vadas ring",
+        "his bike",
+        "Vadas bike",
+        "his glasses"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Endoscopic_image_of_Schatzki_ring.jpg",
+      "imageAttribution": "Jmarchn / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In the movie My Girl, when Vada attends her writing class for the last time, she reads a poem. What is it about?",
+      "options": [
+        "school",
+        "Thomas J.",
+        "ice cream",
+        "her father"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Thomas_J_Watson_Sr.jpg",
+      "imageAttribution": "\"Thomas J Watson Sr\" by The original uploader was Paul C. Lasewicz at English Wikipedia. is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In the movie My Girl, where do Harry and Shelley go on their first date?",
+      "options": [
+        "to play BINGO",
+        "to the drive-in",
+        "to the carnival",
+        "to the park"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1655/23655144274_4a5660409b_b.jpg",
+      "imageAttribution": "\"Playing Bingo\" by byzantiumbooks is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie Napoleon Dynamite, Napoleon’s brother Kip tells Napoleon that he is training to be what?",
+      "options": [
+        "Cage fighter",
+        "Street fighter",
+        "Professional wrestler",
+        "Ninja"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Mixed-martial_arts_fights_heat_up_Combat_Center_140620-M-ZM882-066.jpg",
+      "imageAttribution": "Lance Cpl. Paul S. Martinez / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the movie Napoleon Dynamite, Pedro has a bicycle about which Napoleon asks if he ever takes it off any sweet jumps? What kind of bicycle is it?",
+      "options": [
+        "Sledgehammer",
+        "Shwinn",
+        "Huffy",
+        "Mongoose"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Worker_with_sledgehammer_on_the_NYC_Subway.jpg",
+      "imageAttribution": "Grendelkhan / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In the movie Napoleon Dynamite, what is the name of the girl Pedro is going to build a cake for?",
+      "options": [
+        "Wendy Wheatley",
+        "Summer Winston",
+        "Wendy Winston",
+        "Summer Wheatley"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3705/14276316305_71c3b4953a_b.jpg",
+      "imageAttribution": "\"RHS Chelsea Flower Show 2014\" by Karen Roe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie Napoleon Dynamite, what was the name of the farmer who shot the cow and lives across from Napoleon?",
+      "options": [
+        "Jeb",
+        "Mike",
+        "Lyle",
+        "Tucker"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4103/5049063095_892ee543d1_m.jpg",
+      "imageAttribution": "\"Lyle, as a boy, with cushing's disease...\" by Homini:) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie Napoleon Dynamite, when Napoleon decides that he needs a job, where does he end up working and how much money did he get on his first day?",
+      "options": [
+        "Foto-Hut--50 dollars",
+        "Debs photo studio--20 dollars and a kiss",
+        "Wendys--42 dollars",
+        "a chicken farm---6 dollars"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Napoleon_Dynamite_cast_by_Gage_Skidmore.jpg",
+      "imageAttribution": "Gage Skidmore / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In the movie National Treasure, the first piece of the puzzle in the search for the treasure was a pipe. Where was it found?",
+      "options": [
+        "In a ship",
+        "In a pyramid",
+        "In the clock tower under Big Ben",
+        "In the Lincolns bedroom"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2930/34003165592_a20711c18d_b.jpg",
+      "imageAttribution": "\"Ship\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the movie National Treasure, what does Ben do to Jon Voights character, before leaving with the Declaration of Independence?",
+      "options": [
+        "Drugs him",
+        "Knocks him over the head",
+        "Ties him up with duct tape",
+        "Locks him in the closet"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the movie Next Friday, Craig Jones compares someone to Left Eye from TLC.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the movie Nice Dreams, Chong is mistaken for what rock legend by a woman in a Chinese restaurant?",
+      "options": [
+        "Santana",
+        "Neil Young",
+        "David Crosby",
+        "Jerry Garcia"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8449/7895329132_59178bdd0d_b.jpg",
+      "imageAttribution": "\"Business man, I need tickets, and dead head wearing Jerry Garcia, Lollapalooza, Chicago, Illinois, USA\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie Norbit, Rasputias dance teacher regards himself as which of the following?",
+      "options": [
+        "Pope of Pop",
+        "Tap Dancing Master",
+        "Jesus of Dance",
+        "Power Tap Guru"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the movie Norbit, who is Rasputias oldest brother?",
+      "options": [
+        "Blue",
+        "Earl",
+        "Big Black Jack",
+        "Freddie"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/393/31934172256_98a5e98966_b.jpg",
+      "imageAttribution": "\"Oakshire - Big Black Jack\" by o_sam_o is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie Office Space, Peter, Michael and Samir harbored years of frustration and resentment due to a certain piece of office equipment. They finally had their revenge when they destroyed this object with a baseball bat. What type of equipment did they destroy?",
+      "options": [
+        "a fax machine",
+        "a copier",
+        "a paper shredder",
+        "a desk top computer"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3445/3221102322_b6619b8090_b.jpg",
+      "imageAttribution": "\"Office Space\" by steve-and-diane is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the movie On Her Majestys Secret Service, James Bond poses as which member of the College of Arms, a genealogical society?",
+      "options": [
+        "Sir Hilary Bray",
+        "Sir Hilary  Sampson",
+        "Sir Hilary  Lomax",
+        "Sir Hilary Pearce"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the movie Planes, Trains  Automobiles, where did Neal Page and Del Griffiths plane land instead of their final destination?",
+      "options": [
+        "Wichita, KS",
+        "Kansas City, MO",
+        "Topeka, KS",
+        "Tulsa, OK"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/486/19295763878_f1db197d2f_b.jpg",
+      "imageAttribution": "\"Wichita, KS FD Truck 1\" by KansasScanner is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie Point Break, FBI agent Utah was quarterback for a major college football team and ended up getting hurt in the Rose Bowl. What team did he play against in that bowl game?",
+      "options": [
+        "Arizona",
+        "USC",
+        "Arizona State",
+        "UCLA"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3091/2849753749_db138fc337_b.jpg",
+      "imageAttribution": "\"Senior Year at USC\" by keithusc is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the movie Pretty in Pink, Andie’s love interest finally makes the big move on her. How does he make it?",
+      "options": [
+        "By sending a message through a friend",
+        "By calling her on the phone",
+        "By writing her a letter",
+        "By chatting in the computer lab"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6113/6356464677_6d093691ef_b.jpg",
+      "imageAttribution": "\"Stanford President John Hennessy\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie Pretty in Pink, Duckie is Andies boyfriend.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the movie Pretty in Pink, Molly Ringwald played the leading lady. What was the name of her character?",
+      "options": [
+        "Andie Dong",
+        "Andie Wash",
+        "Amy Wells",
+        "Andie Walsh"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3173/3079768498_a025aaa772.jpg",
+      "imageAttribution": "\"Andy Walsh, Adrian Hon & Cory Doctorow - Game Up debate at Channel 4\" by Annie Mole is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie Princess Protection Program, Carter has a crush on Donny.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the movie Princess Protection Program, Rosie comes from an island called Costa Luna.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the movie Princess Protection Program, Rosie has to count worms.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the movie Princess Protection Program, Rosie poses as a regular girl from this state.",
+      "options": [
+        "Iowa",
+        "Wisconsin",
+        "Washington",
+        "Minnesota"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/High_Trestle_Trail_Bridge%2C_Madrid%2C_Iowa%2C_United_States_%28Unsplash_F9o7u-CnDJk%29.jpg",
+      "imageAttribution": "Tony Webster tonywebster / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "In the movie Princess Protection Program, Rosie received a necklace from her mother.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the movie Princess Protection Program, is Brooke the first to find out Rosies secret?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the movie Princess Protection Program, is Carter a princess?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the movie Princess Protection Program, is Rosies dad in Costa Luna?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the movie Pulp Fiction, Butch (Bruce Willis character) asks English Dave, the bartender at Sally Leroys, for a pack of cigarettes of what brand?",
+      "options": [
+        "Marlboro",
+        "Red Apple",
+        "Lucky Strike",
+        "Camel"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7144/6404975957_02a6cc0a40_b.jpg",
+      "imageAttribution": "\"Green and red apples reflection on glass\" by Picdrome Public Domain Pictures is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "In the movie Rain Man, Raymond and Charlie are at the restaurant when a waitress drops a box of toothpicks. This prompts Raymond to instantly calculate the number of toothpicks on the floor. This was their number.",
+      "options": [
+        "246",
+        "250",
+        "321",
+        "123"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the movie Rat Race, who played the eccentric woman with the squirrels?",
+      "options": [
+        "Gloria Allred",
+        "Kathy Bates",
+        "Kathleen Marshall",
+        "Jenica Bergere"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/SDCC_2015_-_Kathy_Bates_%2819551149449%29_%28cropped%29.jpg",
+      "imageAttribution": "Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "In the movie Red Dawn, when the pilot briefs the Wolverines on the current state of the war, he tells them that in the east they stopped at what geographical landmark?",
+      "options": [
+        "The Ohio River",
+        "The Missouri River",
+        "The Mississippi River",
+        "The Colorado River"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2646/3931836528_ed31505eb8_b.jpg",
+      "imageAttribution": "\"View of Mississippi River, Natchez, Mississippi\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

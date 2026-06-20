@@ -1,0 +1,682 @@
+{
+  "id": "otq-celebrities-004",
+  "title": "Celebrities — Pack 4",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "Which character did Elizabeth Taylor portray in the 1949 movie Little Women?",
+      "options": [
+        "Amy",
+        "Josephine",
+        "Elizabeth",
+        "Marmee"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which statement is true about the 1949 movie Home of the Brave, starring Lloyd Bridges?",
+      "options": [
+        "It centered on a group of soldiers during  the Korean conflict.",
+        "It was about the physical effects war can have on soldiers.",
+        "It was about a team of Marines assigned to defend the Philippines during WWII.",
+        "It starred Gregory Peck and Richard Boone."
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Although he was not  particularly good at them, Gregory Peck made several Westerns. In this 1950 Western he plays a gunfighter  who wants to get out of the gunfighting business and dies trying to quit.",
+      "options": [
+        "Tombstone Territory",
+        "Johnny Ringo",
+        "The Westerner",
+        "The Gunfighter"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2450/32964437981_9b97bc35d7_b.jpg",
+      "imageAttribution": "\"The Gunfighter\" by Midnight Believer is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "John Wayne was eager to get the role of Jimmy Ringo in the 1950 film The Gunfighter, but the role went to this actor instead.",
+      "options": [
+        "Kirk Douglas",
+        "Humphrey Bogart",
+        "Gregory Peck",
+        "Clark Gable"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Los_Angeles_%28California%2C_USA%29%2C_Hollywood_Boulevard%2C_Gregory_Peck_--_2012_--_4975.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Sally Fields birth mother and father divorced in 1950.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "What 1950 movie featuring Marilyn Monroe set a long-running record by receiving fourteen Academy Award nominations?",
+      "options": [
+        "Lets Make It Legal",
+        "Theres No Business Like Show Business",
+        "Some Like It Hot",
+        "All About Eve"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5568/15066870519_a126a4eb48_b.jpg",
+      "imageAttribution": "\"All About Eve\" by 7th Street Theatre is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What award did Fred Astaire receive from his long-time professional partner Ginger Rogers in 1950?",
+      "options": [
+        "Nobel Prize",
+        "Emmy Award",
+        "Grammy Lifetime Achievement Award",
+        "Academy Award"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Christoph_Waltz_and_Judith_Holste_100309-A-6452C-029.jpg",
+      "imageAttribution": "Sgt. Michael Connors  (302nd Mobile Public Affairs Detachment) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "When was Emmy-winning American actor William Hall Macy born?",
+      "options": [
+        "3/13/1955",
+        "3/13/1953",
+        "3/13/1956",
+        "3/13/1950"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/170/470314437_5911c8ce42_b.jpg",
+      "imageAttribution": "\"Emmi / wife\" by Sami Keinänen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1951 Karl Malden won an Emmy for Best Supporting Actor in what movie?",
+      "options": [
+        "A Streetcar Named Desire",
+        "Bednobs and Broomsticks",
+        "On the Waterfront",
+        "Bewitched"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/A_Streetcar_Named_Desire_%281951%29.jpg",
+      "imageAttribution": "Bill Gold / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Just like many fine American actors, Will Lee was blacklisted from 1951-1956. Who was responsible for the blacklistings?",
+      "options": [
+        "Alan Dulles",
+        "Senator Joseph McCarthy",
+        "President Eisenhower",
+        "John Foster Dulles"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Senator_Joseph_R._McCarthy%2C_ca._1954.png",
+      "imageAttribution": "National Archives and Records Administration, Records of the U.S. Information Agency / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Lenny Bruce was arrested in 1951 in Miami, Florida on what charges?",
+      "options": [
+        "Imitating a priest",
+        "Not understanding the bonus system",
+        "Obscenity charges",
+        "Narcotics violations"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/A_married_priest_%28IA_marriedpriest00hout%29.pdf",
+      "imageAttribution": "Houtin, Albert, 1867-1926\nSlattery, John Richard, tr / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Red Skeltons show was first aired on TV in 1951. What other comedian got their own CBS TV sitcom start in 1951?",
+      "options": [
+        "W.C. Fields",
+        "Lucille Ball",
+        "Milton Berle",
+        "Bob Hope"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Lucille_Ball_by_A._L._Whitey_Schafer.jpg",
+      "imageAttribution": "Whitey Schafer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What year was Lou Ferrigno born?",
+      "options": [
+        "1950",
+        "1955",
+        "1954",
+        "1951"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "How was Shari Lewis discovered for show business?",
+      "options": [
+        "She was discovered by Steve Allen at a tryout for his show in 1954.",
+        "She was discovered at an open audition for The Howdy Doody Club in 1955.",
+        "She was discovered by Bob Keeshan at a tryout for his show Captain Kangaroo in 1956.",
+        "She was discovered on the Arthur Godfrey Talent Scouts show in 1952."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what country were Isabella Rossellini and her twin sister Ingrid Rossellini born on 18 June 1952?",
+      "options": [
+        "France",
+        "Italy",
+        "United States",
+        "Germany"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8443/7851642002_0645cb6328_b.jpg",
+      "imageAttribution": "\"Italy, Florence, Duomo, Basilica of Saint Mary of the Flower (2) August 2012\" by Smo_Q is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Limelight, the only movie in which Buster Keaton and Charlie Chaplin appear together, was shot in what year?",
+      "options": [
+        "1957",
+        "1952",
+        "1950",
+        "1951"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Marilyn Monroe starred opposite this celebrated Hollywood actress in the 1952 romantic comedy movie Were Not Married!.",
+      "options": [
+        "Katharine Hepburn",
+        "Ginger Rogers",
+        "Greta Garbo",
+        "Judy Garland"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3258/2575771902_d4c8e7529d_b.jpg",
+      "imageAttribution": "\"Ginger Rogers - 1920s\" by danceonair1986 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Mr. T was born in 1952 in what major U.S. city?",
+      "options": [
+        "Chicago",
+        "St. Louis",
+        "Baltimore",
+        "New York"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3177/3013235262_8f75c04656_b.jpg",
+      "imageAttribution": "\"Chicago Skyline\" by Nimesh M is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Patrick Swayze was born August 18 1952.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "What does the chimpanzee Esther accidentally create in the 1952 comedy movie Monkey Business, starring Marilyn Monroe?",
+      "options": [
+        "Love potion",
+        "Youth potion",
+        "Beauty potion",
+        "Growth potion"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/A_doctor_trying_to_sell_youthfulness_potions_to_an_elderly_l_Wellcome_V0010952.jpg",
+      "imageAttribution": "\"File:A doctor trying to sell youthfulness potions to an elderly l Wellcome V0010952.jpg\" is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0. (BY)"
+    },
+    {
+      "question": "What was the name of Marlon Brandos character in the 1952 biographical movie Viva Zapata!?",
+      "options": [
+        "Emiliano Zapata",
+        "Francisco Indalecio Madero",
+        "Pancho Villa",
+        "Eufemio Zapata"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4053/4580400394_6b7c99bfba.jpg",
+      "imageAttribution": "\"Emiliano Zapata 'Tierra y Libertad'\" by LALO VAZQUEZ is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "From 1953-1965 Danny Thomas starred in this TV show.",
+      "options": [
+        "New York - My Town",
+        "The Danny Williams Show",
+        "The Show of Shows",
+        "Make Room for Daddy"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/The_Danny_Thomas_Show_%28logo%29.svg",
+      "imageAttribution": "Marterto Enterprises &amp; T&amp;L Productions / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 1953 Will Lee appeared in this great American movie.",
+      "options": [
+        "The Farmers Daughter",
+        "Little Fugitive",
+        "Pickup on South Street",
+        "Titanic"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Little_Fugitive_%281953_film_poster%29.jpg",
+      "imageAttribution": "Distributed by Joseph Burstyn Inc. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In what 1953 movie does Marilyn Monroe perform the song Diamonds are a Girls Best Friend?",
+      "options": [
+        "How to Marry a Millionaire",
+        "Theres No Business Like Show Business",
+        "Some Like It Hot",
+        "Gentlemen Prefer Blondes"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2152/3545955243_29112e6c36.jpg",
+      "imageAttribution": "\"Haresfoot production 'Gentlemen Prefer Blondes'\" by uwdigitalcollections is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what 1953 romantic comedy movie did Marilyn Monroe star as golddigger Pola Debevoise?",
+      "options": [
+        "How to Marry a Millionaire",
+        "The Seven Year Itch",
+        "The Prince and the Showgirl",
+        "Gentlemen Prefer Blondes"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/86/273458197_b18f117526_b.jpg",
+      "imageAttribution": "\"How to Marry a Millionaire\" by Franco Folini is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Sean Connery was placed third in the tall mans division of 1953 Mr. Universe Bodybuilding Contest.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "What 1953 Alfred Hitchcok movie starred Karl Malden?",
+      "options": [
+        "Vertigo",
+        "Psycho",
+        "I Confess",
+        "The Birds"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3035/2600681661_f477ef8a20_b.jpg",
+      "imageAttribution": "\"Basco5 - I confess I need a hug\" by kreetube is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What are the names of Margaret Thatchers twin children, born on 15 August 1953?",
+      "options": [
+        "Benjamin and Laura",
+        "Martha and Jacob",
+        "Jeremy and Rachel",
+        "Carol and Mark"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/38/82763485_6c5d21dc13_b.jpg",
+      "imageAttribution": "\"carole and mark fest\" by Nika is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What historical figure did Marlon Brando portray in the 1953 movie Julius Caesar?",
+      "options": [
+        "Julius Caesar",
+        "Cassius",
+        "Mark Antony",
+        "Brutus"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Mark_Antony_and_Octavia.jpg",
+      "imageAttribution": "\"Mark Antony and Octavia\" by CNG is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of Gregory Pecks first movie with Audry Hepburn, which was filmed in 1953 and told the story of a rich princess who fell in love with an American?",
+      "options": [
+        "Three Coins in the Fountain",
+        "Roman Holiday",
+        "The Ponte Vecchio",
+        "Milan Mon Amour"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8366/8420542654_fdf734730f_b.jpg",
+      "imageAttribution": "\"Vacanze Romane (Roman Holiday)\" by Bert Kaufmann is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Born on February 18,1954 in Englewood, John Travolta was the only child of Helen and Salvatore Travolta.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Denzel Hayes Washington, Jr. was born on December 28, 1954 in this city.",
+      "options": [
+        "Mount Vernon",
+        "Oxnard",
+        "Paris",
+        "Manchester"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2811/9689688492_3141e8bd09_b.jpg",
+      "imageAttribution": "\"Orange County Boy Scouts at National Jamboree, Mount Vernon, 1957\" by Orange County Archives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1954, Jack Nicholson was given this title by his classmates.",
+      "options": [
+        "Class jerk",
+        "Class hero",
+        "Class womanizer",
+        "Class clown"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Once_a_Clown%2C_Always_a_Clown.djvu",
+      "imageAttribution": "DeWolf Hopper (1858–1935), Wesley Winans Stout (1890–1971) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In what 1954 film did Marlon Brando portray Napoleon Bonaparte?",
+      "options": [
+        "Desiree",
+        "The Young Lions",
+        "Napoleon",
+        "The Wild One"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/402/31766437730_556351bc38_b.jpg",
+      "imageAttribution": "\"Laughing Our Way Into 2017 at Sky Meadows by Desiree Di Mauro SK\" by vastateparksstaff is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what 1954 movie did Karl Malden co-star with Marlon Brando, Lee Cobb, Rod Steiger and Eva Marie Saint?",
+      "options": [
+        "Fiddler on the Roof",
+        "The Odd Couple",
+        "On the Waterfront",
+        "Streetcar Named Desire"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Darwin_%28AU%29%2C_Darwin_Waterfront_--_2019_--_4423-5.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Marlon Brando received his first Academy Award for Best Actor for his performance in this 1954 movie.",
+      "options": [
+        "Julius Caesar",
+        "Mutiny on the Bounty",
+        "On the Waterfront",
+        "The Godfather"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Darwin_%28AU%29%2C_Darwin_Waterfront_--_2019_--_4423-5.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Max Born, a German mathematician and physicist who won a Nobel Prize in 1954, was the grandfather of  what pop vocalist?",
+      "options": [
+        "Cyndi Lauper",
+        "Billy Joel",
+        "Jimmy Buffet",
+        "Olivia Newton-John"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2089/2071466469_53d7a7a523_b.jpg",
+      "imageAttribution": "\"Olivia Newton John\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "TV host and actress Oprah Winfrey was born on January 29, 1954 in this US state.",
+      "options": [
+        "Minnesota",
+        "Michigan",
+        "Mississippi",
+        "Missouri"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Rolling_Fork%2C_Mississippi_tornado_disaster_area_on_April_12%2C_2023_-_20230412-USDA-RD-MS-LSC-_-_27.jpg",
+      "imageAttribution": "USDAgov / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which popular Jules Verne character did Kirk Douglas portray in the 1954 movie 20,000 Leagues Under the Sea?",
+      "options": [
+        "Conseil",
+        "Professor Pierre Arounax",
+        "Ned Land",
+        "Professor Pierre Arounax"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8390/8645608519_4c2b8561ec_b.jpg",
+      "imageAttribution": "\"1730 Homann: 'Joki' and 'Jervi' must be Sami place-names? See comment. 'Joki' og 'Jervi' må være samiske stedsnavn? Disse benevnelser finnes i alle Skandinaviske land (f.eks. i sørlige svenske samiske områder) og i Russland. Se kommentar\" by saamiblog is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which statement about the birth of actor Jerry Seinfeld is true?",
+      "options": [
+        "He was born on 29 April 1954 in The Bronx, New York",
+        "He was born on 29 April 1954 in Brooklyn, New York",
+        "He was born on 29 April 1954 in Flushing, New  York",
+        "He was born on 29 April 1954 in Massepequa, Long Island"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1955, Harpo, one of the Marx Brothers, appeared in a scene with Lucille Ball, on which popular sitcom?",
+      "options": [
+        "The Man Who Came To Dinner",
+        "Duck Soup",
+        "I Love Lucy",
+        "I Love Betty"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/I_Love_Lucy_Cast.JPG",
+      "imageAttribution": "CBS Television-see above re: advertising and publicity agencies and how they were used for publicity material distribution. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Microsoft co-founder William Henry Gates III, a.k.a. Bill Gates, was born on October 28, 1955 in this US state.",
+      "options": [
+        "Arizona",
+        "Kentucky",
+        "Washington",
+        "Delaware"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1660/25087548742_123af34854_b.jpg",
+      "imageAttribution": "\"Washington\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the 1955 film in which Frank Sinatra co-starred with Debbie Reynolds and David Wayne.",
+      "options": [
+        "The Pride and the Passion",
+        "The Lady in Cement",
+        "The Tender Trap",
+        "The Devil at 4 OClock"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/Tender_Trap_Flyer_c1999.jpg",
+      "imageAttribution": "Thejazzlord / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This 1955 show, which was a summer replacement of The George Gobel Show, featured comedian Jonathan Winters.",
+      "options": [
+        "Davis Rules",
+        "And Heres the Show",
+        "The Davis  Family",
+        "Hang Ups"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/725/22361572933_0fab1fd49b.jpg",
+      "imageAttribution": "\"Who needs the gym? Here's @rawcalisthenics showing us all the true potential of the human body: no kit required. #vivomotus #calisthenics #urbanplayground\" by VIVOBAREFOOT is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This comedian, born  in 1955 in Flint, Michigan, starred in the movies The King of Comedy, Hudson Hawk and The Apocalypse. She is also the author of the book Confessions of a Pretty Lady .",
+      "options": [
+        "Roseanne Barr",
+        "Ellen Degeneres",
+        "Jo Brand",
+        "Sandra Bernhard"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Sandra_Bernhard_cropped.JPG",
+      "imageAttribution": "\"Sandra Bernhard cropped\" by Slomotion777 at English Wikipedia is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What 1955 movie starring Marilyn Monroe featured the unforgettable scene with her white dress blown up by the wind?",
+      "options": [
+        "Some Like It Hot",
+        "The Seven Year Itch",
+        "Theres No Business Like Show Business",
+        "Gentlemen Prefer Blondes"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Marilyn_Monroe_photo_pose_Seven_Year_Itch%2C_edit.jpg",
+      "imageAttribution": "Sam Shaw / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "When did James Dean die?",
+      "options": [
+        "September 30, 1955",
+        "February 8, 1955",
+        "September 1, 1955",
+        "October 23, 1955"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/ROC1955-09-30%E7%B8%BD%E7%B5%B1%E5%BA%9C%E5%85%AC%E5%A0%B1640.pdf",
+      "imageAttribution": "Office of the President, Republic of China / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Academy Award winner Tom Hanks was born on July 9, 1956 in this US state.",
+      "options": [
+        "Florida",
+        "California",
+        "New York",
+        "Pennsylvania"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2796/4051232045_9220e349e6_b.jpg",
+      "imageAttribution": "\"Ventura, California (13)\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Gregory Peck twice appeared in movies based on Moby Dick. What role did he have in the 1956 version?",
+      "options": [
+        "Ahab",
+        "Ishmael",
+        "Father Maple",
+        "Starbuck"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Ahab_rex.png",
+      "imageAttribution": "Guillaume Rouille / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "I was born in 1956 on the island of Cuba and my family immigrated to the United States in 1961. Some of my co-stars on the big screen have been Meg Ryan, George Clooney and Ray Liotta. Who am I?",
+      "options": [
+        "Benicio Del Toro",
+        "Andy Garcia",
+        "Freddie Prince Jr.",
+        "Antonio Banderas"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3122/2717299799_bb2901c4bc_m.jpg",
+      "imageAttribution": "\"Actor/Musician Andy Garcia\" by Rafael Amado Deras is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

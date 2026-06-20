@@ -1,0 +1,630 @@
+{
+  "id": "otq-hobbies-005",
+  "title": "Hobbies — Pack 5",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Hobbies & Lifestyle",
+  "questions": [
+    {
+      "question": "Crepe is the name of a thin French pancake. What is the meaning of the Latin word crispa from which the name of the dish originated?",
+      "options": [
+        "Thin",
+        "Curled",
+        "Flat",
+        "Crispy"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5484/10456769375_354b20bcc0_b.jpg",
+      "imageAttribution": "\"Curl (Explored October 24, 2013)\" by Anne Worner is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Cultivated on a huge scale for the brewery industry, this plant grows separate as male and female.",
+      "options": [
+        "Yeast",
+        "Hops",
+        "Amber",
+        "Rockberry"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Common_hop_on_former_factory_wall%2C_Ursus_%28Warsaw%29%2C_2024-07-20.jpg",
+      "imageAttribution": "Radomianin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Decaffeinated coffee contains no caffeine.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Denim, the fabric of which classic blue jeans are sewn, is actually made from what?",
+      "options": [
+        "Cotton",
+        "Viscose",
+        "Silk",
+        "Wool"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/111/285935930_bab1c8cebd.jpg",
+      "imageAttribution": "\"cotton tofu\" by philentropist is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Dianthus caryophyllus, or carnation,  was originally grown in which colour?",
+      "options": [
+        "Green",
+        "Yellow",
+        "White",
+        "Pink"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4068/4398321372_cf6841b555_b.jpg",
+      "imageAttribution": "\"Pink Car - Nissan Figaro\" by Flottesen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Do Lacoste have shoes as part of their collections?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does the clothing brand Lacoste offer ophthalmic glasses as well as sunglasses?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does white chocolate contain cocoa solids?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Due to the shape of its fruits, Aztecs called this tree Ahuacuatl, which meant testicle tree.",
+      "options": [
+        "Apple",
+        "Banana",
+        "Avocado",
+        "Pear"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Avocado_with_cross_section_edit.jpg",
+      "imageAttribution": "Muhammad Mahdi Karim / Wikimedia Commons (GFDL 1.2)"
+    },
+    {
+      "question": "During World War 2 the game Monopoly was used by the British Secret Services for this very practical and clever purpose.",
+      "options": [
+        "To draw away the attention of Nazi soldiers",
+        "To code secret information about key German targets and send it to GB disguised as a Monopoly game",
+        "None of these",
+        "To secretly provide prisoners of war held by the Nazis with useful objects – maps, compasses, real money, etc."
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3573/3376549739_9a5572bc96_b.jpg",
+      "imageAttribution": "\"Nurses in Africa during World War II\" by gbaku is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "During World War II, Americans increased their popcorn consumption three times, because this product was not as widely available as it had been prior to the war.",
+      "options": [
+        "Potatoes",
+        "Nuts",
+        "Nachos",
+        "Sugar"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3855/14322627830_43220d443e_b.jpg",
+      "imageAttribution": "\"Google Street View - Pan-American Trek - Sugar factory\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During the years of the Civil War molasses was made using maple syrup because it did not require slave labor.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "During what war was Fanta developed?",
+      "options": [
+        "WW II",
+        "none of these",
+        "The Civil War",
+        "WW I"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3343/3326100653_052070ae67_b.jpg",
+      "imageAttribution": "\"French aircraft in Africa during WW II\" by gbaku is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Eating carrots can improve a persons night vision.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Eggplant, also known as aubergine, is a close relative of this other plant.",
+      "options": [
+        "Belladonna",
+        "Hemlock",
+        "Tobacco",
+        "Foxglove"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Patch_of_Tobacco_%28Nicotiana_tabacum_%29_in_a_field_in_Intercourse%2C_Pennsylvania..jpg",
+      "imageAttribution": "Photo by and (c)2006 Derek Ramsey (Ram-Man) / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Famous also as Chinese gooseberry, this fruit is the richest in vitamins and minerals. However, it should not be served with dairy products, as its enzyme actinidin will start dissolving the milk proteins and leave a bitter taste in your mouth.",
+      "options": [
+        "Apple",
+        "Orange",
+        "Banana",
+        "Kiwi"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6012/5941766050_c251e9473b_b.jpg",
+      "imageAttribution": "\"KIWI FRUIT\" by whologwhy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Fanta was named by a German salesman, named Joe Knipp. During a contest for employees, the contestants were told to let their fantasy run wild and Knipp said: Fanta.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Farfalle is a French word meaning butterfly.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Feijohada has been consumed for centuries in this country. It is a stew made of black beans and pork.",
+      "options": [
+        "Spain",
+        "Brazil",
+        "Mexico",
+        "Portugal"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7324/14081736074_4345c03ece_b.jpg",
+      "imageAttribution": "\"Brazil-Guyana Border\" by D-Stanley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Finally, a customer orders Bossy in a bowl, bullets or whistleberries, a blonde with sand, a bucket of cold mud, and belchwater.  What have they ordered?",
+      "options": [
+        "Beef stew, baked beans, coffee with cream and sugar, chocolate ice cream, and seltzer water.",
+        "Chili con carne with Lima beans, ice tea, a vanilla sundae and a Perrier water.",
+        "Tomato soup, fried okra, root beer, chocolate ice cream, and Perrier water.",
+        "Chicken noodle soup, blackberries, vanilla coke, German chocolate cake and seltzer water."
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mike_Bossy_1978_%282%29.JPG",
+      "imageAttribution": "New York Islanders/NHL / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "First corn is usually attacked by a parasitic fungal infestation. The kernels swell to as much as 9 times normal size, and then darken. They are collected, canned, and sold to the public as a delicacy. Which one of these is NOT a name for this food?",
+      "options": [
+        "Mexican truffles",
+        "Balut",
+        "Corn shrooms",
+        "Huitlacoche"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/The_Balut.jpg",
+      "imageAttribution": "JBYBIOSA / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "First you catch herring, then gut them, and can them in brine. Next you leave them in a warm place for several months. When you see the middle of the can swell you open the can under water and put them on a plate or bowl and serve. What is this dish called?",
+      "options": [
+        "Surstromming",
+        "Sylta",
+        "Martyred Herring",
+        "Skipsol"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2842/9521446365_b7cd274327_b.jpg",
+      "imageAttribution": "\"Surstromming Experience\" by Mr Thinktank is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Flower tiles are not necessary to win a hand in a classic Mahjong game.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "For centuries, the herbs from the genus Mentha, commonly known as mint, have been used to treat this medical problem.",
+      "options": [
+        "All of these",
+        "Nasal congestion",
+        "Rashes",
+        "Stomach pain"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "For its ability to reduce anxiety and tension, wine is considered to be this.",
+      "options": [
+        "Intoxicating",
+        "Grappa Duve",
+        "Controlled substance",
+        "Natural tranquilizer"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2916/33709772150_72a44116b8_b.jpg",
+      "imageAttribution": "\"The Secret Spaces Growth Tea Crop Agriculture Nature Tranquility Green Color Beauty In Nature Landscape No People Field Outdoors Scenics Day Clear Sky Sky PhotoNepal Tea Garden Tree Village at Kanyam Tea Estate\" by bmaharjan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "For this refreshing cocktail you need 2 oz tequila, juice of 1/2 lime and Coca-Cola.  Mix tequila and lime  juice over ice cubes in a the glass. Add cola, stir, and its ready.",
+      "options": [
+        "Mexicola",
+        "Mojito",
+        "Mimosa",
+        "Monmartre"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3727/13438731314_df273758eb_b.jpg",
+      "imageAttribution": "\"Motel Mexicola\" by nydia hartono is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Freezing does not change the structure of milk.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "From which of these areas did the apple tree originate before it was cultivated all around the world?",
+      "options": [
+        "Europe",
+        "Central America",
+        "Central Asia",
+        "South America"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Central_Asia.svg",
+      "imageAttribution": "\"Central Asia\" by Afrogindahood is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Fry up is another name for the traditional breakfast of what country?",
+      "options": [
+        "Norway",
+        "Sweden",
+        "England",
+        "The Netherlands"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Team_England_penalty_shootout.jpg",
+      "imageAttribution": "Voltmetro / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Ganache is a fancy word for an apron.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Garlic worsens which of these medical conditions?",
+      "options": [
+        "Diabetes",
+        "Stomach ulcer",
+        "Intestinal worms",
+        "Hypertension"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5535/10191125425_608d5a3964.jpg",
+      "imageAttribution": "\"Stomach ulcer and tumor\" by Zappy's is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Generally milk stays fresh for up to a week after the sell by or pull date.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Genetic tests of all known potato species show that this country was the place they originally came from.",
+      "options": [
+        "Colombia",
+        "Paraguay",
+        "Peru",
+        "Ecuador"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "George Crum invented potato chips.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "German Sweet Chocolate is so named because it was created in Germany.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Graffiti is plural. This is the singular form.",
+      "options": [
+        "Graffit",
+        "Graffito",
+        "Graffitius",
+        "Graffitium"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7156/6672991419_2eaa741733_b.jpg",
+      "imageAttribution": "\"Alexamenos graffito\" by Jens Rost is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Green coffee beans can be roasted at home in less than 30 minutes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Green coffee beans can be roasted on the stovetop in a frying pan.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Green coffee beans stay acceptably fresh for how long?",
+      "options": [
+        "Several months",
+        "Several days",
+        "Several weeks",
+        "Several years"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/A_Collection_of_the_Most_Esteemed_Pieces_of_Poetry%2C_That_Have_Appeared_for_Several_Years_%281767%29_-_end_block_4.png",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Greyhound is a cocktail which contains Tonic.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Gustav Papendick bought the second bread-slicer.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Gypsophila flowers are sometimes referred to as this.",
+      "options": [
+        "Arum",
+        "Lady Banks",
+        "Gypsy rose",
+        "Babys breath"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3599/3458091380_c66d33a28c_b.jpg",
+      "imageAttribution": "\"Baby's breath spirea / Spiraea thunbergii / 雪柳(ユキヤナギ)\" by TANAKA Juuyoh (田中十洋) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Half-sizes are for short-waisted women.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "He is considered the first architect whose fame was built on his mall designs.",
+      "options": [
+        "Hiram Martyn",
+        "Victor Gruen",
+        "Robert G. Perez",
+        "James L. Perez"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Grab-August-und-Franz-und-Viktor-ROTHMUND-Alter-Suedl-Friedhof-Muenchen-GF-36-1-33.jpg",
+      "imageAttribution": "GruenR / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "He was one of the first New York graffiti vandals.",
+      "options": [
+        "Julio 204",
+        "Filbo 234",
+        "San 313",
+        "Taki 183"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5068/5647256362_44379bd21e_b.jpg",
+      "imageAttribution": "\"Taki 183 with Martha Cooper\" by vandalog is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Herpetoculture is a hobby related to keeping a collection of what kind of animals?",
+      "options": [
+        "Birds",
+        "Cats",
+        "Reptiles",
+        "Fish"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/AgamaSinaita01_ST_10.jpg",
+      "imageAttribution": "This file is a work by Ester Inbar (user:ST or he:user:ST).\nMore of my work can be found in Category:Files by User:ST.\n\nIf you use my work outside Wikimedia I would appreciate being notified and referred to site where used here. / Wikimedia Commons (Attribution)"
+    },
+    {
+      "question": "High consumption of meat protein deprives the body of calcium.  Lack of calcium causes this disease.",
+      "options": [
+        "Nausea",
+        "Osteoporosis",
+        "Obesity",
+        "Cholera"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Osteoporosis_--_Smart-Servier.jpg",
+      "imageAttribution": "Laboratoires Servier / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "High consumption of saturated fats increases the risk of cardiovascular diseases. Although the residents of the Toulouse region in France consume dishes with plenty of saturated fat, the occurrence of cardiovascular diseases there is comparatively low.  It is because they drink a lot of wine, which helps accelerate the elimination of this from the blood.",
+      "options": [
+        "Fat",
+        "Free radicals",
+        "Oxidants",
+        "Cholesterol"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Sample_of_Cholesterol.jpg",
+      "imageAttribution": "LHcheM / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "High, low, jack, and game are the four possible points in what trick-taking game?",
+      "options": [
+        "Pinochle",
+        "Pitch",
+        "Whist",
+        "Bridge"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Frequenz-Halbton-Oktave-4.svg",
+      "imageAttribution": "Xavax / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "High-heeled shoes were first invented by men around 1500s AD, with this purpose in mind.",
+      "options": [
+        "To be used as a weapon",
+        "To look taller than women",
+        "To keep feet from slipping out of stirrups while riding",
+        "To keep feet high and dry from horse manure"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Hobbies",
+  "theme": "Hobbies"
+}

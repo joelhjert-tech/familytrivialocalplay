@@ -1,0 +1,678 @@
+{
+  "id": "otq-celebrities-019",
+  "title": "Celebrities — Pack 19",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "What is the debut album by Lindsay Lohan, released on December 7, 2004?",
+      "options": [
+        "Rumors",
+        "Speak",
+        "A Little More Personal (Raw)",
+        "Talking"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7184/6820796178_9d187e6f12_b.jpg",
+      "imageAttribution": "\"Taylor Swift Speak Now Tour\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the first name of Johnny Depps character in the 2004 film Secret Window?",
+      "options": [
+        "Tom",
+        "Alan",
+        "Lou",
+        "Mort"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2311/2513760115_020ce11564_b.jpg",
+      "imageAttribution": "\"El petó de la mort ('El beso de la muerte', 'The Kiss of the Death')\" by Mario Martí is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of Donald Trumps reality TV show, which debuted in 2004?",
+      "options": [
+        "“The Biggest Loser”",
+        "“The Apprentice”",
+        "“Deal or No Deal”",
+        "“American Idol”"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2346/2202475270_20f1ce78bb_m.jpg",
+      "imageAttribution": "\"Teen today as Thomas Edison apprentice\" by judy_breck is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What name did Julia Roberts give to her first-born daughter who was born on November 28, 2004, together with her fraternal twin brother?",
+      "options": [
+        "Ginger",
+        "Hazel",
+        "Apple",
+        "Coco"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4116/4893181009_b26d309b8f_b.jpg",
+      "imageAttribution": "\"Hurricane Hazel -- October 15, 1954\" by MSVG is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What role did Orlando Bloom play in the 2004 movie Troy?",
+      "options": [
+        "Achilles",
+        "Menelaus",
+        "Paris",
+        "Hector"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2834/8969633553_ce8d4cc4a7.jpg",
+      "imageAttribution": "\"Reef offices, Paris, June 2000\" by simonov is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of sea creature did Angelina Jolie voice in the 2004 animated movie Shark Tale?",
+      "options": [
+        "Shark",
+        "Lion fish",
+        "Clown fish",
+        "Jellyfish"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Common_lion_fish_Pterois_volitans.jpg",
+      "imageAttribution": "Michael Gäbler / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Where is the 2004 action drama movie Man On Fire, starring Denzel Washington, set?",
+      "options": [
+        "Puerto Rico",
+        "Spain",
+        "Mexico",
+        "Italy"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8147/7176065195_0c814342a8_b.jpg",
+      "imageAttribution": "\"World Naked Bike Ride (Mexico City) 59\" by Carl Campbell is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which character did Antonio Banderas voice in the 2004 movie Shrek 2?",
+      "options": [
+        "Puss in Boots",
+        "None of these",
+        "Shrek",
+        "The Donkey"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who co-starred with Courteney Cox in the 2004 movie November?",
+      "options": [
+        "Michael Keaton",
+        "Kurt Russel",
+        "James Legros",
+        "Kevin Costner"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/JamesLeGros06TIFF.jpg",
+      "imageAttribution": "\"File:JamesLeGros06TIFF.jpg\" by gdcgraphics at https://www.flickr.com/photos/gdcgraphics/ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0. (BY)"
+    },
+    {
+      "question": "Who is the director of the 2004 biographical drama movie The Aviator that featured Alec Baldwin among others?",
+      "options": [
+        "Steven Spielberg",
+        "Martin Scorsese",
+        "Tim Burton",
+        "James Cameron"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Martin_Scorsese_Cannes_2010_%28cropped%29.jpg",
+      "imageAttribution": "\"Martin Scorsese Cannes 2010 (cropped)\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Why did James Brown undergo surgery in 2004?",
+      "options": [
+        "He was diagnosed with leukemia.",
+        "He was diagnosed with prostate cancer.",
+        "He was diagnosed with lung cancer.",
+        "He was diagnosed with throat cancer."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/PROSTATE_CANCER_%28IA_gov.gpo.fdsys.CHRG-106shrg59317%29.pdf",
+      "imageAttribution": "Committee on Appropriations / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Did Antonio Banderas receive a star on the Hollywood Walk of Fame in 2005?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did Brad Pitt  marry Angelina Jolie in 2005?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did Rebecca Romijn and John Stamos divorce in 2005?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Ed McMahon appeared in the 2005 movie Fun with Dick and Jane.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "For his role in this 2005 horror film, Sid Haig received the award for Best Actor in the 15th Annual Fangoria Chainsaw Awards. He shared the award for Most Vile Villain at the First Annual Spike TV Scream Awards with Sheri Moon, Leslie Easterbrook and Bill Moseley as The Firefly Family.",
+      "options": [
+        "The Hills Have Eyes",
+        "House of 1000 Corpses",
+        "The Devils Rejects",
+        "Hostel"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3825/11254216875_0cb4fc5cff_b.jpg",
+      "imageAttribution": "\"The Devil's Reject Brandon Webb\" by John Jewell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How long have Mr. and Mrs. Smith been married according to their own words in the 2005 movie Mr.  Mrs. Smith, starring Brad Pitt and Angelina Jolie?",
+      "options": [
+        "An eternity",
+        "Five or six years",
+        "Longer than one would imagine",
+        "Less than two years"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Thirty-five_years_in_the_East.djvu",
+      "imageAttribution": "Johann Martin Honigberger / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 2005 Hilary Duff starred in a sequel to which 2003 movie of hers?",
+      "options": [
+        "The Perfect Man",
+        "Raise Your Voice",
+        "The Lizzie McGuuire Movie",
+        "Cheaper by the Dozen"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51676028950_5fd2a30d7d_b.jpg",
+      "imageAttribution": "\"Project 365 #316: 121121 Cheaper By The Dozen\" by comedy_nose is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 2005 Mark Cuban was a producer for a Stephen Soderbergh movie about a murder in a decaying Midwestern town. What was the name of this movie?",
+      "options": [
+        "Build or Bust",
+        "Back in the Day",
+        "Bubble",
+        "Banned"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Reflection_in_a_soap_bubble_edit.jpg",
+      "imageAttribution": "Brocken Inaglory. The image was edited by user:Alvesgaspar / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In 2005 Mark Cuban was executive producer for the film Good Night and Good Luck. What was the film about?",
+      "options": [
+        "Global warming",
+        "The Cuban missible crisis",
+        "the conflict between Edward R. Murrow and U.S. Senator Joseph McCarthy",
+        "The Enron trial"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 2005 the American Film Institute voted Gregory Pecks role as Atticus Finch in this movie the #1 role in film history.",
+      "options": [
+        "Captain Newman , M.D.",
+        "How the West Was Won",
+        "To Kill a Mocking Bird",
+        "High Noon"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/To_Kill_a_Mockingbird_%28first_edition_cover%29.jpg",
+      "imageAttribution": "The credit \"Jacket design by Shirley Smith\" is found on the left jacket flap. (There is very little information online about Shirley Smith; this presents a possible problem for use of the image in countries that do not recognize the rule of the shorter term. It is not known whether Smith is living or dead, which would be needed to measure a copyright term of the author's life plus a set number of years.) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 2005, actress Jennifer Garner married this Hollywood movie star.",
+      "options": [
+        "Matt Houston",
+        "Matt Damon",
+        "Ben Affleck",
+        "John Stamos"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8819/28487507502_d28e512f60_b.jpg",
+      "imageAttribution": "\"Ben Affleck, Gal Gadot, Ray Fisher, Ezra Miller, Jason Momoa & Henry Cavill\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In a 2005 interview on XM radio this actor, host of the TV program Kids Say the Darndest Things, called Jonathan Winters The King.",
+      "options": [
+        "Bill Cosby",
+        "Steve Martin",
+        "Rodney Dangerfield",
+        "Buddy Hackett"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5092/5436255071_3b7cd08439.jpg",
+      "imageAttribution": "\"Bill Cosby\" by tonynetone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In late 2005, Rachael signed a deal with King World Productions and this TV personality to host a syndicated day time talk show.",
+      "options": [
+        "Martha Stewart",
+        "Oprah Winfrey",
+        "Dr. Phil",
+        "Maury Provich"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2735/4226311468_372c33cfb4_b.jpg",
+      "imageAttribution": "\"Oprah Winfrey\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In this 2005 Rob Zombie film, Danny Trejo plays a bounty hunter named Rondo.",
+      "options": [
+        "House of 1000 Corpses",
+        "Halloween",
+        "The Devils Rejects",
+        "Planet Terror"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3825/11254216875_0cb4fc5cff_b.jpg",
+      "imageAttribution": "\"The Devil's Reject Brandon Webb\" by John Jewell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what 2005 fantasy movie did Heath Ledger portray a character named Jake?",
+      "options": [
+        "The Snow Queen",
+        "Oscar Wilde",
+        "The Brothers Grimm",
+        "Little Red Riding Hood"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Brothers_Grimm_Blow.jpg",
+      "imageAttribution": "Hermann Biow / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In what 2005 movie did Brittany Murphy portray a barmaid named Shellie?",
+      "options": [
+        "Uptown Girls",
+        "Sin City",
+        "Love and Other Disasters",
+        "The Dead Girl"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7023/6662245419_29b608da9c_b.jpg",
+      "imageAttribution": "\"Sin City\" by Fraser Mummery is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what 2005 movie did Will Ferrell play a rocker who wore eyeliner?",
+      "options": [
+        "Kicking  Screaming",
+        "The Wendell Baker Story",
+        "Bewitched",
+        "Winter Passing"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7093/7240735398_69e10d8faf_b.jpg",
+      "imageAttribution": "\"Winter passing away (last snow cloud before 2012 spring)\" by Vytasmil is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Lennons handwritten lyrics for which Beatles song sold for £600,000 at an auction in London in 2005?",
+      "options": [
+        "Come Together",
+        "All You Need is Love",
+        "I Want to Hold Your Hand",
+        "Strawberry Fields"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7744/28451487322_5b17aedaeb_b.jpg",
+      "imageAttribution": "\"All You Need is Love\" by jeffdjevdet is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Mark Ruffalo co-starred with this actress in the 2005 film Just Like Heaven.",
+      "options": [
+        "Jennifer Aniston",
+        "Kate Winslet",
+        "Reese Witherspoon",
+        "Jennifer Garner"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Reese_Witherspoon_at_TIFF_2014.jpg",
+      "imageAttribution": "dtstuff9 / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Matthew Gray Grubler, who plays Dr. Spencer Reid on the CBS hit show Criminal Minds (2005) shares his birthday with rapper Chingy.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Name the 2005 movie in which Heath Ledger played a popular historical figure.",
+      "options": [
+        "Picasso",
+        "Casanova",
+        "Rembrandt",
+        "Shakespeare in Love"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Casanova_Lerrone-Bandiera.svg",
+      "imageAttribution": "\"Casanova Lerrone-Bandiera\" by Ashoppio is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Nicolas Cages son, who was born on October 3, 2005, was named Kal-El. What was he named after?",
+      "options": [
+        "A superhero",
+        "A guitar brand",
+        "A dog movie character",
+        "A motorcycle"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Pete_Price_at_Superhero_Skyfall_2018-1.jpg",
+      "imageAttribution": "Rodhullandemu / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "President George W. Bush presented Aretha Franklin with this award on November 9, 2005.",
+      "options": [
+        "Peace Award",
+        "Medal of Grace",
+        "Lifetime Achievement Award",
+        "Medal of Freedom"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1003/5186704357_fcae4475b8.jpg",
+      "imageAttribution": "\"2010 Medal of Freedom\" by U.S. Army Europe is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Rapper Bow Wow, who released his first album at the age of 13, starred in which 2005 movie?",
+      "options": [
+        "Boyz in The Hood",
+        "Like Mike",
+        "Johnson Family Vacation",
+        "Roll Bounce"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4888/32369320368_c2ffd8a55b_b.jpg",
+      "imageAttribution": "\"Bounce Rock, skate Roll, bounce!\" by krossbow is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The masks of what famous couple are Dick and Jane wearing during their crime spree in the 2005 comedy Fun with Dick and Jane, starring Jim Carrey?",
+      "options": [
+        "Bill and Hillary Clinton",
+        "Bonnie and Clyde",
+        "Beavis and Butt-head",
+        "Ike and Tina Turner"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7089/7271859984_3cb349faf6_b.jpg",
+      "imageAttribution": "\"Bill and Hillary Clinton at Madame Tussaud's New York\" by InSapphoWeTrust is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This Arquette showed up on The Surreal Life in 2005.",
+      "options": [
+        "David",
+        "Alexis",
+        "Rosanna",
+        "Richmond"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5603/15580794131_fede07ceac_b.jpg",
+      "imageAttribution": "\"Alexis 1\" by Javcon117* is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This is where Tom proposed to Katie Holmes in June 2005.",
+      "options": [
+        "The Chinese Wall",
+        "The Eiffel Tower",
+        "Empire State Building",
+        "Bali"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/947/27029805017_6f2cbfd76a_b.jpg",
+      "imageAttribution": "\"Eiffel Tower\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Tom Cruises performance in the 2005 movie War of the Worlds brought him a nomination for this award.",
+      "options": [
+        "Golden Globe Award",
+        "All of these",
+        "Golden Raspberry Award",
+        "Academy Award"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Golden_Raspberry_Awards_Winners.jpg",
+      "imageAttribution": "\"Golden Raspberry Awards Winners\" by Self made based upon work by the authors shown above is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What actor did Demi Moore marry in 2005?",
+      "options": [
+        "Ashton Kutcher",
+        "Bruce Willis",
+        "Brendan Fraser",
+        "Patrick Dempsey"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Ashton_Kutcher_-_2023_-_P060603-652701_%28cropped%29.jpg",
+      "imageAttribution": "Photographer: Jennifer Jacquemart / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What animal character did Ben Stiller voice in the 2005 animated movie Madagascar and its sequel?",
+      "options": [
+        "An Aye-aye",
+        "A zebra",
+        "A lemur",
+        "A lion"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1609/26260010225_c25241c989_b.jpg",
+      "imageAttribution": "\"lion\" by Mathias Appel is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What is the name of the book written by actor, writer, producer and director Billy Crystal in 2005?",
+      "options": [
+        "Seven Oclock on Sunday",
+        "700 Sundays",
+        "Sunday, July 7",
+        "777 Sundays"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/1958_-_700_Block_Hamilton_Street_Looking_West.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of the semi-autobiographical novel written by Nicole Richie in 2005?",
+      "options": [
+        "The Truth About Diamonds",
+        "She Used To Be A Princess",
+        "All That Sparkles",
+        "And Life Just Went On"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://farm4.staticflickr.com/3749/11101609123_ed7ce11d99_o.jpg",
+      "imageAttribution": "\"map from 'Adamantia. The truth about the South African Diamond Fields; or, a vindication of the right of the Orange State territory, etc'.\" is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What is the title of Jane Fondas autobiographical book released in 2005?",
+      "options": [
+        "When Flowers Bloom",
+        "My Life So Far",
+        "Behind the Mirror",
+        "Jane"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2292/2460649083_1614493095_b.jpg",
+      "imageAttribution": "\"Stefan Sagmeister, Things I have learned in my life so far\" by Criterion is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What popular musician appeared in the 2005 movie Be Cool, starring John Travolta?",
+      "options": [
+        "Steven Tyler",
+        "Wyclef Jean",
+        "Christina Milian",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What year did Donald Trump marry his third wife, Melania Knauss-Trump?",
+      "options": [
+        "2005",
+        "1999",
+        "2000",
+        "2001"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What year was the sixth album by The Cardigans, Super Extra Gravity, released?",
+      "options": [
+        "2006",
+        "2005",
+        "2006",
+        "2004"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "When did actress Sandra Dee die?",
+      "options": [
+        "February 21, 2005",
+        "December 25, 2000",
+        "February 20, 2005",
+        "December 21, 2005"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2005-02-20_%28120%29_Hornschlitten-Eruopacuprennen_in_Kindberg%2C_Austria.jpg",
+      "imageAttribution": "GT1976 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Who did Renée Zellweger marry in 2005 only to annul the marriage seven months later?",
+      "options": [
+        "George Clooney",
+        "Jim Carrey",
+        "Jack White",
+        "Kenny Chesney"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Kenny_Chesney_20070830.jpg",
+      "imageAttribution": "LawrenceFung / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "After the Michael Richards incident in the fall of 2006, comedian Paul Mooney, former regular on the Dave Chappelle Show and frequent user of the N word, vowed never to use that word again in a live press conference.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

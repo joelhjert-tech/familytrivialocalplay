@@ -1,0 +1,668 @@
+{
+  "id": "otq-general-029",
+  "title": "General Knowledge — Pack 29",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Name the Roman counterpart of the Greek god Zeus.",
+      "options": [
+        "Neptune",
+        "Jupiter",
+        "Saturn",
+        "none of these"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48514573121_ea8c4ddd13_b.jpg",
+      "imageAttribution": "\"New Hubble Space Telescope view of Jupiter\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Name the author of The Asian Saga, a series of six epic novels centering on Europeans in Asia.",
+      "options": [
+        "Henry James",
+        "James White",
+        "James Joyce",
+        "James Clavell"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/London%2C_Woolwich%2C_Royal_Arsenal%2C_James_Clavell_Square.jpg",
+      "imageAttribution": "\"London, Woolwich, Royal Arsenal, James Clavell Square\" by Kleon3 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the author of the spy thrillers The Bourne Identity, The Bourne Supremacy and The Bourne Ultimatum, which were adapted into movies starring Matt Damon.",
+      "options": [
+        "Robert J. Sawyer",
+        "Robert Kerr",
+        "Robert Coover",
+        "Robert Ludlum"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Name the cat hero described in Shirley Rousseau Murphys books?",
+      "options": [
+        "Nermal",
+        "Joe Grey",
+        "Midnight Louie",
+        "Pewter"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1217/1393826173_1012bcc5e0.jpg",
+      "imageAttribution": "\"Joe Grey Hydrates.JPG\" by lisa_h is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the country below which is NOT located in South America.",
+      "options": [
+        "Surinam",
+        "Chile",
+        "Panama",
+        "Colombia"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8471/8113394466_7cce48de6a.jpg",
+      "imageAttribution": "\"Single Family Home For Sale Panama Panama Panama\" by International Real Estate Listings is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the famous (infamous?) philosopher who posited the concept of The Superman(Der Ubermensch).",
+      "options": [
+        "Marx",
+        "Kant",
+        "Hegel",
+        "Nietzche"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2372/3591923135_de0aae74a9_b.jpg",
+      "imageAttribution": "\"Nietzche, Plato and Kant\" by quinn.anya is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the famous Welsh poet who wrote the poem The Boys of Summer.",
+      "options": [
+        "James Joyce",
+        "Theodore Roethke",
+        "e.e. cummings",
+        "Dylan Thomas"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Dylan_Thomas_Writing_Shed%2C_Laugharne.jpg",
+      "imageAttribution": "DeFacto / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Name the first NFL team to win the Super Bowl indoors.",
+      "options": [
+        "Dallas",
+        "Tampa Bay",
+        "Miami",
+        "Pittsburgh"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8346/8222377646_51cdf68e34_b.jpg",
+      "imageAttribution": "\"dallas light rail train\" by jefzila is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Name the first cartoon cat that was created for the screen.",
+      "options": [
+        "Felix",
+        "Puddy Tat",
+        "Rumple Teaser",
+        "Katsenjammer"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/28/88283335_ac95088486_m.jpg",
+      "imageAttribution": "\"Felix Chevrolet, Neon Sign\" by jericl cat is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Name the first pilot to make a flight at night.",
+      "options": [
+        "Ruth Law",
+        "Emil Aubrun",
+        "Walter Brookins",
+        "Eugene Burton"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Dreer%27s_hundredth_anniversary_1938_specialties_and_novelties_%281938%29_%2820419273374%29.jpg",
+      "imageAttribution": "Internet Archive Book Images / Wikimedia Commons (No restrictions)"
+    },
+    {
+      "question": "Name the legislative branch of the federal government of the United States.",
+      "options": [
+        "The Senate",
+        "The Supreme Court",
+        "The Congress of the United States",
+        "The House of Representatives"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Adolph_Bowler_gives_a_speech_on_The_Independence_of_the_Republic_of_Latvia_to_The_Congress_of_the_United_States_of_America.jpg",
+      "imageAttribution": "\"Adolph Bowler gives a speech on The Independence of the Republic of Latvia to The Congress of the United States of America\" by Saulite-a is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Name the longest continuous stretch of railroad.",
+      "options": [
+        "Trans-Siberian Railroad",
+        "The Orient Express",
+        "The Canadian Pacific Railroad",
+        "The Alaska-Canadian Railroad"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3613/3285102914_6e4f3432c4_b.jpg",
+      "imageAttribution": "\"The iron bridge on stone pillars. Ural. Trans-Siberian Railroad.\" by Sergey Prokudin-Gorsky is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Name the odd one.",
+      "options": [
+        "Viper",
+        "Vixen",
+        "Adder",
+        "Cobra"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Vulpes_vulpes_laying_in_snow.jpg",
+      "imageAttribution": "Shiretoko-Shari Tourist Association / Wikimedia Commons (Attribution)"
+    },
+    {
+      "question": "Name the original drummer for the Beatles.",
+      "options": [
+        "Pete Best",
+        "Brian Epstein",
+        "Richard Starkey",
+        "Stu Sutcliffe"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/24/57743685_67dd1584bd.jpg",
+      "imageAttribution": "\"Pete Best\" by lesliepear is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Name the stars of the classic movie Casablanca.",
+      "options": [
+        "Humphrey Bogart and Ingrid Bergman",
+        "James Stewart and June Allyson",
+        "Henry Fonda and Maureen OHara",
+        "Humphrey Bogart and Lauren Bacall"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8239/8460539682_e7e8b680ae_b.jpg",
+      "imageAttribution": "\"Humphrey Bogart and Ingrid Bergman\" by colmmcsky is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the two famous streets that were the heart of the hippie movement.",
+      "options": [
+        "Haight and Ashbury",
+        "Hollywood and Vine",
+        "Times Square and 42nd Street",
+        "Washington Square and Alphabet City"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Junction_of_Haight_and_Ashbury.jpg",
+      "imageAttribution": "\"Junction of Haight and Ashbury\" by Nancy is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the two pets that Chandler Bing and Joey Tribbiani had when they roomed together on the Friends TV show.",
+      "options": [
+        "a chicken and a duck",
+        "a cat and a dog",
+        "a pair of gerbils",
+        "a fish and a spider"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2525/3847456843_df958376fa_b.jpg",
+      "imageAttribution": "\"Zak (channelling Chandler Bing)\" by Brett Jordan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Name the young actor who starred in 2006s Civic Duty and whose nicknames include Superman and Dodi.",
+      "options": [
+        "Peter Krause",
+        "Khaled Abol Naga",
+        "Richard Schiff",
+        "Ian Tracy"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Khaled_Abol_Naga_gives_remarks_during_event.jpg",
+      "imageAttribution": "\"Khaled Abol Naga gives remarks during event\" by POMED is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Named after a 19th century British surgeon and anatomist, the Bowmans capsule is located in which organ/s of the human body?",
+      "options": [
+        "Lungs",
+        "Kidneys",
+        "Pancreas",
+        "Brain"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Kidney_section_vertical.png",
+      "imageAttribution": "Henry Vandyke Carter / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Napoleon Dynamite had a favorite animal that he liked to draw.  What was it?",
+      "options": [
+        "a liger (tiger and lion mix)",
+        "a dinosaur",
+        "a dragon",
+        "a unicorn"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Napoleon_Dynamite_cast_by_Gage_Skidmore.jpg",
+      "imageAttribution": "Gage Skidmore / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Narcissistic is a word that applies to someone who has a pervasive pattern of cruel, demeaning, and aggressive behavior, beginning in early adulthood.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Narcissus is the birth flower of this month, and its birthstone is the aquamarine.",
+      "options": [
+        "July",
+        "March",
+        "May",
+        "October"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Zwellende_bladknop_van_een_witte_paardenkastanje_%28Aesculus_hippocastanum%29_16-03-2022._%28d.j.b%29.jpg",
+      "imageAttribution": "Dominicus Johannes Bergsma / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Naruto Uzumaki, the protagonist of the Naruto series, marries Sakura.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Natale Cole is the daughter of Nat King Cole. Who was her famous grandfather?",
+      "options": [
+        "Duke Ellington",
+        "Count Basie",
+        "Terry Coles",
+        "Roger Coles"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/73/201206080_952d106d0b_b.jpg",
+      "imageAttribution": "\"Duke Ellington\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Neil Armstrong stepped on the moon with his right foot on first.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "New York Alki was a settlement which became part of which US city?",
+      "options": [
+        "Atlanta",
+        "Orono",
+        "Seattle",
+        "Savannah"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52374985573_dfe4ebbcc8.jpg",
+      "imageAttribution": "\"Seattle Police Department, circa 1930\" by Seattle Municipal Archives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "New York City is divided into 5 boroughs. One of these is not part of NYC?",
+      "options": [
+        "Richmond",
+        "The Bronx",
+        "Staten Island",
+        "Yonkers"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/2013-05-05_13_23_39_View_of_Yonkers%2C_New_York_from_Alpine_Overlook_on_the_New_Jersey_Palisades.jpg",
+      "imageAttribution": "Famartin / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "New Zealand was the first country to give full voting rights to women.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Nick Fury is the alter ego of Wolfsbane.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Nicknamed Mighty Mo (or Big Mo), this Iowa-class battleship from the end of World War II was the last battleship built by the United States.",
+      "options": [
+        "USS Missouri",
+        "USS Illinois",
+        "USS Idaho",
+        "USS Minnesota"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Nonmember Runescape players can go to Taverly and kill a couple of druids. Then they can go to Camelot bank and take out 1,000 gold pennies.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Normal saline solution contains this percentage of salt (NaCl)?",
+      "options": [
+        "0.9%",
+        "9%",
+        "4.5%",
+        "1.3%"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/NaCl_bonds.svg",
+      "imageAttribution": "Goran_tek-en / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Not accounting for daylight saving, what is the hour difference between Central Time Zone (CST) in America and Central European Time (CET)?",
+      "options": [
+        "7 hours",
+        "5 hours",
+        "9 hours",
+        "12 hours"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Central_Time_Zone_CST.png",
+      "imageAttribution": "Central Intelligence Agency (CIA) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Not surprisingly, the Devil is a major Arcana Tarot card. The image on the card depicts a Satyr standing over two naked human-like demons, who are chained together. What is the interpretation of this Tarot card?",
+      "options": [
+        "Death",
+        "Self bondage",
+        "Marriage",
+        "Bad luck"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Now tell your father not to teach you any more. Its best to begin reading with a fresh mind are words Miss Caroline addresses to Jean Louise, the narrator of this novel.",
+      "options": [
+        "To Kill a Mockingbird",
+        "North and South",
+        "The Millstone",
+        "Jerusalem the Golden"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6099/6320407696_c23c605e65_b.jpg",
+      "imageAttribution": "\"To Kill a Mockingbird 1\" by Sew Technicolor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Nowadays, sugar is used in science and manufacturing as what?",
+      "options": [
+        "Preservative",
+        "Bulking agent",
+        "All of these",
+        "Sweetener"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Nuclear fusion is the production of energy from the splitting of certain atoms.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Nyctophobia means fear of darkness.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Ochlophobia is the fear of being shut in.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Of all the invertebrates, which has the best eyesight?",
+      "options": [
+        "plankton",
+        "octopus",
+        "whale",
+        "squid"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Octopus_vulgaris_Merculiano.jpg",
+      "imageAttribution": "Comingio Merculiano (1845-1915) in Jatta Giuseppe (1860-1903) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Of all the symphonies regularly performed, which is the longest?",
+      "options": [
+        "Stravinskys #14 in B sharp major",
+        "Hayden Symphony #78 in C major",
+        "Mahlers Symphony #3 in D minor",
+        "Beethovens #9 in G minor"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6178/6182892821_447702b7cd.jpg",
+      "imageAttribution": "\"san francisco symphony program\" by stevendamron is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Of the 13 zodiac constellations, which one is the only constellation not counted as an astrological sign?",
+      "options": [
+        "Platismouis",
+        "Ophiucus",
+        "There are only 12 zodiac constellations",
+        "Permille"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Rho_Ophiucus_Widefield.jpg",
+      "imageAttribution": "\"Rho Ophiucus Widefield\" by Rogelio Bernal Andreo is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Of the 8 major blood types, which is the most common?",
+      "options": [
+        "AB+",
+        "AB-",
+        "A+",
+        "O+"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3476/3898414506_c78b16038a_m.jpg",
+      "imageAttribution": "\"Letter O\" by Double--M is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Of the following properties, which is the most expensive in the board game Monopoly (American edition)?",
+      "options": [
+        "Pacific Avenue",
+        "Kentucky Avenue",
+        "Marvin Gardens",
+        "St. James Place"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2542/3827121514_d1d8f8199a_b.jpg",
+      "imageAttribution": "\"Pacific Avenue Tunnel\" by noahjeppson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Of the following, which is a British rock band?",
+      "options": [
+        "Purple Night",
+        "24 Carat Purple",
+        "Purpendicular",
+        "Deep Purple"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Deep_Purple_-_MN_Gredos_-_08.jpg",
+      "imageAttribution": "Carlos Delgado / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Of what animal is the legendary Golden Fleece from Greek mythology?",
+      "options": [
+        "Cow",
+        "Dragon",
+        "Goat",
+        "Ram"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3897/14555706759_fd0670b042.jpg",
+      "imageAttribution": "\"Modified Diamond-Plate Aluminum Truck Bed Cover on Ram Pickup\" by DiamondBack Truck Covers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Of what country is the kiwi bird a national symbol?  It is also native to that country.",
+      "options": [
+        "Australia",
+        "New Zealand",
+        "United Kingdom",
+        "Sumatra"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Lake_Clearwater%2C_Canterbury%2C_New_Zealand_02.jpg",
+      "imageAttribution": "Michal Klajban / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Of which major city was Tammany Hall the leading political power brokers?",
+      "options": [
+        "New York",
+        "Boston",
+        "Detroit",
+        "Chicago"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/149/424710073_18f6701cea_b.jpg",
+      "imageAttribution": "\"New York City Public Library front\" by melanzane1013 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Often referred to as Sasquatch, this unbelievable creature is said to be a large hairy humanoid living in the wild parts of North America.",
+      "options": [
+        "Bigfoot",
+        "Rodan",
+        "Bogeyman",
+        "Yeti"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4086/4842967148_16355e390e_b.jpg",
+      "imageAttribution": "\"Bigfoot vs. Maskatron (210/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Oliver Queen, who is married to Black Canary, is one of the finest archers ever. Who is his alter ego?",
+      "options": [
+        "Green Arrow",
+        "The Archer",
+        "Green Lantern",
+        "Archer Man"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7433/12164375135_7f56d20eaa_b.jpg",
+      "imageAttribution": "\"Green Arrow cosplayer\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

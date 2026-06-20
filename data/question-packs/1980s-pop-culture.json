@@ -1,0 +1,291 @@
+{
+  "id": "1980s-pop-culture",
+  "title": "1980s Pop Culture",
+  "description": "Movies, music, toys, and trends that defined the decade of neon and big hair. 20 questions, evenly split across Easy, Medium, and Hard.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "Which 1985 film features Marty McFly traveling through time in a DeLorean?",
+      "options": [
+        "The Goonies",
+        "Back to the Future",
+        "Ghostbusters",
+        "Top Gun"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/TeamTimeCar.com-BTTF_DeLorean_Time_Machine-OtoGodfrey.com-JMortonPhoto.com-07.jpg"
+    },
+    {
+      "question": "Which artist released the best-selling album of all time, 'Thriller', in 1982?",
+      "options": [
+        "Prince",
+        "Michael Jackson",
+        "Whitney Houston",
+        "George Michael"
+      ],
+      "correctIndex": 1,
+      "category": "Music",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Michael_Jackson_1984.jpg"
+    },
+    {
+      "question": "Which 1984 film starred Arnold Schwarzenegger as a robotic assassin sent back in time to kill Sarah Connor?",
+      "options": [
+        "RoboCop",
+        "Predator",
+        "The Terminator",
+        "Total Recall"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Sputnik_asm.jpg"
+    },
+    {
+      "question": "What dance move, popularized by Michael Jackson, makes it look like the dancer is gliding backward?",
+      "options": [
+        "The Robot",
+        "The Moonwalk",
+        "The Worm",
+        "The Sprinkler"
+      ],
+      "correctIndex": 1,
+      "category": "Music",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Michael_Jackson_1984.jpg"
+    },
+    {
+      "question": "Which toy craze involved small, collectible plush creatures with adoption certificates?",
+      "options": [
+        "Beanie Babies",
+        "Cabbage Patch Kids",
+        "Tamagotchis",
+        "Furbies"
+      ],
+      "correctIndex": 1,
+      "category": "Toys",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/St._Louis_Cardinals_Cabbage_Patch_Kid_Doll_with_Accessories_and_Original_Box_-_DPLA_-_98cfeab779b7cd022d21d069795561f4_%28page_3%29.jpg"
+    },
+    {
+      "question": "Which 1982 film featured a boy befriending a stranded alien who wants to go home?",
+      "options": [
+        "Cocoon",
+        "E.T. the Extra-Terrestrial",
+        "Explorers",
+        "*batteries not included"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/E.T._figure_at_Madame_Tussauds_London.jpg"
+    },
+    {
+      "question": "Which channel launched in 1981 and changed how people listened to music by airing music videos?",
+      "options": [
+        "MTV",
+        "VH1",
+        "BET",
+        "TNT"
+      ],
+      "correctIndex": 0,
+      "category": "TV",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Music_Television.png"
+    },
+    {
+      "question": "Which video game console did Nintendo release in 1985 in North America?",
+      "options": [
+        "Game Boy",
+        "Sega Genesis",
+        "Nintendo Entertainment System",
+        "Atari 2600"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/NES-Console-Set.jpg"
+    },
+    {
+      "question": "Which 1980s TV action series starred David Hasselhoff alongside a talking, artificially intelligent car called KITT?",
+      "options": [
+        "The A-Team",
+        "Airwolf",
+        "Knight Rider",
+        "MacGyver"
+      ],
+      "correctIndex": 2,
+      "category": "TV",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/KITT_%28Knight_Industries_Two_Thousand%29_01.png"
+    },
+    {
+      "question": "What fitness trend, led by leg warmers and leotards, exploded in popularity in the 1980s?",
+      "options": [
+        "Yoga",
+        "Aerobics",
+        "Pilates",
+        "CrossFit"
+      ],
+      "correctIndex": 1,
+      "category": "Lifestyle",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Boombox.jpg"
+    },
+    {
+      "question": "Which sneaker brand released the iconic 'Air Jordan 1' in 1985?",
+      "options": [
+        "Adidas",
+        "Reebok",
+        "Nike",
+        "Puma"
+      ],
+      "correctIndex": 2,
+      "category": "Fashion",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Nike_Air_Jordan_I.jpg"
+    },
+    {
+      "question": "Which 1984 movie featured a team of paranormal investigators in New York City?",
+      "options": [
+        "Poltergeist",
+        "Ghostbusters",
+        "Beetlejuice",
+        "Gremlins"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/1959_Cadillac_Ecto-1_%2812227773836%29.jpg"
+    },
+    {
+      "question": "Which pop star released the album 'Like a Virgin' in 1984?",
+      "options": [
+        "Cyndi Lauper",
+        "Madonna",
+        "Tina Turner",
+        "Pat Benatar"
+      ],
+      "correctIndex": 1,
+      "category": "Music",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Madonna_%2853264730898%29.jpg"
+    },
+    {
+      "question": "Which classic arcade game involves a yellow character eating dots while avoiding ghosts?",
+      "options": [
+        "Donkey Kong",
+        "Pac-Man",
+        "Space Invaders",
+        "Frogger"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/NES-Console-Set.jpg"
+    },
+    {
+      "question": "Which TV show followed a wisecracking robot watching bad movies with two humans?",
+      "options": [
+        "Mystery Science Theater 3000",
+        "The A-Team",
+        "Knight Rider",
+        "MacGyver"
+      ],
+      "correctIndex": 0,
+      "category": "TV",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Boombox.jpg"
+    },
+    {
+      "question": "Which band released the album 'The Joshua Tree' in 1987?",
+      "options": [
+        "U2",
+        "Queen",
+        "The Police",
+        "Dire Straits"
+      ],
+      "correctIndex": 0,
+      "category": "Music",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/U2_%281987_Island_Records_Publicity_Photo%29.jpg"
+    },
+    {
+      "question": "Which 1980s film trilogy featured Han Solo and Luke Skywalker concluding with 'Return of the Jedi'?",
+      "options": [
+        "Star Trek",
+        "Star Wars",
+        "Indiana Jones",
+        "Alien"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Milky_Way_IR_Spitzer.jpg"
+    },
+    {
+      "question": "Which British synth-pop duo released 'Sweet Dreams (Are Made of This)' in 1983?",
+      "options": [
+        "Pet Shop Boys",
+        "Eurythmics",
+        "Tears for Fears",
+        "Depeche Mode"
+      ],
+      "correctIndex": 1,
+      "category": "Music",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Eurythmics_1985.jpg"
+    },
+    {
+      "question": "Which computer company launched the Macintosh with a famous Super Bowl ad in 1984?",
+      "options": [
+        "IBM",
+        "Microsoft",
+        "Apple",
+        "Commodore"
+      ],
+      "correctIndex": 2,
+      "category": "Technology",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Macintosh_128k_transparency.png"
+    },
+    {
+      "question": "Which director released both 'E.T.' and 'Indiana Jones and the Temple of Doom' in the 1980s?",
+      "options": [
+        "George Lucas",
+        "Steven Spielberg",
+        "James Cameron",
+        "Ridley Scott"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Steven_Spielberg_by_Gage_Skidmore.jpg"
+    }
+  ],
+  "subcategory": "Pop Culture",
+  "theme": "1980s Pop Culture",
+  "decade": "1980s"
+}

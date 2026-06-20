@@ -1,0 +1,694 @@
+{
+  "id": "otq-animals-023",
+  "title": "Animals — Pack 23",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "What type of dog did Richard Nixon receive from a Texan while he was a candidate for Vice President?",
+      "options": [
+        "German Shepherd",
+        "Cocker Spaniel",
+        "Golden Retriever",
+        "Welsh Corgy"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8037/7962055618_8271e8f12f_b.jpg",
+      "imageAttribution": "\"'Jessie' - our working cocker spaniel\" by BusyBee-cr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of food do Tasmanian devils prefer in the wild?",
+      "options": [
+        "Sheep",
+        "Carrion",
+        "Insects",
+        "Fish"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49192272556_b29943a5e1_b.jpg",
+      "imageAttribution": "\"Carrion Crow. Corvus corone.\" by pete. #hwcp is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of food do chinchillas prefer to feed on in the wild?",
+      "options": [
+        "Plants",
+        "All of these",
+        "Insects",
+        "Fruits"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of food does the Lesser Vasa Parrot, also known as Black Parrot, feed on?",
+      "options": [
+        "Fruit",
+        "Insects",
+        "All of these",
+        "Carrion"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4053/4397728418_ae17f9f739_b.jpg",
+      "imageAttribution": "\"fruit\" by karen H. nickname.{ pooh} is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of food does the guinea pig naturally feed on?",
+      "options": [
+        "Grass",
+        "Grains",
+        "Green leaved",
+        "Nuts"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7236/7304720350_20bc346877_b.jpg",
+      "imageAttribution": "\"Grass\" by cobaltfish is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of insect is often referred to as a white ant, although it is not related to the ant species?",
+      "options": [
+        "A type of small spider",
+        "Termite",
+        "Head louse",
+        "A type of albino wasp"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4892/46294661662_1665e494db_b.jpg",
+      "imageAttribution": "\"Winged termite\" by Graham Winterflood is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of insect is the smallest known insect on the planet?",
+      "options": [
+        "Cockroach",
+        "Wasp",
+        "Ant",
+        "Fly"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5489/11213109565_3baeb446a3_b.jpg",
+      "imageAttribution": "\"Wasp, F, Back, Cecil County, MD_2013-11-04-11.35.10 ZS PMax\" by Sam Droege is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What type of mammal is the Culpeo?",
+      "options": [
+        "Beaver",
+        "Wild cat",
+        "Wild dog",
+        "Fox"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Dhole%28Asiatic_wild_dog%29.jpg",
+      "imageAttribution": "Davidvraju / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What type of mammal is the kangaroo?",
+      "options": [
+        "Monotreme",
+        "All of these",
+        "Amniote",
+        "Marsupial"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Quokka_%28Setonix_brachyurus%29_%2827725086285%29.jpg",
+      "imageAttribution": "patrickkavanagh / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What type of wolf is White Fang from Jack Londons popular novel White Fang?",
+      "options": [
+        "Grey wolf",
+        "White wolf",
+        "Wolf hybrid",
+        "Red wolf"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "What unique feature do the the fingers of the koala possess?",
+      "options": [
+        "There are six fingers on each leg.",
+        "They have fingerprints.",
+        "All of these",
+        "Each finger consist of 10 bones."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3264/3161345888_c1d37c90b4.jpg",
+      "imageAttribution": "\"Gift from my friends, the Coopers...\" by Јerry is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What unusual anatomical characteristic does the koala possess?",
+      "options": [
+        "The female has two vaginas.",
+        "The female has two uteri.",
+        "The make has a bifurcated penis.",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What unusual anatomical feature do wombats possess?",
+      "options": [
+        "Their pouch faces backwards.",
+        "They dont have a spleen.",
+        "They dont have eyelids.",
+        "All of these"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAyL2xyL3djZXE0M3RudXAtaW1hZ2UuanBn.jpg",
+      "imageAttribution": "\"Two men posing pouches stand\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What unusual anatomical feature does the male ostrich possess?",
+      "options": [
+        "It has four testicles.",
+        "It has a copulatory organ.",
+        "It has a very small horn on its head.",
+        "All of these"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/FMIB_47825_Copulatory_organs_of_male_crab_Black_paper_has_been_placed_behind_the_ducts_leading_from_the_reproductive_organs_A%2C_vas-deferens.jpeg",
+      "imageAttribution": "Churchill, E. P., Jr. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What unusual physical characteristic does the lemur Aye-aye possess?",
+      "options": [
+        "Its pupils are constantly dilated.",
+        "It has 4 nipples.",
+        "It has extremely long fingers.",
+        "All of these"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Chinese_doctor_with_long_finger_nails%2C_ca.1895-1920_%28CHS-135%29.jpg",
+      "imageAttribution": "C. C. Pierce / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the average height of a stegosaurus?",
+      "options": [
+        "9 feet (2.7 m)",
+        "8 feet (2.4 m)",
+        "10 feet (3 m)",
+        "12 feet (12.6 m)"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Washington_Monument%2C_180_feet_high._Mt_Vernon_Place%2C_Baltimore%2C_by_Chase%2C_W._M._%28William_M.%29%2C_1818_-_9-1905_2.jpg",
+      "imageAttribution": "Chase, W. M. (William M.), 1818/9-1905 -- Photographer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the average weight of a Stegosaurus?",
+      "options": [
+        "8,000 lbs. (3.6 tonnes)",
+        "6,000 lbs. (2.7 tonnes)",
+        "6,800 lbs. (3 tonnes)",
+        "7,400 lbs. (3.3 tonnes)"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Stegosaurus_stenops_Life_Reconstruction.png",
+      "imageAttribution": "\"Stegosaurus stenops Life Reconstruction\" by Fred Wierum is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the fine for shooting a Thylacine?",
+      "options": [
+        "$10,000",
+        "$1,000",
+        "$3,000",
+        "$5,000"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3591/3772826641_a854b0632b_m.jpg",
+      "imageAttribution": "\"Thylacines 04 (Wiki)\" by smiteme is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the largest  eagle ever found on Earth?",
+      "options": [
+        "Golden Eagle",
+        "Haasts Eagle",
+        "Harpy Eagle",
+        "Bald Eagle"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Giant_Haasts_eagle_attacking_New_Zealand_moa.jpg",
+      "imageAttribution": "\"Giant Haasts eagle attacking New Zealand moa\" by John Megahan is licensed under CC BY 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.5/. (BY)"
+    },
+    {
+      "question": "What was the length of an average Stegosaurus?",
+      "options": [
+        "20-28 feet (6-8.5 m)",
+        "30-40 feet (9.2-12.2 m)",
+        "26-30 feet (8-9.2 m)",
+        "34-38 feet (10.4-11.5 m)"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Stegosaurus_stenops_Life_Reconstruction.png",
+      "imageAttribution": "\"Stegosaurus stenops Life Reconstruction\" by Fred Wierum is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the main reason for the extinction of the Moa?",
+      "options": [
+        "It was hunted by man for food.",
+        "There was not enough room on the island for so many large birds",
+        "It could easily be caught by predators.",
+        "It got to large to support itself."
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2647/4180319122_6579fff49e_b.jpg",
+      "imageAttribution": "\"Whale Tongue\" by Thoth, God of Knowledge is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of Fraisers fathers dog on the hit TV show set in Seattle?",
+      "options": [
+        "Niles",
+        "Marty",
+        "Eddie",
+        "Skip"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3616/3288595937_413797f576_b.jpg",
+      "imageAttribution": "\"Eddie Sachs 'Mid-Century Modern'\" by Ted Van Pelt is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of Socks companion at the White House during the Clinton Administration?",
+      "options": [
+        "Buddy",
+        "Shoes",
+        "Bailey",
+        "Buster"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3038/2758346373_4a31f56b2f_b.jpg",
+      "imageAttribution": "\"big buddy\" by paparutzi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What way of defence do wombats use when they feel threatened?",
+      "options": [
+        "All of these",
+        "Running",
+        "Climbing on trees",
+        "Kicking"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Comets_Kick_up_Dust_in_Helix_Nebula_%28PIA09178%29.jpg",
+      "imageAttribution": "NASA/JPL-Caltech/Univ. of Ariz. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What were the dodos closest living relatives in nature?",
+      "options": [
+        "Chickens",
+        "Pigeons",
+        "Parrots",
+        "Turkeys"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Feral_Pigeon_Columba_livia%2C_Bangalore%2C_Karnataka%2C_India.jpg",
+      "imageAttribution": "Muhammad Mahdi Karim Facebook\n\n\n\n\n\nThe making of this document was supported by Wikimedia CH. (Submit your project!)\nFor all the files concerned, please see the category Supported by Wikimedia CH.\n\n\nالعربية ∙ বাংলা ∙ čeština ∙ Deutsch ∙ English ∙ Esperanto ∙ español ∙ français ∙ galego ∙ हिन्दी ∙ magyar ∙ italiano ∙ 日本語 ∙ македонски ∙ Nederlands ∙ português do Brasil ∙ rumantsch ∙ русский ∙ sicilianu ∙ slovenščina ∙ தமிழ் ∙ українська ∙ 中文 ∙ +/− / Wikimedia Commons (GFDL 1.2)"
+    },
+    {
+      "question": "What would some species of  porcupine consume in order to supply calcium ans salts?",
+      "options": [
+        "Nails",
+        "All of these",
+        "Tiny rocks",
+        "Bones"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Nyamata_Memorial_Site_13.jpg",
+      "imageAttribution": "Fanny Schertzer / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "When Tomato Frogs are in captivity at a zoo, what kind of food are they fed?",
+      "options": [
+        "Grass, seaweed, and other vegetation",
+        "Small fish, such as minnows and guppies",
+        "Vitamin-dusted crickets and mealworms.",
+        "The same food they would eat in the wild"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "When a box turtle is taken out of the wild, it can spend years and sometimes its entire life looking for its home.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "When a panda is born, it is impossible to tell if it is male or female. How old is the panda before its gender is known?",
+      "options": [
+        "3 months",
+        "1 year",
+        "4 years",
+        "6 months"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/How_I_Met_Your_Mother_cast.jpg",
+      "imageAttribution": "Francis Orante / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "When anxious, the koala produces a loud sound similar to the cry made by this creature.",
+      "options": [
+        "Baby bear",
+        "Crow",
+        "Human baby",
+        "Rabbit"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7126/7457845052_9244ba656e_b.jpg",
+      "imageAttribution": "\"The Derveni krater, late 4th century B.C., Maenad carrying a human baby over her shoulder, Archaeological Museum, Thessaloniki, Greece\" by Following Hadrian is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When swimming, an elephant will use its trunk as a snorkel.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "When the Tomato Frog is threatened its skin secretes a thick substance containing a toxin.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "When threatened, this fish, also known as balloonfish, increases in size by swallowing water or air.",
+      "options": [
+        "Bowfin",
+        "Porcupinefish",
+        "Bichir",
+        "Oar fish"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/516/20003639541_0f0d8fe806_b.jpg",
+      "imageAttribution": "\"Spot-fin porcupinefish\" by Stig Nygaard is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where are the gliding membranes of the Draco lizard species positioned?",
+      "options": [
+        "Between their fingers and toes",
+        "Between its front and hind legs",
+        "They do not have a gliding membrane",
+        "On their elongated ribs"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/ASC_Leiden_-_NSAG_-_van_Es_5_-_015_-_A_black_boy_is_carrying_an_elongated_ribbed_metal_barrel_-_On_the_road_from_Ed_Daein%2C_East_Darfur%2C_Sudan%2C_to_Nyala%2C_South_Darfur%2C_Sudan_-_12-23-1961.tif",
+      "imageAttribution": "\"ASC Leiden - NSAG - van Es 5 - 015 - A black boy is carrying an elongated ribbed metal barrel - On the road from Ed Daein, East Darfur, Sudan, to Nyala, South Darfur, Sudan - 12-23-1961\" by Leendert Adriaan van Es is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Where are vampire bats mostly found?",
+      "options": [
+        "Australia",
+        "Mexico, Central America and South America",
+        "Asia",
+        "Africa"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4103/5219204160_77407f7a88_b.jpg",
+      "imageAttribution": "\"Central America\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where can the polar bear be found?",
+      "options": [
+        "South Pole",
+        "Antartica",
+        "Arctic",
+        "All of these"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7095/7394700302_132331438b_b.jpg",
+      "imageAttribution": "\"Blue Marble 2012 - 'White Marble' Arctic View\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where did the name of the Aye-aye originate from according to common hypothesis?",
+      "options": [
+        "All of these",
+        "From the Malagasy expression for I dont know",
+        "From the sound made by the animal",
+        "From an exclamation"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where do orphaned grizzly cubs Grinder and Coola live?",
+      "options": [
+        "Yukon",
+        "Northwest Territories",
+        "British Columbia",
+        "Ontario"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5520/12021289154_3d7c9afe0f_b.jpg",
+      "imageAttribution": "\"Google Street View - Pan-American Trek - Northern British Columbia\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where does the Giant Cowbird, a passerine bird found in South America, lay its eggs?",
+      "options": [
+        "In other birds nests",
+        "On rocks",
+        "On balconies",
+        "On the ground"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7460/8715104761_a4e03d8c91_b.jpg",
+      "imageAttribution": "\"American white pelicans and other birds nesting\" by USFWS Pacific Southwest Region is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where does the female Suriname Toad keep its eggs until they develop into young frogs?",
+      "options": [
+        "In its vocal sac",
+        "Between its hind legs",
+        "On its back",
+        "In its stomach"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3046/2962447793_9df324313f_b.jpg",
+      "imageAttribution": "\"Surinam Toad with baby frogs emerging from its back\" by Ryan Somma is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where does the female scorpion raise its young?",
+      "options": [
+        "On her back",
+        "In the roots of plants",
+        "Under her abdomen",
+        "In burrows in the ground"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2229/2377059299_048d2423a1_b.jpg",
+      "imageAttribution": "\"100 baby spiders on her back\" by austinevan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where does the kookaburra, a common Australian bird, get its name from?",
+      "options": [
+        "The food it eats",
+        "The aboriginal name for it",
+        "Its appearance",
+        "The sound it makes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Aboriginal_Names_Listing_03.jpg",
+      "imageAttribution": "\"Aboriginal Names Listing 03\" by Tanggles is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Where in the world can you find the dolphin known as the Boto?",
+      "options": [
+        "Asia",
+        "Australia",
+        "South America",
+        "North America"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/South_america_tr.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Where is its natural habitat of the smallest bird on the planet, the Bee Hummingbird?",
+      "options": [
+        "Hawaii",
+        "All of these",
+        "Cuba and the Isle of Youth",
+        "Madagascar"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Isle_of_Youth_%28Cuba%29.jpg",
+      "imageAttribution": "\"Isle of Youth (Cuba)\" is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Where is the natural habitat of sloths?",
+      "options": [
+        "Central and South Asia",
+        "Central and South America",
+        "Australia and the island of Tasmania",
+        "South Africa"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3877/14869707558_198b45bcdd_b.jpg",
+      "imageAttribution": "\"Fiery Spike. Aphelandra aurantiaca Brilliant orange-red flowers with yellow highlights. Handsome, deeply veined leaves. Native to Central and South America. Edwards's Botanical Register v.31 (1845)\" by Swallowtail Garden Seeds is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which  frog is a skilled glider, able to make two types of turns midair?",
+      "options": [
+        "Malayan flying frog",
+        "Benjamins gliding frog",
+        "Wallaces Flying Frog",
+        "Chinese gliding frog"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3388/3658240611_d11aa0eda4_b.jpg",
+      "imageAttribution": "\"Chinese Gliding Frog (Polypedates dennysi)\" by eviltomthai is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Australian animal is the largest living carnivorous marsupial on Earth?",
+      "options": [
+        "The Tasmanian tiger",
+        "The Tasmanian devil",
+        "The platypus",
+        "The red kangaroo"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4259/34890474944_2e3b6a352a_b.jpg",
+      "imageAttribution": "\"Tasmanian Devil\" by Steven Penton is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Rough Collie was awarded a star on the Hollywood Walk of Fame?",
+      "options": [
+        "Odie",
+        "Honey",
+        "Lassie",
+        "Beauty"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2752/4142353694_e5697e154a_b.jpg",
+      "imageAttribution": "\"Mango Lassi\" by joo0ey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which animals have the most unique species endemic to Australia?",
+      "options": [
+        "Amphibians",
+        "Mammals",
+        "Insects",
+        "Reptiles"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Red-eyed_Tree_Frog_-_Litoria_chloris_edit1.jpg",
+      "imageAttribution": "LiquidGhoul edited by Muhammad / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which breed group does the Chinese Crested dog belong to?",
+      "options": [
+        "Sporting",
+        "Hound",
+        "Toy",
+        "Non-Sprint"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2123/1818329845_4dea0665ca_b.jpg",
+      "imageAttribution": "\"Broken robot toy\" by Plutor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

@@ -1,0 +1,692 @@
+{
+  "id": "otq-celebrities-048",
+  "title": "Celebrities — Pack 48",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "What actor was considered for the role of Ichabod Crane in Sleepy Hollow, which was eventually given to Johnny Depp?",
+      "options": [
+        "Brad Pitt",
+        "Daniel Day-Lewis",
+        "Liam Neeson",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actress and friend of Demi Moore talked her into leaving school and taking up acting when she was sixteen?",
+      "options": [
+        "None of these",
+        "Paula Abdul",
+        "Tea Leoni",
+        "Nastassja Kinski"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Nastassja_Kinski_2009.jpg",
+      "imageAttribution": "\"Nastassja Kinski 2009\" by Sportsforpeace is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "What actress co-stars with Brad Pitt in the romantic comedy The Mexican?",
+      "options": [
+        "Jennifer Aniston",
+        "Jennifer Garner",
+        "Angelina Jolie",
+        "Julia Roberts"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Julia_Roberts_2011_Shankbone_3.JPG",
+      "imageAttribution": "\"Julia Roberts 2011 Shankbone 3\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "What actress portrayed Kate Tanner on the hit TV sitcom ALF?",
+      "options": [
+        "Liz Sheridan",
+        "Anne Meara",
+        "Anne Schedeen",
+        "Andrea Elson"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Anne_Schedeen_-_Never_Say_Never_press_photo.jpg",
+      "imageAttribution": "CBS / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What actress starts in Live A Little Love A Little,  alongside Elvis?",
+      "options": [
+        "Nancy Sinatra",
+        "Connie Stevens",
+        "Michele Cary",
+        "Debra Paget"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8103/8647152782_b1f6679136_b.jpg",
+      "imageAttribution": "\"87l036: Bessie Walker downbound at Glover Cary Bridge\" by Bill Alden is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What actress would answer when one dialed BUtterfield 8 in a movie with a tagline Most desirable woman in town and the easiest to find.?",
+      "options": [
+        "Lana Turner",
+        "Tuesday Weld",
+        "Elizabeth Taylor",
+        "Kim Novak"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1243/1096429080_9a53db4c07_b.jpg",
+      "imageAttribution": "\"Elizabeth Taylor\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What animal costume did young Fred Astaire wear at his first ever stage performance?",
+      "options": [
+        "Ant costume",
+        "Frog costume",
+        "Lobster costume",
+        "Bear costume"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4124/5081240701_093788c592_b.jpg",
+      "imageAttribution": "\"Baby Lobster Costume\" by ChrisDag is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What animal did actor Nicolas Cage have tattooed on his back?",
+      "options": [
+        "A horse",
+        "A lizard",
+        "A tiger",
+        "A dog"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Lacerta_viridis_-_male_01.JPG",
+      "imageAttribution": "Uoaei1 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What animals did actor Patrick Swayze breed in his ranches in California and New Mexico?",
+      "options": [
+        "Parrots",
+        "Arabian horses",
+        "Golden Retrievers",
+        "Penguins"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Black_arabian_horse_head.jpg",
+      "imageAttribution": "OliverSeitz / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What are Kellie Picklers parents names?",
+      "options": [
+        "Kathy and Dale",
+        "Cynthia and Clyde",
+        "Mary and John",
+        "Mary and Dean"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4077/5448150736_33758d380d_b.jpg",
+      "imageAttribution": "\"Strong Bonds retreat in Garmisch, Germany, January 2011\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What are the first names of the Jonas Brothers?",
+      "options": [
+        "Nick, Joseph and Sam",
+        "Nick, Joseph and Kenneth",
+        "Nick, Joe and Kevin",
+        "Nick, Joe and Jerry"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Kevin_Jonas%2C_Dr._Ted_Baehr%2C_Nick_Jonas_and_Joe_Jonas.jpg",
+      "imageAttribution": "Movieguide® / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What are the missing words in the lyrics of this Jimmy Buffett song: Yes and if I had that money, honey Id strap you in beside me (in your strapless) And never ever leave you Leave you at home ....................?",
+      "options": [
+        "all alone and cryin",
+        "without me",
+        "with Molly",
+        "with the dog"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What are the names of Adam Sandlers parents?",
+      "options": [
+        "Stan and Judy",
+        "Simon and Jackie",
+        "Sam and Janet",
+        "Stuart and Julia"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3394/3338154355_8ab8e95ef7_b.jpg",
+      "imageAttribution": "\"Forest Lawn Hollywood Hills\" by Rennett Stowe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What are the names of M. Night Shyamalans parents?",
+      "options": [
+        "Nick and Jamie",
+        "Nelliate and Jayalakshmi",
+        "Harold and Carol",
+        "Manoj and Jasmine"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What are the only two movies in which Kirk Douglas co-starred with the Duke?",
+      "options": [
+        "War Wagon and Rio Bravo",
+        "McClintock and Comancheros",
+        "War Wagon and In Harms Way",
+        "In Harms Way and The Longest Day"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What band does Chris Daughtry claim to have been one of his biggest music inspirations?",
+      "options": [
+        "Fuel",
+        "Bon Jovi",
+        "Pearl Jam",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What body organ did Jack Black have removed?",
+      "options": [
+        "Pancreas",
+        "Spleen",
+        "A kidney",
+        "Gall Bladder"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Anatomy_of_liver_and_gall_bladder.png",
+      "imageAttribution": "\"Anatomy of liver and gall bladder\" by Jiju Kurian Punnoose is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What branch of the military did Paul Newman serve in?",
+      "options": [
+        "Air Force",
+        "Marines",
+        "Navy",
+        "Army"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8467/8100862591_ab43cb4271_b.jpg",
+      "imageAttribution": "\"US Navy Divers, alongside the Joint POW/MIA Accounting Command, search for an unaccounted-for service member who went missing during World War II. [Image 3 of 4]\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What cartoon character did Christina Aguilera have tattooed on her lower abdomen?",
+      "options": [
+        "Bugs Bunny",
+        "Mickey Mouse",
+        "Flounder",
+        "Winnie-the-Pooh"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Earlypete.jpg",
+      "imageAttribution": "Walt Disney / Ub Iwerks / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What character did Dustin Hoffman play in the film ‘Little Big Man’?",
+      "options": [
+        "a drug-addict",
+        "a hustler and smuggler in New York",
+        "a white man raised by Indians",
+        "a priest who tries to convert Indians to Christianity"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4202/34045972234_fa95f96ab8_b.jpg",
+      "imageAttribution": "\"Page 50, image 3\" by Community Archives of Belleville & Hastings County is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What character did Keanu Reeves portray in The Matrix movie series?",
+      "options": [
+        "Agent Brown",
+        "Nathaniel Blake",
+        "Thomas Anderson",
+        "Agent Smith"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Paul_Thomas_Anderson_2007_crop.jpg",
+      "imageAttribution": "\"Paul Thomas Anderson 2007 crop\" by Jürgen Fauth (flickr user muckster) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What character does actor Eddie Murphy voice in the computer-animated Shrek movies?",
+      "options": [
+        "Pinocchio",
+        "Donkey",
+        "Shrek",
+        "Puss in Boots"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/81/218390185_5db6f899fc_b.jpg",
+      "imageAttribution": "\"funny donkey\" by gidibao is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What characters did John Wayne portray in the movies movies In Harms Way, Wings of Eagles, Hatari!?",
+      "options": [
+        "Capt. Rockwell Torrey; Spig Wead; Sean Mercer",
+        "Sean Mercer; Lt. John McQue; John Mercer",
+        "Capt. Nathan Brittles; G. W. McLintock; Sean Thornton",
+        "Spig Wead; Ethan Edwards; John Patrick Gilhooley"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What childrens show was Morgan Freeman on in the 1970s?",
+      "options": [
+        "Figure It Out",
+        "The Electric Company",
+        "Color Me A Rainbow",
+        "Mr. Rogers Neighborhood"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7421/12304851003_b41bb26765_b.jpg",
+      "imageAttribution": "\"1956 Electric Companies Advertisement Readers Digest March 1956\" by SenseiAlan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What city is the capital of Austria?",
+      "options": [
+        "Prague",
+        "Berlin",
+        "Vienna",
+        "Budapest"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7025/6412522009_d3e348deac_b.jpg",
+      "imageAttribution": "\"Vienna\" by luca.sartoni is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What close person did Greta Garbo lose in the beginning of her film career?",
+      "options": [
+        "Actor Einar Hanson",
+        "Her sister",
+        "Director Mauritz Stiller",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What college did actor Morris Chestnut attend?",
+      "options": [
+        "Howard University",
+        "CA State University",
+        "UCLA",
+        "Harvard University"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7109/13854742884_32f10b36b2_b.jpg",
+      "imageAttribution": "\"CA State University at Northridge\" by Clotee Pridgen Allochuku is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What condition did Demi Moore suffer from when she was a child?",
+      "options": [
+        "She had scoliosis.",
+        "She was cross-eyed.",
+        "All of these",
+        "She couldnt move her left hand."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1093/540994468_092d24b9f0_b.jpg",
+      "imageAttribution": "\"3D Giant Spider! (Victim's point-of-view)\" by jpctalbot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What country was Heath Ledger born in?",
+      "options": [
+        "Australia",
+        "New Zealand",
+        "England",
+        "Wales"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7209/6972467028_4aafefc903_b.jpg",
+      "imageAttribution": "\"Bodypainting Sydney Australia\" by humanstatuebodyart is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What cover song from Nirvanas album Bleach contains these lyrics: Would you believe me when I tell you You are the queen of my heart Please dont deceive me when I hurt you Just aint the way it seems?",
+      "options": [
+        "About a Girl",
+        "Rape Me",
+        "Love Buzz",
+        "Lithium"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2516/5702105393_d4f04c5403_b.jpg",
+      "imageAttribution": "\"Belfast City - Street Art ( Love Buzz)\" by infomatique is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What did Anthony Quinn study before he decided to go into acting?",
+      "options": [
+        "All of these",
+        "Costume design and stage decoration",
+        "Chemical engineering",
+        "Art and architecture"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2777/4287203900_5449dc4a35_b.jpg",
+      "imageAttribution": "\"Yale University's Art and Architecture Building\" by Lauren Manning is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What did Audrey Hepburn study at school along with the standard school curriculum?",
+      "options": [
+        "Violin",
+        "Acting",
+        "Pottery",
+        "Ballet"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1340/4729872856_78128dbbeb_b.jpg",
+      "imageAttribution": "\"Ballet bebe\" by Jilted Ballerina is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What did Bill Murray study while attending Regis University?",
+      "options": [
+        "Anthropology",
+        "Pre-Law",
+        "Art History",
+        "Pre-Med"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7174/6519357875_9bfe6aa2d1_b.jpg",
+      "imageAttribution": "\"Study materials for college, Periodic Table, Anatomy Physiology, pre-med, books, paper, homework, assignments, learning, lights, oranges, Wedgwood, Seattle, Washington, USA\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What did Coco Chanel learn to do while she was in the orphanage of the Roman Catholic monastery of Aubazine?",
+      "options": [
+        "Sewing",
+        "Singing",
+        "Hairstyling",
+        "Drawing"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/William-Adolphe_Bouguereau_%281825-1905%29_-_Sewing_%281898%29_Edit.jpg",
+      "imageAttribution": "William-Adolphe Bouguereau / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What did Flip Wilsons character Geraldine say when she was caught doing something wrong?",
+      "options": [
+        "That couldnt be me!",
+        "Well, dont just look at me!",
+        "The devil made me do it!",
+        "You betta be looking at me because Im  beautiful!"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Devil_In_Me_black_logo.jpg",
+      "imageAttribution": "Devil in Me / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What did Fred Astaires screen test report for RKO Pictures read according to him?",
+      "options": [
+        "Cant act.",
+        "Cant talk.",
+        "Cant dance.",
+        "Cant sing."
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Patti_Smith_performing_in_Finland%2C_2007.jpg",
+      "imageAttribution": "Beni Köhler from Finland (en:User:Skit ineb) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What did Naomi Campbell study at the Italia Conti Academy stage school?",
+      "options": [
+        "Acting",
+        "Pantomime",
+        "All of these",
+        "Ballet"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1340/4729872856_78128dbbeb_b.jpg",
+      "imageAttribution": "\"Ballet bebe\" by Jilted Ballerina is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What did Red Skelton often say often about his years in WWII?",
+      "options": [
+        "It drove me nuts.",
+        "Clem was duckin, while Willie was bobbin and weavin.",
+        "I was the only celebrity to go in a private and come out a private.",
+        "I once had General Bradley laughing so hard, he nearly rolled his Jeep."
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/The_Vienna_galleries_-_giving_a_brief_history_of_the_public_and_private_galleries_of_Vienna_%3B_with_a_critical_description_of_the_paintings_therein_contained_%28IA_viennagalleriesg00prey%29.pdf",
+      "imageAttribution": "Preyer, David C. (David Charles), 1861-1913 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What did Romeo say to Juliet when he put his arms around her according to Elvis song Fever?",
+      "options": [
+        "I was born to give you fever",
+        "Marry me, Julie",
+        "Darling, wont you say my name",
+        "Julie, baby, youre my flame"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What did Susan Sarandon announce she would do if John McCain were elected President of the United States?",
+      "options": [
+        "She would retire.",
+        "She would become a vegetarian.",
+        "She would move out of the country.",
+        "She would shave her head."
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What did Vanessa Williams parents write on her birth announcement, that turned out to be a prophesy?",
+      "options": [
+        "There goes a future Beauty Queen",
+        "A Miss America to be",
+        "Here she is: Miss America",
+        "This little girl will conquer the world one day"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4030/4662765140_11667abe7f_b.jpg",
+      "imageAttribution": "\"She's Holding on My Heart like a Hand Grenade\" by Alex Bellink is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What did WWF wrestler The Rock major in college?",
+      "options": [
+        "Criminology",
+        "Pre-med",
+        "Law",
+        "Psycology"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3304/3599204774_96f8446d0b_b.jpg",
+      "imageAttribution": "\"University of Cambridge Institute of Criminology\" by James Bowe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What did actor Michael Douglas say to Catherine Zeta-Jones when they met?",
+      "options": [
+        "Id like to father your children.",
+        "Ill make your dreams come true.",
+        "All of these",
+        "I want to spend my lifetime loving you."
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What did supermodel Naomi Campbell study in the Italia Conti Academy where she was accepted at the age of 10?",
+      "options": [
+        "Fashion design",
+        "Acting",
+        "Painting",
+        "Ballet"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1340/4729872856_78128dbbeb_b.jpg",
+      "imageAttribution": "\"Ballet bebe\" by Jilted Ballerina is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What disorder did Audrey Hepburn develop as a result of malnutrition during the German occupation of the Netherlands?",
+      "options": [
+        "All of these",
+        "Edema",
+        "Respiratory problems",
+        "Acute anemia"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What do Gene Autry, Kirk Douglas, Gregory Peck and Jimmy Stewart have in common?",
+      "options": [
+        "They all served on B-17s during World War II.",
+        "Their stars on Hollywoods Walk of Fame were stolen.",
+        "They all helped Ronald Reagans campaign for the Presidency.",
+        "They were speakers at Governor Schwarzeneggers inauguration."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Lights_of_New_York_Pressbook_%281928%29.pdf",
+      "imageAttribution": "Warner Brothers / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What do The Alamo, The Exorcist, and the classic TV series The Honeymooners have in common?",
+      "options": [
+        "Relatives Davy Crockett, William Friedkin and Audrey Meadows",
+        "Relatives Jason Patric, Jason Miller, Jackie Gleason",
+        "They all include characters named Ed Norton.",
+        "Relatives Billy Bob Thornton, Ellen Burstyn, Art Carney"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What do the following people have in common: Duke Ellington, Ira Gershwin, Vernon and Irene Castle, George M. Cohan, Celia Cruz, Miles Davis, Oscar Hammerstein, Lionel Hampton, W.C.Handy,  Coleman Hawkins, Victor Herbet, Milt Jackson, Illinois Jacquet, Canada Lee, Harold Nichols?",
+      "options": [
+        "They all were called at the McCarthy hearings.",
+        "They were all given the Presidential Medal of Freedom.",
+        "They are all in The Bronx, New York.",
+        "They all performed in the Kenndedy center in Washington, D.C."
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8567/28729391372_6f33f287f5_b.jpg",
+      "imageAttribution": "\"Yankees board train to Boston\" by MTAPhotos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What do the sons of Henry Kissinger, Gabriel Garcia Marquez and former New York Times executive editor Max Frankel have in common?",
+      "options": [
+        "They attended the same prep school in the suburbs of Washington, DC.",
+        "Their nicknames are all Stinky.",
+        "They were fraternity brothers in college.",
+        "Each of them works as a TV/film director or producer."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What does Antonio Banderas surname actually mean in Spanish?",
+      "options": [
+        "hats",
+        "flags",
+        "bandage",
+        "banana"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Antonio_Banderas.jpg",
+      "imageAttribution": "\"Antonio Banderas\" by David Shankbone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

@@ -1,0 +1,662 @@
+{
+  "id": "otq-geography-002",
+  "title": "Geography — Pack 2",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "When did Ireland join the European Union?",
+      "options": [
+        "1995",
+        "1973",
+        "1960",
+        "1986"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Attica Prison was the locale of a 1975 riot that resulted in 38 deaths.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "The country of Papua New Guinea gained its independence from this country in 1975.",
+      "options": [
+        "Mozambique",
+        "Australia",
+        "Indonesia",
+        "New Zealand"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7209/6972467028_4aafefc903_b.jpg",
+      "imageAttribution": "\"Bodypainting Sydney Australia\" by humanstatuebodyart is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What animal is depicted on Egypts national emblem, which is featured on the national flag of Egypt, adopted in 1984?",
+      "options": [
+        "Bear",
+        "Jackal",
+        "Eagle",
+        "Lion"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Kaiseradler_Aquila_heliaca_2_amk.jpg",
+      "imageAttribution": "user:AngMoKio / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "What city in Eastern Europe, often associated with the story of Dracula, is also famous for Revolution Square, which was the site of a 1989 revolt?",
+      "options": [
+        "Bucharest",
+        "Warsaw",
+        "Budapest",
+        "Prague"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3682/9901523484_df1f928065_b.jpg",
+      "imageAttribution": "\"Armenians from Bucharest\" by fusion-of-horizons is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which central European countrys all pre-1989 neighbors do not exist any more? The country is now bordered by 7 states.",
+      "options": [
+        "Austria",
+        "Poland",
+        "Hungary",
+        "Romania"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5552/14231860348_95d2994579_b.jpg",
+      "imageAttribution": "\"Gdynia - Poland\" by altotemi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "After World War II, this country was split into two states which were not reunited until 1990.",
+      "options": [
+        "France",
+        "Spain",
+        "Austria",
+        "Germany"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1355/1243968682_42adfa2a6c.jpg",
+      "imageAttribution": "\"Germany Lindau\" by Fr Antunes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Andean stratovolcano in Colombia erupted in 1993, killing 9 people.",
+      "options": [
+        "Galeras",
+        "Pasto",
+        "Nina",
+        "Paloma"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Volc%C3%A1n_Galeras_%28cropped%29.jpg",
+      "imageAttribution": "DSCN8766.JPG: Josecamilom\nderivative work: Crisneda2000 (talk) / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "Which country is the youngest independent state to be a member of the European Union? (It has been an independent country only since 1993.)",
+      "options": [
+        "Montenegro",
+        "Slovenia",
+        "Slovakia",
+        "Cyprus"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/512/31445866234_534a8f860e_b.jpg",
+      "imageAttribution": "\"Slovakia-03155 - Praying for USA\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Peace Treaty between Jordan and Israel was signed near Eilat. In what year did this happen?",
+      "options": [
+        "October, 2004",
+        "October,1968",
+        "October, 1975",
+        "October, 1994"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8213/8297619735_f1e1c510f8_b.jpg",
+      "imageAttribution": "\"Continental Airlines Boeing 737-200; N14239@EWR, October 1994/ AKL\" by Aero Icarus is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "A windspeed of 100 feet above the ground was observed in 1999 in what Oklahoma city?",
+      "options": [
+        "Lawton",
+        "Norman",
+        "Moore",
+        "Midwest City"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4917/32067599488_bddab3963e_b.jpg",
+      "imageAttribution": "\"henry moore landerneau\" by Annie HARADA is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Complete the lyrics of this 1999 hit single by the Vengaboys, referring to a Spanish island: Fly Me High .................Sky Whoah! Were Going To ............ Whoah! Back To The Island Whoah! Were Going To .......... Whoah! In The Mediterranean Sea Whoah! Were Gonna Have A Party",
+      "options": [
+        "Ibiza",
+        "Majorca",
+        "Formentera",
+        "Cabrera"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3100/2663963982_146c41bd56_b.jpg",
+      "imageAttribution": "\"Ibiza Spain\" by Philip Larson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which Muslim country was recognized as a candidate for accession in the EU on December 12th, 1999 at the Helsinki summit of the European Council?",
+      "options": [
+        "Israel",
+        "Morocco",
+        "Syria",
+        "Turkey"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2924/14253434103_abe3a44f8d_b.jpg",
+      "imageAttribution": "\"What's in My Bag? Two weeks in Turkey\" by brewbooks is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to the 2000 Census, what is the approximate population of The Bronx, New York?",
+      "options": [
+        "530,000",
+        "1.3 million",
+        "930,000",
+        "130,000"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5264/5557821892_2e54f07ba5_b.jpg",
+      "imageAttribution": "\"Contiguous United States, Census 2010\" by Eric Fischer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 2000, microbes were found at the South Pole.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "President George W. Bush was inaugurated on January 20, 2000.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "On April 11, 2002, Al-Qaeda carried out a terrorist attack near a synagogue on which Tunisian island?",
+      "options": [
+        "Djerba",
+        "Yalikavak",
+        "Salih Ada",
+        "Kargi Adasi"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3118/2595313176_ec14064513_b.jpg",
+      "imageAttribution": "\"Djerba 2008\" by alex and mac is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This western half of this island is part of Indonesia, while the eastern half is a nation which gained independence in 2002, following hundreds of years of European colonialism and 25 years of Indonesian occupation.",
+      "options": [
+        "Borneo",
+        "Sumatra",
+        "Timor",
+        "Celebes"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Timor_island2.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "When did the euro become the official currency of the Eurozone?",
+      "options": [
+        "1999",
+        "1994",
+        "2002",
+        "2004"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which Indonesian island was in the news in 2003 when the remains of an extinct variety of small hominids (popularly referred to as Hobbits), measuring about 3 feet in height, were found there?",
+      "options": [
+        "Sumatra",
+        "New Guinea",
+        "Timor",
+        "Flores"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Flores%2C_Guatemala_-_Calle.jpg",
+      "imageAttribution": "Gary Todd / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "In May 2004 the European Union accepted 10 new countries. Which of them was first to adopt the Euro as its national currency?",
+      "options": [
+        "Slovenia",
+        "Poland",
+        "Slovakia",
+        "Estonia"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4608/40511359191_058cb12eee_b.jpg",
+      "imageAttribution": "\"Ljubljana, Slovenia\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Is it true that Yasseir Arafat became chairman of the Palestinian Liberation Organization in 2004?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "North Carolina has been well represented on the American Idol TV series Which contestant from the state became Americas Idol in 2004?",
+      "options": [
+        "Fantasia Barrino",
+        "Kerrier Ann Pickler",
+        "Clay Aiken",
+        "Taylor Hicks"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Fantasia_Barrino.jpg",
+      "imageAttribution": "Jyle Dupuis from Canada / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Slovakia and Slovenia joined the European Union on the same day (May 1, 2004). Which of them was first to accept the euro currency?",
+      "options": [
+        "None of them has accepted the EURO currency.",
+        "Both did on the day of their accession to the EU.",
+        "Slovakia",
+        "Slovenia"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4608/40511359191_058cb12eee_b.jpg",
+      "imageAttribution": "\"Ljubljana, Slovenia\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The 6th European Union enlargement took place on May 1 2004. How many countries were admitted then?",
+      "options": [
+        "8",
+        "12",
+        "10",
+        "14"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the population of Eilat according to the Israel Central Bureau of Statistics end of 2004 census?",
+      "options": [
+        "45,800",
+        "179,400",
+        "79,200",
+        "129,700"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which former British colony joined the European Union in 2004?",
+      "options": [
+        "Gibraltar",
+        "Ireland",
+        "Syria",
+        "Malta"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Esponja_%28Scalarispongia_scalaris%29%2C_%C4%8Airkewwa%2C_Malta%2C_Malta%2C_2021-08-24%2C_DD_31.jpg",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "How many new species of animals and plants were discovered on Borneo between July 2005 and September 2006?",
+      "options": [
+        "None",
+        "121",
+        "3",
+        "52"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "The people of which country watched the most TV per week in 2005?",
+      "options": [
+        "Thailand",
+        "The Philippines",
+        "The USA",
+        "Egypt"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Trees_rising_out_of_Cheow_Lan_Lake%2C_blue_sky%2C_eternal_summer_in_Surat_Thani_edited.jpg",
+      "imageAttribution": "Original:  Vyacheslav Argenberg\nDerivative work:  The Cosmonaut / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Which country held the record for the highest birth rate in the 2005 world statistics?",
+      "options": [
+        "Niger",
+        "Uganda",
+        "Mali",
+        "Vatican City"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1090/564228100_44236883a7_b.jpg",
+      "imageAttribution": "\"Niger portrait femme woman Africa\" by etrenard is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to the United States Census Bureau in 2006, China was the most populated country in the world.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "Between the 1980s and 2006 Borneo lost approximately 45 % of its rain forests due to logging.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the country of Papua New Guinea, how many children does the average woman give birth to during her lifetime according to 2006 estimates?",
+      "options": [
+        "1.2",
+        "2.8",
+        "4.6",
+        "3.9"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "This is the worlds smallest independent state with a population in 2007 of approximately 821.",
+      "options": [
+        "Vatican City",
+        "Monaco",
+        "San Marino",
+        "Tuvalu"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Vatican_City_map_EN.png",
+      "imageAttribution": "Thoroe / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "According to one theory, the name of this US state comes from the French word for hurricane.",
+      "options": [
+        "Arizona",
+        "Oregon",
+        "Colorado",
+        "Vermont"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1918/45037659032_0a80d52498_b.jpg",
+      "imageAttribution": "\"Fall color at Olallie Creek, Oregon\" by Bonnie Moreland (free images) is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "According to some medieval texts, the name of Norway originated from the name of which of the following?",
+      "options": [
+        "A mountain",
+        "The name of a king",
+        "The name of a river",
+        "An animal"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Martin_Luther_King_Jr._is_welcomed_with_a_kiss_from_his_wife%2C_Coretta_Scott_King%2C_after_leaving_court_in_Montgomery%2C_AL%2C_on_March_22%2C_1956.jpg",
+      "imageAttribution": "Gene Herrick / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "According to the Shinsengumi rules, if the leader of a unit is mortally wounded in a fight, what should the rest of the group do?",
+      "options": [
+        "Run away",
+        "Take the body and run away",
+        "Commit Seppuku",
+        "All members of the unit must fight and die on the spot."
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "According to the legend, which of these is a part of the Three Fortunate Concealments that protect Britain from any danger coming from the sea?",
+      "options": [
+        "The head of Bran the Blessed",
+        "Stone of Destiny",
+        "The Dragons",
+        "The bones of Gwerthefyr the Blessed"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Catalogue_of_the_library_of_the_Peabody_Institute_of_the_city_of_Baltimore_.._%28IA_cu31924105350262%29.pdf",
+      "imageAttribution": "Johns Hopkins University. Peabody Institute. Library / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Addis Ababa is the capital of what country?",
+      "options": [
+        "Samoa",
+        "Paraguay",
+        "Ghana",
+        "Ethiopia"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7147/6492198175_742ce8273f_b.jpg",
+      "imageAttribution": "\"Boys near Bahir Dar, Ethiopia\" by Rod Waddington is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Al Nakheel Properties, one of the leading real estate developers in Dubai and creator of the worldwide famous Palm Islands, is also the initiator of another grand project of artificial islands, which resembles the shape of what?",
+      "options": [
+        "A seashell",
+        "The globe",
+        "A human face",
+        "A dolphin"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2291/2084267816_7a256a8258_b.jpg",
+      "imageAttribution": "\"Globes\" by babylon_angel is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Alaska used to be part of Russia.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "Albuquerque is the largest city of which U.S. state?",
+      "options": [
+        "Ohio",
+        "Kansas",
+        "Oklahoma",
+        "New Mexico"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/108/282872818_c34af93dd0_b.jpg",
+      "imageAttribution": "\"New Mexico Desert\" by a4gpa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "All but three European Union official languages are from the Indo-European family. They are Finnish, Estonian and which other language?",
+      "options": [
+        "Greek",
+        "Hungarian",
+        "Polsih",
+        "Bulgarian"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/632/31703086653_b6f146891b_b.jpg",
+      "imageAttribution": "\"Hungary-02112 - Hungarian Parliament\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "All of these countries and commonwealth territories have a high divorce rate except one.",
+      "options": [
+        "Puerto Rico",
+        "Russia",
+        "Sri Lanka",
+        "Qatar"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Sri_Lankan_elephant_%28Elephas_maximus_maximus%29_female_and_young_6.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "All these entities are located around the Black Sea except for one. Name the exception.",
+      "options": [
+        "Ural mountains",
+        "Balkan peninsula",
+        "Caucasus mountains",
+        "Anatolia"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ural_Mountains_Map.gif",
+      "imageAttribution": "\"Ural Mountains Map\" by Map made by User:Nordelch with help of www.aquarius.geomar.de is licensed under CC BY 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.5/. (BY)"
+    },
+    {
+      "question": "Although the Amazon river is generally regarded as the second-longest in the world, it is the river with greatest total flow, carrying more than the Mississippi, Nile, and Yangtze rivers combined.  It ends in the Atlantic Ocean, but it is believed to begin its long journey from this mountain peak.",
+      "options": [
+        "Nevado Mismi",
+        "Misti",
+        "Cotopaxi",
+        "Mount Chimborazo"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Nevado_Mismi%2C_the_source_of_the_Amazon%2C_Andes_of_Peru%2C_South_America..jpg",
+      "imageAttribution": "\"Nevado Mismi, the source of the Amazon, Andes of Peru, South America.\" by Dean Jacobs is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Amelia Earhart, the first woman to fly solo across the Atlantic, was born in what city and state?",
+      "options": [
+        "Omaha, Nebraska",
+        "Louisville, Kentucky",
+        "New York City, New York",
+        "Atchison, Kansas"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/48/137052859_1ad39b5489.jpg",
+      "imageAttribution": "\"Amelia Earhart Home - Atchison, Kansas\" by frank thompson photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "American politician John McCain was incarcerated at the infamous Hoa Loa Prison, ironically called Hanoi Hilton.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "And where is the lowest point in the USA, North America, and western hemisphere? I need the state and national park name.",
+      "options": [
+        "Maine, Acadia NP",
+        "California, Death Valley NP",
+        "Arizona, Grand Canyon NP",
+        "Wyoming, Yellowstone NP"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Approximately what percentage of the population of the country of Papua New Guinea lives in rural areas?",
+      "options": [
+        "50%",
+        "34%",
+        "97%",
+        "86%"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Papua_New_Guinea_%28orthographic_projection%29.svg",
+      "imageAttribution": "\"Papua New Guinea (orthographic projection)\" by Zuanzuanfuwa is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Geography",
+  "theme": "Geography"
+}

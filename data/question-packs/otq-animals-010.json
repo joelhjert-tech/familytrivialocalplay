@@ -1,0 +1,596 @@
+{
+  "id": "otq-animals-010",
+  "title": "Animals — Pack 10",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "Nutria meat is lean and low in what?",
+      "options": [
+        "Iron",
+        "Sodium",
+        "Cholesterol",
+        "Fiber"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Sample_of_Cholesterol.jpg",
+      "imageAttribution": "LHcheM / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Nutrias belong to the rodent family.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Octopi live alone all their lives except when mating.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Octopuses are known to kill sharks.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Octopuses can live in fresh water.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Octopuses can not be kept as pets.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Octopuses have excellent vision. Which of the following statements about an octopuss vision is NOT true?",
+      "options": [
+        "They can see well at night.",
+        "They can see in depth.",
+        "They can make out size and shape very well.",
+        "They can see in color."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8316/8004844099_cfeae3b730_b.jpg",
+      "imageAttribution": "\"I've bottled my third batch of mead. I put it in clear bottles this time so you can see its color.\" by colmmcsky is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Of all mammals, giraffes require the least amount of which of the following?",
+      "options": [
+        "Vitamins",
+        "Food",
+        "Water",
+        "Sleep"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Sleeping%2C_homeless_children_-_Jacob_Riis.jpg",
+      "imageAttribution": "Jacob Riis (1849-1914) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Of all the gliding animals, which one is the one best glider?",
+      "options": [
+        "Sifaka",
+        "Flying lemurs",
+        "All of these",
+        "Flying squirrels"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Philippine_Flying_Lemur_area.png",
+      "imageAttribution": "\"Philippine Flying Lemur area\" by Chermundy is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "On what continent can aardvarks be found?",
+      "options": [
+        "Africa",
+        "Asia",
+        "South America",
+        "Australia"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5515/10677199886_146792d40f_b.jpg",
+      "imageAttribution": "\"Satellite Captures Eclipse Passing Over Africa\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "On which continent can you find the turltle-dove during most of the year?",
+      "options": [
+        "Australia",
+        "Antarctica",
+        "South America",
+        "Europe"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Deforestation_central_Europe_-_Rodungen_Mitteleuropa.jpg",
+      "imageAttribution": "Alexander Gerst / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "On which of these continents can you find the Salt Water Crocodile?",
+      "options": [
+        "Africa",
+        "South America",
+        "Australia",
+        "North America"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7209/6972467028_4aafefc903_b.jpg",
+      "imageAttribution": "\"Bodypainting Sydney Australia\" by humanstatuebodyart is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Once the dingo was introduced to Australia, the Thylacine population decreased steadily until the only viable populations were on the Island of Tasmania.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "One of the biggest threats to earthworm survival in the UK is the New Zealand Roundworm which feeds on earthworms.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "One of the following snakes does not belong to the Viperidae family.",
+      "options": [
+        "Horned adder",
+        "Grass snake",
+        "Viper",
+        "Asp"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/The_Grass_Snake_-_Natrix_natrix.jpg",
+      "imageAttribution": "Darius Bauzys / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "One of these is not a true breed of cat. Which one?",
+      "options": [
+        "Pixie-bob",
+        "Maine coon",
+        "Ragdoll",
+        "French Twist"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/46804265695_da573f4b55_b.jpg",
+      "imageAttribution": "\"the french twist\" by wrapped4good is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "One of these is not a true breed of chicken. Which one?",
+      "options": [
+        "Hamburg",
+        "Plymouth Rock",
+        "Leghorn",
+        "Red-tailed"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/89/233050982_d4ba40703f_b.jpg",
+      "imageAttribution": "\"Red Tail Hawk Release at Jackson Bottom Wetlands Preserve\" by born1945 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Only female elephants were used in battle, because male elephants were too difficult to tame and train.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Only sea turtles do not care for their young.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Out of 200 vampire bats, approximately how many have rabies?",
+      "options": [
+        "5",
+        "25",
+        "10",
+        "1"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Over 600 Clydesdale horses are registered every year in the United States.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Pandas are known to roar.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Pandas do not hibernate.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Pandas live and travel together.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Pandas live in the mountains in the Sichuan, Shaanxi, and Gansu provinces in this country.",
+      "options": [
+        "Mongolia",
+        "Thailand",
+        "China",
+        "Korea"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3275/2930064710_9b521bc06d.jpg",
+      "imageAttribution": "\"China - Great Wall\" by iNathan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Pandas spend 10-16 hours a day eating, the rest of the time they are usually resting. When are pandas most active?",
+      "options": [
+        "at dusk and at dawn",
+        "between 10am and 2pm",
+        "between 2p and 10pm",
+        "only at night"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/When_Johnny_Comes_Marching_Home%2C_1898.oga",
+      "imageAttribution": "Singer:John TerrellRecord Producer:Emile BerlinerComposers:Louis Lambert &amp; Patrick Gilmore / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Pangolins have no teeth.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Parrots are considered the most intelligent birds on the planet along with these birds.",
+      "options": [
+        "Ravens",
+        "All of these",
+        "Jays",
+        "Crows"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Parthenogenesis (from Greek - virgin creation), an asexual way of reproduction without the need of fertilization, occurs naturally in these animals.",
+      "options": [
+        "All of these",
+        "Birds",
+        "Reptiles",
+        "Fish"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Penguins secrete salt from their nostrils.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Periplaneta americana, Blattella germanica and Gromphadorhina portentosa are all species of this insect.",
+      "options": [
+        "House fly",
+        "Cockroach",
+        "Stick Insect",
+        "Butterfly"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Blatta_orientalis_-_Wilhelma_01.jpg",
+      "imageAttribution": "H. Zell / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Pigeon and dove fossils are regularly found giving us a lot of information on pigeon evolution?",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Pigeons are master nest builders.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Pigeons are only one of seven species to pass the mirror test, which tests if animals recognize their own reflected image.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Pigeons were so valuable in wartime that some won medals for their service.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Platypuses are venomous.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Platypuses use this method to detect their prey.",
+      "options": [
+        "They rely on their well-developed sense of smell.",
+        "Platypuses rely mainly on their hearing.",
+        "They use electrolocation.",
+        "They rely on their exceptional eyesight."
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Scene_analysis_in_electroreception.jpg",
+      "imageAttribution": "\"Scene analysis in electroreception\" by Michael S. Lewicki, Bruno A. Olshausen, Annemarie Surlykke and Cynthia F. Moss is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "Polar bears are among penguins’ most dangerous natural enemies.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Pound for pound, humans are not the strongest animals. What is considered the strongest species, pound for pound?",
+      "options": [
+        "The Hercules beetle",
+        "The leaf-cutting ant",
+        "The red ant",
+        "The atlas roach"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Hercules_beetle_%28Dynastes_hercules%29_-_24_July_2010.jpg",
+      "imageAttribution": "\"Hercules beetle (Dynastes hercules) - 24 July 2010\" by Novita Estiti from Tokyo, Japan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "President Fords dog was named Freedom.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Pterodactyls were large flying dinosaurs.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Qantas, Australias largest airline company, has what Australian animal on its red-and-white logo?",
+      "options": [
+        "Koala",
+        "Kangaroo",
+        "Emu",
+        "Tasmanian devil"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/32/58684954_d2080f3621_b.jpg",
+      "imageAttribution": "\"Kangaroo fight\" by Pascal Vuylsteker is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Rabbits vomit often to get rid of whatever their stomach is unable to digest.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Raccoons are omnivorous animals but they have a preference for this type of food.",
+      "options": [
+        "Invertebrates",
+        "Birds",
+        "Fruits and nuts",
+        "Fish"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5611/14936431533_00f96a0b50_b.jpg",
+      "imageAttribution": "\"Fruit and nuts...\" by Orchids love rainwater is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Raccoons are usually nocturnal animals, and they are famous for dousing their food before eating it. This is actually an activity that imitates foraging for food at shores. What is the term for such an activity?",
+      "options": [
+        "Vacuum activity",
+        "Vain activity",
+        "All of these",
+        "False activity"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/BepiColombo_MPO_being_placed_in_Phenix_thermal_vacuum_test_facility_ESA287633.jpg",
+      "imageAttribution": "European Space Agency / Wikimedia Commons (CC BY-SA 3.0 igo)"
+    },
+    {
+      "question": "Rays and Skates are types of sharks.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Red-tailed Hawks are hunted in the USA because of their frequent attacks on domestic animals.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Reindeer are strict herbivores (vegetarians).",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Representatives of three of these species produce venom of their own. Which is the odd species?",
+      "options": [
+        "Lizards",
+        "Scorpions",
+        "Frogs",
+        "Mosquitos"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Winsor_McCay_%281912%29_How_a_Mosquito_Operates.webm",
+      "imageAttribution": "Winsor McCay / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Rescue remedy is a combination of Rock Rose, Star of Bethlehem, Impatiens, Cherry Plum and Clematis essences.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

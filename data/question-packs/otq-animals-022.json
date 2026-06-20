@@ -1,0 +1,708 @@
+{
+  "id": "otq-animals-022",
+  "title": "Animals — Pack 22",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "What maximum height at the withers can Chihuahuas reach?",
+      "options": [
+        "24 inches (60 cm)",
+        "15 inches (38 cm)",
+        "12 inches (30 cm)",
+        "9 inches (22 cm)"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1044/1021281747_b72e9f48ef_b.jpg",
+      "imageAttribution": "\"Chihuahua puppy\" by Jose Antonio Tovar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What method of defense do giraffes most often employ against predator attacks?",
+      "options": [
+        "None of these",
+        "Kicking",
+        "They use their horns",
+        "Standing still"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Comets_Kick_up_Dust_in_Helix_Nebula_%28PIA09178%29.jpg",
+      "imageAttribution": "NASA/JPL-Caltech/Univ. of Ariz. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What name is commonly used to refer to the guinea pig?",
+      "options": [
+        "Netty",
+        "Poppy",
+        "Willy",
+        "Cavy"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Peruvian_cavy.jpg",
+      "imageAttribution": "\"Peruvian cavy\" by Christine from Washington State, USA is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What name is commonly used when referring to the bat species Vampyrum spectrum, also known as False Vampire Bat?",
+      "options": [
+        "Phantom Bat",
+        "Spectral Bat",
+        "All of these",
+        "Ghostly Bat"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2129/2169895974_a1ba87e59b_b.jpg",
+      "imageAttribution": "\"Spectral bat\" by Ryan Somma is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What name is used for the enigmatic bovid mammal Kting Voar, which is believed to populate Cambodia and Vietnam in Asia?",
+      "options": [
+        "Snake-eating Cow",
+        "Lizard-eating Goat",
+        "All of these",
+        "Frog-chewing Sheep"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Kting_Voar_at_Otres.jpg",
+      "imageAttribution": "Stekirr / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What name is used for the social groups that chinchillas form when living in the wild?",
+      "options": [
+        "Schools",
+        "Herds",
+        "Flocks",
+        "Troops"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/193_Herd_of_Reindeers_running_in_Southern_Iceland_Photo_by_Giles_Laurent.jpg",
+      "imageAttribution": "Giles Laurent / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What name is used to refer to the scorpion species also known as Omdurman scorpion, and Israeli desert scorpion?",
+      "options": [
+        "Bonebreaker",
+        "Windchaser",
+        "Deathstalker",
+        "Nightkiller"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4058/4319719736_e405752cb0_b.jpg",
+      "imageAttribution": "\"Warcraft - Deathstalker Leanna. VTda.info\" by vtdainfo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What notable feature does the Fennec Fox possess, that makes it easily recognizable?",
+      "options": [
+        "It has no tail",
+        "Bluish fur",
+        "Very large ears",
+        "Red eyes"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://iiif.wellcomecollection.org/image/V0048595ER.jpg/full/512,/0/default.jpg",
+      "imageAttribution": "\"A young Masai tribesman, wearing a very large earring. Photograph, ca.1900.\" is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "What notable feature does the Gentoo Penguin possess which makes it easily recognizable?",
+      "options": [
+        "A white stripe on the top of its head",
+        "A longer blue tail",
+        "A red crest on its head",
+        "A yellow spot on its abdomen"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/A_history_of_the_United_States_of_America%2C_its_people%2C_and_its_institutions_%28IA_historyofuniteds08morr%29.pdf",
+      "imageAttribution": "Morris, Charles, 1833-1922 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What of these members of the bear family is the largest?",
+      "options": [
+        "Black bear",
+        "Panda",
+        "Grizzly bear",
+        "Polar bear"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8361/8316390382_a363bdd40c_b.jpg",
+      "imageAttribution": "\"Polar Bear\" by Noveltyy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What order of trilobite was the only one to survive the Devonian mass extinction?",
+      "options": [
+        "Proetida",
+        "None of these",
+        "Phacopida",
+        "Lichida"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Latest_trilobites_Proetida.png",
+      "imageAttribution": "\"Latest trilobites Proetida\" by Antonov is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What organs do cockroaches use for the purpose of respiration?",
+      "options": [
+        "All of these",
+        "Gills",
+        "Lungs",
+        "Tracheae"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3552/3381351420_33e9168602.jpg",
+      "imageAttribution": "\"Human Heart and Lungs with Trachea and Aorta, Wax Model, Natural History Museum, Vienna , Austria\" by moonjazz is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What other common name is used for a mudpuppy?",
+      "options": [
+        "Water Canine",
+        "Waterdog",
+        "Mud Dog",
+        "Salamander"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Neuse_River_Waterdog_%282351528627%29.jpg",
+      "imageAttribution": "\"File:Neuse River Waterdog (2351528627).jpg\" by Ryan Somma is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0. (BY-SA)"
+    },
+    {
+      "question": "What other common name is used for the Kittis Hog-nosed Bat, the smallest bat species in the world?",
+      "options": [
+        "Wasp bat",
+        "Hummingbird bat",
+        "Bumblebee bat",
+        "Ladybug bat"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/395647449/original.jpeg",
+      "imageAttribution": "\"bumblebee bat, hog-nosed bat, kitti's hog-nosed bat\" by James Eaton is marked with CC0 1.0. To view the terms, visit http://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What other common name is used for the New Caledonian bumpy gecko, a reptile found only on the southern end of the island of New Caledonia?",
+      "options": [
+        "All of these",
+        "Gargoyle gecko",
+        "Devil gecko",
+        "Horny gecko"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3940/33998468435_00fb11ceff_b.jpg",
+      "imageAttribution": "\"_MG_9886 (Gargoyle Gecko)\" by GaryWells06 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What other interesting name is used commonly to refer to the Purple frog, an amphibian endemic to the Western Ghats in India?",
+      "options": [
+        "Pignose Frog",
+        "Chicken frog",
+        "All of these",
+        "Mole frog"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Nasikabatrachus_sahyadrensis.jpg",
+      "imageAttribution": "Original uploader was Karthickbala at ta.wikipedia / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What other name is commonly used for the Japanese Macaque, a monkey native to Japan?",
+      "options": [
+        "Snow Monkey",
+        "All of these",
+        "Whistling Monkey",
+        "Storm Monkey"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Kopfstudie_eines_Japanmakaken_%28Macaca_fuscata%29_im_Jigokudani_Yaen_K%C5%8Den%2C_Japan.jpg",
+      "imageAttribution": "Frank Schulenburg / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What part of their body do the insects from order Archaeognatha use to spring up into the air?",
+      "options": [
+        "Antennae",
+        "Front legs",
+        "Hind legs",
+        "Tail"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2/3894005_2f3e64fa6f_b.jpg",
+      "imageAttribution": "\"question mark tail - cupcake cat\" by bnilsen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What phylum do jellyfish belong to?",
+      "options": [
+        "Arthropoda",
+        "Chordata",
+        "Cnidaria",
+        "Mollusca"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Aurelia_aurita_%28Cnidaria%29_Luc_Viatour_icon.png",
+      "imageAttribution": "\"Aurelia aurita (Cnidaria) Luc Viatour icon\" by This image was improved or created by the Wikigraphists of the Graphic Lab (fr). You can propose images to clean up, improve, create or translate as well. is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What physical feature does the lemur Aye-aye share with rodents, leading to its original classification in order Rodentia?",
+      "options": [
+        "Very large incisors",
+        "Inability to vomit",
+        "All of these",
+        "Similarities in the digestive system"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/The_superior_incisors_and_canine_teeth_of_sheep_%28IA_cu31924021955335%29.pdf",
+      "imageAttribution": "Mayo, Florence / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What plant is poisonous for guinea pigs and should never be offered to them?",
+      "options": [
+        "All of these",
+        "All plants growing from a bulb",
+        "Bracken",
+        "Wild celery"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What rodent, closely related to the chinchilla and guinea pig, is also known as the Brush-Tailed Rat and is native to Chile?",
+      "options": [
+        "Gerbil",
+        "Degu",
+        "White-tailed Antelope Squirrel",
+        "Prairie dog"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Degu_eating_a_piece_of_dried_banana.jpg",
+      "imageAttribution": "Pierre Camateros / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What sense helps kiwis find food in the dark?",
+      "options": [
+        "All of these",
+        "Sense of smell",
+        "Eyesight",
+        "Hearing"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Time_to_smell_-_a_cascade_model_of_human_olfactory_perception_based_on_response-time_%28RT%29_measurement.pdf",
+      "imageAttribution": "Jonas K. Olofsson / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What sense of the Malayan Tapir, also called Asian Tapir, is underdeveloped?",
+      "options": [
+        "Eyesight",
+        "Hearing",
+        "Smell",
+        "Touch"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4108/4996388484_262e39e8ec_m.jpg",
+      "imageAttribution": "\"Larci's keen eyesight never misses a thing\" by magdalena_b is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What should a person do to escape the attack of a wombat in the wild?",
+      "options": [
+        "Climb a tree",
+        "Run",
+        "Play dead",
+        "Jump in a river"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6146/5942667619_29cc5a380c_b.jpg",
+      "imageAttribution": "\"Children climbing a tree in the Dadaab refugee camp, north-east Kenya\" by DFID - UK Department for International Development is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What statement is true about elephants mammary glands?",
+      "options": [
+        "They have two pairs of mammary glands.",
+        "None of these",
+        "They have one pair of mammary glands.",
+        "They have only one mammary gland."
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "What status does the bat have in Chinese folklore and tradition?",
+      "options": [
+        "It is believed to be an incarnated spirit.",
+        "It is a symbol of happiness and longevity.",
+        "It is considered a bad omen.",
+        "It is considered simply a pest."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4139/4937746467_dcbc5870f6_b.jpg",
+      "imageAttribution": "\"if you would be happy for a lifetime.....\" by jenny downing is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What term is commonly used to denote a group of foxes?",
+      "options": [
+        "Earth",
+        "Troop",
+        "All of these",
+        "Skulk"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What term is commonly used to refer to the young of the guinea pig?",
+      "options": [
+        "Pups",
+        "Kits",
+        "Calves",
+        "Piglets"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7670/17108051289_9380026be7_b.jpg",
+      "imageAttribution": "\"pups-in-log_stephenson_usfws\" by Oregon Department of Fish & Wildlife is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What term is mainly used in literature to refer to a group of crows?",
+      "options": [
+        "A mug",
+        "A plunder",
+        "A gaggle",
+        "A murder"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7007/6838036701_aff23649fb_b.jpg",
+      "imageAttribution": "\"One Crow Left of a Murder (#9217)\" by mark sebastian is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What term is used for the behavior exhibited by male giraffes that are engaged in a fight?",
+      "options": [
+        "Hoofing",
+        "Tailing",
+        "Necking",
+        "Horning"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/919/41677386500_4195feaf3c_b.jpg",
+      "imageAttribution": "\"The neck\" by elements_of_this_world is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What term is used the denote the terrestrial stage of the development of the young newt?",
+      "options": [
+        "Eft",
+        "Imago",
+        "Elf",
+        "Larva"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7576/15768285737_06acba21b7_b.jpg",
+      "imageAttribution": "\"Goddard Monitors Orions EFT-1 Test Flight\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What term is used to refer to the infant koala, as well as to any other baby marsupial?",
+      "options": [
+        "Jerry",
+        "Joey",
+        "Jimmy",
+        "Jelly"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/JoeHarrisBrooklyn.jpg",
+      "imageAttribution": "Erik Drost / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What term is used to refer to the young of the kangaroo?",
+      "options": [
+        "Joey",
+        "Mary",
+        "Jack",
+        "Wally"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/JoeHarrisBrooklyn.jpg",
+      "imageAttribution": "Erik Drost / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What term refers to the animal that is the result of crossbreeding between a male coyote and a female dog?",
+      "options": [
+        "All of these",
+        "Coypup",
+        "Coydog",
+        "Dogote"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1678/23962794860_bcb4af08fd.jpg",
+      "imageAttribution": "\"EK000092\" by Hunter-Desportes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What time of day does the tiger shark usually hunt?",
+      "options": [
+        "They hunt at different times throughout the day",
+        "Early morning",
+        "Nighttime",
+        "Mid morning"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Esztergom_by_night_01_-_Simor_J%C3%A1nos_utca.jpg",
+      "imageAttribution": "Pudelek / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What time of year do nutrias breed?",
+      "options": [
+        "In the winter months",
+        "All year round",
+        "In the Fall",
+        "In the spring"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2323/2159002009_e8289edea2_b.jpg",
+      "imageAttribution": "\"If only it were summer all year round!\" by edbrambley is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What two continents did Smilodon inhabit?",
+      "options": [
+        "North and South America",
+        "Europe and Asia",
+        "Europe and Africa",
+        "Asia and Africa"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3484/3459618353_c58896df04_b.jpg",
+      "imageAttribution": "\"Brochures, From North to South America\" by Criterion is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of Indian animals are included in the so-called Big Four selection?",
+      "options": [
+        "Poisonous snakes",
+        "Largest insects",
+        "Most dangerous animals",
+        "Largest land animals"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48574378477_fc4e7ffbff_b.jpg",
+      "imageAttribution": "\"Close-up of a poisonous snake\" by Ivan Radic is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of animal is a lamprey?",
+      "options": [
+        "worm",
+        "fish",
+        "insect",
+        "amphibian"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Oweston_sting_fish_for_sale_at_Tsukiji_Fishmarket%2C_Tokyo-30.jpg",
+      "imageAttribution": "MichaelMaggs / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What type of animal is a mudpuppy?",
+      "options": [
+        "skink",
+        "eel",
+        "fish",
+        "salamander"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2906/13432757184_43914558d8_b.jpg",
+      "imageAttribution": "\"Photo of the Week - Cheat Mountain Salamander (WV)\" by U. S. Fish and Wildlife Service - Northeast Region is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What type of animal is the Gold tegu, found in South America?",
+      "options": [
+        "Reptile",
+        "Insect",
+        "Deer",
+        "Primate"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7335/15844883993_7c1b49b9ae_b.jpg",
+      "imageAttribution": "\"World's Oldest Reptile\" by D-Stanley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of animal is the Indian Flying-fox, found in India, Bangladesh, China, and other parts of Asia?",
+      "options": [
+        "Bat",
+        "Fox",
+        "Squirrel",
+        "Primate"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8384/8577351615_574b32b26b_b.jpg",
+      "imageAttribution": "\"Measuring Big Brown Bat\" by U. S. Fish and Wildlife Service - Northeast Region is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What type of animal is the cockroach when classified according to the peak of its activeness?",
+      "options": [
+        "Diurnal",
+        "None of these",
+        "Nocturnal",
+        "Crepuscular"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4038/4250392708_102a223341_b.jpg",
+      "imageAttribution": "\"Nocturnal Lines\" by Ian Sane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of animal is the cottonmouth?",
+      "options": [
+        "Mouse",
+        "Snake",
+        "Bat",
+        "Lizard"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/22/32689486_9c0666ca67_b.jpg",
+      "imageAttribution": "\"Robo-snakes\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of animal is the dik-dik, indigenous to Africa?",
+      "options": [
+        "Cricket",
+        "Wild cat",
+        "Rodent",
+        "Antelope"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49401065163_365f04ee0d_b.jpg",
+      "imageAttribution": "\"White-tailed antelope squirrel\" by Monkeystyle3000 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of animal is the serval?",
+      "options": [
+        "Canine",
+        "Ungulate",
+        "Reptile",
+        "Feline"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1645/23653476090_d785e0afcb_b.jpg",
+      "imageAttribution": "\"I...must...get...inside...this...box. Feline Obsession.\" by andymiccone is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What type of animal is the smallest vertebrate?",
+      "options": [
+        "Mammals",
+        "Reptiles",
+        "Amphibians",
+        "Fish"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Oweston_sting_fish_for_sale_at_Tsukiji_Fishmarket%2C_Tokyo-30.jpg",
+      "imageAttribution": "MichaelMaggs / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What type of behavior is characteristic of scorpion species?",
+      "options": [
+        "Photophobic behavior",
+        "Hydrophobic behavior",
+        "All of these",
+        "Phonophobic behavior"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Unravelling_the_origins_of_boldness_behaviour_-_a_common_garden_experiment_with_cavefish_%28Barbatula_barbatula%29.pdf",
+      "imageAttribution": "Jolles, Jolle W.; Böhm, Alexander; Brinker, Alexander; Behrmann-Godel, Jasminca / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What type of coat do beagles have?",
+      "options": [
+        "long",
+        "short",
+        "medium",
+        "depends on the dog"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3332/4624163946_2b61fa1b79_b.jpg",
+      "imageAttribution": "\"Medium format\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

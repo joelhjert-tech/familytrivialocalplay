@@ -1,0 +1,682 @@
+{
+  "id": "otq-history-022",
+  "title": "History — Pack 22",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "History",
+  "questions": [
+    {
+      "question": "The  main actors in Platoon had to go through a 14-day military boot camp.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Allies and Axis were the two main opponent powers in the Second World War. Which of these leaders and his country were on the side of the Axis powers?",
+      "options": [
+        "Benito Mussolini",
+        "Franklin Delano Roosevelt",
+        "Winston Churchill",
+        "Dwight Eisenhower"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/167/442013867_364d90218f.jpg",
+      "imageAttribution": "\"Public Domain: Adolf Hitler and Benito Mussolini, June 1940 (NARA)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "The American victory in this battle is often called the turning point of the Revolutionary War in the South.",
+      "options": [
+        "Battle of Kings Mountain",
+        "Battle of Charleston",
+        "Battle of Princeton",
+        "Battle of Camden"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Battle_of_Kings_Mountain.png",
+      "imageAttribution": "\"Battle of Kings Mountain\" by Alexander Hay Ritchie is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "The Apollo project suffered some serious setbacks. Apollo 13 was supposed to be the third manned mission to land on the Moon. However, when the spacecraft was 321,860 km (199,994.5 miles) away from the Earth, an accident took place. The mission was canceled and the crew returned to Earth, proving that the spacecraft was capable of dealing with major crisis. What was the cause of this accident.",
+      "options": [
+        "Problem with the main engine",
+        "Meteoroid impact",
+        "Explosion of one of the oxygen tanks",
+        "Problem with the auxiliary thrusters"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Oxygen_tank_left_in_garbage_can_explodes.webm",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Axis powers besieged Malta during World War II, because the headquarters of the Royal Navy Mediterranean Fleet was there.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Battle for Stalingrad is widely considered to be the turning point in the war against Germany, since for the first time in the war, a German army was decisively defeated. However, another battle would be decisive for the outcome of WW2. Which battle was this?",
+      "options": [
+        "The Ardennes offensive - 1944",
+        "D-Day in Normandy",
+        "The Battle of Kursk",
+        "Operation Market Garden"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2495/3774259862_2274ec575e_b.jpg",
+      "imageAttribution": "\"Sparrow in Gun Barrel of Tank - Prokhorovka (Battle of Kursk) - Russia\" by Adam Jones, Ph.D. - Global Photo Archive is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Battle of Ap Bac, the Battle of Dak To, and the Battle of Hamburger Hill.",
+      "options": [
+        "Korean War",
+        "Ogaden War",
+        "Vietnam War",
+        "Indonesia-Malaysia confrontation"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3174/2756504709_5350048ebb.jpg",
+      "imageAttribution": "\"Vietnam War\" by tonynetone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Battle of Custoza, the Battle of Palestro, and the Battle of Calatafimi.",
+      "options": [
+        "Italian Independence wars",
+        "Turco-Italian War",
+        "Italian Wars",
+        "Second Italo-Abyssinian War"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Third_Italian_War_of_Independence_It.svg",
+      "imageAttribution": "Decan / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Battle of El Alamein, the Battle of Narvik, and the Battle of Crete were fought during this war.",
+      "options": [
+        "WWI",
+        "WWII",
+        "Great Poland Uprising",
+        "Polish-Lithuanian War"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/524/20394425826_bdf6dce342_b.jpg",
+      "imageAttribution": "\"WWII command position - Kristiansand, Norway - Travel photography\" by Giuseppe Milo (www.pixael.com) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Battle of Grunwald, the Battle of Chojnice, and the Battle of Swiecin are three battles fought during this war.",
+      "options": [
+        "Breton War of Succession",
+        "Onin War",
+        "War of Scottish Independence",
+        "Thirteen Years War"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/13/14861286_479c9ea20e_b.jpg",
+      "imageAttribution": "\"Ulysses S. Grant Memorial\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Battle of Ludford Bridge, the First Battle of St Albans, and the Battle of Blore Heath are three battles fought during this war.",
+      "options": [
+        "Norman Conquest",
+        "Hundred Years War",
+        "Swabian War",
+        "Wars of the Roses"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7249/6996390978_cb2be5ae63_b.jpg",
+      "imageAttribution": "\"War of the roses RIP pops x\" by pipilongstockings is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Battle of Passchendaele, the Battle of Cer, and the Battle of the Frontiers were fought during this war.",
+      "options": [
+        "WWI",
+        "Turco-Italian War",
+        "Polish-Soviet War",
+        "Czechoslovak-Polish War"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Unidentified_Civil_War_veteran_and_unidentified_World_War_I_soldier%29_-_Schriever%2C_Scranton%2C_Pa_LCCN2017659668_%28cropped%29.jpg",
+      "imageAttribution": "Schriever, James B., photographer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Battle of Sandepu, the Battle of Mukden, and the Battle of Dairen are just three of the battles fought during this war.",
+      "options": [
+        "Russo-Japanese War",
+        "Long March in China",
+        "Second Sino-Japanese War",
+        "First Sino-Japanese War"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Russo-Japanese_War_Shunga.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Battle of Trenton lasted over three hours.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Battle of Uji, the Battle of Dan-no-ura, and the Battle of Muroyama were all fought during this war.",
+      "options": [
+        "First Sino-Japanese War",
+        "Genpei War",
+        "Wars of Sengoku Period in Japan",
+        "Russo-Japanese War"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Genpei_kassen.jpg",
+      "imageAttribution": "Motonobu Denkinobu (伝狩野元信) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Battle of Worcester, the Battle of Hopton Heath, and the Battle of Winceby are just three of the battles during this civil war.",
+      "options": [
+        "Irish Civil War",
+        "English Wars of the Roses",
+        "American Civil War",
+        "English Civil War"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1046/1259550452_e7638b77e4_b.jpg",
+      "imageAttribution": "\"CIMG3678 Military Odyssey 2007 English Civil War Reenactment Cavalry Charge\" by Tim Sheerman-Chase is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Battle of the Nile, the Battle of Radzyn, and the Battle of Aspern-Essling.",
+      "options": [
+        "The Great Game",
+        "Napoleonic Wars",
+        "Wars of Scottish Independence",
+        "Ten Great Campaigns"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Napoleonic_Wars_%28revision%29.jpg",
+      "imageAttribution": "Ruedi33a / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The Black Death, one of the deadliest infectious diseases in history,  took the lives of between 25-50 million people in Europe. What writer depicts the lives of people at that time?",
+      "options": [
+        "Giovanni Boccaccio in The Decameron",
+        "Dante in Divine Comedy",
+        "Erasmus in In Praise of Folly",
+        "Sir Thomas More in Utopia"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Boccaccio_-_Decameron%2C_MCCCCLXXXXII_ad_di_XX_de_giugno_-_3852856_Scan00015_%28cropped%29-miglior.jpg",
+      "imageAttribution": "Boccaccio, Giovanni / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Boer Wars were fought by the British Empire against which colonists?",
+      "options": [
+        "French in Louisiana",
+        "Spanish in the Caribbean",
+        "Portuguese in India",
+        "Dutch in South Africa"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8095/8501340560_117764914e_b.jpg",
+      "imageAttribution": "\"False Bay from Cape Point, South Africa\" by Dimitry B is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Boston Celtics were the dominant professional basketball team in the 1950s. Which one of these  never played for the Celtics in the 1950s?",
+      "options": [
+        "Jack Nichols",
+        "K.C. Jones",
+        "Frank Ramsey",
+        "Walter Dukes"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Walter_Dukes%2C_1954.jpg",
+      "imageAttribution": "\"Walter Dukes, 1954\" by Los Angeles Times is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "The Burnside Bridge is related to which Civil War battlefield?",
+      "options": [
+        "Glorietta Pass",
+        "Chantilly",
+        "Cheat Mountain",
+        "Antietam"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3802/9656388646_970095dcea_b.jpg",
+      "imageAttribution": "\"9727 Pry House at Antietam #4\" by lcm1863 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Byzantine period began in this century which also saw the  Valerians massacre of Christians.",
+      "options": [
+        "2nd century BC",
+        "6th century AD",
+        "3rd century AD",
+        "3rd century BC"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/%28Venice%29_Female_portrait_Late_2nd_-_eraly_3rd_century_AD_-_Venice_National_Archaeological_Museum.jpg",
+      "imageAttribution": "Didier Descouens / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Cambrian period lasted from 490 million years ago to 443 million years ago.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Charge of the Light Brigade, which remained in history as a rather incompetent and unsuccessful cavalry charge, led by Lord Cardigan, occurred during which military conflict?",
+      "options": [
+        "The Boer War",
+        "The Crimean War",
+        "The Franco-Prussian War",
+        "The Boxer Rebellion"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/185/466702005_7273cccdb6_b.jpg",
+      "imageAttribution": "\"No Known Restrictions: Crimean War by Roger Fenton, 1855 (LOC)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "The Civil War produced a number of technical innovations. One of the following was not used in this war.",
+      "options": [
+        "Mines",
+        "Tanks",
+        "Submarine",
+        "Observation Balloons"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3645/3511699613_939f940495_b.jpg",
+      "imageAttribution": "\"World War 1 tank, Masterton, New Zealand, April 2009\" by In Memoriam: PhillipC is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Cold War was one of the deadliest wars of all time.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Concert for Bangladesh was the first celebrity concert and musical project to raise money worldwide for the needy. Eric Clapton, Badfinger, Billy Preston and Ravi Shankar appeared. Bob Dylan made an unannounced appearance to play his first concert in two years. Who organized the Concert for Bangladesh?",
+      "options": [
+        "Willie Nelson",
+        "Ringo Starr",
+        "George Harrison",
+        "Bono"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/George_Harrison_1974.jpg",
+      "imageAttribution": "David Hume Kennerly / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Crater is a famous landmark, located on which battlefield?",
+      "options": [
+        "Fair Oaks",
+        "Petersburg",
+        "Seven Pines",
+        "Red River"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5272/5845844868_f7a86b2908_b.jpg",
+      "imageAttribution": "\"Homeless in St. Petersburg\" by Andrew Kudrin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Crusaders lost the Battle of Hattin because of the stupidity of King Guy of Jerusalem who insisted on marching the Crusaders in heavy armor through arid, waterless land and demanding the enemy come out and fight like good Christian soldiers. What Muslin leader was able to lead his quick, mobile cavalry to victory over the Knights Templar and the army of the Crusaders?",
+      "options": [
+        "Emir Abd-ar-Rahman",
+        "Ali Pasha",
+        "Hannibal",
+        "Saladin"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Selahaddin_Eyyubi_El_Kurdi.jpg",
+      "imageAttribution": "12mv12 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The Cuban Missile Crisis was finally resolved when the following agreement was reached.",
+      "options": [
+        "The US promised (secretly) to remove its nuclear missiles that were near the Soviet Union in Turkey.",
+        "The US would promise never to invade Cuba.",
+        "All of these",
+        "The Soviets would remove their nuclear missiles from Cuba."
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Doolittle raid was the first time the US bombed Japan in the Pacific War. The bombers were launched from an aircraft carrier but the Japanese did not know where the bombers came from. What place did President Roosevelt facetiously name as the place where the bombers had come from?",
+      "options": [
+        "an underground air base in China",
+        "Utopia",
+        "Shangri-La",
+        "The North Pole"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4058/4694978995_c8ce23fdd8_b.jpg",
+      "imageAttribution": "\"Shangri-La Villingili Resort, Maldives\" by Easa Shamih (iZZo) | P.h.o.t.o.g.r.a.p.h.y is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Edsel was a terrible dud for Ford Motor Co. How was the name derived?",
+      "options": [
+        "It was the name of  Henry Fords first grandchild.",
+        "It was the maiden name of Henry Fords first wife.",
+        "It was the name of one of Henry Fords sons",
+        "It was the maiden name of Henry Fords second wife."
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Henry_Ford_et_son_fils_Edsel_%28Pacific%29_-_btv1b531952268.jpg",
+      "imageAttribution": "Pacific and Atlantic (Agence photographique). Agence photographique pour le document reproduit (commanditaire)\n\nAgence Rol. Agence photographique (commanditaire) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The English Navigation Acts were a series of laws which restricted foreign shipping. Resentment against the Navigation Acts was a cause for which war?",
+      "options": [
+        "The English Civil War",
+        "The Anglo-Dutch Wars",
+        "The Boer War",
+        "The Anglo-Berber War"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Anglo-Dutch_Wars_Battles_Map.png",
+      "imageAttribution": "Lotroo / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "The First Indochina War came to a dramatic and unexpected end when over 7,000 French soldiers were killed at which small Vietnamese village?",
+      "options": [
+        "Dien Bien Phu",
+        "Hanoi",
+        "Hue",
+        "Khe Sanh"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Dien_bien_phu_moderne_avec_relief.png",
+      "imageAttribution": "OpenStreetMap contributors / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "The First Triumvirate is the name historians give to the unofficial political alliance between what three man?",
+      "options": [
+        "Marcus Licinius Crassus, Gnaeus Pompeius Magnus and Gaius Julius Caesar",
+        "Gaius Julius Caesar, Anthony and Gnaeus Pompeius Magnus",
+        "Octavius, Lepidus and Anthony",
+        "Octavius, Lepidus and Gnaeus Pompeius Magnus"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/First_Triumvirate_of_Caesar%2C_Crassius_and_Pompey.jpg",
+      "imageAttribution": "\"First Triumvirate of Caesar, Crassius and Pompey\" by Andreas Wahra, Diagram Lajard is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "The First Triumvirate was a secret pact in Ancient Rome aimed at controlling the Republic. It was formed in the mid-1st century BC by three great men - Pompey, Crassus, and who else?",
+      "options": [
+        "Julius Caesar",
+        "Julio-Claudian",
+        "Octavian",
+        "Mark Antony"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Lionel_Royer_-_Vercingetorix_Throwing_down_His_Weapons_at_the_feet_of_Julius_Caesar.jpg",
+      "imageAttribution": "Lionel Royer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The First Word War began after the assassination of what European royal heir?",
+      "options": [
+        "Archduke Karl Ludwig of Austria",
+        "Archduke Franz Ferdinand of Austria",
+        "Maximilian, Duke of Hohenberg,",
+        "Prince Ernst von Hohenberg"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/DC-1914-27-d-Sarajevo-cropped.jpg",
+      "imageAttribution": "Achille Beltrame / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Forbidden City, lying at the center of Beijing, was the imperial palace during the Ming and Qing Dynasties. Yellow was the symbol of the royal family so the roofs, the decorations and even the bricks on the ground in the Forbidden city are yellow. But there is one exception- the roof of the royal library. What color is it?",
+      "options": [
+        "blue",
+        "black",
+        "white",
+        "red"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7311/11478710913_bb2506b43c_b.jpg",
+      "imageAttribution": "\"Forbidden City from Jingshan hill, Beijing\" by Dimitry B is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The French were first to use chemical weapons, during the  World War I.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Golden age of Athens occurred between which two wars?",
+      "options": [
+        "Punic and Peloponnesian",
+        "Peloponnesian and Spartan",
+        "Spartan and Punic",
+        "Persian and Peloponnesian"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2226/1540641476_55e72f6fcc.jpg",
+      "imageAttribution": "\"spartan\" by jhey is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Great Fire of London and the Great Plague of London occurred in this century.",
+      "options": [
+        "17th century AD",
+        "9th century AD",
+        "15th century AD",
+        "7th century AD"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Leopard_aquamanile%2C_Nigeria%2C_Benin_Kingdom%2C_17th_century_AD%2C_brass_-_Ethnological_Museum%2C_Berlin_-_DSC02208.JPG",
+      "imageAttribution": "\"File:Leopard aquamanile, Nigeria, Benin Kingdom, 17th century AD, brass - Ethnological Museum, Berlin - DSC02208.JPG\" by Daderot is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en. (CC0)"
+    },
+    {
+      "question": "The Great Pyramid is one of the pyramids of the Giza pyramid complex. Which monument is NOT a part of that complex?",
+      "options": [
+        "The Pyramid of Khafre",
+        "The Great Sphinx",
+        "The Pyramid of Menkaure",
+        "The Pyramid of Amenemhet I"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8495/8334561086_5edfb98511.jpg",
+      "imageAttribution": "\"Amenemhet III\" by akhenatenator is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "The Great Pyramid of Giza is believed to have been built as the tomb of this Egyptian pharaoh.",
+      "options": [
+        "Amenhotep",
+        "Ramses",
+        "Tut",
+        "Khufu"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8296/7832656340_856ae8cb93_b.jpg",
+      "imageAttribution": "\"Khufu's Pyramid Complex (II)\" by isawnyu is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Gregorian calendar replaced the Julian over 400 year ago. Which religion is still using the Julian calendar?",
+      "options": [
+        "Islam",
+        "Hinduism",
+        "Orthodox Christianity",
+        "Judaism"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51332317547_079e8cc7d4_b.jpg",
+      "imageAttribution": "\"Orthodox Christian\" by Rod Waddington is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Henry House can be found on which Civil war battlefield?",
+      "options": [
+        "South Mountain",
+        "Petersburg",
+        "Cedar Creek",
+        "Bull Run"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2273/5717006153_db5971e5d8_b.jpg",
+      "imageAttribution": "\"The Henry House and Bull Run Monument\" by Rob Shenk is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Japanese samurai warriors were mostly illiterate in the past.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Kingdom of Jerusalem was established after the first Crusade.  Godfrey of Bouillon was chosen to be King, but he refused the title and took this one instead.",
+      "options": [
+        "Slayer of the Muslims",
+        "Defender of the Holy City",
+        "Defender of the Holy Land",
+        "Defender of the Holy Sepulchre"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Godfrey_of_Bouillon_Statue_%28Bouillon%2C_Belgium%29.jpg",
+      "imageAttribution": "\"Godfrey of Bouillon Statue (Bouillon, Belgium)\" by Isai Symens is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "The M1 Carbine is the most mass produced small arm weapon in the United States. Even though it was mainly produced by the Inland Division of General Motors, its design belongs to this famous company.",
+      "options": [
+        "Winchester",
+        "Kalashnikov",
+        "GIAT Industries",
+        "Magnum Research Inc."
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5576/14287903110_c572efd5f8_b.jpg",
+      "imageAttribution": "\"Winchester Cathedral, Interior, Hampshire\" by JackPeasePhotography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Marcel Wave is one of these.",
+      "options": [
+        "A fashionable way to shake you head",
+        "A hair style",
+        "A way to fold your skirt",
+        "A type of hat"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6179/6265804725_d3bbb35065.jpg",
+      "imageAttribution": "\"hair styles\" by {studiobeerhorst}-bbmarie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Maryes Heights are a landmark, found on which battlefield?",
+      "options": [
+        "Cold Harbor",
+        "Chancellorsville",
+        "Fair Oaks",
+        "Fredericksburg"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3182/2750435544_30f17476ed_b.jpg",
+      "imageAttribution": "\"Historic Fredericksburg, Virginia\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "History",
+  "theme": "History"
+}

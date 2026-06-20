@@ -1,0 +1,702 @@
+{
+  "id": "otq-general-064",
+  "title": "General Knowledge — Pack 64",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Who or what is Vinson Massif?",
+      "options": [
+        "Sanitations third cousin, twice removed",
+        "The third king of Sweden",
+        "The tallest mountain in Antarctica",
+        "a muscle in the human body"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Mt_Lister%2C_Royal_Society_Range%2C_Antarctica.jpg",
+      "imageAttribution": "\"Mt Lister, Royal Society Range, Antarctica\" by Dturme is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who played Elizabeth Brooke McGuire in the television show, Lizzie McGuire?",
+      "options": [
+        "Lalaine Vergara",
+        "Hillary Duff",
+        "Hallie Todd",
+        "Ashlie Brillault"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Hillary_Duff_2005.jpg",
+      "imageAttribution": "John Mathew Smith &amp; www.celebrity-photos.com from Laurel  Maryland, USA / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Who played keyboards on the Beach Boys hits?",
+      "options": [
+        "Pete  McIntosch",
+        "Mike Love",
+        "Darryl Dragon",
+        "Stan Gibb"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/US_Navy_100214-N-9301W-018_light_deck_personnel_offload_supplies_from_an_MH-53E_Sea_Dragon_helicopter_assigned_to_Helicopter_Mine_Countermeasures_Squadron_%28HM%29_14_aboard_the_multipurpose_amphibious_assault_ship_USS_Bataan_%28LHD.jpg",
+      "imageAttribution": "U.S. Navy photo by Mass Communication Specialist 1st Class Darryl I. Wood / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who played the role of Draco Malfoy in the Harry Potter film series?",
+      "options": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Richard Harris",
+        "Tom Felton"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Tom_Felton_-_German_Comic_Con_2023.jpg",
+      "imageAttribution": "\"Tom Felton - German Comic Con 2023\" by German Film & Comic Con is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Who played the role of Rebecca Howe on the TV show Cheers?",
+      "options": [
+        "Kirstie Alley",
+        "Rhea Perlman",
+        "Shelley Long",
+        "Bebe Neuwirth"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/KirstieAlley1994-close.jpg",
+      "imageAttribution": "Kirstie Alley 1994.jpg: Photo by Alan Light\nderivative work: Bad Randolph (talk) / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Who portrayed Adam Schiff, the Manhattan District Attorney in Law and Order?",
+      "options": [
+        "Fred Dalton Thompson",
+        "Steven Hill",
+        "Dann Florek",
+        "Steve Zirnkilton"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Steven_Hill_-_The_Downsides_of_the_Digital_Job_Market.jpg",
+      "imageAttribution": "\"Steven Hill - The Downsides of the Digital Job Market\" by Stifterverband is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Who portrayed Gabrielle Solis in the TV series Desperate Housewives?",
+      "options": [
+        "Eva Longoria Parker",
+        "Marcia Cross",
+        "Felicity Huffman",
+        "Teri Hatcher"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3227/2877776710_4335e44a0f_b.jpg",
+      "imageAttribution": "\"Eva Longoria Parker, Tony Parker\" by watchwithkristin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who portrayed Harry Potter in each film of the Harry Potter series?",
+      "options": [
+        "Richard Harris",
+        "Tom Felton",
+        "Rupert Grint",
+        "Daniel Radcliffe"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6019/6345945115_23c85a9358_b.jpg",
+      "imageAttribution": "\"Daniel Radcliffe\" by ellasportfolio is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who portrays Nicoles (Staci Keanan) two fathers on the TV sitcom My Two Dads?",
+      "options": [
+        "Tony Randall and Jack Klugman",
+        "Walter Matthau and Art Carney",
+        "Paul Reiser and Greg Evigan",
+        "Matthew Broderick and Nathan Lane"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who sang on the first million selling record?",
+      "options": [
+        "Thomas Alva Edison",
+        "Louis Armstrong",
+        "Frank Sinatra",
+        "Enrico Caruso"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2547/4075097840_c16eb02870_b.jpg",
+      "imageAttribution": "\"01-21-1952_10187 Enrico Caruso in Tuschinski\" by IISG is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who tries to warn the driver of the car about the killer in the back seat according to the popular urban legend?",
+      "options": [
+        "The signs on the road",
+        "A wolf appearing on the road",
+        "A driver of the car behind",
+        "A voice on the radio"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1112/4608320008_70d5d30d23_b.jpg",
+      "imageAttribution": "\"Seattle man in a 1913 Winton\" by crackdog is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Who usually is in charge of a US Army infantry company?",
+      "options": [
+        "A sargent",
+        "A one-star general",
+        "A colonel",
+        "A captain"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7008/14003140906_a61ca85870_b.jpg",
+      "imageAttribution": "\"Custom Lego Captain America (Winter Soldier Varient)\" by AntMan3001 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was  the first Major League Baseball player to hit four homers in one game and three triples in another game?",
+      "options": [
+        "Mickey Mantle",
+        "Tris Speaker",
+        "Willie Mays",
+        "Joe Dimaggio"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/216/485781447_f2574d6623_b.jpg",
+      "imageAttribution": "\"Willie Mays on a ROLLFAST bike. He was born on Wednesday, the 6th of May, in 1931\" by guano is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was Aristotles most famous student?",
+      "options": [
+        "Phillippus Magnus",
+        "Alexander",
+        "Erasmus",
+        "Ptolemy"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2369/2200846351_ed18d07640_b.jpg",
+      "imageAttribution": "\"Alexander's 11th Birthday Cake\" by jonathanjonl is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was Aristotles teacher?",
+      "options": [
+        "Plato",
+        "Ptolemy",
+        "Socrates",
+        "Alexander"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3278/2769553173_538470d894_b.jpg",
+      "imageAttribution": "\"Plato and Aristotle\" by Image Editor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was Dale Evans married to?",
+      "options": [
+        "Roy Rogers",
+        "Buffalo Bill Cody",
+        "Wild Bill Hickcock",
+        "Gene Autry"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/72/210260024_10d5329ece_b.jpg",
+      "imageAttribution": "\"Roy Rogers\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was Elizabeth Taylors second husband?",
+      "options": [
+        "Michael Wilding",
+        "Mike Todd",
+        "Nick Hilton",
+        "Eddie Fisher"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5122/5191031928_d794e9f48e_b.jpg",
+      "imageAttribution": "\"Ann Blyth, Patrick McNulty, Michael Wilding and Elizabeth Taylor\" by classic film scans is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was Frank Sinatras second wife?",
+      "options": [
+        "Mia Farrow",
+        "Ava Gardner",
+        "Barbara Marx",
+        "Nancy Barbato"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2075/1548595595_89040ea9d6_b.jpg",
+      "imageAttribution": "\"Ava Gardner\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was Henry Pu Yi?",
+      "options": [
+        "The last of Maos supporters to be killed.",
+        "First Asian to win a Nobel Prize.",
+        "The first man to win a Pulitzer Prize and a Nobel Prize.",
+        "The last Emperor of China."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1415/5158765497_8292d52c6f.jpg",
+      "imageAttribution": "\"Last Emperor of China\" by tonynetone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was Leonardo da Vincis art teacher?",
+      "options": [
+        "Fra Luca Paccioli",
+        "Titian",
+        "Andrea del Verrocchio",
+        "Giotto di Bondone"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bartolomeo_Colleoni_by_Andrea_del_Verrocchio.jpg",
+      "imageAttribution": "\"Bartolomeo Colleoni by Andrea del Verrocchio\" by Didier Descouens is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was Lydia Litvyak?",
+      "options": [
+        "The top female fighter ace of World War II",
+        "The first female to get an engineering degree in the USA",
+        "The first Polish woman chief of state",
+        "The inventor of the silicon chip"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who was Nero Wolfs legman and confidant?",
+      "options": [
+        "Dr. Watson",
+        "Coleman his butler",
+        "Rex Stout",
+        "Archie Goodwin"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1120/1117584177_d70ff57a7b_b.jpg",
+      "imageAttribution": "\"Jim Shooter, Steve Englehart, Archie Goodwin\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was Robert Van Winkle ?",
+      "options": [
+        "A fictional character who slept for many years",
+        "Ice-T",
+        "The first winner of the Congressional  Medal of Honor",
+        "Vanilla Ice"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Apple_cake_with_vanilla_ice_cream_2.jpg",
+      "imageAttribution": "W.carter / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Who was Vice President under President Dwight D. Eisenhower, when the Alaska Statehood Act was signed?",
+      "options": [
+        "Richard Nixon",
+        "Nelson  A Rockafeller",
+        "Brian V Mitchell",
+        "John L Truman"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8220/8364913772_7115e876af_b.jpg",
+      "imageAttribution": "\"Richard Nixon and Lemuel Shepherd, 10 November 1954\" by Archives Branch, USMC History Division is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was baseball announcer Joe Garagiolas best friend in childhood ?",
+      "options": [
+        "Stan Musial",
+        "Yogi Berra",
+        "Red Barber",
+        "Chris Schenkel"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5642/21669498355_778c3b2b43_b.jpg",
+      "imageAttribution": "\"It ain't over till it's over. Yogi Berra\" by Nick Kenrick.. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was given the first numbered patent in the USA?",
+      "options": [
+        "Henry Clinton",
+        "Samuel Hopkins",
+        "Ben Franklin",
+        "Paul Revere"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4062/4403764243_bdc5443b2c_b.jpg",
+      "imageAttribution": "\"Phillis Wheatley to Reverend Samuel Hopkins [Page 3]\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was on the cover of the first issue of  People magazine?",
+      "options": [
+        "Elvis Presley",
+        "Joseph G. Cannon",
+        "Mia Farrow",
+        "Lucille Ball"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7449/9637183269_ab78fca21e_b.jpg",
+      "imageAttribution": "\"George Lucas, Bob Marley, Rocky Balboa, Lady Gaga, Sabine Mondestin, Mila Kunis, Bette Midler, Mia Farrow, Audrey Hepburn. Famous Quote\" by bleencash is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the 39th President of the United States?",
+      "options": [
+        "Ronald Reagan",
+        "Bill Clinton",
+        "Jimmy Carter",
+        "Richard Nixon"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3332/3203364850_d23c3fd684_b.jpg",
+      "imageAttribution": "\"2009 Five Presidents George W. Bush, President Elect Barack Obama, Former Presidents George H W Bush, Bill Clinton, Jimmy Carter Portrait\" by Beverly & Pack is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Who was the British ruler at the time of the American Revolution?",
+      "options": [
+        "Henry VIII",
+        "George I",
+        "George III",
+        "George II"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5116/7204131522_0b2f5ba978_b.jpg",
+      "imageAttribution": "\"Statue of King George III under scaffolding - Weymouth - unicorn\" by ell brown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the Greek god of wine?",
+      "options": [
+        "Hermes",
+        "Hephaestus",
+        "Dionysus",
+        "Zeus"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8297/7847164190_9ebc4b17cd_b.jpg",
+      "imageAttribution": "\"Tunisia-3395 - Crowning of Dionysus\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the famous American writer  whose first job was selling and making pencils?",
+      "options": [
+        "Henry David Thoreau",
+        "John Steinbeck",
+        "Benjamin Franklin",
+        "Nathaniel Hawthorne"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2285/2334279457_5b327618e3_b.jpg",
+      "imageAttribution": "\"Henry David Thoreau quote - Library Way - NY City\" by Kathleen Tyler Conklin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the father of Jem and Scout in the novel To Kill a Mockingbird?",
+      "options": [
+        "Harper Lee",
+        "Bob Jones",
+        "Boyd Smith",
+        "Atticus Finch"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Gregory_Peck_Atticus_Publicity_Photo.jpg",
+      "imageAttribution": "Universal Pictures / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who was the first  guest on The Tonight Show  when Johnny Carson was the host?",
+      "options": [
+        "Bette Midler",
+        "Bob Hope",
+        "Groucho Marx",
+        "Steve Allen"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3859/14168550059_79201750ab_b.jpg",
+      "imageAttribution": "\"Groucho Marx\" by Free for Commercial Use is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the first American novelist  to be considered an imoportant writer by the Europeans?",
+      "options": [
+        "Washinton Irving",
+        "James Fennimore Cooper",
+        "Thomas  Howell",
+        "John Quincy Adams"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Coat_of_Arms_of_John_Quincy_Adams.svg",
+      "imageAttribution": "\"Coat of Arms of John Quincy Adams\" by Glasshouse using elements by Sodacan is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the first Chinese writer to win the Nobel Prize for Literature?",
+      "options": [
+        "Xia Zhinian",
+        "Choi Chi Fung",
+        "Gao Xingjian",
+        "Cai Zhifeng"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Gao_Xingjian.jpg",
+      "imageAttribution": "\"Gao Xingjian\" by Bibliothèques de l'Université de Provence is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Who was the first Major League Baseball player born in what was then called Czechoslovakia?",
+      "options": [
+        "Reno Bertoia",
+        "Ernie Orvitz",
+        "Elmer Valo",
+        "Andy Pafko"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/New_1960_New_York_Yankees.jpg",
+      "imageAttribution": "\"New 1960 New York Yankees\" by Scottkipp is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the first Tzar of Russia?",
+      "options": [
+        "Nicolai Terravinasonoff",
+        "Ivan the Terrible",
+        "Boris Godenoff",
+        "Michael Romanoff"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/156/336845518_5fee85c8a9.jpg",
+      "imageAttribution": "\"Ivan the Terrible and His Son Ivan on November 16, 1581.\" by Tschäff is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the first U.S. President born in the USA?",
+      "options": [
+        "Madison",
+        "Van Buren",
+        "John Adams",
+        "Washington"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Martin_Van_Buren_by_Mathew_Brady_c1855-58_sepia_original_restored.jpg",
+      "imageAttribution": "Mathew Benjamin Brady / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who was the first US President to die while in office?",
+      "options": [
+        "John Tyler",
+        "Martin Van Buren",
+        "William Henry Harrison",
+        "Andrew Jackson"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Coat_of_Arms_of_William_Henry_Harrison_and_Benjamin_Harrison.svg",
+      "imageAttribution": "\"Coat of Arms of William Henry Harrison and Benjamin Harrison\" by Glasshouse using elements by Sodacan is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the first US President to have vetoed over 600 pieces of legislation?",
+      "options": [
+        "Andrew Johnson",
+        "Richard M. Nixon",
+        "Franklin Delano Roosevelt",
+        "Andrew Jackson"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/174/441530924_a8c856c741.jpg",
+      "imageAttribution": "\"Public Domain: Franklin Delano Roosevelt (FDR) as Secretary of Navy at the Brooklyn Navy Yard (NARA)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Who was the first US President with no middle name?",
+      "options": [
+        "Thomas Jefferson",
+        "John Adams",
+        "George Washington",
+        "Jimmy Carter"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/George_Washington_Carver_c1910_-_Restoration.jpg",
+      "imageAttribution": "Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who was the first actor to play Tarzan?",
+      "options": [
+        "Johnny Weissmuller",
+        "Mike Henry",
+        "Ron Ely",
+        "Elmo Lincoln"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who was the first centerfold of Playboy magazine?",
+      "options": [
+        "Bette Paige",
+        "Joan Crawford",
+        "Jayne Mansfield",
+        "Marilyn Monroe"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7204/6780263280_9b31b52f9e_b.jpg",
+      "imageAttribution": "\"Marilyn Monroe, Korea, 1954\" by Archives Branch, USMC History Division is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the first commander of a nuclear submarine?",
+      "options": [
+        "Mark Clarke",
+        "Eugene P. Wilkerson",
+        "Lewis Groton",
+        "Melvin Carver"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who was the first female Attorney General of the United States?",
+      "options": [
+        "Janet Reno",
+        "Joanne Pierce",
+        "Susan Roley",
+        "Clarisa Starling"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Janet_Reno-us-Portrait.jpg",
+      "imageAttribution": "Department of Justice. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who was the first female professor at Princeton University?",
+      "options": [
+        "Rosalind Yalow",
+        "Susan Sontag",
+        "Mary Robertson",
+        "Hannah Arendt"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Hannah_Arendt._Facebook_image._SheSaid_campaign_Ukraine.png",
+      "imageAttribution": "\"Hannah Arendt. Facebook image. SheSaid campaign Ukraine\" by AnastasiiaIvashyna (WMUA) is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the first guest host on NBCs Saturday Night Live?",
+      "options": [
+        "John  Goodman",
+        "Howard Cosell",
+        "George Carlin",
+        "Steve Martin"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/George_Carlin_1975_%28Little_David_Records%29_Publicity.jpg",
+      "imageAttribution": "Little David Records / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who was the first guest star to step off the plane on Fantasy Island?",
+      "options": [
+        "Bill Bixby",
+        "Don Knots",
+        "Roddy McDowell",
+        "Victoria Principal"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8017/7121363121_5f500509b6_b.jpg",
+      "imageAttribution": "\"Beatles and Bill Bixby\" by Tyler Merbler is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the first host of the popular late-night show Saturday Night (later called Saturday Night Live)?",
+      "options": [
+        "Steve Martin",
+        "George Carlin",
+        "Richard Pryor",
+        "John Goodman"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/George_Carlin_1975_%28Little_David_Records%29_Publicity.jpg",
+      "imageAttribution": "Little David Records / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who was the first mate of PT-73, that was commanded by Lieutenant Commander Quinton McHale?",
+      "options": [
+        "Fuji Kobiaji",
+        "Ensign Charles Parker",
+        "Lt. Elroy Carpenter",
+        "Captain Wallace B. Binghamton"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Charles_Sumner_%28IA_charlessumner00haynrich%29.pdf",
+      "imageAttribution": "Haynes, George Henry, 1866-1947 / Wikimedia Commons (Public domain)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

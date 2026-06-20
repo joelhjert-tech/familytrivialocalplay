@@ -1,0 +1,684 @@
+{
+  "id": "otq-history-009",
+  "title": "History — Pack 9",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "History",
+  "questions": [
+    {
+      "question": "Richard Widmark played Jim Bowie in the 1960 movie The Alamo.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "What Dukes of Hazzard star played Thumblerig the Gambler in the 1960 movie The Alamo?",
+      "options": [
+        "Denver Pyle",
+        "Andy Griffith",
+        "James Best",
+        "Boss Hogg"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5770/22141566553_e38a9c6af1_b.jpg",
+      "imageAttribution": "\"Denver Pyle with Kids Campground Fire Message 2\" by Forest Service Pacific Northwest Region is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Who portrayed Davy Crockett in the 1960 movie The Alamo?",
+      "options": [
+        "Clark Gable",
+        "John Wayne",
+        "Jimmy Stewart",
+        "Richard Widmark"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2141/2402077386_78c27ff715_b.jpg",
+      "imageAttribution": "\"John Wayne and Barbra Streisand\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "On 23 July 1961 the Sandinista National Liberation Front was organized in Nicaragua. This marked the beginning of the fight against the dictatorship of this family and led to the Nicaraguan Revolution.",
+      "options": [
+        "Somoza",
+        "Amador",
+        "Ortega",
+        "Saavedra"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Cruceiro_da_Somoza%2C_A_Estrada.JPG",
+      "imageAttribution": "Xas / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "On 23 March 1961, Valentin Bondarenko was training in a special low pressure chamber filled with pure oxygen. An unexpected occurrence killed Bondarenko, making him the first space related casualty. What caused his death?",
+      "options": [
+        "Bondarenko dropped an alcohol soaked cloth onto an electric hotplate",
+        "The oxygen in the chamber was suddenly sucked out",
+        "The pressure suddenly became too high",
+        "The chamber suddenly collapsed"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Soviet cosmonaut Yuri Gagarin, who in 1961 became the first human to enter outer space, died in 1968. What was the cause of his death?",
+      "options": [
+        "He developed AIDS and was not treated.",
+        "He was killed in an car accident.",
+        "He was killed in a plane crash.",
+        "A plane he was piloting was shot down by Chechen rebels."
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6115/6264855739_0ed40a18d1_b.jpg",
+      "imageAttribution": "\"She’s breaking up! She’s breakin—\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This was a 1961 United States-planned and funded landing, which aimed at overthrowing the government of Fidel Castro, marked the climax of anti-Cuban US actions during  the Cold War. What was the name of this invasion?",
+      "options": [
+        "The Bay of Cows invasion",
+        "The Bay of Cattle invasion",
+        "The Bay of  Dogs invasion",
+        "The Bay of Pigs invasion"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3609/5807755761_b8b5b21486_b.jpg",
+      "imageAttribution": "\"Miami-Dade Schools students who made this wonderful documentary film about the Bay of Pigs Invasion\" by marcsarnoff is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What astronaut almost drowned in 1961, when his Liberty Bell 7 capsule sank upon splashdown in the Pacific Ocean?",
+      "options": [
+        "Jim Lovell",
+        "Ed White",
+        "Roger Chaffee",
+        "Gus Grissom"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Virgil_I._%28Gus%29_Grissom_portrait.jpg",
+      "imageAttribution": "NASA / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the following combinations (astronaut - spacecraft - launch date - landing site) correctly presents the voyage of the first man to travel in space?",
+      "options": [
+        "Yuri Gagarin - Vostok 6 - 1961 - Karaganda region",
+        "Gherman Titov - Vostok 1 - 1962 - Karaganda region",
+        "Yuri Gagarin - Vostok 1 - 1961 - Kazakhstan",
+        "Gherman Titov - Vostok 6 - 1962 - Kazakhstan"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4458/37367796922_df94283245_b.jpg",
+      "imageAttribution": "\"IMG_3008 Baikonur\" by Ninara is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "American astronaut John Glenn piloted the first American manned orbital mission, aboard Friendship 7 on February 20, 1962.  What actor performed a song, dedicated to him?",
+      "options": [
+        "Charleton Heston",
+        "Walter Brennan",
+        "Nat King Cole",
+        "Perry Como"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2258/1544530942_7b9370a6eb_b.jpg",
+      "imageAttribution": "\"Walter Brennan\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1962 Jamaica gained full independence from the United Kingdom, but before even becoming a British colony, Jamaica was possession of this country.",
+      "options": [
+        "Spain",
+        "Portugal",
+        "Russia",
+        "Italy"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Palacio_Real_de_Olite%2C_Navarra%2C_Espa%C3%B1a%2C_2015-01-06%2C_DD_07-09_HDR.JPG",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In 1962 President Kennedy of the US and Chairman Khrushchev of the Soviet Union were able to peacefully end a confrontation which might have led to a nuclear war. Where was this crisis centered?",
+      "options": [
+        "Israel",
+        "Korea",
+        "Berlin",
+        "Cuba"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3730/32451193790_d807e943b1_b.jpg",
+      "imageAttribution": "\"Cuba\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When did the Cuban Missile Crisis occur?",
+      "options": [
+        "April 1963",
+        "November 1961",
+        "October 1962",
+        "August 1964"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5290/5257875193_2cd27592d5.jpg",
+      "imageAttribution": "\"Hyde Park Protesters: October 1962 during the Cuban Missile Crisis\" by dok1 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When did the Cuban Missile Crisis start?",
+      "options": [
+        "1962",
+        "1964",
+        "1958",
+        "1960"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who was the Soviet General Secretary during the Cuban Missile Crisis in October 1962?",
+      "options": [
+        "Joseph Stalin",
+        "Nikita Khrushchev",
+        "Nikolai Bulganin",
+        "Leonid Brezhnev"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2883/13746655413_a53fb0a71b_b.jpg",
+      "imageAttribution": "\"Walter Nash and Nikita Khrushchev 1960\" by Archives New Zealand is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The son of this famous singer was kidnapped on December 8, 1963 at Harrahs Lake Tahoe.",
+      "options": [
+        "Joey Bishop",
+        "Dean Martin",
+        "Andy Williams",
+        "Frank Sinatra"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/95/211213392_9290a30f69_b.jpg",
+      "imageAttribution": "\"Frank Sinatra\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Russian cosmonaut was likely to have been the third or fourth person in space, but was dismissed from the cosmonaut corps in 1963, because of drunkenness and disorderly behavior at Chkalovskiy station.",
+      "options": [
+        "Vladimir Komarov",
+        "Aleksei Leonov",
+        "Grigori Nelyubov",
+        "Alexi Petronov"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/Grigory_Nelyubov.jpg",
+      "imageAttribution": "Главархив Москвы / Музей космонавтики / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Valentina Tereshkova was the first woman to fly in space. Her mission took place on June 16, 1963. How long was her flight?",
+      "options": [
+        "3 days, 11 hours, 50 minutes",
+        "4 days, 22 hours, 10 minutes",
+        "1 days, 22 hours, 50 minutes",
+        "2 days, 22 hours, 50 minutes"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/RIAN_archive_612748_Valentina_Tereshkova.jpg",
+      "imageAttribution": "\"RIAN archive 612748 Valentina Tereshkova\" by Alexander Mokletsov / Александр Моклецов is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which British band released the hit single Hippy Hippy Shake in 1963?",
+      "options": [
+        "The Swinging Blue Jeans",
+        "The Kinks",
+        "The Rolling Stones",
+        "The Hollies"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Swinging_Blue_Jeans_2013.JPG",
+      "imageAttribution": "\"Swinging Blue Jeans 2013\" by Tommi Nummelin is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these events occurred on November  22, 1963?",
+      "options": [
+        "The United States bombed North Vietnam for the first time",
+        "Robert F. Kennedy was assassinated in Los Angeles",
+        "John F. Kennedy was assassinated in Dallas",
+        "The Beatles performed first concert in the US"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3459/3290171903_25e9ffd573_b.jpg",
+      "imageAttribution": "\"The Eternal Flame / President John F. Kennedy\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Free Speech Movement was a student protest that began in 1964 on the campus of which university?",
+      "options": [
+        "University of California, Berkeley",
+        "California State University, Los Angeles",
+        "Anderson University, Indiana",
+        "Florida International University"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8615/16240978482_f517dca609_b.jpg",
+      "imageAttribution": "\"Berkeley California ~ Harry R Wellman Hall ~ University of California Berkeley ~ My Old Film\" by Onasill ~ Bill - 80M Views is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This Broadway show with a book and lyrics by Ira Levin opened in 1965 after 11 previews and much rewriting. It starred Lesley Ann warren, Elliot Gould, Beth Howland, and Charles Durning. What was the name of this Victorian melodrama?",
+      "options": [
+        "Sweeny Todd",
+        "Day In Day Out",
+        "The Adventures of Pluto Nash",
+        "Drat! The Cat!"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Drat_Those_Kids%21%27_-_DPLA_-_4a4c75e84efcf94c6f0bf7cffe1a9706.jpg",
+      "imageAttribution": "Bartholomew, Charles Lewis 'Bart', 1869-1949 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This is the code name of the bombing operation in North Vietnam, carried out by the US armed forces, which lasted between 1965 and 1968.",
+      "options": [
+        "Operation Farmgate",
+        "Operation Rolling Thunder",
+        "Operation Urgent Fury",
+        "Operation Arc Light"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Rolling_Thunder_route_packages.jpg",
+      "imageAttribution": "United States Navy / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The term Summer of Love, associated with the hippie counterculture movement, refers to the summer of what year?",
+      "options": [
+        "1965",
+        "1971",
+        "1970",
+        "1967"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "This Civil War raged between 1967 - 1970, costing an estimated 1 million people their lives. In the aftermath the Non-Governmental Organization Medicins sans Frontiere was created in 1971. In which country did this civil war take place?",
+      "options": [
+        "Cambodia",
+        "Congo",
+        "Algeria",
+        "Nigeria"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7030/6538525687_b27e559433_b.jpg",
+      "imageAttribution": "\"Work in progress: High hopes for health in Nigeria\" by DFID - UK Department for International Development is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This was the first accident of its kind in the race for space. On 27 January 1967, the crew of this spacecraft (Virgil I. Gus Grissom, Edward H. White II and  Roger B. Chaffee) were performing a flight simulation on ground.   5:40, a communication failure suddenly occurred and the astronauts began working on it. Unexpectedly, at 6:31 PM, a fire broke out consuming all on-board. What was the name of the mission?",
+      "options": [
+        "Apollo 1",
+        "Mercury 2",
+        "Gemini 1",
+        "Gemini 9"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Apollo_11_Launch2.jpg",
+      "imageAttribution": "NASA; restored by Michel Vuijlsteke / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This was the first space disaster in USSR as well as the first in-flight accident in the history of manned spaceflight. On 23 April 1967 Soyuz 1 was launched, carrying one astronaut. Shortly after, trouble began and Soyuz 1 was deorbited. Due to problems with the parachutes, the sole crew member was killed on his way back, his capsule hitting the ground at high velocity. What was the name of this astronaut?",
+      "options": [
+        "Valery Bykovsky",
+        "Vladimir Komarov",
+        "Aleksei Yeliseyev",
+        "Yuri Gagarin"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Vladimir_Komarov_foto_grupal_grupo_de_cosmonautas_%28cropped%29.jpg",
+      "imageAttribution": "\"Vladimir Komarov foto grupal grupo de cosmonautas (cropped)\" by Alexander Mokletsov / Александр Моклецов is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which countries were Israels enemies during the 1967 Arab-Israeli War, also known as the Six-Day War?",
+      "options": [
+        "Turkey, Jordan, Oman",
+        "Syria, Jordan, Iraq",
+        "Egypt, Syria, Turkey",
+        "Egypt, Syria, Jordan"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3703/10739859826_d3118d2f6b.jpg",
+      "imageAttribution": "\"Lettering and #calligraphy on Arabic books #vintage #found #egypt #syria #jordan\" by alazaat is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "He was one of the founders of the YIPPIES and helped announce the candidacy of Pigasus the Pig in Chicago during the 1968 Democratic National Convention. Who was the author of Steal This Book?",
+      "options": [
+        "Abbie Hoffman",
+        "Bobby Seale",
+        "Tom Hayden",
+        "David Dellinger"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52503156963_297bc9df2e_b.jpg",
+      "imageAttribution": "\"botanists-tongass-AVB-002\" by Forest Service Alaska Region, USDA is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "On October 11, 1968, NASA launched Apollo 7, the first manned Apollo mission.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "On October 18, 1968,  a police raid on John Lennon and Yoko Onos apartment revealed 168 grams of marijuana. This is what happened to Lennon and Ono as a result.",
+      "options": [
+        "The evidence mysteriously disappeared and the case was dismissed",
+        "They were found guilty and were sent to prison",
+        "They were found not guilty and released, due to Lennons great contribution to British music",
+        "They plead guilty and were fined £150"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/The_grafters_of_America%2C_who_they_are_and_how_they_work_%281906%29_%2814753921486%29.jpg",
+      "imageAttribution": "Internet Archive Book Images / Wikimedia Commons (No restrictions)"
+    },
+    {
+      "question": "This American was sentenced to life in prison, because in 1968 he led the My Lai massacre of Vietnamese civilians, including women, children and elderly men.",
+      "options": [
+        "Clark Clifford",
+        "John Kerry",
+        "William Calley",
+        "Ernest Medina"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3892/15347105441_3a491439d7_b.jpg",
+      "imageAttribution": "\"1974 Vietnam My Lai Massacre Lt William Calley Court Martial Fort Benning Photo\" by Tommy Japan 79 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Hollywood veteran played Sgt. Muldoon in a 1968 movie about the war in Vietnam.",
+      "options": [
+        "Jim Hutton",
+        "Tim Hutton",
+        "Aldo Ray",
+        "R. Lee Ermey"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3401/3309357122_2567aecaa5_b.jpg",
+      "imageAttribution": "\"Oh my Buddha! It's the global warming!\" by heiwa4126 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This communist offensive, launched on January 30, 1968, which comprised attacks on major cities and military bases throughout South Vietnam, was named after an important Vietnamese public holiday.",
+      "options": [
+        "Tet Offensive",
+        "Ram offensive",
+        "Ngay Offensive",
+        "Ong offensive"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Tet_Offensive_map.png",
+      "imageAttribution": "West Point / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the name of the political liberalization in Czechoslovakia, which started on January 5 and lasted until August 20, 1968?",
+      "options": [
+        "Prague Autumn",
+        "Prague Summer",
+        "Prague Winter",
+        "Prague Spring"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Soviet_tanks_-_Hradcany_Square_Prague_-_via_Swiss_embassy_1968-08-21.png",
+      "imageAttribution": "Published via Swiss embassy in Prague. No artist listed on archive website. / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Which country was invaded by the Soviet Army in 1968?",
+      "options": [
+        "Afghanistan",
+        "Poland",
+        "Hungary",
+        "Czechoslovakia"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Czechoslovakia_Map.svg",
+      "imageAttribution": "Дмитрий-5-Аверин / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Who assassinated Robert F. Kennedy on June 5, 1968?",
+      "options": [
+        "Charles Guiteau",
+        "Sirhan Sirhan",
+        "Gavrilo Princip",
+        "James Earl Ray"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1969, John Lennon and Yoko Ono held two, week-long Bed-Ins for Peace. In which city was their first Bed-In?",
+      "options": [
+        "Amsterdam",
+        "Los Angeles",
+        "Montreal",
+        "New York City"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1598/26048380961_ca018a9d53_b.jpg",
+      "imageAttribution": "\"amsterdam\" by VV Nincic is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the 1960s, Humans finally achieved an age-old dream of landing on the Moon. Who was the first person to set foot on the Moon and in what year did this happen?",
+      "options": [
+        "Michael Collins, 1968",
+        "Neil Armstrong, 1969",
+        "Buzz Aldrin, 1966",
+        "Buzz Aldrin, 1967"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2439/3726614525_cce433f7ee_b.jpg",
+      "imageAttribution": "\"Apollo 11 Video Restoration Press Conference / Newseum\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In this year the New York Jets of the American Football League beat the favored Baltimore Colts of the National Football League 16-7 in Super Bowl III, Butch Cassidy and the Sundance Kid came out, and Stevie Wonder came out with I Dont Know Why.",
+      "options": [
+        "1969",
+        "1967",
+        "1966",
+        "1968"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "July 1969 will go into history as the month man first set foot on the Moon. However, in that same month and year another momentous event took place. Which event was that?",
+      "options": [
+        "The Beatles give their last public performance",
+        "The Nixon Doctrine is declared",
+        "A coup in Libya brings to power Colonel Khadaffi",
+        "The Woodstock Festival"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Moammar Qaddafi and a group of officers staged a coup detat against King Idris on 1st of  September 1969 (this is true). The coup was unsuccessful and Qaddafi was sent to prison.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Great Cultural Revolution was a revolutionary uprising of students and workers in China, led by Mao Zedong. It officially ended in 1969, but there are statements that this period continued up until the arrest of the Gang Of Four. One of the founding members of the gang was Maos ____",
+      "options": [
+        "brother",
+        "wife",
+        "son",
+        "mother"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/1967-02_1967%E5%B9%B4%E7%9A%84%E7%BA%A2%E5%8D%AB%E5%85%B5.jpg",
+      "imageAttribution": "《人民画报》 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This invention was first used in 1969 at UCLA as a means of communication between engineers and scientists associated with academics or government. It was not available for public use until the 1990’s.",
+      "options": [
+        "E-mails",
+        "The Telephone",
+        "The Internet",
+        "Two-Way Radio"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4130/4976971895_3f098e3416.jpg",
+      "imageAttribution": "\"internet explorer\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What precipitated the 1969 six-day war between El Salvador and Honduras?",
+      "options": [
+        "Import tariffs on Honduran goods exported into El Salvador",
+        "Import tariffs on Salvadoran goods exported into Honduras",
+        "A soccer game",
+        "Control over the oil reserves in the Gulf of Fonseca"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Harvard-Yale_soccer_game_1922.png",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which war was fought by El Salvador and Honduras in 1969?",
+      "options": [
+        "Basketball War",
+        "Football War",
+        "Rugby War",
+        "Baseball War"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/54271902224_97fbb185dc_b.jpg",
+      "imageAttribution": "\"UWyo Football War Memorial Stadium\" by Tony Webster is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1970, in a span of 72 hours, how many women made the FBIS 10 Most Wanted List?",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Shooting at anti-war demonstrators at this university on May 4, 1970, triggered a nationwide student strike across America.",
+      "options": [
+        "University of Maryland",
+        "Western Washington University",
+        "Kent State University",
+        "University of Montana"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Kent_State_Radio_Workshop_January_1940.jpg",
+      "imageAttribution": "Uncredited photographer, likely from the Kent Stater / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What  woman became the third female to make the FBIs 10 Most Wanted List on August 18th 1970 when she went on the run after her alleged participation in the kidnapping and murder of Judge Harold Harley from the Marin County Hall of Justice?",
+      "options": [
+        "Susan Saxe",
+        "Ruth Eisemann-Schier",
+        "Bernadine Dorn",
+        "Angela Davis"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8383/8636336479_b6511c6f16.jpg",
+      "imageAttribution": "\"Angela Davis, painted portrait IMG_6929004\" by Abode of Chaos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What product was registered with the United States Patent and Trademark Office on October 27 in 1970, by the Van Brode Milling Company?",
+      "options": [
+        "Velcro",
+        "Spork",
+        "Crazy Glue",
+        "Wonderball"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Sporks_-_20070804.jpg",
+      "imageAttribution": "Original uploader was Jmb at en.wikipedia / Wikimedia Commons (CC BY 2.5)"
+    }
+  ],
+  "subcategory": "History",
+  "theme": "History"
+}

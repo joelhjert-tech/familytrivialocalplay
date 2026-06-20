@@ -1,0 +1,610 @@
+{
+  "id": "otq-animals-009",
+  "title": "Animals — Pack 9",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "Is the Moa related to the kiwi, a living species of flightless bird from New Zealand?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is the Red Fox a protected species in most parts of the world?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is the cheetah the only animal on land that can turn while running?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is the raccoon native to Europe?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is the tiger the largest cat out of the Big Cat group?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is the wolfs scientific name Canis lupus pallipes?",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Is there any evidence that Triceratops lived in herds?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "It has been estimated that in Australia, there are about twice as many kangaroos as there are people.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "It is the national insect of Canada and the state insect of Texas.",
+      "options": [
+        "Ladybug",
+        "Cricket",
+        "Praying Mantis",
+        "Monarch butterfly"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/Monarch_Butterfly_Danaus_plexippus_Vertical_Caterpillar_2000px.jpg",
+      "imageAttribution": "Photo (c)2007 Derek Ramsey (Ram-Man) / Wikimedia Commons (GFDL 1.2)"
+    },
+    {
+      "question": "It is thought that Triceratops was able to run how fast?",
+      "options": [
+        "40 mph",
+        "15 mph",
+        "20 mph",
+        "30 mph"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3386/3575048437_c7171454fb_b.jpg",
+      "imageAttribution": "\"Triceratops, Dinosaur Museum, Dorchester.\" by Jim Linwood is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Jack jumper ants, yellowish-orange carnivorous ants named after their characteristic jumpy motions, can be found only on which continent?",
+      "options": [
+        "North America",
+        "Australia",
+        "Africa",
+        "Asia"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7209/6972467028_4aafefc903_b.jpg",
+      "imageAttribution": "\"Bodypainting Sydney Australia\" by humanstatuebodyart is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Jaguars appearance seems to vary across regions and habitats. How do forest jaguars differ from the jaguars in open areas?",
+      "options": [
+        "Forest jaguars are generally darker and larger",
+        "Forest jaguars are generally and more spotted",
+        "Forest jaguars are generally darker and smaller",
+        "Forest jaguars are generally larger and lighter in fur color"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Pioneering_in_South_Brazil%2C_three_years_of_forest_and_prairie_life_in_the_Province_of_Paraa_%28IA_pioneeringinsou02bigg%29.pdf",
+      "imageAttribution": "Bigg-Wither, Thomas P / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Jaguars closely resemble which other big cats in physical appearance?",
+      "options": [
+        "Tiger",
+        "Cheetah",
+        "Puma",
+        "Leopard"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Panthera_pardus_close_up.jpg",
+      "imageAttribution": "tropicaLiving / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Jellyfish are fish.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Jellyfish are vertebrates.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Just like humans, apes and dolphins, elephants can recognize themselves in a mirror.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Kakapo is a nocturnal parrot indigenous to New Zealand. Due to its resemblance to this nocturnal animal, it is also called by its name.",
+      "options": [
+        "Raccoon",
+        "Cat",
+        "Rat",
+        "Owl"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7235/7263500272_486a63bc5d_b.jpg",
+      "imageAttribution": "\"Owl\" by flamesworddragon is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Koalas almost exclusively feed on this type of food.",
+      "options": [
+        "Bottle tree leaves",
+        "Tea tree leaves",
+        "Eucalyptus leaves",
+        "Bamboo leaves"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3076/3494704905_c9203af847_b.jpg",
+      "imageAttribution": "\"Eucalyptus leaves / Hojas de eucalipto\" by Aztlek is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Large penguins can dive nearly 2,000 feet.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Larger parrot species have longer life spans than smaller ones. What is the average life span of a large parrot?",
+      "options": [
+        "Up to 80 years",
+        "20-25 years",
+        "Up to 50 years",
+        "14-15 years"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2769/4079050222_547436237c_b.jpg",
+      "imageAttribution": "\"Mamiya 645 1000s + Sekor C 80/1.9 + Sekor C 45/2.8\" by OverdeaR [donkey's talking monkey's nodding] is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Like most mammals lions can only breed with one male ensuring that the offspring belong to just one male.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Lions are inactive about 20 hours per day.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Lions may be skilled predators, but they would also eat carrion. What animal is the lions preferred food?",
+      "options": [
+        "Rhinoceros",
+        "Hippopotamus",
+        "Elephant",
+        "Wildebeest"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2594/3955350736_232f0a0c52_b.jpg",
+      "imageAttribution": "\"Ñu / Wildebeest\" by Noel Feans is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Lories and lorikeets have special tongues with brush-like tips for feeding on very small insects.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Male Tomato Frogs are bright red.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Male Western Grey Kangaroos were nicknamed Stinkers because they have this kind of odor.",
+      "options": [
+        "Sour cabbage",
+        "Curry",
+        "Garlic",
+        "Gasoline"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Beef_curry_rice_003.jpg",
+      "imageAttribution": "Ocdp / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Male box turtles tend to be larger than females.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Male turkeys are monogamous and will stay with one female for life.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Males of this whale species have one tooth that can grow to be 10 feet (3 m) long.",
+      "options": [
+        "Strapped-tooth whale",
+        "Narwhal",
+        "Long-finned pilot whale",
+        "Blainville’s beaked whale"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg",
+      "imageAttribution": "пресс-служба ПАО \"Газпром нефть\" / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Mammals lived alongside dinosaurs.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Mammoths are members of the elephant family.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Manatees are found more commonly in Caribbean, Mexico, and Florida waters. Why?",
+      "options": [
+        "The water is cool.",
+        "There is a better food variety.",
+        "The water is warm.",
+        "The water is salty."
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8886/28327492104_ccd6334dd1_b.jpg",
+      "imageAttribution": "\"Visual packing list for tomorrow's adventure: pack, jerky, chocolate, headlamp, bars, Spot, multitool, poles, sandwiches, massage ball, stone fruit, shoes, batteries, socks, gloves, water, jacket, warm hat, warm gloves, underwear, base layer, shorts, sun\" by Brett L. is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Many Royal Navy and US Navy ships are named after this fearful insect. Not just that, but an F/A-18 aircraft and a Honda motorcycle also carry its name.",
+      "options": [
+        "Tarantula",
+        "Cicada",
+        "Hornet",
+        "Yellowjacket"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/F-A-18_Hornet_with_condensation_clouds_from_shockwaves.jpg",
+      "imageAttribution": "Erik Drost / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Mink are mainly active at night and they do not hibernate. Which of these animals is a predator of the American Mink?",
+      "options": [
+        "All of these",
+        "Wolf",
+        "Owl",
+        "Coyote"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "More shark attacks occur during the day than at night.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Most bear species are omnivores and their diet consists mainly of what?",
+      "options": [
+        "Tubers",
+        "Leaves",
+        "Grass",
+        "Mast"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8283/7631777498_0ee6aa1310_b.jpg",
+      "imageAttribution": "\"mobile phone mast\" by osde8info is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Most penguin species are piscivorous, meaning what?",
+      "options": [
+        "They do not drink water",
+        "They have a tubular body shape",
+        "They feed primarily on fish",
+        "An aquatic animal"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Fish_meal_as_a_feed_for_swine_%28IA_fishmealasfeedfo610ashb%29.pdf",
+      "imageAttribution": "Ashbrook, F. G. (Frank Getz), 1892- / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Mudpuppies are carnivores.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Mudpuppies breathe through gills when they are young and when they mature they use their lungs.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Mudpuppies hibernate in the winter months.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Name the Red Baron hunting Beagle from Charles Schultz popular comic strip, Peanuts.",
+      "options": [
+        "Scooby",
+        "Lassie",
+        "Odie",
+        "Snoopy"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2340/1772912287_655a415b38_b.jpg",
+      "imageAttribution": "\"snoopy 001\" by -l.i.l.l.i.a.n- is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the largest mollusk and the largest invertebrate in the world?",
+      "options": [
+        "Giant African snail",
+        "North Pacific Giant Octopus",
+        "Colossal squid",
+        "Giant squid"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Colossal_squid_at_Te_Papa.jpg",
+      "imageAttribution": "\"Colossal squid at Te Papa\" by Y23 (talk) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the prehistoric reptile of the late Jurassic and Cretaceous period with featherless wing membrane.  It is believed this reptile flew.",
+      "options": [
+        "Bronchialsaurus",
+        "Accipitridae Raptor",
+        "dactylic raptor",
+        "Pterodactyl"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4201/34917910186_5a8a3f9d92_b.jpg",
+      "imageAttribution": "\"Walk Like a Pterodactyl\" by subarcticmike is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Name the rarest and most endangered of all wolves.",
+      "options": [
+        "Red Wolf",
+        "Ethiopian Wolf",
+        "Black-backed Wolf",
+        "Gray Wolf"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/600px_Red_and_Dark_red_Wolf.png",
+      "imageAttribution": "\"600px Red and Dark red Wolf\" by MarcoDV11 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Name the theropod dinosaur with a long head, flat snout, and large sickle-shaped claw on the second toe of each foot.",
+      "options": [
+        "Stegosaurus",
+        "Velociraptor",
+        "Tyrannosaur",
+        "Raptor"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3359/3223863772_93ca29cdcd_b.jpg",
+      "imageAttribution": "\"velociraptors (from jurassic park)\" by psiaki is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Name the two types of Chinese Crested dogs.",
+      "options": [
+        "Water and Runner",
+        "Hairless and Hound",
+        "Sporty and Spotted",
+        "Hairless and Powderpuff"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3583/3445787961_7b857df70d_b.jpg",
+      "imageAttribution": "\"CRaZiNeSs\" by crestedcrazy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Narwhals and belugas make up separate subspecies of cetaceans. However, taxonomists often include in it a dolphin which lives in Indo-Pacific waters. What is the name of this dolphin?",
+      "options": [
+        "Irrawaddy dolphin",
+        "Bottlenose dolphin",
+        "Boto",
+        "Risso’s dolphin"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Orcaella_brevirostris_1878.jpg",
+      "imageAttribution": "C. Berjeau / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "No dinosaur fossils have been found on which one of these continents?",
+      "options": [
+        "Antarctica",
+        "Europe",
+        "Africa",
+        "None of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Piazza_Cavour%2C_urban_square_in_None%2C_Italy.jpg",
+      "imageAttribution": "K.Weise / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "No lizard species live on which continent?",
+      "options": [
+        "South America",
+        "Antarctica",
+        "Europe",
+        "Asia"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Antarctica_6400px_from_Blue_Marble.jpg",
+      "imageAttribution": "Dave Pape / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Not all trilobites had eyes.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

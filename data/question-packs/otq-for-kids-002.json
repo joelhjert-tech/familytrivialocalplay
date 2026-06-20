@@ -1,0 +1,606 @@
+{
+  "id": "otq-for-kids-002",
+  "title": "For Kids — Pack 2",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Kids",
+  "questions": [
+    {
+      "question": "Why did actress Emma Watson, who plays Hermione in the Harry Potter series, keep her role in the sixth movie, Harry Potter and the Half-Blood Prince 2009, after initially deciding to quit?",
+      "options": [
+        "She joked that she stayed because she was in love with Rupert Grint.",
+        "Her parents talked her into staying.",
+        "She did it for the fans.",
+        "She couldnt bear to see anyone else play Hermione."
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "With whom does Harry Potter form a relationship in the 2009 movie Harry Potter and the Half-Blood Prince?",
+      "options": [
+        "Fleur Delacour",
+        "Lavender Brown",
+        "All of these",
+        "Ginny Weasley"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2440/3735422865_b54bb7f4f2_b.jpg",
+      "imageAttribution": "\"Ginny Weasley loves Harry Potter\" by quinn.anya is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "100 multiplied by 0.3 gives 3.00.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "3.2 are the first numbers in the important mathematical constant pi.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "A giant chief is called this.",
+      "options": [
+        "Urg",
+        "Gurg",
+        "Gurrl",
+        "Ugh"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Raja_Al_Gurg.jpg",
+      "imageAttribution": "\"Raja Al Gurg\" by Dima.esag is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "A person owned 8 dogs and as many cats. What is the total amount of pets owned by that somebody?",
+      "options": [
+        "16",
+        "32",
+        "8",
+        "4"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "A word with a meaning opposite to that of another word is called a synonym.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "According to The Steadfast Tin Soldier, what do the tin soldier and the paper ballerina have in common that makes the soldier fall in love?",
+      "options": [
+        "They are dressed in white",
+        "They are both standing on one leg",
+        "They love listening to the gramophone",
+        "They are both very sad"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8281/7528111594_e10851fb8c_b.jpg",
+      "imageAttribution": "\"The Making of Harry Potter 29-05-2012\" by Karen Roe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to the Harry Potter books Albus Dumbledore liked Dementors.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "According to the Harry Potter books, Fleur Delacours middle name is Clemence.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "According to the Harry Potter books, the Floo Network, or traveling using floo powder, means using what method of transportation?",
+      "options": [
+        "Internet",
+        "Fireplaces",
+        "Toilets",
+        "Fedex"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Fireplace-RM.jpg",
+      "imageAttribution": "Ryan Mahle from Sherman Oaks, CA, USA / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "According to the Harry Potter books, what is the full name of Dumbledore, the headmaster of Hogwarts School of Witchcraft and Wizardry?",
+      "options": [
+        "Albus Percival Dumbledore",
+        "Albus Wulfric Dumbledore",
+        "Albus Percival Wulfric Brian Dumbledore",
+        "He never revealed his full name in the books"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/803/41341353651_efef399577_b.jpg",
+      "imageAttribution": "\"Harry Potter Book Night February 2018 6\" by Javcon117* is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to the Harry Potter books, who is Harrys godfather?",
+      "options": [
+        "Sirius Black",
+        "Remus Lupin",
+        "Peter Pettigrew",
+        "James Potter"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Sirius_Black_fanart_-_Cor-Sa.jpg",
+      "imageAttribution": "\"Sirius Black fanart - Cor-Sa\" by Cor-Sa on DeviantArt is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "According to the Harry Potter series of books, any object can be a Horcrux.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "According to the book The True Confessions of Charlotte Doyle, what is the penalty for murder of a ships First Mate?",
+      "options": [
+        "hanging",
+        "a week in the brig",
+        "getting your hands cut off",
+        "getting locked in a room with the ships ghost"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2593/4014582333_8004370d21_b.jpg",
+      "imageAttribution": "\"True confession in the cube farm\" by Lars Plougmann is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Actor Drake Bell from the Nickelodeon show Drake and Josh founded a band named Drake 24/7 in real life.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Actress Miranda Cosgrove plays Megan in the hit Nickelodeon show Drake and Josh.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "After Maleficent dies in the film Sleeping Beauty, Prince Phillip rushes to Aurora and removes the curse with a kiss. The two enter the palaces ballroom and see Auroras parents. Is this the first time Aurora has seen her parents since she was an infant?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "After graduating from the fictional Hogwarts school, Albus Dumbledore went on to teach this class before becoming headmaster.",
+      "options": [
+        "Defense Against the Dark Arts",
+        "Transfiguration",
+        "Care of Magical Creatures",
+        "Potions"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5107/5694893525_97003593bb_b.jpg",
+      "imageAttribution": "\"The transfiguration de Matt Pyke, Realise et Simon Pyke présentée dans l'exposition Matt Pyke à la Gaîté Lyrique à Paris\" by yannick_vernet is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "After his jail escape, The Wind in the Willows character, Toad, learns from Ratty that Toad Hall has been taken over by these Wild Wood animals.",
+      "options": [
+        "the weasels, stoats and ferrets",
+        "the rabbits and otters",
+        "the birds",
+        "the squirrels and chipmunks"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4110/5213931833_8fd62a1dce_b.jpg",
+      "imageAttribution": "\"Wind Technology\" by Legosz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "All the books of the Harry Potter series are set in England and Scotland.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Although Harry Potter has a crush on Cho Chang, he ends up with Ginny.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Amanda went to the book store to buy some books. Her mom gave her a $10 bill. She bought two books that cost $2.00 each and a bookmark that cost $1.00. How much change did Amanda give her mother when she got home?",
+      "options": [
+        "40 dollars",
+        "6 dollars",
+        "4 dollars",
+        "5 dollars"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/HerculesCC.jpg",
+      "imageAttribution": "Till Credner / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "As the ship voyages past Magician Coriakins island, the voyagers in the novel The Voyage of the Dawn Treader come across an island surrounded by a shroud of utter darkness. After entering this shroud, what type of animal sheds light to help them escape?",
+      "options": [
+        "Dolphin",
+        "Lion",
+        "Lightning Bug",
+        "Albatross"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7142/6821248907_bd1e0c1699.jpg",
+      "imageAttribution": "\"Jeff Rowley Big Wave Surfer Albatross Victoria Australia by Xvolution Media 15 September 2011\" by Jeff Rowley Big Wave Surfer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Aside from a bit of the person you wish to become, what are the other ingredients used to make Polyjuice Potion, as seen in the 2nd book of Harry Potter?",
+      "options": [
+        "Lacewing flies, leeches, powdered bicorn horn, knotgrass, fluxweed, and boomslang skin",
+        "Porcupine quills, leeches, lacewing flies, valerian roots, and boomslang skin",
+        "Powdered dragon horn, moonstone, lacewing flies, boomslang skin, dried nettles, and valerian roots",
+        "Moonstone, lacewing flies, boomslang skin, dried nettles, knotgrass, and bubotuber pus"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51296750424_828d224109_b.jpg",
+      "imageAttribution": "\"76386 Hogwarts: Polyjuice Potion Mistake\" by Brickset is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "At Harry Potters trial during the 5th book, Madam Bones refers to Harrys patronus a corporal patronus.  What makes Harrys patronus corporal?",
+      "options": [
+        "His patronus is strong enough to complete its intended task",
+        "His patronus is consistent enough to always have a defined shape to it",
+        "His patronus is so dependable that it becomes the same animal everytime",
+        "His patronus is so well developed it has a commanding presence whenever it is conjured"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/M._Tullii_Ciceronis_orationes_%28IA_cu31924087946939%29.pdf",
+      "imageAttribution": "Cicero, Marcus Tullius\nLong, George, 1800-1879 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "At the beginning of the book The Wind in the Willows, what is Mole doing when he gets angry and goes above ground to the river?",
+      "options": [
+        "trying to sleep",
+        "listening to Mr. Toad",
+        "spring cleaning",
+        "looking for food"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4110/5213931833_8fd62a1dce_b.jpg",
+      "imageAttribution": "\"Wind Technology\" by Legosz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "At the beginning of the voyage, depicted in The Voyage of the Dawn Treader, Eustace is a nuisance to all aboard the Dawn Treader, including Reepicheep the mouse, whom he greatly offends by doing what?",
+      "options": [
+        "Kicking him into the water",
+        "Stealing his ration of cheese",
+        "Swinging him around by his tail",
+        "Insulting the honor of his mother"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/His_dog_%28IA_cu31924075789481%29.pdf",
+      "imageAttribution": "Terhune, Albert Payson, 1872-1942 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "At the end of the novel Anne of Green Gables, Matthew Cuthbert dies from complications related to pneumonia.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Baseball is usually played indoors.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Before leaving Narnia in the novel Prince Caspian, Aslan informs Peter and Edmund that neither of them will be returning to Narnia.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Being the last to go to the barrier between platform 9 and 10 at Kings Cross Station, Harry Potter and Ron were not able to get to platform nine and three-quarters.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Buddy Hackett provided the voice of Flounder in the movie The Little Mermaid.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "C.S. Lewis titled his book, Prince Caspian, after the main character, but kept one of his working titles as a subtitle. What is the subtitle of this book?",
+      "options": [
+        "Return of the King",
+        "Aslans Return",
+        "Return of Prince Caspian",
+        "Return to Narnia"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3100/3250587908_834b98494f.jpg",
+      "imageAttribution": "\"Return to Narnia is it?\" by Stepheye is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Can 37 be divided into 2 evenly?",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Casey has 2 ten dollar bills, 3 five dollar bills, and 4 one dollar bills. How much money does Casey have altogether?",
+      "options": [
+        "$44",
+        "$35",
+        "$39",
+        "$37"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/How_I_Met_Your_Mother_cast.jpg",
+      "imageAttribution": "Francis Orante / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Chad and Jason have a collection of comic books. Chad has 23 books. Together, Chad and Jason have a total of 59 books. How many books does Jason have?",
+      "options": [
+        "26",
+        "35",
+        "36",
+        "82"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Charlotte was the only female on the ship in the book The True Confessions of Charlotte Doyle.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Cho Chang was Harry Potters girlfriend.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Colonial people spend some of their free time doing which of these?",
+      "options": [
+        "Skateboarding",
+        "Using a dishwasher",
+        "Reading McGuffey",
+        "Ordering pizza"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Complete this line from the book Green Eggs and Ham: I do not like them in a box! I do not like them with a _____!",
+      "options": [
+        "Clock",
+        "Dog with Chicken Pox",
+        "Bag of Rocks",
+        "Fox"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4101/4896172484_865abc87f3_b.jpg",
+      "imageAttribution": "\"Fox, Pembrey dunes 1b\" by Dluogs is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Complete this line from the classic childrens book Green Eggs and Ham: I am ______.",
+      "options": [
+        "Bam-Bam",
+        "Jean-Claude Van Damme",
+        "Sam",
+        "A Lamb"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8666/15727332214_3f3fc07ac4_b.jpg",
+      "imageAttribution": "\"Sam\" by haroldmeerveld is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Cornelius Fudge thinks that who wants to be the Minister of Magic?",
+      "options": [
+        "Sirius Black",
+        "Lucius Malfoy",
+        "Arthur Weasly",
+        "Albus Dumbledore"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Albus_dumbledore_by_loft_lafeyson.jpg",
+      "imageAttribution": "Loft-Lafeyson / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Decode the name of this fruit: tenceniar",
+      "options": [
+        "Ratennice",
+        "Centarine",
+        "Nectarine",
+        "Nernatice"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Moldy_nectarines.jpg",
+      "imageAttribution": "\"Moldy nectarines\" by No machine-readable author provided. Roger McLassus 1951 assumed (based on copyright claims). is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Diana Barry is Annes best friend in the book Anne of Green Gables. How did Anne describe their friendship?",
+      "options": [
+        "Two peas in a pod",
+        "Bosom friends",
+        "Truer than blue",
+        "Friends til the end"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4110/4967044580_dc55444d3c_b.jpg",
+      "imageAttribution": "\"my bosom friends\" by Tim Geers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Did Harry Potter destroy Tom Riddles diary in the second book because he knew it was a Horcrux?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did Harry Potter marry Ginny Weasley?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did Harry Potters parents die on Halloween?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did Lola pretend to be a freaky goth chick on the show Zoey 101?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Did Zoey start dating James when Chase went to England.",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "For Kids",
+  "theme": "For Kids"
+}

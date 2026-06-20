@@ -1,0 +1,696 @@
+{
+  "id": "otq-general-045",
+  "title": "General Knowledge — Pack 45",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "What day marks the start of Easter fasting in Eastern Christianity?",
+      "options": [
+        "Clean Monday",
+        "Good Friday",
+        "Palm Sunday",
+        "Lazarus Saturday"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8562/16438369039_e98469ac7f_b.jpg",
+      "imageAttribution": "\"Καθαρά Δευτέρα “Clean Monday” ΔΕΥΤΕΡΑ 23 ΦΕΒΡΟΥΑΡΙΟΣ\" by dullhunk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What day of the week is associated with the blue color in Thailand?",
+      "options": [
+        "Friday",
+        "Sunday",
+        "Wednesday",
+        "Monday"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/574/23520725280_81bc08d2b6_b.jpg",
+      "imageAttribution": "\"Flickr Friday: Christmas Traditions\" by Flickr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What day of the week is associated with the pink color in Thailand?",
+      "options": [
+        "Friday",
+        "Saturday",
+        "Monday",
+        "Tuesday"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/625/23654933132_5395a738c2_b.jpg",
+      "imageAttribution": "\"Twitter Tuesday: Minimalism\" by Flickr is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What device was invented in the early 1910s by American race-car driver, Ray Harroun?",
+      "options": [
+        "The internal combustion engine",
+        "The brake",
+        "The rear view mirror",
+        "The tire iron"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2779/4276880633_9cb221fb47.jpg",
+      "imageAttribution": "\"Rear View Mirror\" by kamshots is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What did  Wilhelm Schickard invent?",
+      "options": [
+        "the first automatic calculator",
+        "the pneumatic drill",
+        "celluloid",
+        "the integrated circuit"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/C_Melperger_-_Wilhelm_Schickard_1632.jpg",
+      "imageAttribution": "Conrad Melperger / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What did George Crum invent at the Moon Lake Lodge resort in Saratoga Springs, New York?",
+      "options": [
+        "The remote control locator",
+        "The potato chips",
+        "Bookshelf speakers",
+        "The 56K modem"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3041/4569119702_ea5af61ccd_b.jpg",
+      "imageAttribution": "\"Lay's potato chips bag\" by espensorvik is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What did Jean Michel Jarre, Ernest Hemingway, Mark Twain, Lord Byron, and Sir Winston Churchill all have for pets?",
+      "options": [
+        "Cats",
+        "Birds",
+        "Horses",
+        "Dogs"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3415/4615217885_0bf565318f_b.jpg",
+      "imageAttribution": "\"cat\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What did NASAs first satellite, Explorer I, find?",
+      "options": [
+        "That Mars natural satellites were actually captured asteroids",
+        "The remains of Sputnik I",
+        "The Van Allen radiation belt",
+        "Jupiters moon Callisto"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Van_Allen_radiation_belt-mr.svg",
+      "imageAttribution": "\"Van Allen radiation belt-mr\" by Translated into Marathi by User:Ssachin Ujjainkar is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What did Norman Breakey invent?",
+      "options": [
+        "The electric alarm clock",
+        "The electric typewriter",
+        "The QWERTYU keyboard",
+        "The paint roller"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Paint-roller_%2823956075297%29.jpg",
+      "imageAttribution": "r. nial bradshaw / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What did boxer Jack Johnson, Charlie Chaplin and actor, Errol Flynn all have in common?",
+      "options": [
+        "They were all charged with the same crime",
+        "They all died in Paris",
+        "They died of the same causes",
+        "They had the same birthday"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What did the Byzantine empresses do in the Purple Chamber?",
+      "options": [
+        "Give Birth",
+        "Have their wedding night",
+        "Rest in to be seen by others during their final days of life",
+        "Get Married"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/NGC_2403_-_A_Galaxy_of_Birth_and_Death_%28iotw2221a%29.jpg",
+      "imageAttribution": "KPNO/NOIRLab/NSF/AURA/M. T. Patterson (New Mexico State University)\n\nImage processing: T.A. Rector (University of Alaska Anchorage/NSF’s NOIRLab), M. Zamani &amp; D. de Martin (NSF’s NOIRLab) / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What did the Treaty of Maastricht  result in?",
+      "options": [
+        "The Hundreds Year War ended.",
+        "World War II formally ended in Europe.",
+        "The United Nations was established.",
+        "The European Union was set up."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Commission_Decision_of_27_July_2010_on_the_appointment_of_the_members_of_the_European_Union_Committee_of_Experts_on_Rare_Diseases_set_up_by_Decision_2009-872-EC_2010-C_204-02_%28EUD_2010-728%29.pdf",
+      "imageAttribution": "Wikimedia Commons (OGL 3)"
+    },
+    {
+      "question": "What disease do the following famous people share: Menachem Begin, Halle Berry, Carol Channing, Miles Davis, Ella Fitzgerald, Ray Kroc, Arthur Ashe, and Ty Cobb?",
+      "options": [
+        "Rheumatic fever",
+        "Irritated  bowel syndrome",
+        "Dyslexia",
+        "Diabetes"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2510/4043160349_d9286853f7.jpg",
+      "imageAttribution": "\"Jeffery at the Diabetes workshop at the Kushi Institute I just shot on Gh1\" by arincrumley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What distinction does Elise Raymonde Deroche hold?",
+      "options": [
+        "She was the first female passenger in an airplane.",
+        "She was the first female to fly a balloon.",
+        "She was the first member of a royal house to fly in a plane.",
+        "She was the first female licensed pilot."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7241/7223014022_19d15e3eb1_b.jpg",
+      "imageAttribution": "\"Tuskegee Women\" by TradingCardsNPS is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What distinction does Sir Timothy Berners-Lee hold?",
+      "options": [
+        "He was the first RAF pilot to shoot down a plane.",
+        "He is the inventor of the World Wide Web.",
+        "He made  the first cell phone call.",
+        "He was the first non-American to hold a US patent."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5498/9128206424_d3784ea066_b.jpg",
+      "imageAttribution": "\"Sir Tim Berners-Lee's parents. Both were computer programmers and mathmaticians.\" by maggie jones. is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What do  the male name Thomas and its derivatives Tom, Thom, Tomas, Tomm all mean?",
+      "options": [
+        "Brave",
+        "Doubt",
+        "Soldier",
+        "Twin"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2382/2425438808_1d5ed34acd_b.jpg",
+      "imageAttribution": "\"Twins\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What do American Presidents John Quincy Adams, Rutherford B. Hayes, Benjamin Harrison and George W. Bush all have in common?",
+      "options": [
+        "They all were re-elected.",
+        "They won the electoral vote but not the popular vote.",
+        "They all were senators.",
+        "They all served as vice-presidents."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52134511909_826220d9ca_m.jpg",
+      "imageAttribution": "\"Heather Cox Richardson\" by nordique is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What do Lou Gehrig, the four Beatles, Beethoven, Bach and Mr. Spock have in common?",
+      "options": [
+        "They are asteroids.",
+        "They have stars on the New York City Walk of Fame.",
+        "They are enshrined in the US Hall of Fame in New York City.",
+        "They are stars."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8589/29682325235_2b01ee4ea3_b.jpg",
+      "imageAttribution": "\"Asteroid Redirect Mission Update\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What do Oscar Robertson (ex-NBA All-Star) and Roy Orbison (the great singer/songwriter) have in common?",
+      "options": [
+        "The same birthplace",
+        "The same nickname",
+        "The same birthdate",
+        "The same wife"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/F%C3%AAte_de_la_Concorde%2C_arriv%C3%A9e_des_corporations_au_Champ-de-Mars.jpg",
+      "imageAttribution": "Jules Gaildrau / Charles Fichot / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What do Ronald Reagan, King Henry VIII, Charles Lindbergh, Jerry Stiller, Mel Brooks, and William Shakespeare have in common?",
+      "options": [
+        "Each can trace his genealogy to Germany.",
+        "Each had a sibling named Jane.",
+        "Each was married to a woman named  Anne.",
+        "Each one was born in a  year ending in a 9."
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What do the names Henry, Harry, Harrison, Hal, Hank, Enrique mean?",
+      "options": [
+        "Home ruler",
+        "Victorious warrior",
+        "Active in battle",
+        "Abundant land"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What do the names Matthew, Mathew, Matt and Mat mean?",
+      "options": [
+        "Preacher",
+        "God is merciful",
+        "Holy star",
+        "Gift of God"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Christ%27s_Chapel_of_God%27s_Gift%2C_Dulwich.jpg",
+      "imageAttribution": "DeFacto / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What do these  people have in common: both Presidents Bush, actor James Spader, actor Jack Lemmon, actor Humphrey Bogart and writer Edgar Rice  Burroughs?",
+      "options": [
+        "They all went to the same high school.",
+        "They all were in Texas on 9/11/2001.",
+        "They are the same Zodiac sign.",
+        "They were all born in the same month."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3234/2834950584_0b6355da69_b.jpg",
+      "imageAttribution": "\"Alaskan Moose Hunt\" by born1945 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What do these five countries have in common: Nicaragua, the Philippines, Bolivia, Liechtenstein, Saudi Arabia?",
+      "options": [
+        "They are all located at an altitude above 1400 km.",
+        "They are the only producers of zirconium",
+        "They are all named after historic personalities",
+        "They all use the US dollar as their unit of currency"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2115/1795262329_059513cd0e_b.jpg",
+      "imageAttribution": "\"John Nowland, 'first' white child born in Ann Arbor, at the 1898 Log Cabin in the Fairgrounds that became Burns Park.\" by In Memoriam: Wystan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What do these people have in  common: Star Jones, Randy Jackson, President Dwight David Eisenhower, Carnie Wilson, Diego Maradona?",
+      "options": [
+        "They have all had gastric bypass surgery.",
+        "They have all appeared on the long running BBC show Leaders of Our Times.",
+        "They have all been cited by the UN for their work with  UNICEF.",
+        "They have all received  he Legiondaire Grand Award."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What do these places have in common: Wake Island, Johnston Atoll, Kingman Reef, Midway Island, Navassa, Baker Island and Jarvis Island?",
+      "options": [
+        "They are a part of Nirvaau.",
+        "They are uninhabited US possessions.",
+        "They are UN controlled islands in the Atlantic.",
+        "They are sites of famous WWII battles."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What do we call a horizontal beam used usually for support and walling over a window?",
+      "options": [
+        "Purlin",
+        "Lintel",
+        "Screed",
+        "Kerf"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4033/4285953165_bea214524e_b.jpg",
+      "imageAttribution": "\"Mexico-2151B - Door Lintel\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What do we call a storage place for bees?",
+      "options": [
+        "A bee zoo",
+        "Apiary",
+        "Asterciary",
+        "Aviary"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/768/20849236596_808fc2c5b3_b.jpg",
+      "imageAttribution": "\"Apiary in the Luxembourg Gardens\" by Mustang Joe is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What do we call the longest day of the year?",
+      "options": [
+        "The winter equinox",
+        "The summer equinox",
+        "The summer solstice",
+        "The winter solstice"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3797/9099639541_903dbb393e_b.jpg",
+      "imageAttribution": "\"Happy Summer Solstice Northern Hemisphere\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What do you add to steel to make it stainless?",
+      "options": [
+        "Copper",
+        "Zinc",
+        "Bronze",
+        "Chromium"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2614/4120768986_7600c0f139_b.jpg",
+      "imageAttribution": "\"Chromium OS - Signing In\" by okubax is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What do you call a large group of islands?",
+      "options": [
+        "Hawaii",
+        "Islet",
+        "Archipelago",
+        "Chanel"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3273/2436016900_41a7b4f28a_b.jpg",
+      "imageAttribution": "\"Oahu- Hawaiian Archipelago - Ka Pae `Aina O Hawai`i Nei\" by brewbooks is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What does C.W. Ettingers book Man into Superman deal with?",
+      "options": [
+        "Putting computers into humans",
+        "Cryogenics",
+        "Transplanting animal organs into humans",
+        "Transplanting human organs"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4126/4840490399_b11c264268_b.jpg",
+      "imageAttribution": "\"Primary Mirror Segment Cryogenic Testing\" by James Webb Space Telescope is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does Greshams Law state?",
+      "options": [
+        "Stock prices lower when unemployment reaches over 6%",
+        "Bad money drives good money out of circulation",
+        "Every 2% increase in supply lowers demand by 1%",
+        "The first hot dog you eat is always better than the second"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What does Suetonius, Geoffrey of Monmouth and Herodotus have in common?",
+      "options": [
+        "They are three writers that produce modern urban legends.",
+        "They are three writers that produced the first urban legends.",
+        "They are three ghost from the modern urban legends.",
+        "They are three ghosts from the first urban legends."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/The_Ingoldsby_legends_-_or%2C_mirth_and_marvels_%28IA_ingoldsbylegends03ingo%29.pdf",
+      "imageAttribution": "Richard Harris Barham / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What does a la crecy  mean?",
+      "options": [
+        "Served with butter",
+        "Served with sauce",
+        "Served with carrots",
+        "Served with cheese"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What does a noologist study?",
+      "options": [
+        "Eggs",
+        "The human womb",
+        "The human mind",
+        "Computer vocabulary"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4194/34323636315_1c4fa77a89_b.jpg",
+      "imageAttribution": "\"Movements “conjure up a lying world of consistency which is more adequate to the needs of the human mind than reality itself.” —Hannah Arendt\" by anokarina is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What does a person who has a gymnophobia fear?",
+      "options": [
+        "Closed spaces",
+        "Nudity",
+        "Rivers",
+        "Bright colours"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3280/3063820586_6d547d9c9e_b.jpg",
+      "imageAttribution": "\"Operacija:grad :: Radionica kulturalne konfrontacije - Nataša Govedić\" by tomislavmedak is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does a vexillogist study and/or collect  ?",
+      "options": [
+        "Stamps",
+        "Flags",
+        "Bones",
+        "Letters"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4112/5061049945_3a185fc6ea_b.jpg",
+      "imageAttribution": "\"US Flag\" by jnn1776 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What does acrophobia mean?",
+      "options": [
+        "snake",
+        "farm",
+        "heights",
+        "pain"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/50621822721_70f7defd73_b.jpg",
+      "imageAttribution": "\"Heights\" by U.S. Embassy Jerusalem is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does amathophobia mean?",
+      "options": [
+        "fear of dust",
+        "fear of numbers",
+        "fear of rooms",
+        "fear of candles"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48842708927_576fae057c_b.jpg",
+      "imageAttribution": "\"Hubble Finds Medusa in the Sky\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does an average single fetus acquire at the age of three months?",
+      "options": [
+        "hair",
+        "fingerprints",
+        "earlobes",
+        "feet"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1128/3270577786_2ef83cf04b_b.jpg",
+      "imageAttribution": "\"Fingerprints\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does antepenultimate mean?",
+      "options": [
+        "next to last",
+        "last",
+        "middle",
+        "second from last"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Karl_Brullov_-_The_Last_Day_of_Pompeii_-_Google_Art_Project.jpg",
+      "imageAttribution": "Karl Bryullov / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What does demophobia mean?",
+      "options": [
+        "Fear of insanity",
+        "Fear of crowds",
+        "Fear of demons",
+        "Fear of trees"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7610/16351873883_82f3969860_b.jpg",
+      "imageAttribution": "\"Evolving Ourselves — Juan Enriquez summarizes his new book at TechonomyBio 2015\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does lacrimation mean?",
+      "options": [
+        "Psychosis",
+        "Shedding Tears",
+        "Addiction",
+        "Dilation"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52598177630_125da83ff6_b.jpg",
+      "imageAttribution": "\"SC 195542 - Nazi medical corpsman covers face as he sheds tears in bewilderment over mass surrender at Orleans, France. 18 September, 1944.\" by Signal Corps Archive is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What does querulous mean?",
+      "options": [
+        "Always mystical",
+        "Always complaining",
+        "Always dishonest",
+        "Always asking questions"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1449/25501165111_07e7d61611_b.jpg",
+      "imageAttribution": "\"people-always-complain-hardware\" by genebrooks is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does quinunc mean?",
+      "options": [
+        "A necessary thing",
+        "A five-cornered star",
+        "A prime example",
+        "A busybody"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6143/5927104776_5228695fd1_b.jpg",
+      "imageAttribution": "\"Busybody\" by Tom Bech is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does sagination mean?",
+      "options": [
+        "The act of fattening up",
+        "The state of being pale",
+        "The state of being morose",
+        "The act of bleeding"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7325/28198234991_0d07118778_b.jpg",
+      "imageAttribution": "\"Map of Brigalow land with freeholding tenure available for Public Auction, 17 March 1965\" by Queensland State Archives is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What does sneezing while talking mean according to Russian superstition?",
+      "options": [
+        "The person is telling the truth.",
+        "They will be healthy and will live long.",
+        "The sneezing person is lying.",
+        "The sneezing person will receive money soon."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Truth-Telling_Boy_Barnstar.png",
+      "imageAttribution": "Original_Barnstar_Hires.png: * Original idea by SunirShah\nOriginal design by Source\nOriginal remastering by Antonu\nderivative work: Amada44  talk to me edited by user:mbz1 / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What does the Arabic term, Maghrib represent?",
+      "options": [
+        "City of the believers",
+        "Place of peace",
+        "Prison",
+        "Sunset prayers"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6100/6387080191_431bc6fde1_b.jpg",
+      "imageAttribution": "\"Sunset prayer in Tahrir Square صلاة المغرب بميدان التحرير\" by Hossam el-Hamalawy حسام الحملاوي is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What does the Hebrew word gaon mean?",
+      "options": [
+        "Circumcisor",
+        "The Old Testament",
+        "Genius",
+        "Cantor"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Relief_t%C3%AAte_de_genie_ail%C3%A9_palais_d%27Asurbanipal_II_%C3%A0_Nimroud_%28Khalu%29.jpg",
+      "imageAttribution": "Unknown artistUnknown artist / Wikimedia Commons (Public domain)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

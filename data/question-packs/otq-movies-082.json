@@ -1,0 +1,698 @@
+{
+  "id": "otq-movies-082",
+  "title": "Movies — Pack 82",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Who is the cocaine cowboy that barely escapes death by chainsaw, mows down his competition on Ocean Drive and has very unhealthy feelings for his sister? Better get this right or you can say hello to my little friend.",
+      "options": [
+        "Pablo Escobar",
+        "Tony Montana",
+        "Manny Ray",
+        "Frank Lopez"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/40/83391849_bca8b5dd64_b.jpg",
+      "imageAttribution": "\"Scarface: Tony Montana's House\" by tiswango is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the current heavyweight champion in Rocky Balboa, the sixth movie of the Rocky series?",
+      "options": [
+        "Sydney The Snake Crawford",
+        "Lewis Manifest Destiny Clark",
+        "Mason The Line Dixon",
+        "Tony The Tiger Sharp"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3431/3976259894_a32801432c_b.jpg",
+      "imageAttribution": "\"Channeled\" by Nicholas_T is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the director of the award-winning films Antonias Line, The Luzhin Defense, and Mrs. Dalloway?",
+      "options": [
+        "Julie dash",
+        "Josee Dayan",
+        "Marleen Gorris",
+        "Nikki Caro"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Opdracht_De_Limburger_._Marleen_Gorris_%2C_regiseusse%2C_Bestanddeelnr_931-9683.jpg",
+      "imageAttribution": "\"File:Opdracht De Limburger . Marleen Gorris , regiseusse, Bestanddeelnr 931-9683.jpg\" by Rob Bogaerts / Anefo is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en. (CC0)"
+    },
+    {
+      "question": "Who is the director of the science fiction movie Soylent Green?",
+      "options": [
+        "Walter Slezak",
+        "Sidney Pollack",
+        "Richard Fleischer",
+        "Orson Welles"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Richard_Fleischer_in_1989.jpg",
+      "imageAttribution": "\"Richard Fleischer in 1989\" by Isurus is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the driver of the limo Rosa enters in the movie 21?",
+      "options": [
+        "Ben Campbell",
+        "Tom Cruise",
+        "A random limo driver",
+        "An accomplice of Williams"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3789/10176149176_a270247070_b.jpg",
+      "imageAttribution": "\"Statement sworn by William Maloney\" by Archives New Zealand is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the first actor/actress to win an Oscar for playing a member of the opposite sex?",
+      "options": [
+        "Felicity Huffman",
+        "Dustin Hoffman",
+        "Linda Hunt",
+        "Nathan Lane"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Linda_Hunt.jpg",
+      "imageAttribution": "\"Linda Hunt\" by Red Carpet Report on Mingle Media TV is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the first of the murderers of Eric and Shelly to be killed by the Crow in the self-titled movie?",
+      "options": [
+        "Fun Boy",
+        "T-Bird",
+        "Skank",
+        "Tin Tin"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5532/9858471073_18bbd23039_b.jpg",
+      "imageAttribution": "\"Tin Tin Fan's Bedroom\" by kamshots is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the first person WALL-E comes in contact with on the Axiom?",
+      "options": [
+        "Mary",
+        "Shelby Forthwright",
+        "The Captain",
+        "John"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2359/5798784176_c399750f7d_b.jpg",
+      "imageAttribution": "\"John Young’s Gemini Badge\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the ice-skating girl in the movie For Your Eyes Only, who has a crush on James Bond?",
+      "options": [
+        "Mimi Dahl",
+        "Kiki Dahl",
+        "Fifi Dahl",
+        "Bibi Dahl"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who is the leader of The Film Actors Guild (F.A.G.) that is against Team America in the movie Team America: World Police?",
+      "options": [
+        "George Clooney",
+        "Sean Penn",
+        "Alec Baldwin",
+        "Matt Damen"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Alec_Baldwin_by_Gage_Skidmore.jpg",
+      "imageAttribution": "\"Alec Baldwin by Gage Skidmore\" by Gage Skidmore is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the man Tyler Durden assaults behind the liquor store in the film Fight Club?",
+      "options": [
+        "Robert J. Stephenson",
+        "Raymond K. Hessel",
+        "Andrew K. Walker",
+        "Jesse L. Martin"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Bibliographie_des_voyages_en_Espagne_et_en_Portugal_%28IA_bibliographiedes00foul%29.pdf",
+      "imageAttribution": "Foulché-Delbosc, Raymond / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who is the narrator of Ken Keseys novel One Flew Over the Cuckoos Nest, which was adapted into a multi-Oscar winning film?",
+      "options": [
+        "Randle McMurphy",
+        "Nurse Ratched",
+        "Billy Bibbit",
+        "Chief Bromden"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Ratched_%28Logo%29.png",
+      "imageAttribution": "Netflix - Touchstone Television (The Walt Disney Company) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who is the oldest of Benjamin Martins children from the movie The Patriot?",
+      "options": [
+        "Gabriel",
+        "Susan",
+        "Nathan",
+        "Thomas"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2100/2448231616_dd3be08f19.jpg",
+      "imageAttribution": "\"standing in Gabriel's pool\" by pnoeric is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the only director to have five of his movies listed among the Top 100 movies according to AFI?",
+      "options": [
+        "Steven Spielberg",
+        "George Lucas",
+        "Billy Wilder",
+        "Alfred Hitchcock"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Steven_Spielberg_Masterclass_Cin%C3%A9math%C3%A8que_Fran%C3%A7aise_2_cropped.jpg",
+      "imageAttribution": "\"Steven Spielberg Masterclass Cinémathèque Française 2 cropped\" by Romain DUBOIS is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the only outlaw in the film 3:10 to Yuma who doesnt participate in the initial raid on the stagecoach?",
+      "options": [
+        "Charlie Prince",
+        "Tommy Darden",
+        "Jackson",
+        "Ben Wade"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2537/3988024149_0c42e4e926_b.jpg",
+      "imageAttribution": "\"Ben wading in a fountain\" by Chris Radcliff is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the only person to have two movies among the top 15 on the AFI 100 list, written and directed by him?",
+      "options": [
+        "Alfred Hitchcock",
+        "Frank Capra",
+        "John Ford",
+        "Billy Wilder"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Billy_Wilders_grave_%28978339409%29.jpg",
+      "imageAttribution": "\"Billy Wilders grave (978339409)\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the terrorists technology expert in Die Hard?",
+      "options": [
+        "Jeff",
+        "Theo",
+        "Karl",
+        "Charles"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/157/429655048_0262871671_b.jpg",
+      "imageAttribution": "\"ADOPTED! Theo\" by Rocky Mountain Feline Rescue is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the villains evil henchwoman in The Spy Who Loved Me, who chases James Bond in a helicopter?",
+      "options": [
+        "Gayle",
+        "Euridice",
+        "Naomi",
+        "Zelda"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4049/4521751884_dbcbe83603.jpg",
+      "imageAttribution": "\"Starlite Jewelry Designs ~ Fine Fashion Jewelry ~ San Francisco Jewelry Designs by Naomi King\" by Naomi King is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the villains gigantic steel-toothed henchman in the movie The Spy Who Loved Me?",
+      "options": [
+        "Crushclaw",
+        "Sabretooth",
+        "Jaws",
+        "Bigfoot"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7339/14183230803_2e7e881926_b.jpg",
+      "imageAttribution": "\"JAWS\" by Georgie Pauwels is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the villains henchman in For Your Eyes Only, who brings a suitcase full of money at the swimming pool?",
+      "options": [
+        "Teofilo  Diaz",
+        "Emile Locque",
+        "Giuseppe  Pugliese",
+        "Joshua  Menasse"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who is the villains henchman, in the movie The Man with the Golden Gun?",
+      "options": [
+        "Riff Raff",
+        "Nick Nack",
+        "Ding Dong",
+        "Bee Boom"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6084/6090885577_466a9f1666_b.jpg",
+      "imageAttribution": "\"nick nacks\" by johnclarkemills is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the villains henchwoman in A View to a Kill, who dies after switching sides?",
+      "options": [
+        "Waldina  Zell",
+        "May Day",
+        "Persephone Brutus",
+        "June Moon"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8884/17152478987_91c4831048_b.jpg",
+      "imageAttribution": "\"Fire Breather - 'Jack in the Green' May Day Celebrations, Hastings, May 2014\" by vic_burton is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the villains mistress in The Man with the Golden Gun, who gets killed for having betrayed her lover to James Bond?",
+      "options": [
+        "Andrea Anders",
+        "Louisette  Doumergue",
+        "Vivian  Ratopek",
+        "Gisela  Mohnfeld"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Amari_Agia_Anna_Fresco_02.JPG",
+      "imageAttribution": "Uoaei1 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Who is trying to take over Costa Luna in the film Princess Protection Program?",
+      "options": [
+        "General Luis",
+        "General Kane",
+        "General Candy Cane",
+        "General Cane"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Signature_of_Thomas_Leiper_Kane_%281822%E2%80%931883%29.png",
+      "imageAttribution": "Thomas Leiper Kane / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who kills Carmen Brown in Carmen: A Hip Hopera?",
+      "options": [
+        "She dies in a car crash",
+        "Blaze",
+        "Lieutenant Miller",
+        "Her ex-boyfriend"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Impasse_Lieutenant_Miller-Colombieres.jpg",
+      "imageAttribution": "\"Impasse Lieutenant Miller-Colombieres\" by Dave osm is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who kills Evans in the western film 3:10 to Yuma?",
+      "options": [
+        "William Evans",
+        "Mr. Butterfield",
+        "Charlie Prince",
+        "Ben Wade"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4881/30953513237_b6bb008406_b.jpg",
+      "imageAttribution": "\"The viaduct\" by WISEBUYS21 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Who kills Vito Corleone?",
+      "options": [
+        "Michael Corleone",
+        "No one, he just dies",
+        "Don Emilio Barzini",
+        "Kay Adams"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4077/4908571366_b8e757b3ea_b.jpg",
+      "imageAttribution": "\"My beloved Daddy just died. Here he is wearing a jaunty cap, where we met for lunch at the Varsity Inn, Seattle, Washington, USA. He was a very playful cowboy.\" by Wonderlane is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Who leads the attack on the gypsy camp in the movie, From Russia With Love?",
+      "options": [
+        "Morzeny",
+        "Krilencu",
+        "Blofeld",
+        "Rosa Klebb"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Krilencu2.jpg",
+      "imageAttribution": "\"Krilencu2\" by Ian Fleming,Harry Saltzman and Albert Broccoli. Eon pictures is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Who made the following statement: We were both trained for this. When in doubt... kill.?",
+      "options": [
+        "Val Kilmer in Top Gun",
+        "Sylvester Stallone in Rambo II",
+        "Tom Berenger in Sniper",
+        "Richard Crenna in First Blood"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who makes a cameo appearance at the beginning of the movie Airplane!, as a member of the airport ground crew?",
+      "options": [
+        "Robert Urich",
+        "David Zucker",
+        "William Shatner",
+        "Dr. Joyce Brothers"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/David_Zucker_at_Improv_Boston.jpg",
+      "imageAttribution": "\"David Zucker at Improv Boston\" by Beaten man is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who of the following is not a member of the 1980s Brat Pack?",
+      "options": [
+        "Molly Ringwald",
+        "Jennifer Jason-Leigh",
+        "Ally Sheedy",
+        "Demi Moore"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Jennifer_Jason_Leigh_by_Gage_Skidmore.jpg",
+      "imageAttribution": "\"Jennifer Jason Leigh by Gage Skidmore\" by Gage Skidmore is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who performed the song Highway Junkie for the Black Dog soundtrack?",
+      "options": [
+        "Travis Tritt",
+        "Gary Allan",
+        "Rambler",
+        "Blake Shelton"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2238/2388460841_089a3b592d_b.jpg",
+      "imageAttribution": "\"Heliotroupe, Gary Allan May\" by dreamsjung is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who performed the song The Hammer Goin Down on the Black Dog soundtrack?",
+      "options": [
+        "David Lee Murphy",
+        "Gary Allan",
+        "Steve Earl",
+        "Chris Knight"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Chris_Knight_2007.jpg",
+      "imageAttribution": "\"Chris Knight 2007\" by Erik Joling at nl.wikipedia is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who performs Nobody Does It Better, the theme song of the movie The Spy Who Loved Me?",
+      "options": [
+        "Maxine Nightingale",
+        "Karen Young",
+        "Amanda Lear",
+        "Carly Simon"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/79/210255316_ab3523ae87_b.jpg",
+      "imageAttribution": "\"Carly Simon\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who placed the bomb at the headquarters of Bonds Russian ally in The World Is Not Enough?",
+      "options": [
+        "Renard",
+        "Bullion",
+        "Arkov",
+        "Davidov"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2372/2438119267_3db920cbba.jpg",
+      "imageAttribution": "\"Crowne-Gold-Bullion\" by digitalmoneyworld is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who played  Marine biologist Matt Hooper in the movie Jaws?",
+      "options": [
+        "Matt Houston",
+        "Lee Horsley",
+        "Robert Shaw",
+        "Richard Dreyfuss"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Richard_Dreyfuss_Cannes_2013.jpg",
+      "imageAttribution": "\"Richard Dreyfuss Cannes 2013\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who played  the female lead in Sleepless in Seattle?",
+      "options": [
+        "Parker Posey",
+        "Rita Wilson",
+        "Kim Basinger",
+        "Meg Ryan"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Meg_Ryan_2009_portrait.jpg",
+      "imageAttribution": "\"Meg Ryan 2009 portrait\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Who played Amy Fowler Kane, Kanes new wife in the film High Noon?",
+      "options": [
+        "Grace Kelly",
+        "Virginia Mayo",
+        "Carole Lombard",
+        "Susan Hayward"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2295/1539768580_ef44051903_b.jpg",
+      "imageAttribution": "\"Grace Kelly\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who played Beau as a 12 -year-old in Beau Geste?",
+      "options": [
+        "Robert Mitchum",
+        "Donald OConnor",
+        "Humphrey Bogart",
+        "James Dean"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who played Billy Jack in the popular series of movies?",
+      "options": [
+        "Tom Jones",
+        "Tom Laughlin",
+        "Tom Selleck",
+        "Tom Cruise"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Tom_Laughlin_1978.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who played Chris Gardners son in the drama film The Pursuit of Happyness?",
+      "options": [
+        "Bobby Pinkett",
+        "Bobby Smith",
+        "Jaden Christopher Syre Smith",
+        "Jared Pinkett"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who played Clark Kent and Superman in the first Superman movie?",
+      "options": [
+        "Christopher Reeve",
+        "Brandon Routh",
+        "George Reeves",
+        "Tom Welling"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5303/5694169742_a4e94e0771_b.jpg",
+      "imageAttribution": "\"Superman (Christopher Reeve)\" by MEDIODESCOCIDO is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who played Cochise in Broken Arrow?",
+      "options": [
+        "Kirk Douglas",
+        "Jeff Chandler",
+        "Lon Chaney, Jr.",
+        "Jimmy Stewart"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Jeff_Chandler_-_1958.jpg",
+      "imageAttribution": "Wire photo / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who played Deputy Marshall Harvey Pell in High Noon?",
+      "options": [
+        "Lon Chaney, Jr.",
+        "Otto Kruger",
+        "Lloyd Bridges",
+        "Harry Morgan"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/79/252974365_aa80caaeb7.jpg",
+      "imageAttribution": "\"Lloyd Bridges\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who played Harry Caul, the protagonist of the film The Conversation?",
+      "options": [
+        "Gene Hackman",
+        "Robert Duvall",
+        "John  Garfield",
+        "Jon Voight"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7319/10953600886_456feb548f_b.jpg",
+      "imageAttribution": "\"Christopher Reeve and Gene Hackman During filming of Superman IV in 1986\" by PSParrot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who played James Bond in On Her Majestys Secret Service, showing the characters emotional side?",
+      "options": [
+        "George Lazenby",
+        "Michael York",
+        "Sean Connery",
+        "Roger Moore"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/GeorgeLazenby11.14.08ByLuigiNovi.jpg",
+      "imageAttribution": "Luigi Novi / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Who played Jean Roberts in the Billy Jack movies?",
+      "options": [
+        "Delores Del Rio",
+        "Barbara Eden",
+        "Delores Taylor",
+        "Elizabeth Montgomery"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3259/2662937222_b54c5a4dfe_b.jpg",
+      "imageAttribution": "\"Choir at Grace Community Church in Overbrook\" by Marion Doss is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who played Jules in the movie St. Elmos Fire?",
+      "options": [
+        "Mare Winningham",
+        "Ally Sheedy",
+        "Demi Moore",
+        "Molly Ringwald"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2419/2084578082_2247e56f80_b.jpg",
+      "imageAttribution": "\"Demi Moore and Bruce Willis\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who played Lex Luthor in Superman: The Movie?",
+      "options": [
+        "Lyle Talbot",
+        "Gene Hackman",
+        "Kevin Spacey",
+        "Michael Rosenbaum"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7319/10953600886_456feb548f_b.jpg",
+      "imageAttribution": "\"Christopher Reeve and Gene Hackman During filming of Superman IV in 1986\" by PSParrot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who played Mrs. Powers, the music teacher, in the movie Lean on Me?",
+      "options": [
+        "Della Reese",
+        "Halle Berry",
+        "Loretta Divine",
+        "Sandra Reaves-Phillips"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

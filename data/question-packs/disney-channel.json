@@ -1,0 +1,290 @@
+{
+  "id": "disney-channel",
+  "title": "Disney Channel",
+  "description": "From Hannah Montana to Phineas & Ferb, Wizards of Waverly Place to High School Musical — 20 questions spanning the golden age of Disney Channel original shows, movies, and cartoons. Images via Wikimedia Commons (freely licensed).",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "In 'Phineas and Ferb', Perry the Platypus is a secret agent who spends every episode battling his arch-nemesis. What is that villain's name?",
+      "options": [
+        "Dr. Horrible",
+        "Dr. Heinz Doofenshmirtz",
+        "Professor Destructo",
+        "Dr. Heinz Von Evil"
+      ],
+      "correctIndex": 1,
+      "category": "Animated Shows",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Platypus.jpg"
+    },
+    {
+      "question": "In 'Hannah Montana', Miley Cyrus plays a teen pop star who keeps her double life a secret. Who is Miley's real-life godmother, who also guest-starred in the show?",
+      "options": [
+        "Shania Twain",
+        "Carrie Underwood",
+        "Dolly Parton",
+        "Faith Hill"
+      ],
+      "correctIndex": 2,
+      "category": "Live-Action Shows",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Dolly_Parton_accepting_Liseberg_Applause_Award_2010_portrait.jpg"
+    },
+    {
+      "question": "What is the name of the school sports mascot in Disney Channel's smash-hit original movie 'High School Musical' (2006)?",
+      "options": [
+        "The Grizzlies",
+        "The Cougars",
+        "The Wildcats",
+        "The Eagles"
+      ],
+      "correctIndex": 2,
+      "category": "Disney Channel Movies",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Basketball.png"
+    },
+    {
+      "question": "In 'That's So Raven', what is Raven Baxter's supernatural ability that constantly causes comedic chaos in her life?",
+      "options": [
+        "She can read minds",
+        "She can turn invisible",
+        "She can see brief visions of the future",
+        "She can communicate with animals"
+      ],
+      "correctIndex": 2,
+      "category": "Live-Action Shows",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Rubjerg_Knude_-_Crystal_Ball_%281%29.jpg"
+    },
+    {
+      "question": "In 'The Suite Life of Zack & Cody', twin brothers Zack and Cody Martin live in a luxury hotel. What is the hotel called?",
+      "options": [
+        "The Grand Bingham",
+        "The Tipton",
+        "The Fairmont",
+        "The Carleton"
+      ],
+      "correctIndex": 1,
+      "category": "Live-Action Shows",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/The_Grand_Hotel_Taipei_%28Lobby%29.JPG"
+    },
+    {
+      "question": "The Disney Channel preschool show features Mickey and his friends going on adventures together. Complete the show's title: 'Mickey Mouse _____ House'.",
+      "options": [
+        "Fun",
+        "Play",
+        "Club",
+        "Magic"
+      ],
+      "correctIndex": 2,
+      "category": "Animated Shows",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Mickey_Mouse_-_Steamboat_Willie_(1928).jpg"
+    },
+    {
+      "question": "In the Disney Channel show 'A.N.T. Farm', Chyna Parks attends a special programme for exceptionally gifted kids. What does the acronym A.N.T. stand for?",
+      "options": [
+        "Artistic and Natural Teens",
+        "Advanced Natural Talents",
+        "Accelerated New Thinking",
+        "Academic and Notable Teens"
+      ],
+      "correctIndex": 1,
+      "category": "Live-Action Shows",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ant_on_leaf_macro_shot_2.jpg"
+    },
+    {
+      "question": "In 'Shake It Up', best friends CeCe Jones and Rocky Blue dream of stardom. How do they eventually become TV personalities?",
+      "options": [
+        "They win a talent show broadcast nationally",
+        "They become backup dancers on a local teen dance TV show",
+        "They start their own YouTube channel",
+        "They are discovered by a talent agent at their school"
+      ],
+      "correctIndex": 1,
+      "category": "Live-Action Shows",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Paris_street_performer_-_hip_hop.jpg"
+    },
+    {
+      "question": "In 'Austin & Ally', Austin Moon is a teen pop star and Ally Dawson writes his songs. Who manages Austin's music career and handles his bookings?",
+      "options": [
+        "Ally's father",
+        "Dez",
+        "Trish",
+        "Elliot"
+      ],
+      "correctIndex": 2,
+      "category": "Live-Action Shows",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/A_musician_passionately_sings_into_a_microphone_on_stage.jpg"
+    },
+    {
+      "question": "In Disney Channel's 'Handy Manny', Manny Garcia fixes things around Sheetrock Hills with help from his talking tools. Which tool announces 'I'm a hammer!'?",
+      "options": [
+        "Rusty",
+        "Squeeze",
+        "Pat",
+        "Turner"
+      ],
+      "correctIndex": 2,
+      "category": "Animated Shows",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Claw_hammer_2.jpg"
+    },
+    {
+      "question": "In the Disney Channel original movie 'Cheetah Girls 2' (2006), the Cheetah Girls travel to Europe to compete in a music festival. Which city do they travel to?",
+      "options": [
+        "Madrid",
+        "Paris",
+        "Rome",
+        "Barcelona"
+      ],
+      "correctIndex": 3,
+      "category": "Disney Channel Movies",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Sagrada_Familia_01.jpg"
+    },
+    {
+      "question": "In 'The Suite Life on Deck', the Martin twins have moved to a study-abroad programme on a cruise ship. Which of the twins gets a job working at the onboard smoothie bar?",
+      "options": [
+        "Cody",
+        "Zack",
+        "Both of them",
+        "Neither — they get fired"
+      ],
+      "correctIndex": 1,
+      "category": "Live-Action Shows",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/2009-365-103_My_New_Fruit_Craze_%283441008910%29.jpg"
+    },
+    {
+      "question": "In the 'Kim Possible' episode titled 'All the News', Ron Stoppable writes a column for the school newspaper. Who does he write that Kim has a crush on?",
+      "options": [
+        "Josh Mankey",
+        "Brick",
+        "Wade",
+        "Mr. Barkin"
+      ],
+      "correctIndex": 1,
+      "category": "Animated Shows",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Newspaper_with_blank_advertising_section_1975-01-23.png"
+    },
+    {
+      "question": "In 'Wizards of Waverly Place', Alex Russo has a best friend who is always by her side. What is this best friend's name?",
+      "options": [
+        "Juliet",
+        "Rosie",
+        "Harper",
+        "Zeke"
+      ],
+      "correctIndex": 2,
+      "category": "Live-Action Shows",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Paris_street_performer_-_hip_hop_2.jpg"
+    },
+    {
+      "question": "In the 'Kim Possible' episode 'Downhill', the gang goes on a ski weekend. Who secretly calls Kim's parents to get them to come chaperone the trip?",
+      "options": [
+        "Shego",
+        "Wade",
+        "Monique",
+        "Bonnie"
+      ],
+      "correctIndex": 3,
+      "category": "Animated Shows",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Rastkogel_ski_slope.jpg"
+    },
+    {
+      "question": "In the 'Phil of the Future' episode 'Ill of the Future', Phil comes down with a disease from the year 2121. What is the name of this futuristic illness?",
+      "options": [
+        "Chronovirus",
+        "Temporex",
+        "Greenemia",
+        "Futuritis"
+      ],
+      "correctIndex": 2,
+      "category": "Live-Action Shows",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/MontreGousset001.jpg"
+    },
+    {
+      "question": "In the Disney Channel series 'JONAS', the Lucas brothers are in a famous boy band. What is the name of the super-fan girl who is utterly obsessed with the band?",
+      "options": [
+        "Stella Malone",
+        "Macy Misa",
+        "Penny Pincer",
+        "Van Dyke"
+      ],
+      "correctIndex": 1,
+      "category": "Live-Action Shows",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Taylor_Swift_%286966856689%29.jpg"
+    },
+    {
+      "question": "In 'Good Luck Charlie', the Duncan family makes video diaries for their baby daughter Charlie. Whose idea was it to start recording these messages?",
+      "options": [
+        "Gabe",
+        "PJ",
+        "Bob (the dad)",
+        "Teddy"
+      ],
+      "correctIndex": 3,
+      "category": "Live-Action Shows",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Groomed_skirun_from_Seceda_Val_Gardena.jpg"
+    },
+    {
+      "question": "The animated 'Timon and Pumbaa' TV series (1995) followed two beloved comedy characters from a hit Disney film. Which 1994 film did Timon and Pumbaa first appear in?",
+      "options": [
+        "Aladdin",
+        "Tarzan",
+        "Pocahontas",
+        "The Lion King"
+      ],
+      "correctIndex": 3,
+      "category": "Animated Shows",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Lion_waiting_in_Namibia.jpg"
+    },
+    {
+      "question": "In 'Wizards of Waverly Place', the three Russo siblings compete to become the one family wizard who keeps their powers. From oldest to youngest, what is the correct order?",
+      "options": [
+        "Alex, Justin, Max",
+        "Max, Alex, Justin",
+        "Justin, Alex, Max",
+        "Justin, Max, Alex"
+      ],
+      "correctIndex": 2,
+      "category": "Live-Action Shows",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Selena_Gomez_2009.jpg"
+    }
+  ],
+  "subcategory": "TV",
+  "theme": "Disney"
+}

@@ -1,0 +1,628 @@
+{
+  "id": "otq-general-018",
+  "title": "General Knowledge — Pack 18",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Brown sugar, a type of unrefined or partially refined soft sugar, generally has a lower caloric value than white sugar.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Bud Abbott and Lou Costello were a comedy team that lasted for 20 years, from the 1930s through the 1950s. What famous baseball routine are they best known for?",
+      "options": [
+        "The Ump is Blind!",
+        "Whos on First?",
+        "Whos Playing Who?",
+        "Whos your Daddy?"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7344/12054973045_f9ae26d31d_b.jpg",
+      "imageAttribution": "\"how we determine who picks first in family NFL playoff pool\" by woodleywonderworks is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Buddhism, a religion and philosophy based on the teachings of Siddhārtha Gautama, traces its origins to which country?",
+      "options": [
+        "Taiwan",
+        "Thailand",
+        "India",
+        "China"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/India_roadway_map.svg",
+      "imageAttribution": "This Image was created by User:PlaneMad.\nIf you are using the image under the creative commons share alike license please credit the photo CC-by-sa PlaneMad/Wikimedia and include a link to this page. No explicit permission is needed from me, but id appreciate an email if my work has been of help to you.\nIf you dont want to release your work under a creative commons license, please mail me at arun.planemad@gmail.com or catch me at my Website to negotiate a custom license as per your needs. / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "By US law, employees do not have to wash hands after sneezing.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "By act of Congress, this is the official alcoholic spirit of the USA.",
+      "options": [
+        "Corn liquor",
+        "Gin",
+        "Rye",
+        "Bourbon"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7208/6923682835_8a7dbcd3e1_b.jpg",
+      "imageAttribution": "\"Bourbon Whiskey Barrels\" by Colbyt69 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "By the end of what week does an unborn fetus start to develop fingerprints?",
+      "options": [
+        "16th",
+        "18th",
+        "15th",
+        "20th"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/Azerbaijani_khanates_in_the_18th-19th_centuries.png",
+      "imageAttribution": "\"Azerbaijani khanates in the 18th-19th centuries\" by Abu Zarr is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "By what name did Marco Polo call the capital of China, present-day Beijing?",
+      "options": [
+        "Canton",
+        "Cambaluc",
+        "Peijing",
+        "Nahnjing"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "By what nickname was shipping magnate Onasis better known?",
+      "options": [
+        "Psi",
+        "Ari",
+        "Soc",
+        "Uri"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2511/4193537975_54348cecbf_b.jpg",
+      "imageAttribution": "\"Dodge Aries\" by Hugo-90 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Can icebergs have blue streaks?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Can you name the singer who had a big music hit with Mr. Bojangles.",
+      "options": [
+        "none of these  answers",
+        "Ronald Clyde Crosby",
+        "Tom Waites",
+        "Willie Nelson"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Canada  is made up of 10 Provinces. How many of them do not border the USA?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Cancerophobia is a condition characterized by fear of malignant growth.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Captain Ahab, who is captain of the Pequod, has a 1st mate named Ishmael.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Captain Edward J. Smith was captain of Titanic. Who was the first officer?",
+      "options": [
+        "Archibald Butt",
+        "Benjamin Guggenheim",
+        "William McMaster Murdoch",
+        "John Jacob Astor"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Dalbeattie_William_McMaster_Murdoch_memorial_photographed_2020.jpg",
+      "imageAttribution": "Darren Maxwell / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Cardinal Richelieu, the bad guy in many of the works of Dumas, was a brilliant minister for which king?",
+      "options": [
+        "Louis XIII",
+        "Louis XVI",
+        "Louis XV",
+        "Louis XIV"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7085/7033499581_6768f9355f_b.jpg",
+      "imageAttribution": "\"Louis XIII\" by Eneas is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Carlton Magee invented this often-hated device.",
+      "options": [
+        "The police siren",
+        "The parking meter",
+        "The income tax short form",
+        "The traffic light"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Parking_meter_2.jpg",
+      "imageAttribution": "Kurt Kaiser / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Cars were stolen by thieves who wrote down VINs (car serial numbers)  and used them to obtain duplicate keys through auto dealerships.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Catoptrophobia is defined as fear of mirrors.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Ceilidh, pronounced /KAY lee/, is a traditional wedding dance in this country.",
+      "options": [
+        "Scotland",
+        "Argentina",
+        "Spain",
+        "Hungary"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3199/2536398784_f02cebfb35_b.jpg",
+      "imageAttribution": "\"Nature (Scotland)\" by orgthingy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Charles Darwin and this US president were born on the same day of the same year.",
+      "options": [
+        "Jackson",
+        "Andrew Johnson",
+        "Abraham Lincoln",
+        "Washington"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1290/1198169487_efd63004b1_b.jpg",
+      "imageAttribution": "\"Abraham Lincoln\" by Androfire is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Cheirognomy is part of chiromancy, or palm reading. What is the object of its study?",
+      "options": [
+        "The mounts of the palm",
+        "The fingers",
+        "The feet and toes",
+        "The fingernails"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Sansevieria_masoniana_-_Mounts_Botanical_Garden_-_Palm_Beach_County%2C_Florida_-_DSC03644.jpg",
+      "imageAttribution": "\"Sansevieria masoniana - Mounts Botanical Garden - Palm Beach County, Florida - DSC03644\" by Daderot is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Chewing gum was released in the American market in the early 1900s but became popular in Europe thanks to US soldiers who fought in this war.",
+      "options": [
+        "Persian Gulf War",
+        "Afghanistan war",
+        "WW 1",
+        "WW 2"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51292544862_87104998ae_b.jpg",
+      "imageAttribution": "\"ITM3580414 B17 CLASS LOCOMOTIVE No 688 AT HEAD OF RED CROSS HOSPITAL TRAIN WW 1 Dept No.QSA0956 E279\" by Queensland State Archives is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "China is the most populous nation in the world. India is second, and the USA is third. What is the fourth most populous nation in the world?",
+      "options": [
+        "Russia",
+        "Japan",
+        "Indonesia",
+        "Pakistan"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Province_Flag_Map_Indonesia_Map.png",
+      "imageAttribution": "Adit5776 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Chinese people believe that 13 is a lucky number.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Chiraptophobia means fear of snow.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Christianity is not the main religion in this country.",
+      "options": [
+        "Armenia",
+        "Uruguay",
+        "Sri Lanka",
+        "East Timor"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Sri_Lankan_elephant_%28Elephas_maximus_maximus%29_female_and_young_6.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Clark Gable was in the Army  Air Corps during World War II. Who signed his discharge  papers?",
+      "options": [
+        "Hap Arnold",
+        "John Marshall",
+        "Ronald Reagan",
+        "George Patton"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3093/3202454347_8705c418d9_b.jpg",
+      "imageAttribution": "\"1991 Five Former Presidents Gerald Ford, Richard Nixon, George H W Bush, Ronald Reagan, & Jimmy Carter\" by Beverly & Pack is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Classical composer Chopin had a lover named George.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Claustrophobia means fear of cellars.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Coca Cola was originally green.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Comedian Ron White has a famous nickname that he mentions during the Blue Collar Comedy Tour and also on his albums,  What is that delicious nickname?",
+      "options": [
+        "Tuna Salad",
+        "Mac Salad",
+        "Tater Salad",
+        "Egg Salad"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4099/4761266549_391f25104f_b.jpg",
+      "imageAttribution": "\"Mmm...grilled burger and tater salad\" by jeffreyw is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Coming in at #7 on the Forbes List, worth an estimated $7.2 billion, this 70-year-old fictional character got his money from an inheritance and invested it in media and steel. One of his children is married to the hapless Peter Griffin.",
+      "options": [
+        "Steven Jobs",
+        "Carter Pewterschmidt",
+        "Ted Turner",
+        "Montgomery Burns"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Complete the name of the American printmaking firm that produced prints by hand-colored lithography: ........... and Ives.",
+      "options": [
+        "Crasnston",
+        "Cuttler",
+        "Commings",
+        "Currier"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Currier_and_Ives_Liberty2.jpg",
+      "imageAttribution": "Currier &amp; Ives / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Complete the title of a song by the rock group Creedence Clearwater Revival: Proud _____",
+      "options": [
+        "Harry",
+        "Berry",
+        "Barry",
+        "Mary"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/T%C3%BCbingen_-_Altstadt_-_Stiftskirche_-_Chorraum_-_Gew%C3%B6lbe_-_Schlussstein_Madonna_mit_Kind.jpg",
+      "imageAttribution": "Roman Eisele / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Complete the title of an 80s song by Duran Duran: New Moon on...",
+      "options": [
+        "... See ya soon!",
+        "... Thursday",
+        "... Monday",
+        "... Friday"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5064/5588327083_a95c002f4b_b.jpg",
+      "imageAttribution": "\"Monday ? Hit the snooze button again , please :)\" by Trish Hamme is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Complete the title to this Credence Clearwater Revival tune: Bad Moon ____.",
+      "options": [
+        "Falling",
+        "Rising",
+        "Setting",
+        "in Aquarius"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/William_Wilberforce_c.1790_%28after_John_Rising%29.JPG",
+      "imageAttribution": "Stephencdickson / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Complete this famous quotation, attributed to, and denied by, Winston Churchill. Dont talk to me about naval tradition. Its nothing but ____, sodomy, and the lash.",
+      "options": [
+        "Rum",
+        "Ropes",
+        "Rashes",
+        "Rotten biscuits"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8012/6983033126_5a4166c9c2_b.jpg",
+      "imageAttribution": "\"RUM Small Business Accounting\" by Anoka County Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Complete this quote: Apres moi , le ......",
+      "options": [
+        "Direz",
+        "Denouement",
+        "Deluge",
+        "Dirge"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8414/10214294034_6e58c47f2e_b.jpg",
+      "imageAttribution": "\"Sky Dragon, pink and gray clouds increasing against a blue sky, boats, cityscape, people, Gas Works Park, Lake Union, before the deluge, Seattle, Washington, USA\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Conakry is the capital of Turkey.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Consuming alcohol raises your body temperature.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Crop circles, the cause of many contending believes, were adapted by a creative Swedish company for this rather rational purpose.",
+      "options": [
+        "Crop fertilization",
+        "Advertisement",
+        "Conceptual modern art",
+        "Airplane navigation"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51901879045_feb977638e_b.jpg",
+      "imageAttribution": "\"1978 Sparkomatic Speakers Advertisement Penthouse August 1978\" by SenseiAlan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Cute little Gertie from E. T.  was no where in evidence when this actress played a evil Lolita who seduces her friends dad, kills the mother and tries to frame her  friend  for murder.  What actress is  Poison Ivy?",
+      "options": [
+        "Drew Barrymore",
+        "Brooke Shields",
+        "Sara Gilbert",
+        "Tatum ONeil"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Drew_Barrymore_Berlin_2014.jpg",
+      "imageAttribution": "\"Drew Barrymore Berlin 2014\" by www.GlynLowe.com from Hamburg, Germany is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Czech Republic, Luxembourg and the UK were among the countries with most obese people in the beginning of the new century.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Dactyloscopy, a technique perfected by anthropologist Juan Vucetichs, studies what?",
+      "options": [
+        "Fingerprints",
+        "The shape of human head",
+        "Flightless birds",
+        "Land dinosaurs"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1128/3270577786_2ef83cf04b_b.jpg",
+      "imageAttribution": "\"Fingerprints\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "David E. Weiss was the first mate of the SS Edmund Fitzgerald. The Captain was Ernest M. McSorley.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "David Seaman, Ian Wright, John Jensen, Dennis Bergkamp, David Platt, Patrick Vieira, Marc Overmars, Fredrik Ljungberg, and Thierry Henry are top players who have all played for one of the following soccer clubs.",
+      "options": [
+        "Real Madrid CF",
+        "Arsenal FC",
+        "FC Bayern M�nchen",
+        "AC Milan"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2826/10186523815_c6ecffab31_b.jpg",
+      "imageAttribution": "\"Matthew Macey of Arsenal FC\" by Kieran Clarke is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "David Suchet and Peter Ustinov are two actors who have played the role of the famous detective Sherlock Holmes.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Despite her long and tempestuous romance with Rhett Butler, the strong-willed Southern belle Scarlett OHara could not overcome her infatuation with this gentleman.",
+      "options": [
+        "Frank Kennedy",
+        "Stuart Tarleton",
+        "Ashley Wilkes",
+        "Charles Hamilton"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Leslie_Howard_as_Ashley_Wilkes_in_Gone_With_the_Wind_trailer.jpg",
+      "imageAttribution": "Trailer screenshot Licencing information :https://web.archive.org/web/20080321033709/http://www.sabucat.com/?pg=copyright and http://www.creativeclearance.com/guidelines.html#D2 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Devils on Horseback is a type of food.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Diamond formation is a very slow process. It is estimated that most diamonds found in nature are of what approximate age?",
+      "options": [
+        "1 – 3 billion years old",
+        "100 – 200 million years old",
+        "30 – 40 billion years old",
+        "100 000 – 200 000 years old"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

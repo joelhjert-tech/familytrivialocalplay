@@ -1,0 +1,706 @@
+{
+  "id": "otq-geography-012",
+  "title": "Geography — Pack 12",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "What is the largest island of Canada, and the fifth-largest island in the world?",
+      "options": [
+        "Victoria Island",
+        "Baffin Island",
+        "Banks Island",
+        "Devon Island"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Baffin_Island_Northeast_Coast_1997-08-07.jpg",
+      "imageAttribution": "\"Baffin Island Northeast Coast 1997-08-07\" by Ansgar Walk is licensed under CC BY-SA 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.5/. (BY-SA)"
+    },
+    {
+      "question": "What is the largest island on the planet in terms of territory?",
+      "options": [
+        "Madagascar",
+        "Sumatra",
+        "Greenland",
+        "New Guinea"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2908/13469389134_40b507b302_b.jpg",
+      "imageAttribution": "\"Moon over northeast Greenland\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the largest river on the planet by volume?",
+      "options": [
+        "The Mississippi",
+        "The Amazon",
+        "The Nile",
+        "The Ganges"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Turquoise-fronted_amazon_%28Amazona_aestiva%29_head.JPG",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the literal translation of the title of the national anthem of Egypt, Bilady, Bilady, Bilady?",
+      "options": [
+        "Amazing, amazing, amazing",
+        "Sing, sing, sing",
+        "My country, my country, my country",
+        "Blessed, blessed, blessed"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Quebec_Sprint_Cross-country_Skiing_World_Cup_2012_%284%29_V2.jpg",
+      "imageAttribution": "Letartean / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "What is the longest river in France?",
+      "options": [
+        "Loire",
+        "Maine",
+        "Odet",
+        "Erdre"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/50575494431_f82fe1e3df_b.jpg",
+      "imageAttribution": "\"Blois, Loir-et-Cher, France\" by pom'. is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the longest river in Poland and the ninth longest in Europe?",
+      "options": [
+        "Wda",
+        "Nogat",
+        "Vistula",
+        "Dunajec"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48280877002_926e8dff82_b.jpg",
+      "imageAttribution": "\"Vistula Sunset\" by radkuch.13 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the longest river located entirely within the territory of the state of California?",
+      "options": [
+        "Mad River",
+        "Salmon River",
+        "Big River",
+        "Sacramento River"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3749/11828055843_ea3d5d7de2_b.jpg",
+      "imageAttribution": "\"Bridge on the Sacramento River\" by Franco Folini is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the main ingredient of the traditional Spanish dish paella?",
+      "options": [
+        "Lentils",
+        "Rice",
+        "Dough",
+        "Potatoes"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3068/2370243789_ffe9c05ec4_b.jpg",
+      "imageAttribution": "\"Cooked Golden Rice - Minh Phat Supermarket\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the main ingredient of the traditional Swiss dish Rosti?",
+      "options": [
+        "Cheese",
+        "Cabbage",
+        "Fish",
+        "Potatoes"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Potato_flowers_2016_G1.jpg",
+      "imageAttribution": "George Chernilevsky / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the meaning of the Italian word riavvolgere, from which the name of the popular Italian dish ravioli originated?",
+      "options": [
+        "Poor peasant",
+        "Onion",
+        "To wrap",
+        "To indulge"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/143/335163752_6dee79e3be_b.jpg",
+      "imageAttribution": "\"Chicken wrapped in prosciutto.\" by Sebastian Mary is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the meaning of the Portuguese word brasa from which the name of Brazil possibly originated?",
+      "options": [
+        "Jungle",
+        "River",
+        "Heaven",
+        "Ember"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3441/3373655781_b05c9edc7f_b.jpg",
+      "imageAttribution": "\"Embers\" by OUCHcharley is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the meaning of the name of Italy according to scientists who have studied its origin?",
+      "options": [
+        "Land of the holy water",
+        "Land of the lamb",
+        "Land of young cattle",
+        "Land of mountains"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8601/16470777378_76330fb0b1_b.jpg",
+      "imageAttribution": "\"Portrait of a drawing of Abel Stearns, ca.1840-1860 (CHS-1805)\" by Fæ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the meaning of the name of Spain according to a popular theory?",
+      "options": [
+        "Land of rabbits",
+        "All of these",
+        "Edge",
+        "Land of the setting sun"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the meaning of the name of the Mississippi River, which originated from the Ojibwe word misi-ziibi?",
+      "options": [
+        "Holy water",
+        "Fast river",
+        "River of life",
+        "Great river"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/341/19243971711_d788ea4428_b.jpg",
+      "imageAttribution": "\"Switzerland-00102 - Great River View\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the meaning of the national motto of the Republic of Indonesia, Bhinneka Tunggal Ika?",
+      "options": [
+        "Unity in Diversity",
+        "Past Present Future",
+        "Progress and Stability",
+        "We Are Strong Together"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Unity_in_Diversity_flag.svg",
+      "imageAttribution": "Original design by Kai Yep.\n\nSVG file by User:Argean. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the missing word in this Irish saying: Every dog is _____ at his own house door.?",
+      "options": [
+        "asleep",
+        "lonely",
+        "bold",
+        "fearful"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Irish_speakers_in_2011.png",
+      "imageAttribution": "SkateTier / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the missing word in this Irish saying: ______ is the poor mans doctor.?",
+      "options": [
+        "An apple",
+        "Socialism",
+        "Death",
+        "Over-the-counter medication"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3322/3409697678_a2a7a48c93_b.jpg",
+      "imageAttribution": "\"The Dance of Death\" by Giles Watson's poetry and prose is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the most popular sport among the people living in Brazil?",
+      "options": [
+        "Volleyball",
+        "Rugby",
+        "Basketball",
+        "Football"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4152/4946693039_c62a62c349_b.jpg",
+      "imageAttribution": "\"Carlmont Varsity Football\" by Scot Scoop 360 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the most populous island in the world?",
+      "options": [
+        "Java",
+        "Cuba",
+        "Borneo",
+        "Honshu"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4092/4833512699_761a3fcc61_b.jpg",
+      "imageAttribution": "\"The Evolution of Computer Programming Languages #C #Fortran #Java #Ruby\" by dullhunk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the European peninsula on which Italy is located?",
+      "options": [
+        "Scandinavian Peninsula",
+        "Iberian Peninsula",
+        "Italian Peninsula",
+        "Balkan Peninsula"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Italian_Peninsula_in_Europe.svg",
+      "imageAttribution": "\"Italian Peninsula in Europe\" by Spesh531 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the Peruvian floating islands, located in Lake Titicaca?",
+      "options": [
+        "Chaka",
+        "Laka",
+        "Uros",
+        "Barro"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Le_Lac_Titicaca_et_les_%C3%AEles_flottantes_des_Uros.-_P%C3%A9rou_%289%29.jpg",
+      "imageAttribution": "PIERRE ANDRE LECLERCQ / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the name of the active volcano situated in Skamania County, Washington, USA, 50 miles (80 km) northeast of Portland, Oregon?",
+      "options": [
+        "Mount St. Augustus",
+        "Mount St. Paul",
+        "Mount St. Georges",
+        "Mount St. Helens"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5182/5639787490_1171e07a86.jpg",
+      "imageAttribution": "\"Mount St. Helens Rebirth\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the artificial island located in the Gatun Lake portion of the Panama Canal?",
+      "options": [
+        "Thilafushi",
+        "Shui Keng Teng",
+        "Chubu",
+        "Barro Colorado Island"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8516/8552421979_2c91a59fc8_b.jpg",
+      "imageAttribution": "\"Ant, Barro Colorado Island\" by brian.gratwicke is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the capital and largest city of Norway?",
+      "options": [
+        "Reykjavik",
+        "Bergen",
+        "Oslo",
+        "Helsinki"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/89/238674598_7cf026aba8_b.jpg",
+      "imageAttribution": "\"Lego City: Oslo on the Hudson\" by Eirik Newth is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the capital and largest city of Spain?",
+      "options": [
+        "Madrid",
+        "Rome",
+        "Milan",
+        "Valencia"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Madrid_snowbound.jpg",
+      "imageAttribution": "European Space Agency / Wikimedia Commons (Attribution)"
+    },
+    {
+      "question": "What is the name of the capital city of India?",
+      "options": [
+        "Jaipur",
+        "Mumbai",
+        "Calcutta",
+        "New Delhi"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Pink_dress_with_embroidery%2C_detail%2C_Crafts_Museum%2C_New_Delhi.jpg",
+      "imageAttribution": "Yann (talk) / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the name of the capital city of Latvia?",
+      "options": [
+        "Reykjavik",
+        "Port Vila",
+        "Porto-Novo",
+        "Riga"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2459/3808236751_19b0e16c53_b.jpg",
+      "imageAttribution": "\"Beers of Riga\" by fdecomite is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the dangerous active volcano located in the Western Highlands of Guatemala?",
+      "options": [
+        "Santa Lucia",
+        "Santa Fernanda",
+        "Santa Beatrice",
+        "Santa Maria"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Dome_of_Cappella_Paolina_in_Santa_Maria_Maggiore_%28Roma%29.jpg",
+      "imageAttribution": "Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the name of the highest volcano in Asia, and the highest point in the Middle East?",
+      "options": [
+        "Bazman",
+        "Sabalan",
+        "Taftan",
+        "Mount Damavand"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4132/4989464291_0c4a95c200_b.jpg",
+      "imageAttribution": "\"Mount Damavand\" by Ninara is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the highest waterfall in North America?",
+      "options": [
+        "Richard Brown Falls",
+        "Johnathan Stevens Falls",
+        "James Bruce Falls",
+        "John Cliff Falls"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/James_Bruce_Waterfall_%286444796789%29.jpg",
+      "imageAttribution": "McKay Savage from London, UK / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What is the name of the holy river of the Hindu people?",
+      "options": [
+        "The Ganges",
+        "The Euphrates",
+        "The Indus",
+        "The Tigris"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2273/2214417497_09c0aa3805_b.jpg",
+      "imageAttribution": "\"India-5426 - Ganges Shopping Mall\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the island shared by Haiti and the Dominican Republic?",
+      "options": [
+        "Ile dHaiti",
+        "Hispaniola",
+        "Isla Dominica",
+        "Carib Island"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8659/15851516219_607805a472_b.jpg",
+      "imageAttribution": "\"Satellite Sees Holiday Lights Brighten Cities - Puerto Rico and Hispaniola\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the largest city and capital of Sweden?",
+      "options": [
+        "Helsinki",
+        "Stockholm",
+        "Oslo",
+        "Gothenburg"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8285/7857982836_e9480d010f_b.jpg",
+      "imageAttribution": "\"Vakna! @ Stockholm Zombie Walk 2012\" by pellesten is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the largest volcano on Earth in terms of area?",
+      "options": [
+        "Mauna Loa",
+        "Taal Volcano",
+        "Mauna Kea",
+        "Mount Etna"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7449/15820293033_1a3b08fb95_b.jpg",
+      "imageAttribution": "\"Mauna Loa Macadamia Nut & Chocolate Factory\" by Prayitno / Thank you for (12 millions +) view is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the leader of the first squad of Shinsengumi?",
+      "options": [
+        "Okita Sōji",
+        "Inoue Genzaburō",
+        "Harada Sanosuke",
+        "Tōdō Heisuke"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Cosplayer_of_Okita_S%C5%8Dji_sitting%2C_front_view_20181208a.jpg",
+      "imageAttribution": "\"Cosplayer of Okita Sōji sitting, front view 20181208a\" by Solomon203 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the longest river in Asia, and the third-longest in the world?",
+      "options": [
+        "The Yangtze",
+        "The Mekong-Lancang",
+        "The Tigris",
+        "The Huang He"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Qutang_Gorge_on_Changjiang.jpg",
+      "imageAttribution": "Tan Wei Liang Byorn / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "What is the name of the longest river in the United States of America?",
+      "options": [
+        "Colorado",
+        "Missouri",
+        "Rio Grande",
+        "Mississippi"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8004/7695414056_b616328254_b.jpg",
+      "imageAttribution": "\"Downtown Kansas City Missouri\" by StuSeeger is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the most active volcano in Mexico, located mostly in the Mexican state of Jalisco?",
+      "options": [
+        "Nevado de Toluca",
+        "Barcena",
+        "Colima",
+        "Las Cumbres"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5093/5389896023_d2dd7cdf80.jpg",
+      "imageAttribution": "\"Eruption of Colima Volcano [detail]\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the river in which Jesus Christ was baptized by John the Baptist?",
+      "options": [
+        "The Tigris",
+        "The Jordan",
+        "The Euphrates",
+        "The Nile"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Jordan_River_valley_02.jpg",
+      "imageAttribution": "Staselnik / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the name of the sea that borders the Netherlands?",
+      "options": [
+        "Red Sea",
+        "Black Sea",
+        "North Sea",
+        "Mediterranean Sea"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Norderney%2C_Nordsee_am_Oststrand_--_2016_--_5167_%28bw%29_-_2.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the name of the second-tallest waterfall on the planet?",
+      "options": [
+        "Temola Falls",
+        "Tugela Falls",
+        "Tierra Falls",
+        "Tamilla Falls"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Tugela_Falls.jpg",
+      "imageAttribution": "\"Tugela Falls\" by PhilippN is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the tallest waterfall in Asia?",
+      "options": [
+        "Midagahara Falls",
+        "Hannoki Falls",
+        "Shomyo Falls",
+        "Toyama Falls"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of the tallest waterfall in eastern North America?",
+      "options": [
+        "Pissing Mare Falls",
+        "Pissing Horse Falls",
+        "Pissing Elephant Falls",
+        "Pissing Buffalo Falls"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of the tallest waterfall made by humans, which is located in Umbria, Italy?",
+      "options": [
+        "Cascata delle Marmore",
+        "Cascata del Maria",
+        "Cascata del Mare",
+        "Cascata delle Maccheroni"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Cascata_delle_Marmore_%2869%29.jpg",
+      "imageAttribution": "Elekes Andor / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What is the name some ecologists use wen referring to Madagascar?",
+      "options": [
+        "The eight continent",
+        "All of these",
+        "The island of Adam and Eve",
+        "The garden of Eden"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4006/4392965590_cb953086dd_b.jpg",
+      "imageAttribution": "\"Blue Marble - 2002\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the national motto of the Federative Republic of Brazil, also featured in the national flag of the country?",
+      "options": [
+        "Faith and Honesty",
+        "Freedom Above All",
+        "Order and Progress",
+        "Unity and Strength"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3187/2586556018_1fff715c85_b.jpg",
+      "imageAttribution": "\"Order and Progress\" by giumaiolini is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the official language adopted by the government of Norway?",
+      "options": [
+        "Norwegian and Finnish",
+        "Norwegian and English",
+        "Norwegian and Romani",
+        "Norwegian"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7268/7788998952_64ae6cf41e_b.jpg",
+      "imageAttribution": "\"Norwegian Log cabin #viking #dailyshoot #Molde\" by Leshaines123 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the official language of the Federative Republic of Brazil?",
+      "options": [
+        "English and Spanish",
+        "Spanish",
+        "Spanish and Portuguese",
+        "Portuguese"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1118/543997105_a971ca4c32_b.jpg",
+      "imageAttribution": "\"Folk Dancing Kids - Portuguese Festival\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the official language spoken by the citizens of Sweden?",
+      "options": [
+        "Finnish and Swedish",
+        "Swedish",
+        "German and Swedish",
+        "Danish"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3735/13622371855_bb6ce4c108_b.jpg",
+      "imageAttribution": "\"Object from the exhibition We call them Vikings produced by The Swedish History Museum\" by The Swedish History Museum, Stockholm is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the official language spoken in Egypt?",
+      "options": [
+        "Arabic and French",
+        "Arabic",
+        "Arabic, English and French",
+        "Arabic and English"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6124/5943945348_480983d2ef_b.jpg",
+      "imageAttribution": "\"The Arab\" by Tim Green aka atoach is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Geography",
+  "theme": "Geography"
+}

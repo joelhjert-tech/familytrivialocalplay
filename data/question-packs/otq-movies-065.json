@@ -1,0 +1,688 @@
+{
+  "id": "otq-movies-065",
+  "title": "Movies — Pack 65",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "What did Jake find in Hollis pond in the film Chinatown?",
+      "options": [
+        "A pair of glasses",
+        "A wallet",
+        "A picture of Evelyn",
+        "A gun"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Tiles_with_a_pair_of_black_glasses_and_shadow_02.jpg",
+      "imageAttribution": "Swarghane / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What did Jeremy say about the girl in the hat in the movie Wedding Crashers?",
+      "options": [
+        "Girl in the hat just took me home in her eyes",
+        "Dibs",
+        "The proper girl in the hat just eye fucked the shit out of me",
+        "Might as well be a Bullseye"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What did John Beckwith and Jeremy Grey do for a living in the great movie Wedding Crashers?",
+      "options": [
+        "they were both lawyers",
+        "they worked together in divorce meditation",
+        "they both worked at Blockbuster Video",
+        "they did not work, all they did was crash weddings"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/21/89397075_dacf8bab35_b.jpg",
+      "imageAttribution": "\"John Beckwith\" by shhhband is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What did Mary said to Britt at the beginning of the movie Another Cinderella Story?",
+      "options": [
+        "Now I wont get to go to the ball.",
+        "No thank you, Britt. Your mom is going to kill me.",
+        "Have you seen my skateboard?",
+        "Wow, Britt. You put way too much makeup on this morning."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Victoria_Daily_Times_%281904-02-05%29_%28IA_victoriadailytimes19040205%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What did Mel Gibson, the director of  The Passion Of The Christ, intend initially concerning the language of the movie?",
+      "options": [
+        "He wanted to do it only in Latin language.",
+        "He indented to use only English.",
+        "He wanted to use Greek, Latin and Hebrew.",
+        "He said he would use two old languages without subtitles."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Wikidata_Workshop_-_Theoretical_part_-_Maastricht_University_-_15_October_2024.webm",
+      "imageAttribution": "Olaf Janssen / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What did Rowan Atkinson major in at the Newcastle University",
+      "options": [
+        "Electrical engineering",
+        "Economics",
+        "Art",
+        "Chemistry"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8283/7738760878_6843fd337e_b.jpg",
+      "imageAttribution": "\"Romania-2093 - Electric Engine\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What did Skip say in the movie Dead Presidents when he was told his girlfriend was looking for him?",
+      "options": [
+        "What for",
+        "Tell her Im over here",
+        "So?",
+        "Im at where Im at, and I be where I be"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1836/42899345182_454d05aba7_b.jpg",
+      "imageAttribution": "\"View from the Soyuz\" by Astro_Alex is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What did Tami call her orange car in the film Another Cinderella Story?",
+      "options": [
+        "beautiful convertible",
+        "old thing",
+        "great pumpkin",
+        "square orange"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5210/5344002879_bc685d4022_b.jpg",
+      "imageAttribution": "\"Tami and Timi learn about giving\" by Alan Stanton is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What did the developers want to turn the Goon Docks into in the movie The Goonies?",
+      "options": [
+        "Amusement Park",
+        "Parking Garage",
+        "Golf Course",
+        "Shopping Mall"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/968/41102094584_276c6081f2_b.jpg",
+      "imageAttribution": "\"FROM THE GOLF COURSE. RANDERS. 2\" by kunst.ftf is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What directive ordered the Clone Troopers to destroy all of the Jedi in Star Wars?",
+      "options": [
+        "Operation 501",
+        "Operation 66",
+        "Order 66",
+        "Order 501"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6062/6075458277_af1c36ca65_b.jpg",
+      "imageAttribution": "\"Order 66\" by whateverjames is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What disorder does Sam Dawson have in the film I Am Sam?",
+      "options": [
+        "Attention Deficit Disorder",
+        "Autistic Disorder",
+        "Bipolar Disorder",
+        "Schizophrenia"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7605/16790794486_d4b6805325_b.jpg",
+      "imageAttribution": "\"Magic Mushrooms 2.0: Induced Synesthesia, with Spaceship Launches, and a Child-Like Mind\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What disorder does Sams best friend Ifty have in the movie I am Sam?",
+      "options": [
+        "Dependent Personality Disorder",
+        "Attention Deficit Disorder",
+        "Bipolar Disorder",
+        "Autistic Disorder"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7867/46560741735_2bc65f5596_b.jpg",
+      "imageAttribution": "\"Lil ADD (A Little Attention Deficit Disorder)\" by Gamma Man is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What distinction does Alan Arkin share with Orson Welles, James Dean, Paul Muni, Montgomery Clift and Lawrence Tibbett?",
+      "options": [
+        "He has won an Oscar, an Emmy, a Tony, a Golden Globe, and a SAG Award.",
+        "He refused a star on the Hollywood Walk of Fame.",
+        "He got a star on the Hollywood Walk of Fame before he was 30.",
+        "He got an Oscar nomination for his first full-length film."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What distinctive feature does the villain in The Man with the Golden Gun have?",
+      "options": [
+        "A third nipple",
+        "A sixth finger",
+        "A single nostril",
+        "A third eyebrow"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What do Louis, Billy Ray, Coleman and Ophelia do with their new found wealth at the end of the movie Trading Places?",
+      "options": [
+        "All four of them retire to a tropical island",
+        "All four of them go their separate ways",
+        "All four of them are prosecuted for insider trading",
+        "All four of them donate their money to a homeless shelter"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/The_California_fruits_and_how_to_grow_them%3B_%28IA_californiafruits07wick%29.pdf",
+      "imageAttribution": "Wickson, Edward James, 1848- [from old catalog] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What do the Imperial soldiers want to destroy while in the AT-AT Walkers?",
+      "options": [
+        "The Rebel Base",
+        "The Shield Generator",
+        "The Millennium Falcon",
+        "The Hidden Bunker"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2237/1546241505_68b4558887.jpg",
+      "imageAttribution": "\"Original planetary shield generator on Endor\" by netwalkerz_net is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What do the following classic movies have in common: Spartacus, Rosemarys Baby, The Magnificent Seven, and The Ten Commandments?",
+      "options": [
+        "They were all written by Ed Wood.",
+        "They were all made for under five million dollars.",
+        "None of them made it to the Top 100 list.",
+        "They were all made in the 1960s."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What do the terrorists want in the action film Die Hard?",
+      "options": [
+        "Bearer bonds",
+        "Release of foreign prisoners",
+        "To kill as many people as possible",
+        "To kidnap the companys owner"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1863/44194286172_8052387481_b.jpg",
+      "imageAttribution": "\"bearer bond\" by mikecohen1872 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What do the villains from the War of the Worlds, ranked #27 on the AFIs list of the 50 top villains, have in common with the villain at #14 from the same list?",
+      "options": [
+        "They both are Nazis,",
+        "They both are gang leaders,",
+        "They both are women,",
+        "They both come from outer space."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/967/42149006482_350f4c3997_b.jpg",
+      "imageAttribution": "\"Interacting Galaxies NGC 1512 and NGC 1510\" by NASA Hubble is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does Adolf Hitler do to Dr. Jones Grail Diary in the movie The Last Crusade?",
+      "options": [
+        "He autographs it.",
+        "He burns it.",
+        "He keeps it.",
+        "He never sees or touches it."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/177/420557589_af5ae209b1_b.jpg",
+      "imageAttribution": "\"He autographed my Peace and Accountability Rally flyer\" by jarnocan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What does Andy collect in the comedy The 40-Year-Old Virgin?",
+      "options": [
+        "comic books",
+        "movie paraphernalia",
+        "action figures",
+        "video games"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4104/5059353267_0f5a20c9c8_b.jpg",
+      "imageAttribution": "\"Andy Freeberg Farewell\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does Baby plan to do in the movie Dirty Dancing?",
+      "options": [
+        "Join the Peace Corps",
+        "Become Miss United States",
+        "Some dirty dancing",
+        "Train to become a doctor like her father"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1270/4665435819_876772c8e7_b.jpg",
+      "imageAttribution": "\"Tunisia Staff Ride - U.S. Army Africa Soldiers apply WWII North Africa campaign lessons to current mission - May 2010\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does Benjamin Martin melt into musket balls in the movie The Patriot?",
+      "options": [
+        "Bricks",
+        "Ink",
+        "Gabriels toy lead soldiers",
+        "Thomas toy lead soldiers"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What does Benjamin Martin use to stab Tavingtons horse in the film The Patriot?",
+      "options": [
+        "A knife",
+        "A bayonet",
+        "An axe",
+        "The American Flag"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3048/2639363949_57f5d28638_b.jpg",
+      "imageAttribution": "\"American Flag\" by matt.boman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does Bessie from The Fighting Temptations movie want to buy when she becomes rich and famous?",
+      "options": [
+        "A house with an outdoor swimming pool",
+        "A Benz",
+        "A Chinese restaurant",
+        "100 pounds of chocolate"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8086/28945673550_25666cef0a_b.jpg",
+      "imageAttribution": "\"Render - Mercedes-Benz Arocs By Alang7™\" by Alang7™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does Brandon DiCamillo, the stuntman from Jackass: The Movie, specialize in?",
+      "options": [
+        "Running naked",
+        "Doing impressions",
+        "Getting hurt",
+        "Jumping in elephant poo"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/%C3%81rea_de_trabalho_do_Impress.png",
+      "imageAttribution": "\"Área de trabalho do Impress\" by Ian Nicolas Magatti daSilva is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What does Chunks family bring to the beach in the film The Goonies, as the rescue party arrives to claim all of the gang?",
+      "options": [
+        "Cookies",
+        "McDonalds",
+        "Pizza",
+        "Donuts"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Vegetarian_Pizza.jpg",
+      "imageAttribution": "Petar Milošević / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What does Cinderella do with her glass slippers in the Shrek movies?",
+      "options": [
+        "She uses them as weapons.",
+        "She uses them as musical instruments, making them clink.",
+        "She carries them in her hands.",
+        "She keeps them in a box and never lets anyone touch them."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4151/4985984627_84e02c4a04_b.jpg",
+      "imageAttribution": "\"MEDFLAG 2010, Medical Skills Exchange, Kinshasa, Democratic Republic of Congo, September 2010\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does DC stand for in the comic which first introduced Batman?",
+      "options": [
+        "Direct Choice",
+        "Detective Comics",
+        "Dancing Candles",
+        "Daily Choice"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/620/31552259344_3cd64c26da_b.jpg",
+      "imageAttribution": "\"Batman: Detective Comics Collection!\" by AntMan3001 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What does General Grievous call Obi Wan Kenobi?",
+      "options": [
+        "The Diplomat",
+        "The Warrior",
+        "The Negotiator",
+        "The Powerful"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7283/27380962176_942f1b9332_b.jpg",
+      "imageAttribution": "\"Negotiations for Peace “Hangouts” Program 2016\" by U.S. Embassy Jerusalem is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does Gerard Butlers character in The Ugly Truth promise he would do if his plan fails?",
+      "options": [
+        "appear naked in his show",
+        "start respecting women",
+        "quit his job",
+        "shave his head"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2676/4064010683_a8e9d7eb1b_b.jpg",
+      "imageAttribution": "\"Gerard Butler on the set of 'The Bounty'\" by ChrisGampat is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does James Bond do with the submarine device at the end of the film For Your Eyes Only?",
+      "options": [
+        "He sends it to London in the diplomatic luggage.",
+        "He throws it  away and lets it crush on the rocks.",
+        "He hands it over to the Soviet General",
+        "He hides it inside the Greek monastery."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What does John Candys character do for a living in the film Planes, Trains  Automobiles?",
+      "options": [
+        "Insurance salesman",
+        "Plumbing supply salesman",
+        "Lingerie salesman",
+        "Shower curtain ring salesman"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What does John call Jeremy before they go to the Cleary wedding in the movie Wedding Crashers?",
+      "options": [
+        "Frankenstein",
+        "Captain Hook",
+        "Teddy Bear",
+        "Count Chocula"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3932/15430818599_56ab35293f_b.jpg",
+      "imageAttribution": "\"Pizza on the right is peanut butter, chocolate, m and ms, marshmallows, count chocula.\" by sparr0 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What does Johnny say to Dr Houseman near the end of the film Dirty Dancing?",
+      "options": [
+        "Nobody does it better than you.",
+        "Nobody makes me feel like a woman.",
+        "Nobody puts Baby in a corner.",
+        "Nobody puts that chair there."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6065/6083597632_4d9846257d_b.jpg",
+      "imageAttribution": "\"Dirty Dancing VOL. 'Nobody Puts Baby in a Corner.'\" by Instant Vantage is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What does Laurie stab Michael with in the fight scene at the Doyle house in the first Halloween movie?",
+      "options": [
+        "scissors",
+        "butcher knife",
+        "knitting needle",
+        "chain saw"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2223/2031107541_d799f0128c.jpg",
+      "imageAttribution": "\"Dr. House MD Caricature Hugh Laurie\" by caricaturas is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does Luke Skywalker go to look at after Han Solo tells him he is heading back to the base?",
+      "options": [
+        "The Probe Droid",
+        "Meteorite",
+        "Stormtroopers",
+        "At-At Walker"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7348/14131650921_fabc052b64_b.jpg",
+      "imageAttribution": "\"Mars Explorer — NASA's 'Mars Czar' with two Martian meteorites @DFJ\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does Pedro give to Summer to convince her to go to the dance with him in the movie Napoleon Dynamite?",
+      "options": [
+        "bracelet",
+        "flowers and candy",
+        "a Mexican pinata",
+        "a cake"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4875/45299451354_1458028fe3_b.jpg",
+      "imageAttribution": "\"San Pedro de Vilanova\" by Noel Feans is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does Shrek use as a candle in the first Shrek movie?",
+      "options": [
+        "His ear wax buildup",
+        "His finger",
+        "A snake",
+        "Donkeys tail"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What does Sleeping Beauty usually do in the Shrek movies?",
+      "options": [
+        "knits a sock",
+        "spins",
+        "eats apples",
+        "sleeps"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2561/3774689077_5ec26b6f04_b.jpg",
+      "imageAttribution": "\"Sleeping beauty\" by Kain Kalju is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does Smokeys license plate say in the movie Friday?",
+      "options": [
+        "Weed",
+        "Friday",
+        "PUF GIVE",
+        "FCK IT"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/2019147184102_2019-05-27_Fussball_1.FC_Kaiserslautern_vs_FC_Bayern_M%C3%BCnchen_-_Sven_-_1D_X_MK_II_-_0185_-_AK8I1798.jpg",
+      "imageAttribution": "Sven Mandel / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What does Tyler want to do at the beginning and the end of the movie Fight Club?",
+      "options": [
+        "Kill Marla",
+        "Become the President of the United States",
+        "Kill Jack",
+        "Blow up the TRW and Credit Card company buildings"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What does WALL-E use to escape the cell in Diagnostics?",
+      "options": [
+        "Fire extinguisher",
+        "Nothing. He escapes with the other robots during a power failure.",
+        "Laser beam",
+        "Lighter"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5131/5545262799_a5d1723622_b.jpg",
+      "imageAttribution": "\"Crossed Red and Green Laser Beams\" by FastLizard4 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What does the Wicked Witch of the West from The Wizard of Oz write in the sky, while flying over the Emerald City?",
+      "options": [
+        "Surrender Dorothy or die",
+        "Surrender Dorothy",
+        "You will die Dorothy",
+        "Surrender or else"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Surrender_Dorothy%21_%2840159679962%29.jpg",
+      "imageAttribution": "Charity Davenport / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What does the butler put into the cats night-time milk in the animated feature The Aristocats?",
+      "options": [
+        "sleeping pills",
+        "medicinal herbs",
+        "brandy",
+        "strychnine"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/The_Aristocats_Logo.png",
+      "imageAttribution": "Malcolm2333 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What does the last name of the main family in My Big Fat Greek Wedding mean?",
+      "options": [
+        "orange",
+        "pear",
+        "apple",
+        "grape"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Il_mio_grosso_grasso_matrimonio_greco_2.png",
+      "imageAttribution": "Ted Baker 2 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What does the movie title 48 Hrs. refer to?",
+      "options": [
+        "The amount of time that Jack hasnt had a drink",
+        "The amount of time that Jack hasnt smoked a cigarette",
+        "The amount of time that Reggie and Jack have to catch the bad guys",
+        "The amount of time that Jack was married"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What does the nerd, portrayed by David Spade, say to the waitress at Pizza Hut in movie The Benchwarmers?",
+      "options": [
+        "I am never coming here again",
+        "This food is good",
+        "Your hot",
+        "I like salad"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What does the popular movie and book murderer Sweeney Todd do with the bodies of his victims?",
+      "options": [
+        "He burns them.",
+        "He makes them into meat pies.",
+        "He chops them into small pieces and buries them in different places.",
+        "He feeds his dogs to them."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3683/33152297092_e1a72619d3_b.jpg",
+      "imageAttribution": "\"They Walk among Us\" by picturesbypriyesh is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does the store clerk in the movie Fight Club want to be?",
+      "options": [
+        "A doctor",
+        "A lawyer",
+        "A store owner",
+        "A veterinarian"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2298/1872451736_41ad917800.jpg",
+      "imageAttribution": "\"Champi Dog Veterinarian Advice\" by Champi NL is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

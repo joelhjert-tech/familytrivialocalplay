@@ -1,0 +1,690 @@
+{
+  "id": "otq-hobbies-018",
+  "title": "Hobbies — Pack 18",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Hobbies & Lifestyle",
+  "questions": [
+    {
+      "question": "What does the word epicure mean?",
+      "options": [
+        "a person who critiques restaurants",
+        "a person who oversees all operations in a restaurant",
+        "a person who works in the wine industry",
+        "a gourmet with extensive knowledge of food and wine"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What effect does the consumption of figs produce on the human body?",
+      "options": [
+        "It has a laxative effect.",
+        "All of these",
+        "It lowers cholesterol.",
+        "It reduces blood pressure."
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4314/35861699452_f55b876211_b.jpg",
+      "imageAttribution": "\"J20170713-0016—Frangula californica—RPBG—DxO\" by John Rusk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What essential nutrient do tangerines contain?",
+      "options": [
+        "Vitamin C",
+        "Folate",
+        "All of these",
+        "Beta-carotene"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What essential nutrient is plain yogurt rich in?",
+      "options": [
+        "All of these",
+        "Vitamin B2",
+        "Vitamin B12",
+        "Vitamin B6"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What essential vitamin is supplied through the consumption of carrots?",
+      "options": [
+        "Vitamin K",
+        "Vitamin D",
+        "Vitamin E",
+        "Vitamin A"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/174/480699341_b5f0c43cbf.jpg",
+      "imageAttribution": "\"Vitamins\" by DBduo Photography is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What famous person made the following observation about fashion: Fashion wears out more apparel than the man?",
+      "options": [
+        "Chanel",
+        "Saint Laurent",
+        "Shakespeare",
+        "Lagerfeld"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2339/2289708140_744ab4ef61_b.jpg",
+      "imageAttribution": "\"A timeline of Shakespeare's plays at the Globe Theatre\" by Dysanovic is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What fruits are added between the layers as well as on top of the Black Forest cake?",
+      "options": [
+        "Bananas",
+        "Figs",
+        "Cherries",
+        "Peaches"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3599/3621839233_e79b1f53b1_b.jpg",
+      "imageAttribution": "\"Cherries\" by amandabhslater is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What geographical area is the pineapple plant native to?",
+      "options": [
+        "Ecuador and Peru",
+        "Argentina and Uruguay",
+        "Brazil and Paraguay",
+        "Colombia and Venezuela"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3623/3389482194_b40f501e7c_b.jpg",
+      "imageAttribution": "\"Old map of Brazil, Uruguay & Paraguay (1859)\" by thejourney1972 (South America addicted) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What hairstyle combines the 1950s pompadour, the 50s flattop, and sometimes a mohawk?",
+      "options": [
+        "Quiff",
+        "Shag",
+        "Induction cut",
+        "High and tight"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/82/247613042_7d07a994a8_b.jpg",
+      "imageAttribution": "\"the demon quiff\" by olliethebastard is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What happened to the first prototype of the bread-slicing machine?",
+      "options": [
+        "It was destroyed by its inventor.",
+        "It was stolen by the people of Battle Creek, Michigan.",
+        "It was destroyed in a fire.",
+        "It was destroyed by vandals."
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7317/9708864240_1fc652020c_b.jpg",
+      "imageAttribution": "\"A Turkish Mosque destroyed by shell fire\" by State Library of South Australia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What happens if you play all of your letters during the game of Scrabble? (Note:  This would not include the end of the game when your rack is not full)",
+      "options": [
+        "Your opponent(s) lose(s) a turn",
+        "You win",
+        "You are penalized 25 points",
+        "You get an extra 50 points"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What herb is known as Laotian coriander and Lao cilantro in Thailand and Vietnam?",
+      "options": [
+        "Marjoram",
+        "Basil",
+        "Dill",
+        "Jasmine"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2644/4182290262_6ea1eea89f_b.jpg",
+      "imageAttribution": "\"Confused dill\" by Saucy Salad is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What important health benefit does cooked sweet corn provide?",
+      "options": [
+        "It contains more vitamin C.",
+        "It is rich in antioxidants.",
+        "All of these",
+        "It kills bacteria and viruses."
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Evolution_of_Terrestrial_antioxidants.jpg",
+      "imageAttribution": "Venturi Sebastiano / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What important nutrient is the pineapple fruit rich in?",
+      "options": [
+        "Manganese",
+        "Vitamin C",
+        "All of these",
+        "Vitamin B1"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What important vitamin do button mushrooms, a.k.a. common mushrooms, contain?",
+      "options": [
+        "Vitamin D",
+        "Vitamin B3",
+        "Vitamin B5",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What important vitamin does asparagus contain?",
+      "options": [
+        "Vitamin PP",
+        "Vitamin K",
+        "Vitamin D",
+        "Vitamin B9"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is Barista?",
+      "options": [
+        "The term applied to an expert coffee roaster",
+        "The French word for attorney",
+        "The proprietor of a coffee shop",
+        "The Italian word for bartender"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is Cafe Mocha?",
+      "options": [
+        "A coffee flavored milk shake",
+        "A chocolate candy bar",
+        "A beverage extracted using an espresso machine loaded with ground roasted cacao beans",
+        "Coffee brewed or extracted using beans from Mocha, Yemen."
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is Latté?",
+      "options": [
+        "Coffee plus aerated milk",
+        "Coffee plus aerated milk plus chocolate",
+        "Espresso plus aerated milk",
+        "Espresso plus aerated milk plus chocolate"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is a cappuccino?",
+      "options": [
+        "Coffee plus aerated milk",
+        "Coffee plus aerated milk plus chocolate",
+        "Espresso plus aerated milk",
+        "Espresso plus aerated milk plus chocolate"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is a chow in the game of Mahjong?",
+      "options": [
+        "a meld of four suited tiles in sequence",
+        "a meld of three suited tiles in sequence",
+        "a meld of two suited tiles in sequence",
+        "a meld of six suited tiles in sequence"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Mahjong_%E8%B5%A4%E7%89%8C1.jpg",
+      "imageAttribution": "Wenlongtian / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What is a combination in chess?",
+      "options": [
+        "A sequence of moves leading to zugzwang",
+        "A sequence of moves leading to an advantage",
+        "A sequence of moves leading to checkmate",
+        "A sequence of moves involving a sacrifice"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is diner-speak for an order of hash?",
+      "options": [
+        "Burn the British",
+        "Gravel train",
+        "Customer will take a chance",
+        "Pittsburgh"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/90/231011405_880600e742_b.jpg",
+      "imageAttribution": "\"Dancing Peacock\" by Hamed Saber is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is often put on the glass rim when serving a Margarita cocktail?",
+      "options": [
+        "Avocado slice",
+        "Sugar",
+        "An olive",
+        "Salt"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7226/7086073585_a4e53360ec_b.jpg",
+      "imageAttribution": "\"Salt, Four Ways [107/366]\" by timsackton is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the Burmese variation of chess known as?",
+      "options": [
+        "mylangin",
+        "Sittuyin",
+        "masala",
+        "kyoki"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Sittuyin_PI.png",
+      "imageAttribution": "Ente X / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the Japanese version of chess known as?",
+      "options": [
+        "kyoki",
+        "shogi",
+        "shatranj",
+        "masala"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Jigokudani_hotspring_in_Nagano_Japan_001.jpg",
+      "imageAttribution": "Yosemite / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the Native American drink called Asi associated with in the Native American tradition?",
+      "options": [
+        "It was considered a panacea",
+        "Purification",
+        "Warfare",
+        "Power"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3775/13230939343_576e1de15b_b.jpg",
+      "imageAttribution": "\"Purification for everyone.\" by Tiomax80 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the Native American sauce Mole de Cacahuate, or Peanut Mole, traditionally served with?",
+      "options": [
+        "Beef",
+        "Chicken",
+        "Fish",
+        "Guinea pig"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6071/6050446406_86f3b5bfa4_b.jpg",
+      "imageAttribution": "\"Basic Fried Chicken\" by Cooking With Lon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the average height a potato plant can reach?",
+      "options": [
+        "40 centimeters",
+        "20 centimeters",
+        "80 centimeter",
+        "60 centimeters"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4215/35507740835_e917c1f905_b.jpg",
+      "imageAttribution": "\"60 centimeters below NAP\" by DennisM2 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What is the best environment for a cocoa tree to grow well?",
+      "options": [
+        "All of these",
+        "Rainfall",
+        "Constant warmth",
+        "Deep shade"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the best evidence of a properly brewed espresso shot?",
+      "options": [
+        "its aroma",
+        "its clarity",
+        "its color",
+        "its crema"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7026/6527569819_8003122da6_b.jpg",
+      "imageAttribution": "\"Nicol-Ettone 2011 edition - IMG_2261\" by Nicola since 1972 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the cause of strawberry allergic reactions, such as the Oral allergy syndrome?",
+      "options": [
+        "The presence of a toxin in the fruit",
+        "Citric acid",
+        "The seeds of the fruit",
+        "The red pigment in the fruit"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Studies_in_the_clarification_of_unfermented_fruit_juices_%28IA_studiesinclarifi1025cald%29.pdf",
+      "imageAttribution": "Caldwell, Joseph S. (Joseph Stuart), 1878- / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the color of the blossoms of the apple tree?",
+      "options": [
+        "Yellow",
+        "Purple and yellow",
+        "White and pink",
+        "Blue"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/171/465852851_a341bac227_b.jpg",
+      "imageAttribution": "\"Peggy's Zen living room makeover, white sofa, pink tulips, bright pillows, maroon throw, natural woven drum shaped tables, jute rug, refinished floor, old brass floor lamp, Seattle, Washington, USA\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the color of the mushroom known as flower-pot parasol and plantpot dapperling?",
+      "options": [
+        "Yellow",
+        "Green",
+        "Purple",
+        "Pink"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/63/178199167_ba4c4be6a8_b.jpg",
+      "imageAttribution": "\"Hills, grain elevator, and little yellow plane (really)\" by walla2chick is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the common American nickname for briefs, a type of Y-shaped underwear?",
+      "options": [
+        "Band brands",
+        "Tighty whities",
+        "People pants",
+        "Cotton cups"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1327/538961850_ab1fd3b184.jpg",
+      "imageAttribution": "\"Tighty Whities\" by Dawn - Pink Chick is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the common name for the rose species Rosa Chinensis?",
+      "options": [
+        "Cabbage rose",
+        "China rose",
+        "Blood rose",
+        "Black rose"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Hibiscus_rosa-sinensis_22.jpg",
+      "imageAttribution": "Vengolis / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the common name of the fruit Persea Americana, which is native to the Caribbean, Mexico, South America and Central America?",
+      "options": [
+        "Alligator pear",
+        "Butter pear",
+        "All of these",
+        "Avocado"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the common name of the national flower of India, which is also called Sacred water lily and is often associated with Buddhism?",
+      "options": [
+        "Chamomile",
+        "Dahlia",
+        "Poppy",
+        "Lotus"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/464/19208158980_79e807898c_b.jpg",
+      "imageAttribution": "\"Lotus\" by Patrice Calatayu Photographies is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the common name used to refer to synthetic musk used as an ingredient in perfumes and other fragrances?",
+      "options": [
+        "Vain musk",
+        "White musk",
+        "Light musk",
+        "All of these"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/White_musk_mallow_in_Tuntorp_2.jpg",
+      "imageAttribution": "\"White musk mallow in Tuntorp 2\" by W.carter is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the correct term for the sharp protuberances growing out of the stem of the rose plant?",
+      "options": [
+        "Spikes",
+        "Nibs",
+        "Prickles",
+        "Thorns"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5219/5385467760_3f88581769_b.jpg",
+      "imageAttribution": "\"prickle\" by jenny downing is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the executive chef of the kitchen called?",
+      "options": [
+        "Sauté Chef",
+        "Chef de Cuisine",
+        "Chef de Partie",
+        "Sous Chef"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3147/3520626660_978f2021d9.jpg",
+      "imageAttribution": "\"CHEF DE CUISINE MANU FEILDEL.\" by RubyGoes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the famous Hungarian cake, called Dobos torte, topped with?",
+      "options": [
+        "Cotton candy",
+        "Caramel slices",
+        "Chocolate shavings",
+        "Sugar glass"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Millionaire%27s_shortbread.jpg",
+      "imageAttribution": "Aurore D / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What is the fruit of the coffee plant called?",
+      "options": [
+        "Bean",
+        "Bead",
+        "Clove",
+        "Cherry"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Cherry_Stella444.jpg",
+      "imageAttribution": "Benjamint444, edited by Fir0002 / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the general term used for the food that is forbidden by the Jewish dietary laws?",
+      "options": [
+        "Dores",
+        "Treif",
+        "Zefek",
+        "Kosher"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2706/4124282253_e68ea281b2_b.jpg",
+      "imageAttribution": "\"treif\" by nerissa's ring is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the hobby of collecting matchboxes and different match-related items called?",
+      "options": [
+        "Philanthropy",
+        "Philhellenism",
+        "Phillumeny",
+        "Philately"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Grandfather%27s_matches.jpg",
+      "imageAttribution": "\"File:Grandfather's matches.jpg\" by Robert La Londe-Berg from Cathedral City, CA, US is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the ideal popping temperature for popcorn?",
+      "options": [
+        "500°-560° F(260°-293°C)",
+        "260°-310° F(127°-154°C)",
+        "330°-380° F (165°-193°C)",
+        "400°-460° F(204°-238°C)"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the industrial name for popcorn kernels that fail to pop?",
+      "options": [
+        "Spinsters",
+        "Old maids",
+        "Barrens",
+        "Bachelors"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51386115734_0a866c5757_b.jpg",
+      "imageAttribution": "\"New Old Maid\" by phit2btyd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the literal meaning of the Japanese word hime which refers to a popular cut?",
+      "options": [
+        "Flower",
+        "Tail",
+        "Dragon",
+        "Princess"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3381/3471555783_a51c27e57a.jpg",
+      "imageAttribution": "\"Elizabeth I as princess\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What is the literal meaning of the Latin phrase per fumum from which the modern word perfume originated?",
+      "options": [
+        "Under a veil",
+        "Through smoke",
+        "Inside a haze",
+        "Through fire"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the literal meaning of the name of the dish Pad see ew, very popular in Thailand and Laos?",
+      "options": [
+        "Fried with soy sauce",
+        "Noddles and meat",
+        "Triple meal",
+        "Hungry tiger"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Soy_Sauce_Fried_Noodles.jpg",
+      "imageAttribution": "Richard, enjoy my life! / Wikimedia Commons (CC BY-SA 2.0)"
+    }
+  ],
+  "subcategory": "Hobbies",
+  "theme": "Hobbies"
+}

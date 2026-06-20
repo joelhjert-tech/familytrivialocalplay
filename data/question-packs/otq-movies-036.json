@@ -1,0 +1,654 @@
+{
+  "id": "otq-movies-036",
+  "title": "Movies — Pack 36",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Godzilla had his own comic book series produced by DC Comics.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Godzilla has a star on the Hollywood Walk of Fame.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Godzilla was originally a cross between a gorilla and a whale.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Gojira is the result of combining two Japanese words.  What do these two words mean in English?",
+      "options": [
+        "Whale and Ape",
+        "Swim and Stomp",
+        "King and Monster",
+        "Lizard and Demon"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Whale_Watching%2C_Cartagena_Spain_-_Flickr_-_A_Guy_Named_Nyal.jpg",
+      "imageAttribution": "\"Whale Watching, Cartagena Spain - Flickr - A Guy Named Nyal\" by A Guy Named Nyal is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Gondorff staggers to the table declaring, “Sorry I’m late, I was takin’ a crap!” and sits opposite Lonnegan. This is a scene from which movie?",
+      "options": [
+        "The Hustler",
+        "The Sting",
+        "The Godfather",
+        "The Conversation"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3696/9448002479_3a8643eddb_b.jpg",
+      "imageAttribution": "\"Stinging creeps!\" by enneafive is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Grenada is the real name of the island on which Pirates of the Caribbean was filmed.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Guillermo del Toro directed both Blade II and Blade Trinity.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Haley Joel Osment played Forrest Gumps son in the popular movie.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Hancock is the first movie in which Will Smith plays a superhero.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Happiness is fleeting in the story of Bambi as another stag fights him for this mate. What is this deers name?",
+      "options": [
+        "The Stag",
+        "Mulet",
+        "Ronno",
+        "The Would-Be  Prince"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Ronno_-_Mairie.jpg",
+      "imageAttribution": "Sebleouf / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Harrison Ford did his own stunts for Indiana Jones and the Crystal Skull.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "He confesses to the General that there was something disturbing about personally executing Gassim. It was not the blood  . . . “No, not that, something else; I enjoyed it.” Name the movie.",
+      "options": [
+        "Sparticus",
+        "Lawrence of Arabia",
+        "The Dirty Dozen",
+        "Bridge Over the River Kwai"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/FeisalPartyAtVersaillesCopy.jpg",
+      "imageAttribution": "Lowell Thomas / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "He directed the movie Bubble which starred unprofessional actors.",
+      "options": [
+        "Steven Soderbergh",
+        "Paul Greengrass",
+        "Lee Grant",
+        "Sike Jonze"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3295/2850727996_9ee490c77d.jpg",
+      "imageAttribution": "\"Director Steven Soderbergh and actor Benicio Del Toro Sign Autographs for fans at the Press conference for Che\" by christopherharte is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "He is best known for the role of Capt. Cragen on Law and Order: SVU.",
+      "options": [
+        "Ice-T",
+        "Richard Belzer",
+        "Dann Florek",
+        "Gavin McCloud"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Dann_Florek_%2830383990274%29.jpg",
+      "imageAttribution": "\"Dann Florek (30383990274)\" by Greg2600 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "He made a name as a director of very fine documentary movies. His first significant film was Titicut Follies, a documentary that showed the problems at Massachusetts Correctional Institution.",
+      "options": [
+        "DonSiegel",
+        "Frederick Wiseman",
+        "Gordon Parks",
+        "Keith Gordon"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Frederick_Wiseman_2017_%28cropped%29.jpg",
+      "imageAttribution": "\"Frederick Wiseman 2017 (cropped)\" by Charlotte Henard is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "He played Doc Gaylen Adam on the television program Gunsmoke.",
+      "options": [
+        "Ken Curtis",
+        "Will Geer",
+        "Dennis Weaver",
+        "Milburn Stone"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Milburn_Stone_Doc_Adams_Gunsmoke_1959.JPG",
+      "imageAttribution": "CBS Television / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "He plays Steve Randazzo in Juno and Sean in Degrassi: The Next Generation.",
+      "options": [
+        "Jonathan Simmons",
+        "Francis Useless",
+        "Michael Cera",
+        "Daniel Clark"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Edward_Daniel_Clarke.jpg",
+      "imageAttribution": "\"Edward Daniel Clarke\" by Coloured stipple engraving by E. Scriven after J. Opie. is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "He said, Well, I believe in the soul .....the small of a womans back, the hanging curve ball, high fiber, good scotch, that the novels of Susan Sontag are self-indulgent overrated crap.. . . . .I believe in soft-core pornography, opening your presents Christmas Day rather than Christmas Eve and I believe in long, slow, deep, soft, wet, kisses that last three days. She said,  Oh, my. Kevin Costner played Crash Davis. What actress played Annie Savoy?",
+      "options": [
+        "Robin Wright Penn",
+        "Susan Sarandon",
+        "Sharon Stone",
+        "Reno Russo"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Susan_Sarandon%2C_Festival_de_Sitges_2017_%28cropped%29.jpg",
+      "imageAttribution": "\"Susan Sarandon, Festival de Sitges 2017 (cropped)\" by GuillemMedina is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "He said, What are you saying, that they fake orgasm? Get outta here!  Well, they havent faked it with me. She said,  Ooo...Oh....Oh god.....Oh Oh......Yes Yes Yes Yes Yes...Oh..Oh... Yes. . .Oh god... . .  Yes Yes Yes Yes Yes Yes Yes! . . . .Ooo.....Oh....Huh. This exchange takes place in a deli. Can you name the movie?",
+      "options": [
+        "Sleepless in Seattle",
+        "Youve Got Mail",
+        "Someone to Watch Over Me",
+        "When Harry Met Sally"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Harry%2C_ti_presento_Sally..._-_Logo_italiano_del_film.jpg",
+      "imageAttribution": "Rob Reiner / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "He said, You look better than Veronica Lake. She said,  Some men get the world. Others get ex-hookers and a trip to Arizona. Kim Basinger played Lynn Bracken. What actor played Wendell Bud White?",
+      "options": [
+        "Guy Pearce",
+        "Russell Crowe",
+        "Simon Baker",
+        "Kevin Spacey"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Russell_Crowe_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_06_%28cropped%29.jpg",
+      "imageAttribution": "\"Russell Crowe on the Green Carpet at the 2025 Zurich Film Festival 06 (cropped)\" by Quejaytee is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "He starred as Sam the Lion in The Last Picture Show and was a frequent co-star on John  Wayne movies. He played Tector Gorch in The Wild Bunch.",
+      "options": [
+        "William Holt",
+        "Ben Johnson",
+        "Dean Martin",
+        "Robert Ryan"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3420/3970387624_984ac71766_m.jpg",
+      "imageAttribution": "\"Ben Johnson, Dramatist, Poet, and Actor\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "He starred with Gary Cooper in Sgt. York as a sympathetic preacher. He played Nash Crawford in a couple of the Over the Hill Gang films in the early 70s. Movie critics have listed him as one of the finest actors in motion picture history.",
+      "options": [
+        "William Holden",
+        "Peter Lawford",
+        "Walter Mattheau",
+        "Walter Brennan"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2258/1544530942_7b9370a6eb_b.jpg",
+      "imageAttribution": "\"Walter Brennan\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "He was the first African-American to produce and direct a full-length feature film.",
+      "options": [
+        "Gordon Parks",
+        "Paul Greengrass",
+        "Oscar Micheaux",
+        "Keith Gordon"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8161/7222898216_103611e7b1_b.jpg",
+      "imageAttribution": "\"Oscar Micheaux\" by TradingCardsNPS is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "He was the voice of Dr. Adams on the radio version of Gunsmoke and most notably he played the role of Floyd the Barber on The Andy Griffith Show.",
+      "options": [
+        "Frank Goshin",
+        "Howard McNear",
+        "Milburn Stone",
+        "Zebulah Geer"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8107/8645662135_de8a0057d5.jpg",
+      "imageAttribution": "\"Anatomy of a Murder (1959)\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Herbie from the movie The Love Bug, is a special car with a mind of its own. Do you know what kind of car Herbie was?",
+      "options": [
+        "Volkswagen Beetle",
+        "Mini Cooper",
+        "Aston Martin DB5",
+        "Ford Mustang"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6192/6143449165_09e029e242_b.jpg",
+      "imageAttribution": "\"Volkswagen Beetle R at the Frankfurt Motor Show IAA 2011\" by Autoviva.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Hey, you stay away from the frozen foods section. Your boobsll harden is a bit of dialog from which movie?",
+      "options": [
+        "Super Troopers",
+        "Half Baked",
+        "How High",
+        "Big Daddy"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7361/11960345106_37ebb8562f_b.jpg",
+      "imageAttribution": "\"Bigger Big Daddy saves the bride\" by ballancio is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Hilary Duffs character, Sam, is the Cinderella in the movie A Cinderella Story. What are the names of Sams twisted stepsisters?",
+      "options": [
+        "Anastasia and Drizella",
+        "Brianna and Gabriela",
+        "Calliope and Minerva",
+        "Marguerite and Jacqueline"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "His wife was Ruby Dee and together they build a career in movie and television and were both very active in the Civil Rights movement. He starred as the operator of the baitshop in Grumpy Old Men.",
+      "options": [
+        "Ozzie Davis",
+        "Ossie Davis",
+        "Sammy Davis",
+        "Sid Davis"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/116/286476620_2d452ba404.jpg",
+      "imageAttribution": "\"Public Domain: Ossie Davis at 1963 March on Washington (NARA)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Homeless people in the film The Pursuit of Happyness were played by actual homeless people.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "How are Benny and Joon related in the movie of the same name?",
+      "options": [
+        "They are just friends.",
+        "They are cousins.",
+        "They are brother and sister.",
+        "They are boyfriend and girlfriend."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3152/2281426237_a15c3c3a1a_b.jpg",
+      "imageAttribution": "\"Brother and Sister\" by David Swift Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How are Neil and Max related in the film Dirty Dancing?",
+      "options": [
+        "Max is Neils father.",
+        "Neil is Maxs uncle.",
+        "Max is Neils uncle.",
+        "Neil is Maxs grandson."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How did Christopher Reeve become paralyzed?",
+      "options": [
+        "None of these",
+        "He had a car accident",
+        "He had a flying accident",
+        "He had a horseback riding accident"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How did James Bonds parents die?",
+      "options": [
+        "Climbing accident",
+        "Executed",
+        "Plane crash",
+        "Drowned"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/41/83408568_df170ef83b_b.jpg",
+      "imageAttribution": "\"Table Mountain Rescue (3 of 3)\" by thomas_sly is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How did Leonardo DiCaprio express his care for the environment?",
+      "options": [
+        "All of these",
+        "By driving a hybrid car",
+        "By installing solar panels on the roof of his house",
+        "By flying on commercial flights instead of chartering private jets"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How did Troy travel to see Gabriella in High School Musical 3?",
+      "options": [
+        "by boat",
+        "by truck",
+        "by train",
+        "by plane"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7787/28845419103_a432351d1f_b.jpg",
+      "imageAttribution": "\"Giovanni Domenico Tiepolo (1727−1804): The Greeks Entering Troy / Kreikkalaiset tunkeutuvat Troijaan / Grekerna invaderar Troja\" by Finnish National Gallery is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "How did actress Butterfly McQueen get the name Butterfly?",
+      "options": [
+        "From her role in Gone With the Wind",
+        "She wanted an unusual name for show business.",
+        "It  was her grandmothers name.",
+        "From a ballet dance she performed"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Barnasfestforestilling_CATS_1985_foto_Jan_Eirik_Lian.jpg",
+      "imageAttribution": "Jan Eirik Lian / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "How did fictional character Han Solo win the Millennium Falcon?",
+      "options": [
+        "It was given to him.",
+        "He won it in a sabacc game.",
+        "He won it in a bet.",
+        "He stole it."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How do Napoleon and Trisha get to the school dance in the comedy movie Napoleon Dynamite?",
+      "options": [
+        "They walk the whole 5 miles.",
+        "Pedros cousins drive them in their low-rider.",
+        "They rent a limo.",
+        "Trishas mom take them there in their van."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How do Peter and his team defeat the White Bitch in the parody Epic Movie?",
+      "options": [
+        "They defeat the army.",
+        "They lure her in a trap.",
+        "They bring Harry Potter along and he kills everyone.",
+        "Peter finds a remote that lets him stop time."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How do the Transformers from the self-titled movie learn English?",
+      "options": [
+        "The World Wide Web",
+        "The Dont Tell Us",
+        "They Already New It",
+        "A Human Taught Them"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2161/2859728994_9c89328c05.jpg",
+      "imageAttribution": "\"Knight Foundation Announcement of $5 Million Seed Grant for World Wide Web Foundation at Newseum\" by Knight Foundation is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How do the police describe Jonathan Brewster, a character in Arsenic and Old Lace?",
+      "options": [
+        "Looks like Karloff",
+        "Pop-eyes, talks with a German accent",
+        "Short and balding.",
+        "Tall with many scars."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3899/14794200418_7273e0f17e_b.jpg",
+      "imageAttribution": "\"Lloyd Fuller Diary, December 25-26, 1942\" by Archives Branch, USMC History Division is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How do you say, This is a robbery in Spanish?",
+      "options": [
+        "Robo un es este",
+        "Este robo es un",
+        "Este es robo un",
+        "Este es un robo"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5047/5279825600_ceb27b55c2_b.jpg",
+      "imageAttribution": "\"1782-Santa Maria do Azougue (Betanzos) siglo XIV.\" by jl.cernadas is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How does Bonds wife, Tracy Draco, die at the end of the film On Her Majestys Secret Service?",
+      "options": [
+        "She is shot by a submachine gun.",
+        "She is caught in an avalanche.",
+        "She is poisoned  by a glass of wine.",
+        "She falls from a ski lift."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How does McClane, the protagonist of Die Hard, kill the terrorist, named Karl?",
+      "options": [
+        "Hangs him",
+        "Shoots him",
+        "Pushes him off the building",
+        "He doesnt"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8394/8650418163_15441ce386_b.jpg",
+      "imageAttribution": "\"He Doesnt Know It\" by duck vs. chicken is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How does Princess Fionas mother Queen Lillian break a hole into the wall of the dungeon in the movie Shrek the Third?",
+      "options": [
+        "By hitting a very high note",
+        "With dynamite",
+        "With magic",
+        "With her head"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48778714243_4c01a4ede6_b.jpg",
+      "imageAttribution": "\"Common Loon, the feather patterns amaze me and as she tilted her head my way, I thought she is the perfect model.\" by island deborah- New Book 'Song of the Sparrow' vig is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How does The Joker, Batmans archenemy, entice the people of Gotham to attend the parade?",
+      "options": [
+        "He promises to donate money to fight crime.",
+        "He promises to turn himself in to the police.",
+        "He promises to throw 20 million dollars to the crowd.",
+        "He promises Batman will be arrested."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How does Walter break his leg in the comedy film Dont Tell Mom the Babysitters Dead?",
+      "options": [
+        "Car accident",
+        "Ice-Skating",
+        "Playing football",
+        "Falling off the roof"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5092/5436386633_575517f433.jpg",
+      "imageAttribution": "\"Covering Up Top of 100 State Street at Albany. ... just another scene of blight in Downtown Albany. I assume they are trying to restore this magnificent building, and not just controlling chunks of marble that are falling off the roof.\" by andyarthur is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How does the antagonist die in the movie Goldfinger?",
+      "options": [
+        "Crushed by golden bars",
+        "Sucked out of a window",
+        "Electrocuted",
+        "Devoured by man-eating sharks"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/A_tale_of_the_out_of_doors_%28IA_taleofoutofdoors00kimb%29.pdf",
+      "imageAttribution": "[Kimball, James Newton] [from old catalog] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How does the lightsaber battle between Darth Vader and Ben Kenobi end in Star Wars: Episode IV - A New Hope?",
+      "options": [
+        "Darth Vader defeats Ben Kenobi.",
+        "Ben Kenobi retreats.",
+        "Darth Vader retreats.",
+        "Ben Kenobi defeats Darth Vader."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How does the love story end in Romeo Must Die ?",
+      "options": [
+        "The couple gets married",
+        "The two characters embrace and walk away",
+        "Aaliyahs and Jel lis characters are killed",
+        "Aaliyah and Jet Li kiss"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

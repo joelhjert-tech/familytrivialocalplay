@@ -1,0 +1,648 @@
+{
+  "id": "otq-hobbies-006",
+  "title": "Hobbies — Pack 6",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Hobbies & Lifestyle",
+  "questions": [
+    {
+      "question": "Highly coveted bulbs of a member of the Liliaceae family, caused this in the Netherlands in the early 17th century.",
+      "options": [
+        "Tulipation",
+        "Tulip Madness",
+        "Tulipancy",
+        "Tulipomania"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8144/7651101920_e3985175d1_b.jpg",
+      "imageAttribution": "\"20. ''TIME - TULIPOMANIA'', olio su tela (100x150) 2011\" by thetaxhaven is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How did the shaggy ink cap mushroom get its interesting name?",
+      "options": [
+        "Because it secretes a black liquid and its cap looks like a shaggy hairdo",
+        "Because it has been formerly used in ink production",
+        "Because its cap is black and messy",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How does Islam treat the consumption of bat meat?",
+      "options": [
+        "None of these",
+        "All bat species are allowed to be consumed.",
+        "Carnivorous bat species are forbidden.",
+        "Bats are forbidden food."
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/The_animal_food_resources_of_different_nations%2C_with_mention_of_some_of_the_special_dainties_of_various_people_derived_from_the_animal_kingdom_%28IA_animalfoodresour00simmrich%29.pdf",
+      "imageAttribution": "Simmonds, P. L. (Peter Lund), 1814-1897 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How does chocolate affect blood cholesterol levels?",
+      "options": [
+        "It raises only LDL (bad cholesterol)",
+        "It lowers only HDL (good cholesterol)",
+        "It raises both LDL (bad cholesterol) and HDL(good cholesterol)",
+        "It raises only HDL (good cholesterol)"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Step_By_Step-_Eating_to_Lower_Your_High_Blood_Cholesterol_%28IA_stepbystepeating00usde%29.pdf",
+      "imageAttribution": "U.S. Department of Health and Human Services, Public Health Service, National Institutes of Health, National Heart, Lung, and Blood Institute / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How is meat processed to produce the traditional South African dish called Biltong?",
+      "options": [
+        "By deep-frying",
+        "By curing",
+        "By roasting",
+        "By boiling"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/UV_LED_Machine.jpg",
+      "imageAttribution": "Carin Baars / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "How is the popular Japanese meal Karaage prepared?",
+      "options": [
+        "By roasting",
+        "By stewing",
+        "By boiling",
+        "By deep frying"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/30/66530600_d440b6fdbb_b.jpg",
+      "imageAttribution": "\"Deep Frying Turkey\" by Bonesaw 0311 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How is the traditional Jamaican bread called Bammy prepared?",
+      "options": [
+        "By boiling",
+        "By frying",
+        "By roasting on a spit",
+        "By baking"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3304/3286623422_4519aa8cfe_b.jpg",
+      "imageAttribution": "\"Fry Communications\" by Ted Van Pelt is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How many astrological signs are there in the Chinese zodiac?",
+      "options": [
+        "24",
+        "4",
+        "12",
+        "6"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many calories does 1 piece of mild chicken breast, offered in Popeyes, have?",
+      "options": [
+        "250 calories",
+        "280 calories",
+        "350 calories",
+        "300 calories"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Popeye_transparent.png",
+      "imageAttribution": "Bela Zaboly for King Features Syndicate, Inc. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How many calories does 1 serving (8 fl. oz.) of skim milk contain?",
+      "options": [
+        "50",
+        "80",
+        "70",
+        "100"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many calories does one biscuit from Popeyes have?",
+      "options": [
+        "220",
+        "260",
+        "240",
+        "280"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many calories does whole milk contain per serving of 8 fluid ounces?",
+      "options": [
+        "102",
+        "150",
+        "98",
+        "180"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many glasses of milk is recommended for people 50+ each day?",
+      "options": [
+        "2-3",
+        "0-1",
+        "1-2",
+        "3-4"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Aspect-ratio-4x3.svg",
+      "imageAttribution": "Tanya sanderson / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How many groups are the twelve signs arranged in?",
+      "options": [
+        "3 groups of 4",
+        "2 groups of 6",
+        "4 groups of 3",
+        "1 groups of 12"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2124/5779076356_4d97e5e15f_b.jpg",
+      "imageAttribution": "\"Details of traditional hair style from the land of Punt (Eritrea), 3 women watching the Eritrean flag being raised in Volunteer Park, wearing traditional garments, Capitol Hill, Seattle, Washington, USA\" by Wonderlane is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "How many players typically play a hand of classic Mahjong?",
+      "options": [
+        "4",
+        "8",
+        "6",
+        "3"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many pleats are on a traditional Chefs hat (the Grand Toque)?",
+      "options": [
+        "100",
+        "70",
+        "50",
+        "20"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many points are required to open with 1 No Trump opening bid according to the standards of the bridge bidding system Acol?",
+      "options": [
+        "12-14 points",
+        "13-19 points",
+        "13-14 points",
+        "15-17 points"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2939/14236006830_2f3f097aa1_b.jpg",
+      "imageAttribution": "\"Donald Trump\" by Michael Vadon is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How many prestigious industry awards did Popeyes Chicken  Biscuits win at their 30th anniversary?",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "3"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many solar segments are there in a year of the Chinese calendar?",
+      "options": [
+        "24",
+        "16",
+        "6",
+        "12"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How old must a tree be before it can be tapped for maple syrup production?",
+      "options": [
+        "30 years old",
+        "10 years old",
+        "40 years old",
+        "20 years old"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/22/34648857_1e062582c8_b.jpg",
+      "imageAttribution": "\"The 40-Year-Old-Virgin (Up close)\" by rollenran is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How was the South Asian bread called Puri prepared?",
+      "options": [
+        "None of these",
+        "By baking",
+        "By frying",
+        "By boiling"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3304/3286623422_4519aa8cfe_b.jpg",
+      "imageAttribution": "\"Fry Communications\" by Ted Van Pelt is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Hummus is a popular meal in the Arab world and especially in the Middle East. What does the name of the dish mean?",
+      "options": [
+        "Soil",
+        "Butter",
+        "Chickpeas",
+        "Food"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/India_-_Varanasi_green_peas_-_2714.jpg",
+      "imageAttribution": "Jorge Royan / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "If a beverage has mocha in the name, what ingredients can you be sure that it contains?",
+      "options": [
+        "Milk, sugar and coffee",
+        "Chocolate, coffee and milk",
+        "Sugar and coffee",
+        "Milk and chocolate"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Bicerin.jpg",
+      "imageAttribution": "Jeremy hunsinger / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "If my opponent in gin rummy has picked up the 8 of diamonds, and I know nothing else about my opponents hand, which of the following cards should I discard?",
+      "options": [
+        "8 of spades",
+        "7 of spades",
+        "9 of diamonds",
+        "10 of diamonds"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2872/13717165714_c637ec6aef.jpg",
+      "imageAttribution": "\"Playing Card 7 of Spades\" by aquarian_insight is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "If police catch a graffiti offender and they are under 18, the parents will have to pay a fine, up to this amount.",
+      "options": [
+        "$ 20 000",
+        "$ 100 000",
+        "$ 5 000",
+        "$ 10 000"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3811/13775587424_edb6b69c3c_b.jpg",
+      "imageAttribution": "\"10 000 Eier - 'Da is er, dör Bäaum'\" by rundenreisen.org is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "If the girl next to you orders baled hay, life preserver and java for breakfast, what has she ordered?",
+      "options": [
+        "Cream of wheat , donut and coffee",
+        "Hash browns, omelet, and coffee",
+        "Buckwheat pancakes, danish, and coffee",
+        "Shredded wheat, donut and coffee"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "If you drink more red wine than the recommended dose, you will increase the benefits.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "If you play Blackjack with handheld cards in a casino, with which one of these non-verbal signs can you tell the dealer you want to “hit” (have one more card)?",
+      "options": [
+        "Scrape the cards against the table",
+        "Slide the cards under the bet",
+        "Place additional chips on the top of the original bet",
+        "Place additional chips next to the original bet"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "If you see the characters “S17” printed on a Blackjack table what valuable information do you get about the rules of the game in this casino?",
+      "options": [
+        "Soft 17s are considered eights by the dealer",
+        "The dealer surrenders on soft 17s",
+        "The dealer doubles on soft 17s",
+        "The dealer stands on soft 17s"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "If you want to prepare this cocktail, you will need 3 oz pineapple juice, 3 oz orange juice, 3 oz lime juice, 8 dashes Angostura bitters, 6 oz rum and 2 oz simple syrup. Mix the ingredients in a shaker with ice.",
+      "options": [
+        "Mint Julep",
+        "Mai Tai",
+        "Rum Punch",
+        "Peppermint Pattie"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5062/5694273677_6b648ab7dd_b.jpg",
+      "imageAttribution": "\"Rum Punch\" by seishin17 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "If you want to remove graffiti from the wall of your house, you should do it within this period of time.",
+      "options": [
+        "1 week",
+        "48-72 hours",
+        "24-48 hours",
+        "6 hours"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5299/5520554611_1f2b88c5ef_b.jpg",
+      "imageAttribution": "\"japan earthquake\" by uair01 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "If your opponent in the game gin rummy picked up the jack of spades and discarded the queen of spades, what could you conclude?",
+      "options": [
+        "She probably is collecting jacks.",
+        "She is about to gin.",
+        "She doesnt know how to play gin.",
+        "She most certainly is collecting jacks."
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Yanks_unloading%2C_Port_Moresby%2C_1942_%288181091001%29.jpg",
+      "imageAttribution": "\"Yanks unloading, Port Moresby, 1942 (8181091001)\" by Blue Mountains Library, Local Studies from Blue Mountains, Australia is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "If youve ordered a burn one, take it through the garden, pin a rose on it, what can you expect to be placed in front of you?",
+      "options": [
+        "Hot Dog with Chili and Coleslaw",
+        "Lamb Shish - Kabob",
+        "Hamburger with Lettuce, Tomato and Onion",
+        "Tuna Melt on Rye with Lettuce and Dill Chips"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4072/4414826939_dc4e7d0d2c_b.jpg",
+      "imageAttribution": "\"Burger DeLuxe\" by jeffreyw is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Blackjack how is it accepted for a player holding the cards in his/her hand to give a sign to the dealer he/she wants to stand (stay)?",
+      "options": [
+        "By scraping the cards against the table",
+        "By sliding the cards under the bet",
+        "None of these",
+        "By placing additional chips next to the bet"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Entertaining_with_cards_%28IA_entertainingwith00uspl_0%29.pdf",
+      "imageAttribution": "U.S. Playing Card Co / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In Blackjack what card combination is called Blackjack?",
+      "options": [
+        "Any card combination with total value of 21",
+        "An ace and a card with value 10",
+        "An ace and a jack",
+        "Two aces"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In Blackjack, it is crucial for the player not to let neither the dealer nor the other players see his/her cards.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Blackjack, what does a “natural” hand consist of?",
+      "options": [
+        "Ace and a ten-valued card",
+        "Two equal cards",
+        "Two even-numbered card",
+        "Ace and a Jack"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In Brazil, Argentina, Chile, Paraguay, Uruguay, and Venezuela, where Italian cuisine is especially popular, there is a custom to eat this traditional Italian pasta on the 29th day of each month.",
+      "options": [
+        "gnocchi",
+        "stelline",
+        "agnolotti",
+        "pastina"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7324/14081736074_4345c03ece_b.jpg",
+      "imageAttribution": "\"Brazil-Guyana Border\" by D-Stanley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In India, they consider this body fluid a sedative, especially if it comes from an animal like the ox.   Some people who study yoga will use the human form of it.",
+      "options": [
+        "Urine",
+        "Sweat",
+        "Saliva",
+        "Blood"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7426/8839604735_a180ab49f9_b.jpg",
+      "imageAttribution": "\"Urinals\" by oatsy40 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In L. Frank Baums story, The Wonderful Wizard of OZ, the Good Witch of the North comes with the Munchkins to greet Dorothy, and gives her ruby slippers.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Mahjong, a kong is a set of how many identical tiles?",
+      "options": [
+        "2",
+        "6",
+        "3",
+        "4"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In Mahjong, a pong is a set of how many identical tiles?",
+      "options": [
+        "2",
+        "6",
+        "4",
+        "3"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In Mahjong, the dealer is East, with the other players assuming the corresponding direction. If the dealer wins the round, the dealer remains East.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Monopoly, one of the best-selling commercial board games in the world named after the well-know economic term, the course of the game is determined mainly by which two of these factors?",
+      "options": [
+        "Logic and chance",
+        "Skill and concentration",
+        "Chance and decision-making",
+        "Decision-making and strategy"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3604/3678135417_697ce88478_b.jpg",
+      "imageAttribution": "\"bbb low-cost housing, tegnestuen vandkunsten\" by seier+seier is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In a game of Pinochle, what is the second highest ranking card?",
+      "options": [
+        "Ten",
+        "Nine",
+        "Ace",
+        "King"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1770/42645941185_30884891c2_b.jpg",
+      "imageAttribution": "\"Top Ten Godzilla Monsters\" by AntMan3001 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In a shaker, mix 1 oz Kahlua, 1 oz butterscotch schnapps and 6 oz milk. Strain into a glass.",
+      "options": [
+        "Irish Coffee",
+        "Kahlua Butterball",
+        "John Collins",
+        "Hot Toddy"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In blocking domino games when does the scoring of the game happen?",
+      "options": [
+        "At the beginning of the game",
+        "In the middle of the game",
+        "Throughout the entire game",
+        "At the end of the game"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/99/250322969_c61b5c0571_b.jpg",
+      "imageAttribution": "\"The end of the game - Peter Green 1970\" by oddsock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In casinos where Blackjack dealers must hit on soft 17 the game is substantially more favorable for the player than in casinos where dealers must stand on soft 17.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In chess a backwards move is almost always a bad move.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In chess, the king should be used aggressively in the endgame.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "Hobbies",
+  "theme": "Hobbies"
+}

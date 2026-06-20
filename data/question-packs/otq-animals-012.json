@@ -1,0 +1,600 @@
+{
+  "id": "otq-animals-012",
+  "title": "Animals — Pack 12",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "The Caspian tiger is believed to have become extinct.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Cerato essence is suitable for horses that withhold their emotions despite suffering from a pain or disease.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Chihuahua Gidget is famous for what reason?",
+      "options": [
+        "Paris Hilton has it as a pet.",
+        "It was a fill-in mascot for the Georgia Bulldogs.",
+        "It was a mascot for Taco Bell.",
+        "It was a mascot for Taco John."
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7097/7381787174_103a265185_b.jpg",
+      "imageAttribution": "\"Taco Bell sauce packet mascot\" by oddharmonic is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Chihuahua is the smallest dog breed in the world.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Chinese Crested dog does not require much exercise.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Chinese Crested dog is very timid.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Clydesdale is a very active horse.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Cobra is at the top of the food chain, with only two main predators -- one is man and the other is this animal.",
+      "options": [
+        "Jackal",
+        "Mongoose",
+        "Lynx",
+        "Eagle"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6076/6113151887_b452eb511e_b.jpg",
+      "imageAttribution": "\"Central Park Zoo: Mongoose\" by allisonmeier is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Coyote is also known as The Prairie Wolf.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Flashlight fish, has a light-producing organ, which contains luminescent bacteria. Where is this organ located?",
+      "options": [
+        "On the dorsal fin of the fish",
+        "Below the eye of the fish",
+        "Above the eye of the fish",
+        "Between the eyes of the fish"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3237/2848768760_16793f1ed0_b.jpg",
+      "imageAttribution": "\"It starts right here, in Maldives\" by nattu is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Gastric-brooding frog is an extinct species that is famous for this unique way of incubating its eggs.",
+      "options": [
+        "The mother keeps the eggs inside her mouth until they hatch.",
+        "The female keeps the fertilized eggs in pouches along her abdomen.",
+        "The female keeps the eggs between her rear legs until they hatch.",
+        "The mother swallows the eggs and incubates them inside her stomach."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/The_O%C3%B6logist_for_the_student_of_birds%2C_their_nests_and_eggs_%28IA_ologistfors2324190607latt%29.pdf",
+      "imageAttribution": "Lattin, Frank H / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Giant Gippsland Earthworm, the largest species of earthworm, can reach nearly 10 feet in length.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Giant Panda and which of the following serve as an Asian countrys national emblem?",
+      "options": [
+        "The dragon",
+        "The Golden Lion Tamarin",
+        "The Chinese alligator",
+        "The South China Tiger"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6223/6218984449_a457d6bf46_b.jpg",
+      "imageAttribution": "\"dragon\" by minicooper93402 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Hooded Seal is a marine mammal that populates this geographic area.",
+      "options": [
+        "North and northeast Pacific",
+        "All of these",
+        "Central and western North Atlantic",
+        "North Indian Ocean"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/26/59193982_f7223a549d_b.jpg",
+      "imageAttribution": "\"Panama Western Provinces Map\" by Young in Panama is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Humpback Whale, one of the largest marine mammals, feeds in this season.",
+      "options": [
+        "Spring and winter",
+        "Winter",
+        "Summer",
+        "Fall"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3091/2695324953_30b84f6f94_b.jpg",
+      "imageAttribution": "\"A Summer Garden\" by wickenden is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The King Cobra feeds almost exclusively on other snakes, even toxic ones.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Komodo Dragon is NOT native to which of these islands?",
+      "options": [
+        "Rinca",
+        "Flores",
+        "Gili Motang",
+        "Savalhi"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "The Komodo Dragon is only one of 3 species of venomous lizards in the world.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Komodo Dragon is venomous.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Komodo dragon, the largest living lizard on Earth, lives in which part of the world?",
+      "options": [
+        "North America",
+        "Indonesia",
+        "South-western China",
+        "Madagascar"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Province_Flag_Map_Indonesia_Map.png",
+      "imageAttribution": "Adit5776 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The Labrador Retriever is considered a medium-sized dog. How much does it weigh when fully grown?",
+      "options": [
+        "65 - 110 pounds",
+        "40 - 55 pounds",
+        "55 - 80 pounds",
+        "20 - 60 pounds"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3603/3695355537_ac9bc3d6a4_b.jpg",
+      "imageAttribution": "\"Labrador Retriever\" by Kevin Rodriguez Ortiz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Labrador breed comes in 3 different colors.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Microraptor, the smallest known non-avian dinosaur, inhabited this modern day area during the early Cretaceous Period 130-125.5 million years ago.",
+      "options": [
+        "Madagascar",
+        "China",
+        "Australia",
+        "Canada"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3275/2930064710_9b521bc06d.jpg",
+      "imageAttribution": "\"China - Great Wall\" by iNathan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Mimic Leatherjacket, found in the tropical marine waters throughout the Indo-Pacific, mimics which poisonous fish?",
+      "options": [
+        "Red Bass",
+        "Hogfish",
+        "Saddled Puffer",
+        "Stonefish"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Canthigaster_valentini_1.jpg",
+      "imageAttribution": "Jenny (JennyHuang) from Taipei / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "The Moa was unique because even though it was a bird it had no wings.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The North American Beaver is Canadas National symbol that adorns which Canadian coin?",
+      "options": [
+        "Penny",
+        "Nickle",
+        "Quarter",
+        "Dime"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/William_Folger_Nickle.png",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Northern Short-tailed Shrew is a small venomous mammal that populates this area.",
+      "options": [
+        "Europe",
+        "Central America and the northern parts of South America",
+        "North America",
+        "North and Northeast Asia"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/BK_North_America_%28orthographic_projection%29.png",
+      "imageAttribution": "\"BK North America (orthographic projection)\" by North_America_(orthographic_projection).svg: Heraldry derivative work: Jeremy (blah blah • I did it!) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The Ocelot is a nocturnal cat that is also called by this name in certain regions.",
+      "options": [
+        "All of these",
+        "McKenneys Wildcat",
+        "Jaguarete",
+        "Painted Leopard"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Orca (Killer Whale) is the largest species of dolphin.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Pacific lobster has large pincers and a spiny shell.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Papillon is a small dog breed of the Toy group. What does the word Papillon mean in French?",
+      "options": [
+        "Butterfly",
+        "Cherry",
+        "Flower",
+        "Angel"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1117/1313486913_e7a02ad07f.jpg",
+      "imageAttribution": "\"butterfly 3\" by Vicky Brock is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Parrot fish, found in the Atlantic Indian and Pacific Ocean reefs, was given its name for what reason?",
+      "options": [
+        "Because of the shape of its body",
+        "Because it can fly a few metres above water",
+        "Because its body is in different flashy colours",
+        "Because of its beak-like mouth"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/The_River_Congo_from_its_mouth_to_B%C3%B3lob%C3%B3%3B_with_a_general_description_of_the_natural_history_and_anthropology_of_its_western_basin_%281895%29_%2814740999276%29.jpg",
+      "imageAttribution": "Internet Archive Book Images / Wikimedia Commons (No restrictions)"
+    },
+    {
+      "question": "The Pomeranian female dog should be a little larger than the male.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Ramphotyphlops braminus, a harmless blind snake species, found in Africa and Asia, is often mistaken for this animal.",
+      "options": [
+        "Black mamba",
+        "Dog-faced water snake",
+        "Elephant Trunk Snake",
+        "Earthworm"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Photo_of_earthworm_head_%28Eisenia_hortensis%29_taken_with_a_scanning_electron_microscope.jpg",
+      "imageAttribution": "Hannah G Watson, Andrew T Ashchi, Glen S Marrs, Cecil J Saunders / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "The Silkie chicken is the newest known breed.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Spectacled bear makes its habitat around the Andes tropical basin.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Stegosaurus had no teeth.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Sumatran tiger is the smallest of all tigers.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Tomato Frog is native to the eastern coast of Madagascar.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The White Snake is a fairy tale included in the collection of fairy tales by this author.",
+      "options": [
+        "Andrew Lang",
+        "Brothers Grimm",
+        "Oscar Wilde",
+        "Hans Christian Andersen"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4498/37107546094_ea2385e9d6_b.jpg",
+      "imageAttribution": "\"BROTHER's GRIMM WORLD\" by marcostetter is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "The acouchis, small diurnal rodents found along riverbanks in the Amazon Rainforest, usually feed on this type of food.",
+      "options": [
+        "Insects",
+        "Grass",
+        "Fruit",
+        "Nuts"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4053/4397728418_ae17f9f739_b.jpg",
+      "imageAttribution": "\"fruit\" by karen H. nickname.{ pooh} is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The armor plates of pangolins are made of tough bone.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The average lifespan of a box turtle is about 20 years.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The badger can be found in every part of the lower 48 states.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The beagle is not a good choice for a childrens pet because it is aggressive.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The beagle was developed mainly for tracking what animal?",
+      "options": [
+        "squirrels",
+        "rabbits",
+        "raccoons",
+        "coyotes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2118/2425318471_2f36defac7_b.jpg",
+      "imageAttribution": "\"Rabbit\" by KevinJump is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The blue whale is the largest animal, but what is the largest toothed whale on the planet?",
+      "options": [
+        "Cuviers Beaked Whale",
+        "Orca",
+        "All of these",
+        "Sperm whale"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7045/6793446294_8582785861_b.jpg",
+      "imageAttribution": "\"The Sperm Whale Stone\" by Simaron is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The box turtle has a hinge on the bottom of its shell.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The butterfly is a relative to the crab and the lobster.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "The catfishes Physailia pellucida and Kryptopterus bicirrhis, found in the mid-waters of Southeast Asia, use what kind of camouflage?",
+      "options": [
+        "Transparency",
+        "Change their colour",
+        "Mimic algae",
+        "Mimic poisonous fish"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2721/4290846294_c9483c6494_b.jpg",
+      "imageAttribution": "\"Red and blue substances in transparent test tubes\" by Horia Varlan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

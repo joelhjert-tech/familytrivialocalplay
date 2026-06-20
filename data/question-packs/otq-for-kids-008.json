@@ -1,0 +1,614 @@
+{
+  "id": "otq-for-kids-008",
+  "title": "For Kids — Pack 8",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Kids",
+  "questions": [
+    {
+      "question": "Name the first actor who played Professor Dumbledore in the Harry Potter film series.",
+      "options": [
+        "Richard Martin",
+        "Robbie Coltrane",
+        "Richard Harris",
+        "Richard Griffiths"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5349/8996773123_ec2c4d672f_b.jpg",
+      "imageAttribution": "\"Harry Potter - Richard Harris Dumbledore\" by Spielbrick Films is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Name the weekly ten-minute drama on the All-New Mickey Mouse Club starring Tony Lucca, Keri Russel and JC Chasez?",
+      "options": [
+        "The Party",
+        "Spin and Marty",
+        "Emerald Cove",
+        "The Hardy Boys"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4030/4666901949_beb2cf7c30_b.jpg",
+      "imageAttribution": "\"Emerald Cove\" by Leslie Nicole {French Kiss Collections} is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "On Webkinz, there is a host for the Tournament Area.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "On the animated show The Adventures of Jimmy Neutron: Boy Genius, who is Sheens favorite  superhero?",
+      "options": [
+        "Bat Man",
+        "UltraLord",
+        "Speed Boy",
+        "Super Man"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Maurice_Malitis_2019.png",
+      "imageAttribution": "MALITIS / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "On the sitcom Zoey 101, Zoeys brothers name is Todd.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "On what day did Harry Potter discover the Mirror of Erised?",
+      "options": [
+        "December 25th",
+        "November 25th",
+        "October 25th",
+        "January 25th"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3715/11561138304_7b852ed706_b.jpg",
+      "imageAttribution": "\"25 décembre / december, 25th\" by OliBac is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "On what floor of the fictional Hogwarts school do you find the Room of Requirement?",
+      "options": [
+        "5th",
+        "7th",
+        "6th",
+        "3rd"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7147/6435007171_640ab5d7d8_b.jpg",
+      "imageAttribution": "\"harry potter hogwarts express cake\" by mags20_eb is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "One angle in a triangle is 47 degrees and the second angle is 106 degrees. How many degrees are in the third angle?",
+      "options": [
+        "37",
+        "27",
+        "207",
+        "17"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "One of the Horcruxes in the Harry Potter books is Ravenclaws cup.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Only one of the following descriptions of the features of Snow White is true.  Can you spot it?",
+      "options": [
+        "Hemophiliac lips.",
+        "Rosaceae cheeks.",
+        "Ice crystal eyes.",
+        "Wooden hair."
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Box_that_contained_braids_and_hair_extensions%2C_wood_-_Museo_Egizio%2C_Turin_S_8477_p01.jpg",
+      "imageAttribution": "Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Peter Pettigrew has his nose put in a box.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Poor Eliza of the famous fairy tale, had to make eleven shirts of what plant?",
+      "options": [
+        "Belladonna",
+        "Urticaria",
+        "Belonidae",
+        "Urticaceae"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Urticaceae_-_Debregeasia_orientalis.JPG",
+      "imageAttribution": "\"Urticaceae - Debregeasia orientalis\" by Hectonichus is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Professor Albus Dumbledores office at the fictional Hogwarts school is protected by a statue of a gargoyle.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Professor McGonagall teaches Transfiguration at the fictional Hogwarts school.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Professor Snape is the Potions Master in Harry Potter and the Half-Blood Prince.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Professor Sprout is head of Hufflepuff, one of the fictional Hogwarts houses.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Reeses Pieces cost $0.60. Nerds cost $0.35. Pepsi costs $0.90. Gum costs $0.45. I have $1.25, and want to spend all of my money. What should I buy?",
+      "options": [
+        "Reeses Pieces, Nerds, and Gum",
+        "Pepsi and Gum",
+        "Pepsi and Nerds",
+        "Reeses Pieces and Gum"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3115/3226794187_6ecbbf4364_b.jpg",
+      "imageAttribution": "\"the mini pepsi can represents a blue slime\" by PinkMoose is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Referring to a well-known fairy tale, the millers daughter had to spin what?",
+      "options": [
+        "Dried stalks of marsh plant.",
+        "Dry stalks of grass.",
+        "Dry stalks of corn.",
+        "Dry stalks of wheat."
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/169/430932477_c0c5926541_b.jpg",
+      "imageAttribution": "\"Wheat\" by mr.bologna is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Referring to the popular fairy tale, what is the name of the goose girls enchanted horse?",
+      "options": [
+        "Saladin - righteousness",
+        "Fallow - pale in colour",
+        "Falada - to speak",
+        "Salada - white as salt"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Goose_Girl_-_53064460793_-_Jack_Zipes_Historic_Fairy_Tale_Postcard_Collection_-_Kubel%2C_Otto_%28German%2C_1868-1951%29.jpg",
+      "imageAttribution": "\"Goose Girl - 53064460793 - Jack Zipes Historic Fairy Tale Postcard Collection - Kubel, Otto (German, 1868-1951)\" by MCAD Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Rev. Jesse Jackson once read Green Eggs and Ham aloud on the late Night show Saturday Night Live.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Rons mom is part of the order of the phoenix.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Rons sisters name is?",
+      "options": [
+        "Ginny",
+        "George",
+        "Ginger",
+        "Grace"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/PIA23882-MarsHelicopterIngenuity-20200429_%28trsp%29.png",
+      "imageAttribution": "NASA/JPL-Caltech / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Sailing past Ramandus island, the voyagers from The Voyage of the Dawn Treader spot a white mass on the horizon. As they approach the white mass, they discover that the sea is covered in what?",
+      "options": [
+        "Foam",
+        "Ice",
+        "Frosting",
+        "Lilies"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1815/41187088220_78c5f1b9ea_b.jpg",
+      "imageAttribution": "\"Lily\" by enneafive is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Sam had $3.00, Bob had $9.50, Joe had $5.25, and Jim had $7.25. How much is all of their money together worth?",
+      "options": [
+        "$2.50",
+        "$250.00",
+        "$25.00",
+        "$25.50"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2573/3814815367_6bbbfedbef_b.jpg",
+      "imageAttribution": "\"Purple/Hair Bob\" by pillarofblue is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Seasons change because the Earth is getting closer and further from the sun.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "She is Tom Riddles mother.",
+      "options": [
+        "Lily",
+        "Mekare",
+        "Jane",
+        "Merope"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2267/2274249394_c618fc0ac4.jpg",
+      "imageAttribution": "\"Rainbow Bee-eater (Merops ornatus)\" by Lip Kee is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Should you wear a helmet while hitting a baseball?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Sirius Black dies in the novel Harry Potter and the Half-Blood Prince.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Sleeping Beauty pricked her finger on the part of a spinning wheel that does this.",
+      "options": [
+        "Collects the finished thread",
+        "Powers the wheel",
+        "Twists the fibres into a thread",
+        "Sorts the finished threads"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Red_thread_%28yarn%29.jpg",
+      "imageAttribution": "多多123 / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Sleeping Beautys musical score and songs were inspired by Pyotr Ilyich Tchaikovskys Sleeping Beauty ballet.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Speaking of the famous fairy tale, that girl with the long hair was named which of these plants?",
+      "options": [
+        "Rampion",
+        "Turnip",
+        "Lettuce",
+        "Safflower"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Karl_Brullov_-_The_Last_Day_of_Pompeii_-_Google_Art_Project.jpg",
+      "imageAttribution": "Karl Bryullov / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Stars vanish during the day.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Stephanie has $0.85. She gives a quarter to Jennifer. In return, Jennifer gives Stephanie a dime. How much money does Stephanie have now?",
+      "options": [
+        "$0.60",
+        "$0.65",
+        "$0.70",
+        "$0.75"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/689/33448064765_17a3f98a19_b.jpg",
+      "imageAttribution": "\"She\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The 13th book of A Series of Unfortunate Events ends with the Baudelaires doing what?",
+      "options": [
+        "Settling on an island",
+        "Crying",
+        "Sailing on a boat",
+        "Dying"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7268/8157965553_79317b2292.jpg",
+      "imageAttribution": "\"Inuit child sailing his toy boat with caribou skin sails / Un enfant inuit fait voguer son bateau avec des voiles en peau de caribou\" by BiblioArchives / LibraryArchives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Captain in the book The True Confessions of Charlotte Doyle dies.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Chronicles of Narnia, written by C.S. Lewis, is a series of seven fantasy novels. Which of the following is not one of the books in this series?",
+      "options": [
+        "Prince Caspian",
+        "The Boy and His Horse",
+        "The Lion, the Witch and the Wardrobe",
+        "The Voyage of the Dawn Treader"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7100/6850453336_fb1fea92f4_b.jpg",
+      "imageAttribution": "\"A Boy and His Horse\" by garryknight is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Duffers, described in The Voyage of the Dawn Treader, have made themselves invisible and wish Lucy to help them become visible again. What was strange about the Duffers?",
+      "options": [
+        "They had only one foot",
+        "They had only one eye",
+        "They had only one nostril",
+        "They had only one hand"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3107/2841062653_8082b1ce38_b.jpg",
+      "imageAttribution": "\"(22/365) :: Together again\" by chispita_666 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Japanese defeat in this naval battle in the Pacific is generally considered to be the turning point of the Second World War.",
+      "options": [
+        "Leyte Gulf",
+        "Okinawa",
+        "Singapore",
+        "Midway"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52306125661_92c3a910b6.jpg",
+      "imageAttribution": "\"Chicago Midway Airport - Chicago Air - Fokker F-27\" by twa1049g is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Little Mermaid refused to kill the prince, so she eventually ends up as this.",
+      "options": [
+        "A block-buster animated film.",
+        "Foam on the waves.",
+        "A mermaid again.",
+        "A daughter of the air."
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Father_throwing_daughter_up_in_the_air_in_Hawaii_at_sunset.png",
+      "imageAttribution": "The Eloquent Peasant / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "The Shrieking Shack, depicted in the Harry Potter books, was considered to be the most haunted place in Great Britain.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Tellmarines, featured in the novel Prince Caspian, are descendants of pirates that entered the land of Tellmar through a cave on an island.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "The book Green Eggs and Ham contains only 50 different words.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "The character of Sirius Black is mentioned in the book Harry Potter and the Prisoner of Azkaban for the first time.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "The fictional Hogwarts School of Witchcraft and Wizardry is geographically located in which part of the United Kingdom?",
+      "options": [
+        "Wales",
+        "Scotland",
+        "England",
+        "Northern Ireland"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3199/2536398784_f02cebfb35_b.jpg",
+      "imageAttribution": "\"Nature (Scotland)\" by orgthingy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The film The Little Mermaid grossed approximately $200,000,000.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "The final 13th book of A Series of Unfortunate Events has 13 chapters and ends with an About the author... section.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "The final victory in the American Revolutionary War which convinced the British to grant independence to their former colonies was a victory won by combined French and American forces at this place.",
+      "options": [
+        "Yorktown",
+        "Lexington",
+        "Boston",
+        "Saratoga"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Yorktown_artillery2.jpg",
+      "imageAttribution": "James F. Gibson / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The first line in the movie The Little Mermaid was Flounder, quit being such a guppy!.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "The first of the signs given to Jill by Aslan in The Silver Chair was that Eustace was to see an old friend. Who did that old friend turn out to be?",
+      "options": [
+        "Reepicheep",
+        "Edmund",
+        "Drinian",
+        "Caspian"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3607/3497647653_9e0c3300d0_b.jpg",
+      "imageAttribution": "\"Caspian view\" by mark i geo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The first sentence in the second chapter in Harry Potter and the Deathly Hallows is Harry was bleeding. Why is that so?",
+      "options": [
+        "Harry got cut by a fragment of a mirror.",
+        "Dudley put a cup of tea right behind Harrys door and Harry stepped on it.",
+        "Dudley put a glass of water behind Harrys door and Harry stepped on it.",
+        "Harry bit his lip."
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "For Kids",
+  "theme": "For Kids"
+}

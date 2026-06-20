@@ -1,0 +1,664 @@
+{
+  "id": "otq-geography-003",
+  "title": "Geography — Pack 3",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "Approximately what percentage of the water of the Niagara River flows over the Horseshoe Falls?",
+      "options": [
+        "70%",
+        "90%",
+        "50%",
+        "10%"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Niagrariverbefore.jpg",
+      "imageAttribution": "Evilarry / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Arrange the following oceans by their total area, starting with the largest: 1)The Atlantic Ocean 2)The Pacific Ocean 3)The Indian Ocean 4)The Arctic Ocean 5)The Southern Ocean",
+      "options": [
+        "2, 1, 3, 5, 4",
+        "2, 1, 4, 5, 3",
+        "1, 2, 4, 5, 3",
+        "1, 2, 5, 4, 3"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "At its peak, how many members did the Shinsengumi group have?",
+      "options": [
+        "50+",
+        "300+",
+        "200+",
+        "100+"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/135/323455089_5735321254_b.jpg",
+      "imageAttribution": "\"Shinsengumi, The Shogun’s Last Samurai Corps\" by born1945 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Bamako is the capital of Madagascar.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "Barong is the embroidered formal garment of which country in South-East Asia?",
+      "options": [
+        "Russia",
+        "Indonesia",
+        "The Philippines",
+        "Japan"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4112/5000171025_ba5553d62c_b.jpg",
+      "imageAttribution": "\"Philippines - Bohol - Chocolate Hills\" by dibaer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Baton Rouge is the capital of what US state?",
+      "options": [
+        "New Hampshire",
+        "Maine",
+        "Louisiana",
+        "North Carolina"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48746486783_73fbce534c_b.jpg",
+      "imageAttribution": "\"20190224 80 Lake Charles, Louisiana\" by davidwilson1949 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Because of its spectacular nature forms, one of this insular countrys islands has been a set for the filming of many movie productions, including the highly successful, Lord of the Rings and The Chronicles of Narnia.",
+      "options": [
+        "The Philippines",
+        "New Zealand",
+        "Indonesia",
+        "New Guinea"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Lake_Clearwater%2C_Canterbury%2C_New_Zealand_02.jpg",
+      "imageAttribution": "Michal Klajban / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Being the most populous in the world, with bigger population than Australia and Antarctica, the density of this islands inhabitants forced the countrys government to start transmigration programs, aimed at resettling people to other, less-crowded parts of the country.",
+      "options": [
+        "Java",
+        "Sumatra",
+        "Borneo",
+        "Sulawesi"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4092/4833512699_761a3fcc61_b.jpg",
+      "imageAttribution": "\"The Evolution of Computer Programming Languages #C #Fortran #Java #Ruby\" by dullhunk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Birmingham is the most populous city of which country or US state?",
+      "options": [
+        "Austria",
+        "Alabama",
+        "the UK",
+        "Utah"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5160/7372460744_51ec2c8131_b.jpg",
+      "imageAttribution": "\"Greetings from Birmingham, Alabama\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Boise City, Oklahoma was the only city within the continental United States to be bombed during World War II.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "Borneo is the 3rd largest island in the world.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "By the end of the 16th century, a country called Commonwealth of Both Nations covered almost 1 million square kilometers of Europe. Which two countries formed it?",
+      "options": [
+        "Sweden and Denmark",
+        "Russia and Ukraine",
+        "Poland and Lithuania",
+        "Austria and Hungary"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52002504973_6eac5345ab_b.jpg",
+      "imageAttribution": "\"In Kyiv, Volodymyr Zelenskyy met with the Presidents of Poland, Latvia, Lithuania and Estonia.\" by President Of Ukraine is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Canada, the United States and China are three countries whose total area is approximately 12 million sq km.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "Chauvet Cave and Meyrieres Cave are two caves located in this European state.",
+      "options": [
+        "France",
+        "Netherlands",
+        "Spain",
+        "Belgium"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4855/45813049321_c56f3c6661_b.jpg",
+      "imageAttribution": "\"President Trump and First Lady Melania Trump's Visit to France\" by The White House is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Complete the following Irish saying: If you want ______, always carry the back tooth of a horse with you.",
+      "options": [
+        "to go swimming",
+        "beauty",
+        "money",
+        "to be the life of the party"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Irish_speakers_in_2011.png",
+      "imageAttribution": "SkateTier / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Complete this Irish saying: Dont let your ______ cut your throat.",
+      "options": [
+        "jealousy",
+        "mother-in-law",
+        "tongue",
+        "stale bread"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Irish_speakers_in_2011.png",
+      "imageAttribution": "SkateTier / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Complete this Irish saying: The whole world cannot make a ________ out of a donkey.",
+      "options": [
+        "poet",
+        "race horse",
+        "nobleman",
+        "artist"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Irish_speakers_in_2011.png",
+      "imageAttribution": "SkateTier / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Dasht-e Kavir and Kavir-e Lut are deserts located in this Asian country.",
+      "options": [
+        "India",
+        "Iran",
+        "Pakistan",
+        "Iraq"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3298/3631624611_dc1d77f317_b.jpg",
+      "imageAttribution": "\"Stand With Free Iran #Iranelection\" by harrystaab is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Demographically, the Netherlands matches which of this characteristics?",
+      "options": [
+        "All of these",
+        "Its population is first in average height in the world.",
+        "It is one of most densely populated countries in the world.",
+        "It is one of the most densely cabled countries in the world."
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Despite being the largest in the world, this island is sparsely populated, due to its unfavourable climate.",
+      "options": [
+        "Greenland",
+        "New Guinea",
+        "Victoria Island",
+        "Madagascar"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2908/13469389134_40b507b302_b.jpg",
+      "imageAttribution": "\"Moon over northeast Greenland\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Dominica, New Zealand and Finland are three countries with high crime rates.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "During Roman occupation, this city, popular nowadays as the Heaven of Romance, was called Lutetia.",
+      "options": [
+        "Venice",
+        "Paris",
+        "London",
+        "Rome"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2834/8969633553_ce8d4cc4a7.jpg",
+      "imageAttribution": "\"Reef offices, Paris, June 2000\" by simonov is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Dutch is the official language of the Netherlands. What is the second official language of the country?",
+      "options": [
+        "Low Saxon",
+        "Frisian",
+        "French",
+        "English"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Frisian_languages_in_Europe.svg",
+      "imageAttribution": "\"Frisian languages in Europe\" by ArnoldPlaton, png: Hayden120 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Early Colorado ranchers raised cattle, sheep, hogs, chickens, and turkeys, with the main focus on cattle.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "Edmund Hillary, the first mountaineer to reach mount Everest, was from what country?",
+      "options": [
+        "The USA",
+        "Great Britain",
+        "Norway",
+        "New Zealand"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Lake_Clearwater%2C_Canterbury%2C_New_Zealand_02.jpg",
+      "imageAttribution": "Michal Klajban / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "England, Norway, Belgium and Denmark all border this sea.",
+      "options": [
+        "Baltic sea",
+        "Black sea",
+        "North sea",
+        "Aegean sea"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Norderney%2C_Nordsee_am_Oststrand_--_2016_--_5167_%28bw%29_-_2.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Ethiopias capital is Addis Ababa.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "Europe is the smallest continent.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "Everglades National Park is located in this US state.",
+      "options": [
+        "Hawaii",
+        "Nevada",
+        "Georgia",
+        "Florida"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8586/15851643105_39bb6bb780_b.jpg",
+      "imageAttribution": "\"NASA Kennedy Space Center, Cape Canaveral (Florida)\" by Traveller-Reini is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Few animals inhabit the North Pole. Which of these types of animals can never be seen there?",
+      "options": [
+        "Penguins",
+        "Bears",
+        "Birds",
+        "Fish"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Sander-pinguins.jpg",
+      "imageAttribution": "Sander Spek / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Finish the following Irish saying: However long the day it ends with _______.",
+      "options": [
+        "some bread",
+        "a lullaby",
+        "night",
+        "a bang"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Irish_speakers_in_2011.png",
+      "imageAttribution": "SkateTier / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Finish the lyrics of the official state song of California, I Love You, California written by F. B. Silverwood: Where the snow crowned Golden Sierras Keep their watch oer the valleys bloom, It is there I would be in our land by the sea, Every breeze bearing rich perfume. It is here nature gives of her rarest .......................................................................",
+      "options": [
+        "It is home sweet home to me.",
+        "You are very dear to me.",
+        "It is where I want to be.",
+        "And where the angels live."
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5178/5476370692_76650c796d_b.jpg",
+      "imageAttribution": "\"home sweet home\" by [WW] is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Finish this Irish saying: A tune is more lasting than the song of birds. And a word is more lasting than ________.",
+      "options": [
+        "an old mans teeth",
+        "the wealth of the world",
+        "a maidens beauty",
+        "a bottle of whiskey"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Irish_speakers_in_2011.png",
+      "imageAttribution": "SkateTier / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Finish this Irish saying: If someone is sick turn his bed so that it faces _________.",
+      "options": [
+        "the TV",
+        "the wall",
+        "north",
+        "a window"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Irish_speakers_in_2011.png",
+      "imageAttribution": "SkateTier / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Finish this Irish saying: Often has the likely failed and the unlikely _________.",
+      "options": [
+        "failed too",
+        "wrote a novel about the failure",
+        "laughed at the failure",
+        "succeeded"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Irish_speakers_in_2011.png",
+      "imageAttribution": "SkateTier / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Finish this Irish saying: The far off hills are _______.",
+      "options": [
+        "covered with clouds",
+        "alive with the sound of music",
+        "the farthest away",
+        "the greenest"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Irish_speakers_in_2011.png",
+      "imageAttribution": "SkateTier / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Francis Marion fought the British in the swamps of South Carolina during the Revolutionary War, using guerrilla tactics, that the communist Vietcong in Vietnam would have understood well. For this Marion was given the following nickname.",
+      "options": [
+        "The Swamp Fox",
+        "The Yankee Ghost",
+        "The Carolina Gamecock",
+        "The Fighting Gator"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51320215453_0dc2f7804e_b.jpg",
+      "imageAttribution": "\"Swamp Foxes return from Southwest Asia deployment\" by S.C. Air National Guard is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "From the 1600s to the 1800s, the British and Dutch were interested in Borneo because they wanted control of this resource.",
+      "options": [
+        "Pepper",
+        "Salt",
+        "Coffee",
+        "Tea"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4114/4783962793_3faa4051c3_b.jpg",
+      "imageAttribution": "\"Bell Peppers\" by cobblucas is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "From the viewpoint of physical geography and ecology, the Ukrainian territories to the north of the Black Sea are known to contain what?",
+      "options": [
+        "Low hills and forests",
+        "Steppes or plains",
+        "Mountains",
+        "Sand desert"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Steppe%2C_Grassland_plain%2C_Rostov-on-Don%2C_Russia.jpg",
+      "imageAttribution": "\"Steppe, Grassland plain, Rostov-on-Don, Russia\" by Vyacheslav Argenberg is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "Glenwood Springs, Colorado was known for its hot springs and hospital. What famous outlaw and gun slinger expired from Tuberculosis there?",
+      "options": [
+        "Billy The Kid",
+        "Jesse James",
+        "Doc Holliday",
+        "Wyatt Earp"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4072/4259167181_eb51bc487e_b.jpg",
+      "imageAttribution": "\"'Doc Holliday' Saloon 'Glenwood Springs' Colorado\" by Loco Steve is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Gouda and Edam are famous types of Dutch cheeses.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "Grand Place, which is known for its large flower carpet, is the main square of this capital European city.",
+      "options": [
+        "Berlin",
+        "Paris",
+        "Strasbourg",
+        "Brussels"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Royal_Palace_in_Brussels.JPG",
+      "imageAttribution": "Martin Falbisoner / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Halkidiki, one of the Greek peninsulas, has a peculiar form which resembles what?",
+      "options": [
+        "A horseshoe",
+        "A trident",
+        "An olive twig",
+        "The Greek letter Omega"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ivy_Guest_House%2C_Melbourne_Place_-_geograph.org.uk_-_400640.jpg",
+      "imageAttribution": "Alan Longbottom / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Has anyone landed an aircraft or helicopter on the summit of Mt. Everest?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Hijab, which is also a term meaning barrier, is worn as a traditional clothing in which countries?",
+      "options": [
+        "African",
+        "European",
+        "Arabic",
+        "Latin"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6124/5943945348_480983d2ef_b.jpg",
+      "imageAttribution": "\"The Arab\" by Tim Green aka atoach is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How do you say hello in Russian?",
+      "options": [
+        "Spasiba",
+        "Zdravstvuite",
+        "Dobry den",
+        "Do svidanya"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4038/4628540785_95571a4cbe_b.jpg",
+      "imageAttribution": "\"Hello, Bonjour, Hola,Bon Giorno, Guten, Ni hao ,Dia Duit, Namaste, Zdravstvuite, Yia sou,Dobry rano,Ohayou gozaimasu, Shalom , Marhabah, Hej, Goedendag, Jambo, Chao, Ahn nyeong ha se yo, Bom dia, Hyvää päivää\" by katerha is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How does Luxembourg, which is a member of NATO, contribute to NATO?",
+      "options": [
+        "by maintaining the sixth largest NATO air force",
+        "by maintaining a small army",
+        "by allowing extensive US and British military installations on its territory",
+        "by financially supporting a navy even though is has no coastline"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Luxembourg_Pfaffenthal_Alzette_B%C3%A9inchen_01.jpg",
+      "imageAttribution": "Cayambe / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "How long is the crest of the American Falls if measured along the jagged lip of the falls?",
+      "options": [
+        "393  feet  (120 m)",
+        "950  feet  (290 m)",
+        "688  feet  (210 m)",
+        "1310 feet  (400 m)"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/American_Falls_View.jpg",
+      "imageAttribution": "銀河市長 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "How many US states border the Gulf of Mexico?",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "10"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many US states border the Pacific Ocean?",
+      "options": [
+        "11",
+        "4",
+        "5",
+        "3"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Geography",
+  "theme": "Geography"
+}

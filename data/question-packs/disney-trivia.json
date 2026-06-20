@@ -1,0 +1,290 @@
+{
+  "id": "disney-trivia",
+  "title": "Disney Magic",
+  "description": "From Mickey's 1928 debut to modern Pixar masterpieces — classic princesses, legendary villains, iconic sidekicks, and unforgettable songs. 20 questions spanning nearly 100 years of Disney magic. Images via Wikimedia Commons (freely licensed).",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Before Walt Disney settled on 'Mickey', what was Mickey Mouse's original name?",
+      "options": [
+        "Marty Mouse",
+        "Mortimer Mouse",
+        "Monty Mouse",
+        "Merlin Mouse"
+      ],
+      "correctIndex": 1,
+      "category": "Classic Characters",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Mickey_Mouse_-_Steamboat_Willie_(1928).jpg"
+    },
+    {
+      "question": "Who was the very first official Disney Princess, introduced in the studio's debut animated feature in 1937?",
+      "options": [
+        "Cinderella",
+        "Aurora",
+        "Snow White",
+        "Ariel"
+      ],
+      "correctIndex": 2,
+      "category": "Disney Princesses",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Snow_White_in_Disneyland.jpg"
+    },
+    {
+      "question": "In The Little Mermaid (1989), Ariel discovers a human fork and enthusiastically mislabels it — what does she call it?",
+      "options": [
+        "A snarfblat",
+        "A thingamabob",
+        "A dinglehopper",
+        "A whosit"
+      ],
+      "correctIndex": 2,
+      "category": "Disney Princesses",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Ariel_-_La_Petite_Sir%C3%A8ne_-_20150803_16h44_%2810800%29.jpg"
+    },
+    {
+      "question": "In The Lion King (1994), Timon and Pumbaa teach the young Simba to live by the motto 'Hakuna Matata'. What does this Swahili phrase mean?",
+      "options": [
+        "Be brave",
+        "No worries",
+        "Live free",
+        "Find yourself"
+      ],
+      "correctIndex": 1,
+      "category": "Disney Renaissance",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Lion_waiting_in_Namibia.jpg"
+    },
+    {
+      "question": "Which Tony Award-winning Broadway star provided the singing voice of Queen Elsa in Disney's Frozen (2013)?",
+      "options": [
+        "Kristin Chenoweth",
+        "Kristen Bell",
+        "Idina Menzel",
+        "Cate Blanchett"
+      ],
+      "correctIndex": 2,
+      "category": "Modern Disney",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Idina_Menzel_2006.jpg"
+    },
+    {
+      "question": "Which legendary stand-up comedian and improvisational genius voiced the Genie in Disney's Aladdin (1992), famously ad-libbing many of his lines?",
+      "options": [
+        "Jim Carrey",
+        "Eddie Murphy",
+        "Mike Myers",
+        "Robin Williams"
+      ],
+      "correctIndex": 3,
+      "category": "Disney Renaissance",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Robin_Williams_2011a_(2).jpg"
+    },
+    {
+      "question": "Which 1995 Pixar production was the world's first fully computer-generated animated feature film?",
+      "options": [
+        "A Bug's Life",
+        "Toy Story",
+        "Antz",
+        "The Incredibles"
+      ],
+      "correctIndex": 1,
+      "category": "Pixar Era",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Pixar_logo.svg"
+    },
+    {
+      "question": "In Sleeping Beauty (1959), Princess Aurora is raised in secret by three good fairies. Flora and Fauna are two of them — what is the third fairy's name?",
+      "options": [
+        "Serena",
+        "Blossom",
+        "Merryweather",
+        "Lily"
+      ],
+      "correctIndex": 2,
+      "category": "Classic Princesses",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Sleeping_Beauty_Castle_from_the_Skyway_-_Disneyland_1978.jpg"
+    },
+    {
+      "question": "In Finding Nemo (2003), the laid-back sea turtle Crush tells Marlin his age. How old does he claim to be?",
+      "options": [
+        "50 years",
+        "100 years",
+        "150 years",
+        "200 years"
+      ],
+      "correctIndex": 2,
+      "category": "Pixar Era",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Common_clownfish.jpg"
+    },
+    {
+      "question": "In The Jungle Book (1967), the four vultures who befriend Mowgli were deliberately designed as a parody of which real-life music group?",
+      "options": [
+        "The Rolling Stones",
+        "The Beatles",
+        "The Who",
+        "The Kinks"
+      ],
+      "correctIndex": 1,
+      "category": "Golden Age",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/The_Beatles_arrive_at_JFK_Airport.jpg"
+    },
+    {
+      "question": "Who wrote all the songs and composed the entire musical score for The Nightmare Before Christmas (1993)?",
+      "options": [
+        "Hans Zimmer",
+        "Alan Menken",
+        "Howard Ashman",
+        "Danny Elfman"
+      ],
+      "correctIndex": 3,
+      "category": "Songs & Soundtracks",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Danny_Elfman_cropped.jpg"
+    },
+    {
+      "question": "When Mulan (1998) secretly takes her elderly father's place in the Imperial Army, what male alias does she adopt?",
+      "options": [
+        "Li Wei",
+        "Ping",
+        "Fa Jun",
+        "Shang"
+      ],
+      "correctIndex": 1,
+      "category": "Disney Renaissance",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Disneyland_Mulan_and_Mushu.jpg"
+    },
+    {
+      "question": "In Lilo & Stitch (2002), young Lilo is completely obsessed with which real-world rock 'n' roll legend, keeping his photos and imitating his moves?",
+      "options": [
+        "Michael Jackson",
+        "Elvis Presley",
+        "Chuck Berry",
+        "Little Richard"
+      ],
+      "correctIndex": 1,
+      "category": "Modern Disney",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Elvis_Presley_1970.jpg"
+    },
+    {
+      "question": "In Encanto (2021), the mysterious Bruno Madrigal was banished from the family because of his unsettling supernatural gift. What can Bruno do?",
+      "options": [
+        "Control the weather",
+        "Heal the sick",
+        "See visions of the future",
+        "Speak to animals"
+      ],
+      "correctIndex": 2,
+      "category": "Modern Disney",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Marigold_Flower_Edited_Photo.jpg"
+    },
+    {
+      "question": "Beauty and the Beast (1991) made Oscar history as the first animated film ever to be nominated for which award?",
+      "options": [
+        "Best Original Song",
+        "Best Animated Film",
+        "Best Original Score",
+        "Best Picture"
+      ],
+      "correctIndex": 3,
+      "category": "Disney Renaissance",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/Red_rose.jpg"
+    },
+    {
+      "question": "In 1999, Disney recalled VHS copies of its 1977 film The Rescuers after discovering a hidden image inserted into two frames of the film. What was the image?",
+      "options": [
+        "A hidden Mickey Mouse silhouette",
+        "A subliminal fast-food advertisement",
+        "A frame accidentally copied from another film",
+        "A topless woman visible in a background window"
+      ],
+      "correctIndex": 3,
+      "category": "Behind the Scenes",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/House_mouse.jpg"
+    },
+    {
+      "question": "In The Emperor's New Groove (2000), Emperor Kuzco is accidentally transformed into what animal after the villain Yzma's potion goes wrong?",
+      "options": [
+        "An alpaca",
+        "A goat",
+        "A llama",
+        "A donkey"
+      ],
+      "correctIndex": 2,
+      "category": "Disney Villains",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Llamas.jpg"
+    },
+    {
+      "question": "Disney's Oliver & Company (1988) transplants which classic Charles Dickens novel to the streets of modern New York City, replacing the orphan hero with a stray kitten?",
+      "options": [
+        "A Tale of Two Cities",
+        "Great Expectations",
+        "Oliver Twist",
+        "David Copperfield"
+      ],
+      "correctIndex": 2,
+      "category": "Classic Era",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Domestic_House_Cat.jpg"
+    },
+    {
+      "question": "Treasure Planet (2002) holds a sad distinction in Disney history. What record does it hold among traditionally hand-drawn animated Disney films?",
+      "options": [
+        "Lowest box-office gross of any Disney film",
+        "Most expensive traditionally hand-drawn animated Disney film ever made",
+        "First Disney film to receive a PG-13 rating",
+        "First Disney film to be released straight to video"
+      ],
+      "correctIndex": 1,
+      "category": "Behind the Scenes",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Full_rigged_sailing_ship_in_Elliott_Bay_with_a_view_of_Seattle%2C_ca_1897_%28WARNER_92%29.jpeg"
+    },
+    {
+      "question": "In The Incredibles (2004), Bob Parr — the retired superhero Mr. Incredible — works a dull civilian desk job. What is his occupation?",
+      "options": [
+        "Tax attorney",
+        "Car mechanic",
+        "Insurance claims adjuster",
+        "High school teacher"
+      ],
+      "correctIndex": 2,
+      "category": "Pixar Era",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/The_Incredibles_logo.svg"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Disney"
+}

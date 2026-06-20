@@ -1,0 +1,620 @@
+{
+  "id": "otq-movies-051",
+  "title": "Movies — Pack 51",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "In which of these Bernardo Bertolucci films does Liv Tyler play a leading role?",
+      "options": [
+        "The Sheltering Sky",
+        "The Dreamers",
+        "La Luna",
+        "Stealing Beauty"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Stealing_beauty_%2810354532025%29.jpg",
+      "imageAttribution": "Carlos Ebert from São Paulo, BrazilGRU / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "In which of these cities did Steven Spielberg NOT live as a child?",
+      "options": [
+        "Haddonfield, New Jersey",
+        "Cincinnati, Ohio",
+        "Phoenix (Scottsdale), Arizona",
+        "Burbank, California"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1606/24242275461_e6435c36ec_b.jpg",
+      "imageAttribution": "\"Me with the Copper Cylinder award, the house, Burbank, California, USA\" by gruntzooki is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which of these movies did Jennifer Aniston star alongside Cameron Diaz?",
+      "options": [
+        "The Good Girl",
+        "Shes the One",
+        "The Mask",
+        "Picture Perfect"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2862/13893762913_ae782576e2_b.jpg",
+      "imageAttribution": "\"She's the One!\" by Andy Morffew is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of these movies does Jennifer Anistons character fall in love with her gay best friend?",
+      "options": [
+        "Along Came Polly",
+        "The Object of My Affection",
+        "Friends with Money",
+        "The Good Girl"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Objects_of_My_Affection.jpg",
+      "imageAttribution": "Marcel Duchamp / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In which of these movies does Thomas Lennon portray a ping-pong player?",
+      "options": [
+        "Balls of Fury",
+        "Good Luck Chuck",
+        "The Invisible",
+        "Eden Court"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2182/2496414542_0240748c12.jpg",
+      "imageAttribution": "\"Balls of Fury\" by Phim Ảnh is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which of these movies has Bruce Willis made cameo appearances as himself?",
+      "options": [
+        "Oceans Twelve",
+        "The Player",
+        "Thats Adequate",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of these movies has actor Gerard Butler appeared prior to The Ugly Truth?",
+      "options": [
+        "RocknRolla",
+        "300",
+        "The Phantom of the Opera",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which sport did actor Richard Gere excel when he was in high school?",
+      "options": [
+        "Gymnastics",
+        "Baseball",
+        "Boxing",
+        "Football"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Evgenia_Kanaeva_RUS_Olympiasiegerin.JPG",
+      "imageAttribution": "Bauken77 / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In which town did Neal Page and Del Griffith board the train to Chicago in the film Planes, Trains  Automobiles?",
+      "options": [
+        "Manhattan, KS",
+        "Stubbville, KS",
+        "Meriden, KS",
+        "Lawrence, KS"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In “Scream”, what were the words that Billy spoke right before shooting Randy and revealing himself as one of the killers?",
+      "options": [
+        "We all go a little mad sometimes.",
+        "Boy, do I have a surprise for you!",
+        "I told you I have a surprise for you.",
+        "Surprise, Sidney!"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Anthony_Wayne%2C_sometimes_called_%22Mad_Anthony%22%3B_%28IA_anthonywaynesome02spea%29.pdf",
+      "imageAttribution": "Spears, John Randolph, 1850-1936 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Indiana Jones friend, who flies a seaplane in Raiders of the Lost Ark, has a pet snake. Name this character and his pet.",
+      "options": [
+        "John and Sam",
+        "Jake and Snake",
+        "George and Randy",
+        "Jock and Reggie"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Reggie_at_Jock_Lindsey%27s_Hangar_Bar_%2822650388523%29.jpg",
+      "imageAttribution": "Theme Park Tourist / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Indiana Jones from the movie of the same name could write and speak this number of languages.",
+      "options": [
+        "11",
+        "27",
+        "2",
+        "6"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Indiana is the name of Indiana Jones pet cat.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Inspired by a near death experience, Tom Smykowski, one of Peters co-workers in the movie Office Space, invented a game called Pay It Forward.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Is Bruce Vito the uncle of professional skateboarder Bam Margera, who is famous as a member of the Jackass crew?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is Willy Wonka singing a hip-hop song in Epic Movie?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it just a myth that the fireplace in the background, during the Black Knight scene of Monty Python and the Holy Grail, goes out and comes on as the camera shots change?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that according to the Smallville series, Black Kryptonite splits Clark into two separate beings?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that in the movie High School Musical, Sharpay says she has acted in 17 school productions?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that in the movie Next Friday, Craig flees to live with Uncle Elroy because Deebo breaks out of prison?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that in the movie Princess Protection Program Carter and Rosies high school is called Lake Monroe High School?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that in the movie Rat Race, casino owner Donald P. Sinclair placed a bet on who, among the high rollers, would throw up first on the airplane?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that in the movie The Great Escape, Donald Pleasence played Lt. Colin Blythe known as the Forger?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that singer June Carter worked side by side with Reese Witherspoon, who portrayed her in Walk the Line, helping the actress to perfect the role.",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that some football players fathers are lobbying to have Grant Taylor fired in Facing the Giants?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that the only weapon Chewie uses in Star Wars is his bowcaster?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that the role of Superman was Christopher Reeves first movie role?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Ishmael Boorg, a character from the movie Kingpin, bowled against Ernie McCracken in the finals of the Reno Open.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "It Came from Beneath the Sea was a movie about a giant octopus that attacks New York.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "It can be defined as a disc with different pictures at opposite ends of viewing area. The pictures are attached by string. When the string is pulled, the two pictures appear to combine into a single image.",
+      "options": [
+        "Thaumatrope",
+        "Parzinoscope",
+        "Magic Scope",
+        "Frieze relief"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/55/133256535_06b1fcec71_m.jpg",
+      "imageAttribution": "\"Thaumatrope-Stand\" by zeevveez is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "It is a dark time for the Rebellion. Although the Death Star has been destroyed, Imperial troops have driven the Rebel forces from their hidden base and pursued them across the galaxy. The above-quoted opening scroll belongs to this movie.",
+      "options": [
+        "The Final Countdown",
+        "The Empire Strikes Back",
+        "Back to the Future",
+        "The Hitch Hikers Guide to the Galaxy"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3950/15371857369_e19e1059cd_b.jpg",
+      "imageAttribution": "\"Jamie Wilkinson, Casey Pugh and KK Apple prepare to preview The Empire Strikes Back: Uncut\" by justin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "It is said that Johnny Crawford used to take his horse with him on personal tours.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "It only takes one witness to spoil the perfect crime is the tag line from which movie?",
+      "options": [
+        "North By North West",
+        "Vertigo",
+        "The Man Who Knew Too Much",
+        "Rear Window"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5541/12498249924_7789d7c3ee_b.jpg",
+      "imageAttribution": "\"Rear Window\" by Chris Hunkeler is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "It seems these days that most people are aware that if you weigh the same as a duck, youre (obviously) made of wood, and therefore a witch. However, in Monty Python and the Holy Grail, according to this logic, which of these items do the peasants believe could ALSO determine that you are a witch, if you weighed the same as it?",
+      "options": [
+        "Apple sauce",
+        "Cider",
+        "Benches",
+        "Pillows"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3187/3063561798_5e3a1a7715_b.jpg",
+      "imageAttribution": "\"Freshly Squeezed Orange Juice, Honey Lemon Ginger, Hot Apple Cider, Mulled Wine - Old Bus Depot Market\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "It started as an ordinary day for SWAT officer Jack Traven but soon Jack was dealing with a madman and no matter how cute the bus driver, Jack just wanted to get off the bus.  Who starred as SWAT officer Jack Traven?",
+      "options": [
+        "Harrison Ford",
+        "Keanu Reeves",
+        "Bruce Willis",
+        "Mel Gibson"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Reuni%C3%A3o_com_o_ator_norte-americano_Keanu_Reeves_%2846806576944%29_%28cropped%29.jpg",
+      "imageAttribution": "\"Reunião com o ator norte-americano Keanu Reeves (46806576944) (cropped)\" by Governo do Estado de São Paulo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Its 106 miles to Chicago, weve got a full tank of gas, half a pack of cigarettes, its dark, and were wearing sunglasses sets the pace for this John Landis movie. Although the heroes of this movie are chased by policemen, firemen, The Good Ole Boys, and the Illinois National Guard, you never doubt their success because as one character explains, Were on a mission from God. What is the first name of Jake Joliet  Blues brother?",
+      "options": [
+        "Elwood",
+        "Curtis",
+        "Blue Lou",
+        "Duck"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3717/11755470326_9bbbd0ca70_b.jpg",
+      "imageAttribution": "\"elwood ave at sunset - view from turkey mountain\" by woodleywonderworks is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Jack Butler",
+      "options": [
+        "Pretty in Pink",
+        "Class Reunion",
+        "Mr. Mom",
+        "European Vacation"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7076/7315059882_b005d6d0ba_b.jpg",
+      "imageAttribution": "\"Breakfast special lineup at Mr. Mom's Cafe in Petaluma\" by Ethan Prater is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Jackass star Dave England has only one of which of the following body parts?",
+      "options": [
+        "Big toe",
+        "Testicle",
+        "Arm",
+        "Eye"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2675/3926049633_a0712b635e_b.jpg",
+      "imageAttribution": "\"A good testicle sqeeze\" by peretzp is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Jackie Chan appears in all these movies but one. Which is the odd one?",
+      "options": [
+        "Enter the Phoenix",
+        "The Myth",
+        "Rush Hour",
+        "Iron Monkey"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Bridget_Christie_The_Iron_Maiden_Monkey_Barrel.jpg",
+      "imageAttribution": "EvieM12345 / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "James Bond beats the villain at what game in the movie Goldfinger?",
+      "options": [
+        "Archery",
+        "Fencing",
+        "Golf",
+        "Tennis"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7426/11752570864_2953b481b8.jpg",
+      "imageAttribution": "\"Miniature golf\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "James Bond is assigned what  weapon in the movie Dr. No?",
+      "options": [
+        "Makarov",
+        "Colt",
+        "Walther PPK",
+        "Luger"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Walther_PPK.svg",
+      "imageAttribution": "\"Walther PPK\" by Nanoxyde is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "James Bond travels on what train, in From Russia With Love?",
+      "options": [
+        "Western Pacific",
+        "Flying Scotsman",
+        "Orient Express",
+        "Mallard"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/86/243953924_d0d7d3abd3_b.jpg",
+      "imageAttribution": "\"The private Orient Express Train (Europe)\" by Luxury Train Club is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "James Bonds Aston Martin has what device, used against hostile passengers, in the motion picture, Goldfinger?",
+      "options": [
+        "Ejector seat",
+        "Blinding flashlights",
+        "Electric shock device",
+        "Tape-recorded hypnotic voice playback"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/F16_Idaho_airshow.jpg",
+      "imageAttribution": "Staff Sgt. Bennie J. Davis III, U.S. Air Force / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "James Cameron was so immersed in the movie Titanic that he actually spent more time with the real Titanic than the passengers.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "James Camerons Titanic was nominated for how many Academy Awards?",
+      "options": [
+        "14",
+        "10",
+        "12",
+        "16"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "James Earl Jones, who voiced Darth Vader, also provided the voice of a character in which of the following Disney movies?",
+      "options": [
+        "Aladdin",
+        "The Lion King",
+        "The Little Mermaid",
+        "Bambi"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5471/11823492013_9e3f07417c_b.jpg",
+      "imageAttribution": "\"Lion King\" by the_jetboy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "James Gandolfini won a Golden Globe and a Screen Actors Guild Award for his performance as the head of a mafia family in this famous television drama show.",
+      "options": [
+        "The Black Donnellys",
+        "The Sopranos",
+        "Crime Story",
+        "General Hospital"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1309/762869051_d994e49844.jpg",
+      "imageAttribution": "\"Casa Soprano\" by EdZa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Jason Bournes girlfriend from the first two Bourne movies starring Matt Damon, does not appear in The Bourne Ultimatum.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Jason Voorhees, the main character in Friday the 13th series puts on a mask to hide his horrible face in which movie?",
+      "options": [
+        "Friday the 13th Part 3",
+        "Friday the 13th Part 2",
+        "Friday the 13th Part VI: Jason Lives",
+        "Friday the 13th: A New Beginning"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Bahla_Fort_in_Oman_3.JPG",
+      "imageAttribution": "\"File:Bahla Fort in Oman 3.JPG\" by Dudva is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0. (BY-SA)"
+    },
+    {
+      "question": "Jean Shepherd narrated A Christmas Story and its sequel My Summer Story.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

@@ -1,0 +1,700 @@
+{
+  "id": "otq-movies-072",
+  "title": "Movies — Pack 72",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "What state was the setting of the film The Blair Witch Project?",
+      "options": [
+        "Vermont",
+        "Maryland",
+        "New Jersey",
+        "Massachusetts"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Flag_of_Maryland.svg",
+      "imageAttribution": "Michael Wheeler / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What statement is true about Jack Nicholsons character, Melvin Udall, in the 1997comedy movie As Good as It Gets?",
+      "options": [
+        "He is an Anti-Semite",
+        "He is a racist",
+        "All of these",
+        "He is a homophobe"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What statement is true about the sword duel between Drake and Blade in Blade Trinity?",
+      "options": [
+        "The swords were fake.",
+        "It was originally left out of the movie.",
+        "Its all digital.",
+        "Dominic Purcell (Drake) did all his stunts."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What strategy for making a man fall in love works according to Gerard Butlers character in The Ugly Truth?",
+      "options": [
+        "Manipulation",
+        "All of these",
+        "Seduction",
+        "Lust"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What symbol in the movie The Da Vinci Code  was used in connection to the Holy Grail?",
+      "options": [
+        "Chalice",
+        "Fleur-de-lis",
+        "Anhk",
+        "Latin Cross"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2852/13616773974_75f72876f0_b.jpg",
+      "imageAttribution": "\"Christchurch Chalice\" by Jocey K is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What term is used in the movie Lucky Number Slevin for a situation in which everybody looks left and you move right?",
+      "options": [
+        "Boise Bounce Out",
+        "Toronto Tap Out",
+        "New Orleans Boogie",
+        "Kansas City Shuffle"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5804/23182974436_29f498c417_b.jpg",
+      "imageAttribution": "\"Fried Chicken Burger, Kansas City Shuffle: The Rocks\" by insatiablemunch is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What title does Blofeld claim in the film On Her Majestys Secret Service?",
+      "options": [
+        "Count",
+        "Duke",
+        "Marquess",
+        "Viscount"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2566/3914501583_9e532b461d_b.jpg",
+      "imageAttribution": "\"Money Counting\" by peretzp is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What title was initially considered for the Greys Anatomy TV series?",
+      "options": [
+        "Shes Meredith",
+        "Flesh And Bones",
+        "Complications",
+        "The Human Heart"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3231/2527256358_e7ff104b23_b.jpg",
+      "imageAttribution": "\"relationships are complicated\" by hojusaram is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What to the following files have in common: Twins Effect 2, Cradle 2 the Grave, Yakuza, Romeo Must Die?",
+      "options": [
+        "They were all directed by the same man",
+        "They were produced by the same company",
+        "All were shot in the same country",
+        "All feature the same actor"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/The_church_bells_of_Norfolk_-_where%2C_when%2C_and_by_whom_they_were_made%2C_with_the_inscriptions_on_all_the_bells_in_the_county_%28IA_churchbellsofnor00lest%29.pdf",
+      "imageAttribution": "L'Estrange, John, 1836-1877 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What town do they take Ben Wade to catch the 3:10 train in the western movie 3:10 to Yuma?",
+      "options": [
+        "Contention",
+        "Dodge City",
+        "Yuma",
+        "Sweet Water"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4123/4855136300_7a4f3116ec.jpg",
+      "imageAttribution": "\"content low\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What two acclaimed movies are directed by David Lean and produced by Austrian Sam Spiegel?",
+      "options": [
+        "Citizen Kane and On the Waterfront",
+        "Casablanca and Vertigo",
+        "Lawrence of Arabia and The Bridge on the River Kwai",
+        "The Graduate and Singin in the Rain"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What two original Back to the Future characters were not portrayed by their original actors in the sequels?",
+      "options": [
+        "George and Lorraine",
+        "Marty and Doc",
+        "Jennifer and George",
+        "Jennifer and Lorraine"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3421/3304875158_7dc1ca0544.jpg",
+      "imageAttribution": "\"Jennifer and George camp\" by Seeds_of_Peace is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of accent do the Three Little Pigs from the Shrek movies have?",
+      "options": [
+        "French accent",
+        "Russian accent",
+        "German accent",
+        "Irish accent"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8192/8123537972_745375e7c5.jpg",
+      "imageAttribution": "\"Dutch Kid with fake German accent, on an Ann Arbor felt pennant postcard.\" by In Memoriam: Wystan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of aircraft do the Crumps charter to get to Santa Rosita in Its a Mad, Mad, Mad, Mad World?",
+      "options": [
+        "hot air balloon",
+        "Lear jet",
+        "helicopter",
+        "World War I era biplane"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8432/7782324524_e18c19b038_b.jpg",
+      "imageAttribution": "\"WW I era SPAD XIII c.1 Smith IV biplane\" by shankar s. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of ammo did the pulse rifles fire when used by the soldiers in the movie Aliens?",
+      "options": [
+        "knives and sharp sticks",
+        "7.52 full metal jacket",
+        "10 mm tip caseless",
+        "big ones"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3111/3121064673_7457e5e1a7_b.jpg",
+      "imageAttribution": "\"Birthday Aliens!\" by Tama Leaver is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of car did Benjamin receive for his 21st birthday in the movie The Graduate?",
+      "options": [
+        "Ferrari",
+        "Porsche",
+        "BMW",
+        "Alfa Romeo"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6195/6144505412_996743c40d_b.jpg",
+      "imageAttribution": "\"Alfa Romeo 4C at the Frankfurt Motor Show IAA 2011\" by Autoviva.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of character does actor Nicolas Cage voice in the 2009s G-Force?",
+      "options": [
+        "Hamster",
+        "Fly",
+        "Guinea Pig",
+        "Mole"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3355/3473812283_e24269c96c_b.jpg",
+      "imageAttribution": "\"Baby star-nosed moles\" by Hillbraith is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What type of cigarettes does Kevin give Billy in St. Elmos Fire, when he boards the bus to leave D.C?",
+      "options": [
+        "Marlboro",
+        "Camel",
+        "Newport",
+        "Salem"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/40/76650195_a92468b7b0_b.jpg",
+      "imageAttribution": "\"Surfer, Newport Beach California\" by TravOC is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of creature is Durza, the powerful evil entity in Eragon?",
+      "options": [
+        "A Demon",
+        "A Spectre",
+        "A Shade",
+        "A Dark Sorcerer"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1766/29003888598_e49e4a366b_b.jpg",
+      "imageAttribution": "\"Different types of shadings on fonts from Draughtsman&#39;s Alphabets by Hermann Esser (1845&ndash;1908). Digitally enhanced from our own 5th edition of the publication.\" by Free Public Domain Illustrations by rawpixel is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of fish do the fishermen in the movie The Perfect Storm hunt for?",
+      "options": [
+        "Blue marlin",
+        "Tuna",
+        "Sailfish",
+        "Swordfish"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7284/8867866255_7a05f1f1e9_b.jpg",
+      "imageAttribution": "\"Swordfish Aircraft\" by Defence Images is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of food does Donkey from the Shrek movies like most?",
+      "options": [
+        "Sweets",
+        "Pizza",
+        "Thistle",
+        "Onions"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3890/14807413873_66c21306b1_b.jpg",
+      "imageAttribution": "\"Sweet pea Sweet dilemma...\" by Orchids love rainwater is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of guy is Gerard Butlers character in The Ugly Truth movie?",
+      "options": [
+        "Overconfident",
+        "Cynical",
+        "All of these",
+        "Male chauvinist"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of ship is seen moving through space at the beginning of the movie, The Empire Strikes Back?",
+      "options": [
+        "Tie Fighter",
+        "Imperial Star Destroyer",
+        "Death Star",
+        "Rebel Transport"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3849/14956199526_914413b13f_b.jpg",
+      "imageAttribution": "\"75055 Imperial Star Destroyer\" by Brickset is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of underwear does Pinocchio from the Shrek movies accidentally reveal he wears?",
+      "options": [
+        "Tidy whities",
+        "Lacy briefs",
+        "Pink girlie panties",
+        "Thongs"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5803/23625719086_31e893c117_b.jpg",
+      "imageAttribution": "\"Thong\" by kate devious is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of woman stands behind every great man according to Bruce Almighty from the self-titled movie?",
+      "options": [
+        "A woman rolling her eyes",
+        "A blonde blushing woman",
+        "A woman who is ready to give up her life for him",
+        "A woman saying ‘Don’t say that on TV, honey!’"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Rolling_Stones_%281915%29.djvu",
+      "imageAttribution": "O. Henry / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What unusual phenomenon occurs when Snow White from the Shrek movies starts singing?",
+      "options": [
+        "An earthquake strikes.",
+        "She transforms into a bird.",
+        "Animals appear out of nowhere.",
+        "Flowers bloom all around her."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What villain did Michael Keaton face in his first Batman movie?",
+      "options": [
+        "Catwoman",
+        "The Penguin",
+        "The Riddler",
+        "The Joker"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8508/8455500301_9a7c1fe18f_b.jpg",
+      "imageAttribution": "\"The Joker\" by Annoying Noises is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What virus, causing worldwide sterility, does Blofeld threaten to spread, in the movie On Her Majestys Secret Service?",
+      "options": [
+        "Teta",
+        "Omega",
+        "Zeta",
+        "Epsilon"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5013/5424986061_d64f0cfd84_b.jpg",
+      "imageAttribution": "\"Vintage Omega Speedmaster 'Pre-moon'\" by Malenkov in Exile is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What wars did Star Wars character Obi Wan Kenobi fight in?",
+      "options": [
+        "Clone Wars",
+        "Rebellion Uprising",
+        "Cold Wars",
+        "Imperial Wars"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7331/13990605430_daea97c76e_b.jpg",
+      "imageAttribution": "\"Woman with Bike, Clone Wars\" by kohlmann.sascha is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was Angelina Jolie mostly teased about by her classmates when she was a student?",
+      "options": [
+        "Her braces",
+        "Her extremely thin body",
+        "Her glasses",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was Batmans original name, when he first appeared in DC comics?",
+      "options": [
+        "Batman",
+        "The Bat-man",
+        "Dark Avenger",
+        "The Dark Knight"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8773/17024584826_8c0cd1c221_b.jpg",
+      "imageAttribution": "\"Little League Bat ... Man\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was Burkes first name in the movie Aliens?",
+      "options": [
+        "Chuck",
+        "Clarence",
+        "Charles",
+        "Carter"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Jimmy_Carter_with_King_Hussein_of_Jordan_the_Shah_of_Iran_and_Shahbanou_of_Iran_-_NARA_-_177332_04.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was Butterfly McQueens religion?",
+      "options": [
+        "African Methodist Episcopal",
+        "Southern Baptist",
+        "Atheist",
+        "Northern Baptist"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5/6566308_70169157ef.jpg",
+      "imageAttribution": "\"Attention Lunatic Atheists\" by David A. Riggs is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was Cleon doing after the war in the movie Dead Presidents?",
+      "options": [
+        "pimping",
+        "bagging grocery",
+        "drugs",
+        "preaching"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/76_CLEON_%282%29.jpg",
+      "imageAttribution": "\"76 CLEON (2)\" by WCOMFR is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "What was Cpl. Hicks first name in the movie Aliens?",
+      "options": [
+        "Derek",
+        "Dwayne",
+        "John",
+        "Dwight"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Dwayne_Wiggins%2C_Timothy_Christian_Riley_of_Tony_Toni_Tone.jpg",
+      "imageAttribution": "HIPINC / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What was Curlys wife doing to him in the first scene of the movie Chinatown?",
+      "options": [
+        "She was poisoning him/",
+        "She was cheating on him/",
+        "She was eating his cheesecake/",
+        "She was stealing money/"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4138/4744534235_65c3689b84_b.jpg",
+      "imageAttribution": "\"SKELETON KEY ...\" by mrbill78636 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was Escobars last line of dialogue in the movie Chinatown?",
+      "options": [
+        "Forget it Jake, its Chinatown",
+        "I dont care",
+        "Just get him the hell out of here",
+        "Halt!!"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Turn_him_out._A_farce_in_one_act_%28IA_turnhimoutfarcei00will%29.pdf",
+      "imageAttribution": "Williams, Thomas John, 1824-1874. [from old catalog] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was Farmer Teds nickname in the movie Sixteen Candles?",
+      "options": [
+        "The Geek",
+        "The Spaz",
+        "The Dork",
+        "The Nerd"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4098/5396183088_26eb3d3460_b.jpg",
+      "imageAttribution": "\"Geek Calendar\" by IIun is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was Forrests favorite book in the movie Forrest Gump?",
+      "options": [
+        "Cat in the Hat",
+        "Alice in Wonderland",
+        "The Chronicles of Narnia",
+        "Curious George"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3391/3429763647_e993d56de5_b.jpg",
+      "imageAttribution": "\"Curious George Birthday Cake - front\" by twokingsconfections is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was Freddys daughters first name?",
+      "options": [
+        "Krystal",
+        "Kristina",
+        "Carol",
+        "Kathryn"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2755/4069226382_e838ddbabd.jpg",
+      "imageAttribution": "\"Meghan & Kathryn on the Monopoly top hat\" by juliehasinger is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was George and Marys last name in the movie, Its a Wonderful Life?",
+      "options": [
+        "Bailey",
+        "Clarence",
+        "Smith",
+        "Potter"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2744/5825972682_d7d4eae5bc_b.jpg",
+      "imageAttribution": "\"FW Pomeroy's statue of Justice atop the Old Bailey\" by Ben Sutherland is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was Gollums real name before he became obsessed with the idea of having the One Ring?",
+      "options": [
+        "Smealum",
+        "Smeagol",
+        "Gameagol",
+        "Gamgee"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Smeagol_climoi_Wild_wind.jpg",
+      "imageAttribution": "Wild_wind / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What was Jim Careys characters last name in Liar Liar?",
+      "options": [
+        "Holmes",
+        "Reede",
+        "Barnanby",
+        "Scholand"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7491/15139193753_df9f192c11_b.jpg",
+      "imageAttribution": "\"Reed\" by be creator is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was Johnnys real last name in the movie Johnny Dangerously?",
+      "options": [
+        "Jones",
+        "Kelly",
+        "Corleone",
+        "Alto"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7204/6933955952_04fcb6e34a_b.jpg",
+      "imageAttribution": "\"Kelly Rowland\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was Leonardo DiCaprio mostly interested in back when he was a child?",
+      "options": [
+        "Comic books",
+        "Museums",
+        "Baseball cards",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was Lukes call sign while in the surroundings of Hoth in The Empire Strikes Back?",
+      "options": [
+        "Echo 3",
+        "Echo 5",
+        "Echo 1",
+        "Echo 7"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8311/29504918172_d08a6107bb_b.jpg",
+      "imageAttribution": "\"Echo#3\" by saikoxix is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was Mias fathers name in the movie The Princess Diaries?",
+      "options": [
+        "Louie Renaldi",
+        "Rupert Renaldi",
+        "Joe Renaldi",
+        "Phillipe Renaldi"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was Molly Ringwalds characters talent in the movie The Breakfast Club?",
+      "options": [
+        "She knew sign language",
+        "She could put lipstick on by holding it with her bra",
+        "She could eat with her feet",
+        "She knew 5 different languages"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was Mosss battalion in Vietnam in No Country for Old Men?",
+      "options": [
+        "Sixth Infantry",
+        "First Infantry",
+        "Twelfth Infantry",
+        "Fifth Infantry"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Twelfth_Infantry_-_West_Virginia_-_DPLA_-_339b25e6e9cd51283182aa04a7af94f0.jpg",
+      "imageAttribution": "War Department. The Adjutant General's Office. 3/4/1907-9/18/1947 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was Mrs. Robinsons first name in the film The Graduate?",
+      "options": [
+        "Andrea",
+        "It was never mentioned in the movie.",
+        "Gwen",
+        "Jenny"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3266/2619895727_559eca7879_b.jpg",
+      "imageAttribution": "\"How I accidentally fell in love with and married another man, or: Kenneth plays The Sims 2 Mobile Edition\" by ToastyKen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

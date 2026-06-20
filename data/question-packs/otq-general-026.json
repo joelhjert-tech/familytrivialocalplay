@@ -1,0 +1,704 @@
+{
+  "id": "otq-general-026",
+  "title": "General Knowledge — Pack 26",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "In three of these countries corruption is widely spread. Which is the odd country?",
+      "options": [
+        "Romania",
+        "Russia",
+        "Iceland",
+        "Ukraine"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8591/16166994600_474ff70ed4_b.jpg",
+      "imageAttribution": "\"Iceland\" by Kamil Porembiński is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In trigonometry this law, which generalizes the Pythagorean theorem, is a statement about a general triangle, which relates the lengths of its sides to the cosine of a known angle.",
+      "options": [
+        "The Archimedean Principle",
+        "The Law of Adjacent Hypotenuses",
+        "The Rule of Three",
+        "The Law of Cosines"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Law_of_cosines_with_acute_angles.svg",
+      "imageAttribution": "\"Law of cosines with acute angles\" by Scaler is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In ufology, how many kinds of close encounters are there in J. Allen Hyneks classification system for observation and interaction with extraterrestrial intelligence within 150 meters (500 feet)?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "3"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In ufology, what does the black triangle phenomenon refer to?",
+      "options": [
+        "Strange triangular marks on Mars surface",
+        "A type of triangular-shaped UFO",
+        "Inexplicable black marks found on rock",
+        "A triangular area of frequent UFO or other unusual phenomena sightings"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what 1960s ABC series do the characters attack, harass and wreak havoc on Field Marshal Rommels vaunted Afrika Korps?",
+      "options": [
+        "The Rat Patrol",
+        "The Mod Squad",
+        "Gunsmoke",
+        "M.A.S.H"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/232/491795995_2e1f0d5afe.jpg",
+      "imageAttribution": "\"Rat Patrol Star, the late Christopher George\" by Amapola is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what US city is the Lincoln Memorial located?",
+      "options": [
+        "Wilmington, DE",
+        "New York, NY",
+        "Washington, DC",
+        "Louisville, Kentucky"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3420/3213900514_03cd645c4c_b.jpg",
+      "imageAttribution": "\"The White House, 1600 Pennsylvania Avenue; Washington DC\" by foxypar4 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what body of water is the island of Malta located?",
+      "options": [
+        "Mediterranean Sea",
+        "Pacific Ocean",
+        "Atlantic Ocean",
+        "North Sea"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Relief_Map_of_Mediterranean_Sea.png",
+      "imageAttribution": "\"Relief Map of Mediterranean Sea\" by Nzeemin is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In what century was the word pink used for the first time?",
+      "options": [
+        "18th century",
+        "16th century",
+        "19th century",
+        "17th century"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Frari_%28Venice%29_-_Sacristy_Seventeenth_Century_Clock_by_Stefano_Panata.jpg",
+      "imageAttribution": "Didier Descouens / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In what childrens novel, written by L. Frank Baum, did the Cowardly Lion make his first appearance?",
+      "options": [
+        "Peter Pan in Kensington Gardens",
+        "The Lion, The Witch and the Wardrobe",
+        "The Wonderful Wizard of Oz",
+        "Alice in Wonderland"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/The_Wonderful_Wizard_of_Oz_Book_Cover.jpg",
+      "imageAttribution": "W. W. Denslow / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In what city was the first , free, public high school opened?",
+      "options": [
+        "Orono",
+        "Charleston",
+        "Boston",
+        "Philadelphia"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7165/6632249217_dfdab9a8d1_b.jpg",
+      "imageAttribution": "\"Boston\" by allenran 917 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what city was the first permanent drama theater in Europe opened?",
+      "options": [
+        "Malaga, Spain",
+        "Vilna, Lithuania",
+        "Rotterdam, The Netherlands",
+        "Bucharest, Romania"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3880/15357888321_0ca738f0ca_b.jpg",
+      "imageAttribution": "\"Malaga Spain\" by Nick Kenrick.. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what city was the popular TV series EastEnders set?",
+      "options": [
+        "San Francisco",
+        "Los Angeles",
+        "London",
+        "New York"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8402/8708492522_8335056d28_b.jpg",
+      "imageAttribution": "\"Ice Cream Van, Royal Victoria Docks, London\" by EEPaul is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what country does a widow wear purple to mourn her husbands death?",
+      "options": [
+        "Thailand",
+        "Mexico",
+        "Canada",
+        "United States of America"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Trees_rising_out_of_Cheow_Lan_Lake%2C_blue_sky%2C_eternal_summer_in_Surat_Thani_edited.jpg",
+      "imageAttribution": "Original:  Vyacheslav Argenberg\nDerivative work:  The Cosmonaut / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "In what country is a cake called Pink Panther very popular?",
+      "options": [
+        "Canada",
+        "France",
+        "Spain",
+        "Switzerland"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Palacio_Real_de_Olite%2C_Navarra%2C_Espa%C3%B1a%2C_2015-01-06%2C_DD_07-09_HDR.JPG",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In what country is picking your nose in public more acceptable than blowing your nose?",
+      "options": [
+        "France",
+        "Phillipines",
+        "Japan",
+        "Iran"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7428/11509008454_6f3d7f000b_b.jpg",
+      "imageAttribution": "\"Tokyo, Japan\" by Atif Johari is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what country is the art of palm reading believed to have originated?",
+      "options": [
+        "Greece",
+        "India",
+        "Persia",
+        "China"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/India_roadway_map.svg",
+      "imageAttribution": "This Image was created by User:PlaneMad.\nIf you are using the image under the creative commons share alike license please credit the photo CC-by-sa PlaneMad/Wikimedia and include a link to this page. No explicit permission is needed from me, but id appreciate an email if my work has been of help to you.\nIf you dont want to release your work under a creative commons license, please mail me at arun.planemad@gmail.com or catch me at my Website to negotiate a custom license as per your needs. / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In what country is the presidential residence called The Blue House?",
+      "options": [
+        "South Korea",
+        "Argentina",
+        "Greece",
+        "France"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5751/22148816756_56bf7bd3a5_b.jpg",
+      "imageAttribution": "\"President Park Geun-hye of South Korea Visits NASA Goddard\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what field is the Golden Duck Award given annually?",
+      "options": [
+        "Childrens science fiction",
+        "Egocentric celebrities",
+        "Politicians who waste government money",
+        "Animated short films"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8466/8077413443_64c01ece25_b.jpg",
+      "imageAttribution": "\"Vironevaeh: Science Fiction Fairy Tales Preview\" by Vironevaeh is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what form is gold added to some expensive dishes, especially sweets and drinks?",
+      "options": [
+        "Gold leaf",
+        "Gold flakes",
+        "All of these",
+        "Gold dust"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what geographic area is tooth filing practiced?",
+      "options": [
+        "The Philippines",
+        "All of these",
+        "Africa",
+        "Indonesia"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what novel does Charles Dickens depict Mr. Thomas Gradgrind, the teacher who teaches his students nothing but facts?",
+      "options": [
+        "Hard Times",
+        "Dombey and Son",
+        "Bleak House",
+        "Great Expectations"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4099/4748921323_737197ac62_b.jpg",
+      "imageAttribution": "\"Hard Times\" by ShuttrKing|KT is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what part of the body is the cosmetic procedure known as corneal tattooing done?",
+      "options": [
+        "Inside of the lower lip",
+        "Genitals",
+        "Eyeball",
+        "Tongue"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1375/860046436_ae5b486d56.jpg",
+      "imageAttribution": "\"Eyeballs\" by Skrewtape is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what type of outfit was Resurrection Mary buried according to the popular urban legend from the region of Chicago, Illinois?",
+      "options": [
+        "Blood-red satin dress",
+        "Black lace gown",
+        "Bridal gown",
+        "White dancing dress"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4345/36923137791_e5080366e6_b.jpg",
+      "imageAttribution": "\"Rome Trastevere - May 2015 - Dancing Couple Candid 1\" by Gareth1953 All Right Now is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year did President Franklin Roosevelt give the approval for dropping the first atom bomb on Japan?",
+      "options": [
+        "He never did",
+        "1946",
+        "1945",
+        "1944"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8158/7506963162_eeb9908fed_b.jpg",
+      "imageAttribution": "\"He Never Did It Since You Married Him\" by sergei.tereschenko is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which American city is the fast-food restaurants chain McDonalds incorporated?",
+      "options": [
+        "Phoenix, Arizona",
+        "San Bernardino, California",
+        "Oak Brook, Illinois",
+        "Arcadia, California"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Our_Lady_of_the_Rosary_Cathedral_-_San_Bernardino%2C_California_01.jpg",
+      "imageAttribution": "\"Our Lady of the Rosary Cathedral - San Bernardino, California 01\" by Farragutful is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In which European city is the headquarters of Interpol located?",
+      "options": [
+        "Geneva",
+        "London",
+        "Lyon",
+        "Paris"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8145/7546028408_39c51b1613_b.jpg",
+      "imageAttribution": "\"Lyon: Ruinas cerca de Théâtre Romain\" by Ana _Rey is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which New York City borough is Central Park located?",
+      "options": [
+        "Manhattan",
+        "Queens",
+        "Bronx",
+        "Brooklyn"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2138/2481318568_7ef886ca0b_b.jpg",
+      "imageAttribution": "\"Southern Tip of Manhattan, New York\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which South American country can the Nazca Lines be found?",
+      "options": [
+        "Boliva",
+        "Chile",
+        "Argentina",
+        "Peru"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In which TV series did American rapper Ice-T make his television debut?",
+      "options": [
+        "Law Order SVU",
+        "The District",
+        "Thieves",
+        "Players"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1876/44634793431_6216352898_b.jpg",
+      "imageAttribution": "\"Blind Erhu Player (in explore)\" by Rod Waddington is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which U.S. state is there a region called Silver?",
+      "options": [
+        "Ohio",
+        "Iowa",
+        "Texas",
+        "Indiana"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/University_of_North_Texas_September_2015_40_%28pedestrian_bridge%29.jpg",
+      "imageAttribution": "Michael Barera / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In which US state is the Bicycle Museum of America located?",
+      "options": [
+        "Ohio",
+        "Indiana",
+        "Massachusetts",
+        "North Carolina"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52454258533_9197ebd464_b.jpg",
+      "imageAttribution": "\"Ohio State Highway Patrol Chevrolet Tahoe\" by Seluryar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which US state is the city of Truth or Consequences located?",
+      "options": [
+        "Mexico",
+        "Utah",
+        "New Mexico",
+        "Texas"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/108/282872818_c34af93dd0_b.jpg",
+      "imageAttribution": "\"New Mexico Desert\" by a4gpa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which city and state was the first motion picture created?",
+      "options": [
+        "Chicago, IL",
+        "Hollywood, CA",
+        "Alexandria, VA",
+        "West Orange, NJ"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7003/6843091031_581489afca.jpg",
+      "imageAttribution": "\"Paint Victorian House West Orange NJ\" by OlgerFallasPainting is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which city was Michael Jordans second professional team based?",
+      "options": [
+        "Baltimore",
+        "Washington",
+        "Charlotte",
+        "Chicago"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3177/3013235262_8f75c04656_b.jpg",
+      "imageAttribution": "\"Chicago Skyline\" by Nimesh M is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which country was Carlos Mencia born?",
+      "options": [
+        "Guatemala",
+        "Ecuador",
+        "Nicaragua",
+        "Honduras"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Flag_of_Honduras_%282022%E2%80%932026%29.svg",
+      "imageAttribution": "COAmaker17 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In which country would you find the worlds largest underground lake?",
+      "options": [
+        "Ukraine",
+        "Poland",
+        "USA (Kentucky)",
+        "USA (Tennessee)"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/USA_Tennessee_relief_location_map.svg",
+      "imageAttribution": "\"USA Tennessee relief location map\" by SANtosito is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In which decade were sneakers, or tennis shoes invented?",
+      "options": [
+        "1940s",
+        "1890s",
+        "1920s",
+        "1830s"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/1830s_collage.jpg",
+      "imageAttribution": "A compilation compiled by user Azurevanilla ash, from which its sources are as shown above. / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In which film did Pywackett appear?",
+      "options": [
+        "Bell, Book and Candle",
+        "The Cats in the Cradle",
+        "The Golden Cat of Atlantis",
+        "Old Possums Books of Cats"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2939/14552322328_598728310b_b.jpg",
+      "imageAttribution": "\"bell, book and candle (205/365)\" by Tim Pierce is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which layer of the atmosphere do artificial satellites operate?",
+      "options": [
+        "Medium Earth Orbit",
+        "Elliptic Orbit",
+        "Low Earth Orbit",
+        "High Earth Orbit"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4234/34504862423_da44e6a910_b.jpg",
+      "imageAttribution": "\"This Week in NASA History: Chandra X-Ray Observatory Delivered to Low-Earth Orbit -- July 23, 1999\" by aeroman3 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In which line the food is not matched with its place of origin?",
+      "options": [
+        "Spinach - Iran",
+        "Peach - Peru",
+        "Grapefruit - Barbados",
+        "Blueberry - North America"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2460/3549462391_461673dff5_b.jpg",
+      "imageAttribution": "\"Unidentified tropical fruits (Mammea americana?)\" by wallygrom is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which movie does Rebecca De Mornay play a nanny who tries to steal another womans family?",
+      "options": [
+        "Backdraft",
+        "The Hand That Rocks the Cradle",
+        "Never Talk to Strangers",
+        "Risky Business"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2559/3758166170_e3c7f6a815_b.jpg",
+      "imageAttribution": "\"The Hand That Rocks The Cradle Is The Hand That Rules The World\" by legends2k is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of the New York City boroughs is Rockefeller Center situated?",
+      "options": [
+        "Brooklyn",
+        "Manhattan",
+        "Queens",
+        "The Bronx"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2138/2481318568_7ef886ca0b_b.jpg",
+      "imageAttribution": "\"Southern Tip of Manhattan, New York\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which of these areas is stretching the neck with neck rings practiced?",
+      "options": [
+        "Australia",
+        "North America",
+        "Africa and South America",
+        "Africa and Asia"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8311/7986390525_696d3ed0bf.jpg",
+      "imageAttribution": "\"Suez Canal from the bottom of the Peace Bridge link between Africa and Asia\" by Sowr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of these colors do sapphires come?",
+      "options": [
+        "Yellow",
+        "Blue",
+        "Green",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of these countries was foot binding practiced?",
+      "options": [
+        "Vietnam",
+        "India",
+        "Peru",
+        "China"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3275/2930064710_9b521bc06d.jpg",
+      "imageAttribution": "\"China - Great Wall\" by iNathan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of these everyday activities and industrial areas is gold sometimes used?",
+      "options": [
+        "All of these",
+        "Embroidery",
+        "Glass industry",
+        "Photography"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which one of these sciences is the TOE theory studied?",
+      "options": [
+        "Paleontology",
+        "Philosophy",
+        "Physics",
+        "Biophysics"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2387/2225926695_00381f923a.jpg",
+      "imageAttribution": "\"physics lab\" by the mad LOLscientist is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which season did ancient Greeks celebrate Mothers Day?",
+      "options": [
+        "Winter",
+        "Summer",
+        "Fall",
+        "Spring"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8101/8561945042_b3d8fa7e4f_b.jpg",
+      "imageAttribution": "\"Cats in the Spring\" by zaimoku_woodpile is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which story do we meet Grizabella the Glamour Cat?",
+      "options": [
+        "Cats",
+        "Through the Looking Glass",
+        "The Cats Paw",
+        "The Aristocats"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3415/4615217885_0bf565318f_b.jpg",
+      "imageAttribution": "\"cat\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Indian Ink comes from what country?",
+      "options": [
+        "Japan",
+        "United States",
+        "India",
+        "China"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3275/2930064710_9b521bc06d.jpg",
+      "imageAttribution": "\"China - Great Wall\" by iNathan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

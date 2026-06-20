@@ -1,0 +1,494 @@
+{
+  "id": "otq-history-033",
+  "title": "History — Pack 33",
+  "description": "36 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "History",
+  "questions": [
+    {
+      "question": "Who was US President during most of the Korean War?",
+      "options": [
+        "Eisenhower",
+        "Truman",
+        "Kennedy",
+        "Roosevelt"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/HarryTruman.jpg",
+      "imageAttribution": "Greta Kempton / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who was a bailiff in the Middle Ages?",
+      "options": [
+        "A sheriff, responsible for collecting taxes",
+        "A person who was not able to pay his/her debts",
+        "A person appointed by a landholder to manage the village, fields and livestock",
+        "A priest of non-noble origin"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Foreign_agriculture_-_a_review_of_foreign_farm_policy%2C_production%2C_and_trade_%28IA_foreignagricultu1310unit%29.pdf",
+      "imageAttribution": "United States. Bureau of Agricultural Economics\nUnited States. Foreign Agricultural Service\nUnited States. Office of Foreign Agricultural Relations / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who was a serf in the Middle Ages?",
+      "options": [
+        "A free peasant",
+        "A farmer who was not free",
+        "A craft apprentice",
+        "A landowner"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2120/3536672061_b94273ece0_b.jpg",
+      "imageAttribution": "\"DGJ_1931 - Bamboo Boat\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was in charge of the 1st Polish Independent Parachute Brigade during operation Market Garden?",
+      "options": [
+        "Major General Roy Urquhart",
+        "Major General Sosabowski",
+        "Lieutenant General Brian Horrocks",
+        "Brigadier General Hackett"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://s0.geograph.org.uk/geophotos/03/74/96/3749698_8fba15c1.jpg",
+      "imageAttribution": "\"Polish Paratroops plaque, Earlsferry Town Hall\" by kim traynor is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the Confederate commander at the Battle of Antietam?",
+      "options": [
+        "Stonewall Jackson",
+        "George B. McClellan",
+        "James Longstreet",
+        "Robert E. Lee"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2107/2121621282_154a3ca817_b.jpg",
+      "imageAttribution": "\"American Flag at Robert E. Lee's House\" by brittanylynae is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the Union commander at the Battle of Antietam?",
+      "options": [
+        "Phil Kearney",
+        "Israel Richardson",
+        "George Thomas",
+        "George McClellan"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/George_McClellan_statue.jpg",
+      "imageAttribution": "\"George McClellan statue\" by Henry Jackson Ellicott is licensed under CC BY-SA 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.5/. (BY-SA)"
+    },
+    {
+      "question": "Who was the faithful wife of Odysseus who waited 20 years for his return from the Trojan War?",
+      "options": [
+        "Penelope",
+        "Mentor",
+        "Aspasia",
+        "Telemachus"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2549/3858396103_1d2b2e62b1_m.jpg",
+      "imageAttribution": "\"Penelope Devereux, great granddaughter of Mary Boleyn\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Who was the father of Alexander the Great?",
+      "options": [
+        "Hercalesian III",
+        "Triton",
+        "Philip II",
+        "Lysander"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg",
+      "imageAttribution": "Sofonisba Anguissola / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who was the first Russian tsar of the Romanov dynasty?",
+      "options": [
+        "Nicholas",
+        "Alexander",
+        "Michael",
+        "Serge"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6166/6216839324_ce9c873ba1.jpg",
+      "imageAttribution": "\"Michael Bublé\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the first king in history to foster a belief in one God?",
+      "options": [
+        "Tutankhamen",
+        "Ramses II",
+        "Akhenaten",
+        "Khufu"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2824/11986937906_62d230da77_b.jpg",
+      "imageAttribution": "\"Akhenaten, Nefertiti, and the Royal Princesses blessed by the Aten\" by MCAD Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the first man to be accused of witchcraft?",
+      "options": [
+        "Samuel Good",
+        "Giles Cory",
+        "John Proctor",
+        "George Burroughs"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4111/4832703916_446565be7b_b.jpg",
+      "imageAttribution": "\"John Proctor\" by danahuff is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the first man to ride the space shuttle into orbit twice?",
+      "options": [
+        "Byron Lichtenberg",
+        "Bob Crippen",
+        "John Glen",
+        "John Young"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2359/5798784176_c399750f7d_b.jpg",
+      "imageAttribution": "\"John Young’s Gemini Badge\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the first official casualty of the American Civil War?",
+      "options": [
+        "Pvt. Daniel Hough",
+        "Pvt. Stephen Lang",
+        "Pvt. Peter Hermit",
+        "Pvt. Harry Cruble"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who was the first person in space?",
+      "options": [
+        "Alexey Ivanovich",
+        "Alan Shepard",
+        "John Glen",
+        "Yuri Gagarin"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6131/5988493610_f6e7dfd28a_b.jpg",
+      "imageAttribution": "\"Yuri Gagarin Statue London\" by Robbie Phelan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the first person to be U.S. President of 50 states?",
+      "options": [
+        "Kennedy",
+        "Nixon",
+        "Eisenhower",
+        "Truman"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2267/2448587750_1d8b10f4ba_b.jpg",
+      "imageAttribution": "\"Eisenhower Executive Office Building\" by souravdas is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the first wife of Napoléon Bonaparte and the first Empress of the French?",
+      "options": [
+        "Marie Louise of Austria",
+        "Louise Catherine Eléonore Denuelle de la Plaigne",
+        "Joséphine de Beauharnais",
+        "Marie, Countess Walewski"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Jos%C3%A9phine_de_Beauharnais_by_Andrea_Appiani.png",
+      "imageAttribution": "Andrea Appiani / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who was the first woman said to wear trousers?",
+      "options": [
+        "Paula Abdul",
+        "Sarah Bernhardt",
+        "Gretta Garbo",
+        "Elizabeth Taylor"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51487319269_545eedca4c_b.jpg",
+      "imageAttribution": "\"Sarah Bernhardt at age 20, photo by Felix Nadar c.1864\" by Pete Tillman is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Who was the god of mountains in the Inca mythology?",
+      "options": [
+        "Kon (Kan)",
+        "Chasca",
+        "Apo (Apu)",
+        "Paricia"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who was the great Roman orator who created a Latin stylebook which is still used in Latin classes today?",
+      "options": [
+        "Cicero",
+        "Nerva",
+        "Marcus Aurelius",
+        "Constantine"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/42/84543977_d0c8ffb8de_b.jpg",
+      "imageAttribution": "\"cicero\" by antmoose is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the king of Sparta and leader of the 300 Spartans at the famous battle at Thermopylae?",
+      "options": [
+        "Aristides",
+        "Pericles",
+        "Leonidas",
+        "Philip I"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/2019-03-14_CAPIT%C3%81IN_LEONIDAS_-_IMO_5542705.jpg",
+      "imageAttribution": "Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Who was the last Tsar of Russia, King of Poland and Grand Duke of Finland?",
+      "options": [
+        "Alexander III",
+        "Alexander II",
+        "Nicholas II",
+        "Peter I"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Royal_Standard_of_Nicholas_II%2C_Crown_Prince_of_Montenegro.svg",
+      "imageAttribution": "\"Royal Standard of Nicholas II, Crown Prince of Montenegro\" by This W3C-unspecified vector image was created with Inkscape . is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was the patron of Athens during its Golden Age?",
+      "options": [
+        "Plato",
+        "Pericles",
+        "Alexander the Great",
+        "Socrates"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Pericles_Chamusca_2012.jpg",
+      "imageAttribution": "\"Pericles Chamusca 2012\" by Doha Stadium Plus Qatar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the statesman who re-codified the laws of Athens to make them more humane, and set the city on the road to democracy?",
+      "options": [
+        "Pericles",
+        "Draco",
+        "Phidias",
+        "Solon"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Pre-pupation_stage_of_Charaxes_solon_%28Fabricius%2C_1793%29_-_Black_Rajah_%283%29_WLB.jpg",
+      "imageAttribution": "Anitava Roy / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Who were first to wear something like mens underwear?",
+      "options": [
+        "American Indians",
+        "Romans",
+        "Greeks",
+        "Egyptians"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3150/2811586919_2d042b8a7d_b.jpg",
+      "imageAttribution": "\"Statue of Cleopatra VII Rosicrucian Egyptian Museum and Planetarium San Jose\" by mrkathika is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who were the leaders of the US and the Soviet Union during the Cuban Missile Crisis?",
+      "options": [
+        "Johnson, Brezhnev",
+        "Johnson, Khrushchev",
+        "Kennedy, Khrushchev",
+        "Eisenhower, Stalin"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/172/463620600_e509adfc8e.jpg",
+      "imageAttribution": "\"Public Domain: Khrushchev and Kennedy by Stanley Tretick, 1961 (NARA)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Who would arrange the marriage of the Japanese samurai by tradition?",
+      "options": [
+        "His parents",
+        "The brides parents",
+        "Someone with the same or higher rank",
+        "He would do it himself"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4181/33618856714_96236f5a85_b.jpg",
+      "imageAttribution": "\"It's all about the keywords\" by almawells1 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who would typically own a 100-acre piece of land during medieval times?",
+      "options": [
+        "An unfree farmer",
+        "A poor knight or a wealthy free peasant",
+        "A wealthy knight",
+        "A poor peasant"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Knight_and_peasant._A_narrative_for_my_young_friends_%28IA_knightpeasantnar00hoff%29.pdf",
+      "imageAttribution": "Hoffmann, Franz, 1814-1882. [from old catalog]\nRosenmiller, D. P., [from old catalog] tr / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who wrote the tragedy Antony and Cleopatra, which centers on Cleopatra and Mark Antonys relationship from the time of the Parthian War until Cleopatras suicide?",
+      "options": [
+        "William Shakespeare",
+        "Christopher Marlowe",
+        "Ben Jonson",
+        "George Bernard Shaw"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Shakespeare.jpg",
+      "imageAttribution": "Attributed to John Taylor / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Why did President Truman relieve General MacArthur of command of UN forces in the Korean War?",
+      "options": [
+        "because MacArthur wanted to withdraw all UN forces below the 38th parallel in Korea",
+        "because MacArthur publicly criticized his commander-in-chiefs (President Trumans) policy of limited war in Korea",
+        "because MacArthur refused to allow bombing attacks on communist bases in China",
+        "because MacArthur advocated counterattacking communist forces in Europe to relieve pressure on Korea"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/HarryTruman.jpg",
+      "imageAttribution": "Greta Kempton / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Why is the 9th month of the Gregorian calendar called September?",
+      "options": [
+        "After Septimus Severus - a Roman Emperor",
+        "September was the 7th month in Roman calendar",
+        "After Septimus Weasley",
+        "Septimus in Latin means ninth"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4232/35142074520_815c9ea382_b.jpg",
+      "imageAttribution": "\"French Calendar Medal, 1778\" by Mustang Joe is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "William the Conqueror was crowned King William I in Westminster Abbey, about two months after the Battle of Hastings.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Witchcraft was used as the explanation for a sickness that afflicted some of the village girls in Salem. Historians now believe that the girls hallucinations may have been caused by eating moldy bread.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Women could also be Vikings.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "You probably know the term Blitzkrieg (lightning war), which refers to a quick invasion. But what does Sitzkrieg mean?",
+      "options": [
+        "Sitting War",
+        "Cold War",
+        "Slowly War",
+        "Long War"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Bronze_sitting_war_chariot_2.jpg",
+      "imageAttribution": "\"Bronze sitting war chariot 2\" by H2v5o68z is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Yu the Great was the legendary first Chinese monarch of this dynasty.",
+      "options": [
+        "Xia Dynasty",
+        "Qing (Manchu) Dynasty",
+        "Ming Dynasty",
+        "Yuan Dynasty"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Xia_Dynasty_pottery_jue.jpg",
+      "imageAttribution": "\"Xia Dynasty pottery jue\" by Gary Lee Todd is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "�?n oxygen tank in the service module of Apollo 13 exploded, when the spacecraft was 199,995 miles (321,860 km) away from Earth. However, all crewmembers returned home safely.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "History",
+  "theme": "History"
+}

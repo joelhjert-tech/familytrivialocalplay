@@ -1,0 +1,738 @@
+{
+  "id": "french-food-trivia",
+  "title": "French Food",
+  "description": "50 questions about French cuisine, from pastries and sauces to regional classics. Images: CC-licensed photos via Wikimedia Commons/Openverse where available.",
+  "category": "Hobbies & Lifestyle",
+  "subcategory": "Food & Drink",
+  "theme": "French Food",
+  "questions": [
+    {
+      "question": "What is the name of the classic French onion soup, typically topped with melted cheese and bread?",
+      "options": [
+        "Bouillabaisse",
+        "Velouté",
+        "Soupe à l'oignon",
+        "Consommé"
+      ],
+      "correctIndex": 2,
+      "category": "Food: French Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Soupe_%C3%A0_l%27oignon_01.JPG",
+      "imageAttribution": "\"Soupe à l'oignon 01\" by Arnaud 25 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+    },
+    {
+      "question": "What is a 'croissant' traditionally made from?",
+      "options": [
+        "Choux pastry",
+        "Sponge cake batter",
+        "Shortcrust pastry",
+        "Laminated, buttery yeast dough"
+      ],
+      "correctIndex": 3,
+      "category": "Food: French Food",
+      "difficulty": "Easy",
+      "timeLimit": 15
+    },
+    {
+      "question": "'Coq au vin' is a dish of chicken braised with what?",
+      "options": [
+        "Beer",
+        "Wine",
+        "Cider",
+        "Milk"
+      ],
+      "correctIndex": 1,
+      "category": "Food: French Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/1238/1403787329_39c4a6df14_b.jpg",
+      "imageAttribution": "\"Wine Glass In Focus II\" by willia4 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'ratatouille', a dish from Provence?",
+      "options": [
+        "A cheese fondue",
+        "A fish soup",
+        "A meat pie",
+        "A stewed vegetable dish"
+      ],
+      "correctIndex": 3,
+      "category": "Food: French Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/188/401966637_214f682126_b.jpg",
+      "imageAttribution": "\"Chhole (Indian Curried Chick peas)\" by rovingI is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Bouillabaisse' is a traditional dish from which French port city?",
+      "options": [
+        "Marseille",
+        "Lyon",
+        "Nice",
+        "Bordeaux"
+      ],
+      "correctIndex": 0,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4096/4867222114_39db4b2887_b.jpg",
+      "imageAttribution": "\"France, Bouches-du-Rhône (13), Marseille, 8ème arr. : ' Cité Radieuse ' Le Corbusier 1945-52 , ' l'Unité d'Habitation de Grandeur Conforme ' facade est\" by (vincent desjardins) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'crème brûlée'?",
+      "options": [
+        "A custard with a caramelized sugar crust",
+        "A cheese soufflé",
+        "A fruit tart",
+        "A chocolate mousse"
+      ],
+      "correctIndex": 0,
+      "category": "Food: French Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/3312/3340571364_66d9d1ce32_b.jpg",
+      "imageAttribution": "\"My first canelé\" by bochalla is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'foie gras'?",
+      "options": [
+        "A soft cheese",
+        "A type of sausage",
+        "A type of pâté made from pork",
+        "Fattened duck or goose liver"
+      ],
+      "correctIndex": 3,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Foie_gras_IMGP2349.jpg",
+      "imageAttribution": "\"File:Foie gras IMGP2349.jpg\" by Nikodem Nijaki is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+    },
+    {
+      "question": "'Escargot', a classic French dish, refers to what food item?",
+      "options": [
+        "Oysters",
+        "Eels",
+        "Snails",
+        "Frog legs"
+      ],
+      "correctIndex": 2,
+      "category": "Food: French Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/3090/2856000586_73a0ee726f_b.jpg",
+      "imageAttribution": "\"Downland Snail\" by Giles Watson's poetry and prose is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is a 'baguette'?",
+      "options": [
+        "A meat pie",
+        "A sweet pastry",
+        "A long, thin loaf of bread",
+        "A type of cheese"
+      ],
+      "correctIndex": 2,
+      "category": "Food: French Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/5153/14158739752_cb794c4c21_b.jpg",
+      "imageAttribution": "\"Handmade baguette - IMG_4278\" by Nicola since 1972 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Quiche Lorraine' traditionally contains eggs, cream, and what meat?",
+      "options": [
+        "Ham only",
+        "Bacon (lardons)",
+        "Chicken",
+        "Beef"
+      ],
+      "correctIndex": 1,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8546/8669171057_2495113c81_b.jpg",
+      "imageAttribution": "\"cherry-cured bacon chocolate tart - cherry-cured bacon lardon, dark chocolate ganache, sour cherry jam, smoked vanilla and hickory cream - David Burke's Primehouse - Baconfest 2013.jpg\" by opacity is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'cassoulet', a hearty dish from southern France?",
+      "options": [
+        "A slow-cooked bean and meat casserole",
+        "A seafood stew",
+        "A vegetable soup",
+        "A pastry filled with meat"
+      ],
+      "correctIndex": 0,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3862/14443071767_852356bb36_b.jpg",
+      "imageAttribution": "\"Amazing Foods for the 4th\" by Carol (vanhookc) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Crêpes' are thin pancakes that can be served with sweet or savory fillings; what is the savory version traditionally called?",
+      "options": [
+        "Beignet",
+        "Galette",
+        "Tarte",
+        "Brioche"
+      ],
+      "correctIndex": 1,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6148/6004093614_1d5b159e66_b.jpg",
+      "imageAttribution": "\"Galette with yogurt\" by KFoodaddict is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What sauce, made from egg yolks, butter, and lemon, is one of the five French mother sauces?",
+      "options": [
+        "Béchamel",
+        "Velouté",
+        "Espagnole",
+        "Hollandaise"
+      ],
+      "correctIndex": 3,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2560/3930200459_b9e593f219_b.jpg",
+      "imageAttribution": "\"Asparagus Crepe with Vegan Hollandaise\" by Vegan Feast Catering is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which of these is NOT one of the five French mother sauces: Béchamel, Velouté, Tomate, Marinara, Espagnole?",
+      "options": [
+        "Marinara",
+        "Béchamel",
+        "Espagnole",
+        "Velouté"
+      ],
+      "correctIndex": 0,
+      "category": "Food: French Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/8318/7961360354_035a811b44_b.jpg",
+      "imageAttribution": "\"Wood-fired marinara pizza at Fratellino Pizzeria in South Yarra\" by ultrakml is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'pot-au-feu'?",
+      "options": [
+        "A fried fish dish",
+        "A cheese platter",
+        "A dessert pastry",
+        "A boiled beef and vegetable dish"
+      ],
+      "correctIndex": 3,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4009/4448026843_d41fe36559.jpg",
+      "imageAttribution": "\"Tropika satays\" by Monica Arellano-Ongpin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Macarons', the colorful sandwich cookies, are primarily made from almond flour, sugar, and what?",
+      "options": [
+        "Cream cheese",
+        "Egg whites (meringue)",
+        "Cocoa powder",
+        "Butter"
+      ],
+      "correctIndex": 1,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3125/2769197844_6a36abece2_b.jpg",
+      "imageAttribution": "\"Pita Bento\" by I Love Egg is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'tarte Tatin'?",
+      "options": [
+        "A custard tart",
+        "A chocolate tart",
+        "A savory onion tart",
+        "An upside-down caramelized apple tart"
+      ],
+      "correctIndex": 3,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/98/363014455_b400f737fc_b.jpg",
+      "imageAttribution": "\"Tarte Tatin, glace Vanille\" by meshmar2 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Béarnaise sauce' is derived from hollandaise and flavored with tarragon and what?",
+      "options": [
+        "Capers",
+        "Shallots",
+        "Mustard",
+        "Garlic"
+      ],
+      "correctIndex": 1,
+      "category": "Food: French Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/4001/4687454915_8c959aa3c6_b.jpg",
+      "imageAttribution": "\"Bun Rieu Cua soup, crab roe pate, fried shallots, fish cakes, pork, pork sausages, beansprouts, water spinach - Ly Quoc Su\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'confit de canard'?",
+      "options": [
+        "Duck slow-cooked in its own fat",
+        "Roasted duck breast",
+        "Duck pâté",
+        "Duck soup"
+      ],
+      "correctIndex": 0,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20
+    },
+    {
+      "question": "'Beef bourguignon' is a stew made with beef braised in what type of wine?",
+      "options": [
+        "Champagne",
+        "Rosé",
+        "Red wine (Burgundy)",
+        "White wine"
+      ],
+      "correctIndex": 2,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3701/12429334035_91cb638105.jpg",
+      "imageAttribution": "\"Alcohol and Ulcerative Colitis\" by kimerydavis is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'soufflé'?",
+      "options": [
+        "A cold dessert",
+        "A type of bread",
+        "A baked egg-based dish that rises dramatically",
+        "A flat pancake"
+      ],
+      "correctIndex": 2,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20
+    },
+    {
+      "question": "'Niçoise salad' traditionally includes tomatoes, olives, anchovies, and what protein?",
+      "options": [
+        "Beef",
+        "Tuna and/or eggs",
+        "Shrimp",
+        "Chicken"
+      ],
+      "correctIndex": 1,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2888/8748854517_61e90396f3.jpg",
+      "imageAttribution": "\"tuna & raw quail egg sushi\" by muan-jai is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'pâté'?",
+      "options": [
+        "A type of cheese",
+        "A fish soup",
+        "A sweet pastry",
+        "A spreadable mixture of ground meat and fat"
+      ],
+      "correctIndex": 3,
+      "category": "Food: French Food",
+      "difficulty": "Easy",
+      "timeLimit": 15
+    },
+    {
+      "question": "'Madeleines' are small shell-shaped what?",
+      "options": [
+        "Breads",
+        "Sponge cakes",
+        "Cookies",
+        "Chocolates"
+      ],
+      "correctIndex": 1,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Chocolate_cake_and_Victoria_sponge.jpg",
+      "imageAttribution": "Acabashi / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is 'profiterole'?",
+      "options": [
+        "A savory tart",
+        "A type of bread roll",
+        "A choux pastry ball often filled with cream",
+        "A meringue dessert"
+      ],
+      "correctIndex": 2,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/The_Venetians%3B_a_novel_%28IA_venetiansnovel00brad%29.pdf",
+      "imageAttribution": "Braddon, M. E. (Mary Elizabeth), 1837-1915 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "'Camembert' and 'Brie' are both types of what?",
+      "options": [
+        "Pastry",
+        "Bread",
+        "Cured meat",
+        "Soft cheese"
+      ],
+      "correctIndex": 3,
+      "category": "Food: French Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Weichkaese_SoftCheese.jpg",
+      "imageAttribution": "Eva K. / Eva K. / Wikimedia Commons (GFDL 1.2)"
+    },
+    {
+      "question": "What is 'Dijon mustard' named after?",
+      "options": [
+        "A region in Provence",
+        "A city in Burgundy, France",
+        "A type of mustard seed",
+        "A French chef"
+      ],
+      "correctIndex": 1,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Mus%C3%A9e_Magnin_047.jpg",
+      "imageAttribution": "Arnaud 25 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "'Vichyssoise' is a soup traditionally served cold, made primarily from potatoes and what?",
+      "options": [
+        "Carrots",
+        "Leeks",
+        "Tomatoes",
+        "Mushrooms"
+      ],
+      "correctIndex": 1,
+      "category": "Food: French Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Fleur_de_poireau_de_pr%C3%A8s.jpg",
+      "imageAttribution": "WikiLucas00 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is 'duck à l'orange'?",
+      "options": [
+        "Roast duck with an orange sauce",
+        "Duck pâté with orange jelly",
+        "Grilled duck breast with lemon",
+        "Duck soup with citrus"
+      ],
+      "correctIndex": 0,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3593/3631755597_33e2966c82_b.jpg",
+      "imageAttribution": "\"Semolina and Vanilla Bean Pudding with Rhubarb and Intense Orange Sauce - Vulcans AUD14\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Galette des Rois' is a traditional cake eaten in France to celebrate which holiday?",
+      "options": [
+        "Epiphany",
+        "Christmas Eve",
+        "New Year's Day",
+        "Bastille Day"
+      ],
+      "correctIndex": 0,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4218/35682990311_664001b722_b.jpg",
+      "imageAttribution": "\"Epiphany Preview\" by Izzie Button (Izzie's) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'éclair'?",
+      "options": [
+        "A type of tart",
+        "A layered cake",
+        "An oblong pastry filled with cream and topped with icing",
+        "A round filled doughnut"
+      ],
+      "correctIndex": 2,
+      "category": "Food: French Food",
+      "difficulty": "Easy",
+      "timeLimit": 15
+    },
+    {
+      "question": "'Mille-feuille', also known as a Napoleon, is made from layers of what pastry?",
+      "options": [
+        "Shortcrust pastry",
+        "Choux pastry",
+        "Filo pastry",
+        "Puff pastry"
+      ],
+      "correctIndex": 3,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3266/2422094068_4fecfcac21_b.jpg",
+      "imageAttribution": "\"Puff Pastry Entree\" by gtrwndr87 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'fondue'?",
+      "options": [
+        "A baked casserole",
+        "Melted cheese (or chocolate) served for dipping",
+        "A grilled sandwich",
+        "A type of soup"
+      ],
+      "correctIndex": 1,
+      "category": "Food: French Food",
+      "difficulty": "Easy",
+      "timeLimit": 15
+    },
+    {
+      "question": "'Raclette' involves melting cheese and scraping it onto what?",
+      "options": [
+        "Potatoes and cured meats",
+        "Rice",
+        "Bread only",
+        "Pasta"
+      ],
+      "correctIndex": 0,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7290/16250452248_a5aaf1a3a2_b.jpg",
+      "imageAttribution": "\"Tuna\" by ralph and jenny is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What region is famous for producing Champagne, the sparkling wine?",
+      "options": [
+        "Provence",
+        "Bordeaux",
+        "Champagne region in northeastern France",
+        "Normandy"
+      ],
+      "correctIndex": 2,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Northeastern_France_WV_map_SVG.png",
+      "imageAttribution": "\"Northeastern France WV map SVG\" by Ypsilon from Finland is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/."
+    },
+    {
+      "question": "'Tarte flambée' (Flammekueche) is a thin-crust dish topped with crème fraîche, onions, and what meat, originating from Alsace?",
+      "options": [
+        "Ham",
+        "Duck",
+        "Sausage",
+        "Bacon (lardons)"
+      ],
+      "correctIndex": 3,
+      "category": "Food: French Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/8546/8669171057_2495113c81_b.jpg",
+      "imageAttribution": "\"cherry-cured bacon chocolate tart - cherry-cured bacon lardon, dark chocolate ganache, sour cherry jam, smoked vanilla and hickory cream - David Burke's Primehouse - Baconfest 2013.jpg\" by opacity is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'boudin noir'?",
+      "options": [
+        "A type of cheese",
+        "A pâté",
+        "A white pudding",
+        "A type of blood sausage"
+      ],
+      "correctIndex": 3,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6050/6297899157_1da8166c4c_b.jpg",
+      "imageAttribution": "\"My Samhain stew : Potaje de garbanzos\" by Enric Martinez is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Croque monsieur' is a hot sandwich made with ham and what cheese, often grilled or baked?",
+      "options": [
+        "Gruyère",
+        "Feta",
+        "Mozzarella",
+        "Cheddar"
+      ],
+      "correctIndex": 0,
+      "category": "Food: French Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/7428/11933351803_25821d9aa2_b.jpg",
+      "imageAttribution": "\"Gruyère\" by kBandara is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the difference between a 'croque madame' and a 'croque monsieur'?",
+      "options": [
+        "The madame uses no cheese",
+        "The madame is served cold",
+        "The madame has a fried egg on top",
+        "The madame is a dessert version"
+      ],
+      "correctIndex": 2,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20
+    },
+    {
+      "question": "'Nicoise' olives, often used in French cooking, originate from which region?",
+      "options": [
+        "Nice / Provence",
+        "Normandy",
+        "Alsace",
+        "Brittany"
+      ],
+      "correctIndex": 0,
+      "category": "Food: French Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Carlo_Felice_%28Charles_F%C3%A9lix%29_%281765_-_1831%29%2C_Nice%2C_Provence-Alpes-C%C3%B4te_d%27Azur%2C_France_-_panoramio.jpg",
+      "imageAttribution": "\"Carlo Felice (Charles Félix) (1765 - 1831), Nice, Provence-Alpes-Côte d'Azur, France - panoramio\" by M.Strīķis is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+    },
+    {
+      "question": "What is 'aioli', commonly used in French Provençal cuisine?",
+      "options": [
+        "A cream sauce",
+        "A vinaigrette",
+        "A tomato sauce",
+        "A garlic-flavored mayonnaise"
+      ],
+      "correctIndex": 3,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2509/4044424134_5edede483a_b.jpg",
+      "imageAttribution": "\"plaintain, yuca and sweet potato chips\" by Dana Moos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "'Tartiflette' is a dish from the Savoy region made with potatoes, cheese, and what meat?",
+      "options": [
+        "Duck",
+        "Beef",
+        "Chicken",
+        "Bacon (lardons)"
+      ],
+      "correctIndex": 3,
+      "category": "Food: French Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/8546/8669171057_2495113c81_b.jpg",
+      "imageAttribution": "\"cherry-cured bacon chocolate tart - cherry-cured bacon lardon, dark chocolate ganache, sour cherry jam, smoked vanilla and hickory cream - David Burke's Primehouse - Baconfest 2013.jpg\" by opacity is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'pissaladière'?",
+      "options": [
+        "An onion tart topped with anchovies and olives",
+        "A sweet tart",
+        "A seafood stew",
+        "A meat pie"
+      ],
+      "correctIndex": 0,
+      "category": "Food: French Food",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    },
+    {
+      "question": "'Clafoutis' is a baked dessert traditionally made with cherries and what type of batter?",
+      "options": [
+        "A sponge cake batter",
+        "A flan-like batter",
+        "A choux pastry",
+        "A puff pastry"
+      ],
+      "correctIndex": 1,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8404/28487708010_e631c38036_b.jpg",
+      "imageAttribution": "\"Clafoutis\" by uphillblok is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'Lyonnaise' cuisine particularly known for using?",
+      "options": [
+        "Rice dishes",
+        "Seafood exclusively",
+        "Offal and pork products",
+        "Tropical fruits"
+      ],
+      "correctIndex": 2,
+      "category": "Food: French Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/3298/3437794774_2b5d603247_b.jpg",
+      "imageAttribution": "\"The Botanical Breakfast - The Botanical AU19.50 - by Julia\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Buche de Noel' is a traditional French dessert shaped like what, eaten at Christmas?",
+      "options": [
+        "A Yule log",
+        "A wreath",
+        "A snowman",
+        "A star"
+      ],
+      "correctIndex": 0,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7020/6566658917_c5f2e36e29_b.jpg",
+      "imageAttribution": "\"yule log\" by brdonovan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'steak frites'?",
+      "options": [
+        "Steak served with French fries",
+        "A meat pie",
+        "A steak sandwich",
+        "A beef stew"
+      ],
+      "correctIndex": 0,
+      "category": "Food: French Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/2656/3958149754_409886e2a7_b.jpg",
+      "imageAttribution": "\"Wagyu Rump Steak Sandwich - Cafe Sapore AUD17.50\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Sole meunière' is a fish dish in which sole is coated in flour and cooked in what?",
+      "options": [
+        "Cream",
+        "Olive oil only",
+        "Butter",
+        "Wine only"
+      ],
+      "correctIndex": 2,
+      "category": "Food: French Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2700/4107323382_5797b96520_b.jpg",
+      "imageAttribution": "\"Butter Face\" by mrdorkesq is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "True or False: France has the AOC (Appellation d'Origine Contrôlée) system to certify the origin of foods like cheese and wine.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Food: French Food",
+      "difficulty": "Easy",
+      "timeLimit": 10
+    },
+    {
+      "question": "What is 'pain au chocolat'?",
+      "options": [
+        "A chocolate bread loaf",
+        "A chocolate cake",
+        "A chocolate-dipped cookie",
+        "A pastry similar to a croissant with chocolate inside"
+      ],
+      "correctIndex": 3,
+      "category": "Food: French Food",
+      "difficulty": "Easy",
+      "timeLimit": 15
+    }
+  ]
+}

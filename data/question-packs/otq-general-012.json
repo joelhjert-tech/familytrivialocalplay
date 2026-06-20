@@ -1,0 +1,684 @@
+{
+  "id": "otq-general-012",
+  "title": "General Knowledge — Pack 12",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Why was a performance by Bob Dylan interrupted in 1998?",
+      "options": [
+        "A shirtless man with the words Soy Bomb written on his chest leapt on stage.",
+        "His lyrics did not pass the decency level required by CBS Television.",
+        "Tom Petty had not made it into the stage in time to play the musical bridge in the song.",
+        "The show ran 15 minutes over and ABC Television had gone to the evening news."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the 1999 movie The 13th Warrior, Wendol appears as this animal to frighten his enemies.",
+      "options": [
+        "Snake",
+        "Bear",
+        "Wolf",
+        "Lion"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg",
+      "imageAttribution": "Robert F. Tobler / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This aircraft entered service with the United States Navy in 1999.",
+      "options": [
+        "F-15 Eagle",
+        "E-3 Sentry",
+        "F-16 Fighting Falcon",
+        "F/A18 Super Hornet"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1583/25263832985_2766a1b8ac_b.jpg",
+      "imageAttribution": "\"160225-N-EH218-125\" by Commander, U.S. 7th Fleet is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What American female singer and actress makes a brief appearance in the 1999 comedy American Pie?",
+      "options": [
+        "Fergie",
+        "Mariah Carey",
+        "Christina Milian",
+        "Cassie"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Christina_Milian_%2829975025233%29_%28cropped%29.jpg",
+      "imageAttribution": "Greg2600 / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What celebrity couple starred in Stanley Kubricks 1999 neo-noir psychological thriller movie Eyes Wide Shut?",
+      "options": [
+        "Brad Pitt and Gwyneth Paltrow",
+        "Brad Pitt and Jennifer Aniston",
+        "Tom Cruise and Penelope Cruz",
+        "Tom Cruise and Nicole Kidman"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Nicole_Kidman_2_%2829900987478%29.jpg",
+      "imageAttribution": "Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What is the first name of the comedian, who in 1999 became host of The Daily Show?",
+      "options": [
+        "Stu",
+        "Lou",
+        "Jon",
+        "Ray"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/110/265222577_466a9d217b_b.jpg",
+      "imageAttribution": "\"Jon & Keyboard & Cress\" by wetwebwork is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the funny name of Judy Greers character in the 1999 comedy-drama movie Jawbreaker?",
+      "options": [
+        "Fern Mayo",
+        "Germ Apes",
+        "Hump Scratchington",
+        "Perm Pistachio"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/El_terremoto_del_13_de_mayo_de_1647_-_MC0012824.pdf",
+      "imageAttribution": "Miguel Luis Amunátegui / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What popular female singer and actress played Elsa Morganthall Strauss-Almerson in the 1999 movie Tea with Mussolini?",
+      "options": [
+        "Tina Turner",
+        "Barbra Streisand",
+        "Cher",
+        "Madonna"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Selles-sur-cher_1.jpg",
+      "imageAttribution": "\"Selles-sur-cher 1\" by Myrabella is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "When was the Euro currency first launched?",
+      "options": [
+        "January 1990",
+        "January 1985",
+        "January 1994",
+        "January 1999"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/20/71419478_5dcff881b6.jpg",
+      "imageAttribution": "\"January 1999\" by eye of einstein is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "A plaster cast of a reclining Bigfoot was taken in September of 2000. What is the cast called?",
+      "options": [
+        "The Mud Mark",
+        "The Skookum Cast",
+        "The Sasquatch Impression",
+        "The Greenville Ape Wallow"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "He won the 2000 Nobel Peace Prize for his work promoting peace and democracy.",
+      "options": [
+        "Kim Dae Jung",
+        "Jo El Karl",
+        "Leon Jouhaux",
+        "James Jarrod"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Kim_Dae-jung_presidential_portrait.jpg",
+      "imageAttribution": "대한민국 국가기록원 / Wikimedia Commons (KOGL Type 1)"
+    },
+    {
+      "question": "In the year 100, there were about 255 square miles per living person on earth. What was that number in  2000?",
+      "options": [
+        "17.3 square  miles",
+        "127.4 square miles",
+        "8.2 square miles",
+        "64.1 square  miles"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4038/4548610892_1b8c629494_b.jpg",
+      "imageAttribution": "\"What I got to do to make you love me?\" by VanessaO is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "It has an unemployment rate  of 15%. According to the 2000 Census it is the poorest of   the 100 largest US Cities.  Which city is it?",
+      "options": [
+        "Newark",
+        "New Haven",
+        "Detroit",
+        "Boca Raton"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4068/4303758956_5946e303bd_b.jpg",
+      "imageAttribution": "\"Detroit International Auto Show 01-24-10\" by cletch is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the nurse in the 2000 comedy film Meet the Parents and its 2004 sequel Meet the Fockers?",
+      "options": [
+        "Rozalin Focker",
+        "Pam Byrnes",
+        "Gaylord Focker",
+        "Dina Byrnes"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the nickname of Nicolas Cages character Randal Raines in the 2000 action movie Gone in 60 Seconds?",
+      "options": [
+        "Casablanca",
+        "Memphis",
+        "Sway",
+        "Twister"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2298/1957546735_7cf1cf5274_b.jpg",
+      "imageAttribution": "\"Memphis Business Journal Building (88 Union Center)\" by Exothermic is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What state was affected by the most powerful earthquake recorded in U.S. history prior to 2000?",
+      "options": [
+        "Texas",
+        "California",
+        "Alaska",
+        "Nebraska"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Parque_estatal_Chugach%2C_Alaska%2C_Estados_Unidos%2C_2017-08-22%2C_DD_94.jpg",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What year did the bra first appear?",
+      "options": [
+        "4000 BC",
+        "2000 BC",
+        "1000 BC",
+        "3000 BC"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Jomon_Vessel_with_Flame-like_Ornamentation%2C_attributed_provenance_Umataka%2C_Nagaoka-shi%2C_Niigata%2C_Jomon_period%2C_3000-2000_BC_-_Tokyo_National_Museum_-_DSC05620.JPG",
+      "imageAttribution": "\"Jomon Vessel with Flame-like Ornamentation, attributed provenance Umataka, Nagaoka-shi, Niigata, Jomon period, 3000-2000 BC - Tokyo National Museum - DSC05620\" by Daderot is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Which US state had the most estimated farmland for 2000?",
+      "options": [
+        "South Dakota",
+        "Kansas",
+        "Montana",
+        "Texas"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/University_of_North_Texas_September_2015_40_%28pedestrian_bridge%29.jpg",
+      "imageAttribution": "Michael Barera / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which famous person, who received the Kennedy Center Honors in 2000, was born in St. Louis, Missouri?",
+      "options": [
+        "Thurgood Marshall",
+        "Chuck Berry",
+        "Harry S. Truman",
+        "Bo Didley"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Los_Angeles_%28California%2C_USA%29%2C_Hollywood_Boulevard%2C_Chuck_Berry_--_2012_--_4996.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Who wrote the music for Brian de Palmas 2000 movie Mission to Mars?",
+      "options": [
+        "Howard Shore",
+        "Ennio Morricone",
+        "Goran Bregovic",
+        "Slash"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Ennio_Morricone_Cannes_2007.jpg",
+      "imageAttribution": "\"Ennio Morricone Cannes 2007\" by Olivier Strecker is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In the 2001 movie Pearl Harbor, Kate Beckinsales character, Nurse Lt. Evelyn Johnson, is pregnant with a child whose father, Danny (Josh Hartnett) did not survive what event of WWII?",
+      "options": [
+        "the attack on Pearl Harbor",
+        "D-Day",
+        "Operation Barbarossa",
+        "the Doolittle Raid"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/50269978243_a07d6d3980_b.jpg",
+      "imageAttribution": "\"US Navy blimp L-8 delivers for the Doolittle Raid\" by Smithsonian National Air and Space Museum is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In which of these New York City neighborhoods did the American Airlines Flight 587 crash on November 12, 2001?",
+      "options": [
+        "Queens",
+        "The Bronx",
+        "Brooklyn",
+        "Manhattan"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3343/3487798004_29386563f3.jpg",
+      "imageAttribution": "\"James Hepburn, 4th Earl of Bothwell, third husband of Mary, Queen of Scots\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This French soccer player, who in 2001 was transferred from Italian team, Juventus to Spanish club, Real Madrid, won the 2003 FIFA World Player of the Year Award.",
+      "options": [
+        "Thierry Henry",
+        "Zinedine Zidane",
+        "Jean-Pierre Papin",
+        "Robert Pires"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Zinedine_Zidane_by_Tasnim_03.jpg",
+      "imageAttribution": "Hadi Abyar / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "This General, born in Wynnewood Oklahoma, was the U.S. general leading the attack on the Taliban in Afghanistan in response to the September 11th 2001 attacks on the World Trade Center and The Pentagon.",
+      "options": [
+        "Matthew Ridgeway",
+        "Donald Rumsfeld",
+        "Tommy Franks",
+        "Colin Powell"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/General_Tommy_Franks_%2810009611%29_%28cropped2%29.jpg",
+      "imageAttribution": "\"General Tommy Franks (10009611) (cropped2)\" by University of Texas at Arlington Photograph Collection is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "What album was released by the rock band Weezer in 2001?",
+      "options": [
+        "The Green Album",
+        "Greenage",
+        "Rock it Green",
+        "Greenation"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51359940243_31733d5337_b.jpg",
+      "imageAttribution": "\"Bessie, Isla, & Cousin Isla Green Album 13 Bessie, Isla, & Cousin Isla\" by Iredell County Public Library is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What characters do Haley Joel Osment and Jude Law play in the 2001 sci-fi flick, A.I.: Artificial Intelligence?",
+      "options": [
+        "A robot and a robot",
+        "None of these",
+        "A human and a robot",
+        "A human and a human"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8494/8379612421_3348172945.jpg",
+      "imageAttribution": "\"Robot Operators Refine Robotic Refueling Mission Procedures\" by NASA Goddard Space Flight Center is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to an urban legend, in Geneva in 2002 an intoxicated groom was suffocated at his bachelor party by which of the following?",
+      "options": [
+        "Passing out face down on the shag carpet",
+        "A strippers large breasts",
+        "His jealous best man",
+        "His own tie"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Frank William Abagnale, Jr., whose real story inspired the 2002 Spielberg movie Catch Me If You Can, appeared as what character in the movie?",
+      "options": [
+        "His characters father",
+        "A police officer arresting Frank Abagnale, Jr.",
+        "The FBI agent who is after his character",
+        "Himself"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the 2002 movie Windtalkers, US Marines used the Navajo language as their unbreakable code.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "In which country was eyeball jewelry, or extraocular implantation, developed in 2002?",
+      "options": [
+        "The United Kingdom",
+        "The U.S.A.",
+        "India",
+        "The Netherlands"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1275/4691433768_dc0cf83f4a_b.jpg",
+      "imageAttribution": "\"Netherlands\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 2002 television series followed the lives of 3 families over 4 generations. The Keys, the Crawfords, and the Clarkes were all somehow linked with various alien encounters over the years and the culmination of all this was the birth of Allison Clarke played by Dakota Fanning.",
+      "options": [
+        "War of The Worlds",
+        "Taken",
+        "Heroes",
+        "V"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/02_2020_Grecia_photo_Paolo_Villa_FO190137_bis_%28Acropoli_di_Atene%29_Eretteo_da_Sud_ovest%2C_con_le_cariatidi%2C_Arte_Greca_Classica%2C_cielo_blu%2C_con_gimp.jpg",
+      "imageAttribution": "Paolo Villa / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This US President, who was awarded the Nobel Peace Prize in 2002, graduated from the United States Naval Academy in 1946.",
+      "options": [
+        "Dwight Eisenhower",
+        "Lyndon Johnson",
+        "James Carter",
+        "Gerald Ford"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/James_Carter.jpg",
+      "imageAttribution": "\"James Carter\" by No machine-readable author provided. Birka assumed (based on copyright claims). is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who played the role of Jimmy B-Rabbit in the 2002 movie 8 Mile, directed by Curtis Hanson?",
+      "options": [
+        "Michael Shannon",
+        "Kim Basinger",
+        "Evan Jones",
+        "Eminem"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Eminem_2021_Color_Corrected.jpg",
+      "imageAttribution": "Brendan_linden / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "After gaining 30 pounds and donning a set of prosthetic teeth, Charlize Theron teamed up with Christina Ricci and won a 2003 Academy Award for Best Actress in the biographical, crime, thriller movie titled Monster. What real life serial killer and prostitute did Charlize portray in this film?",
+      "options": [
+        "Lizzie Borden",
+        "Lynette Squeaky Fromme",
+        "Aileen Wournos",
+        "Valerie Solanas"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "At the 2003 MTV music awards these two stars wore diamond necklaces with their initials.",
+      "options": [
+        "Britney Spears and Madonna",
+        "Alicia Keys and Anastasia",
+        "Whitney Huston and Mariah Carey",
+        "Jeniffer Aniston and Brad Pitt"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ranking_of_%22Me_Against_the_Music%22_%28by_Britney_Spears_and_Madonna%29_on_the_United_World_Charts.jpg",
+      "imageAttribution": "\"File:Ranking of 'Me Against the Music' (by Britney Spears and Madonna) on the United World Charts.jpg\" by F. Belmar is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In L.A. Dragnet, which is a 2003 remake of the TV series Dragnet, detective Joe Friday was portrayed by which actor?",
+      "options": [
+        "Ed Burrows",
+        "Ed ONeil",
+        "Ed Burns",
+        "Ed Norton"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2172/2086867921_cee4e708dc_b.jpg",
+      "imageAttribution": "\"The Bradys meet the Bundys\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This movie, directed by Bo Welch, won the 2003 Raspberry award in the category, Worst Excuse for an Actual Movie.",
+      "options": [
+        "Charlies Angels:Full Throttle",
+        "Gigli",
+        "Cat in the Hat",
+        "From Justin to Kelly"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3388/3554866769_15d7eaba4b_b.jpg",
+      "imageAttribution": "\"Cat in My Hat\" by Uriel 1998 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What European country was affected the worst by the European Heat Wave of 2003?",
+      "options": [
+        "France",
+        "Italy",
+        "Germany",
+        "Spain"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4855/45813049321_c56f3c6661_b.jpg",
+      "imageAttribution": "\"President Trump and First Lady Melania Trump's Visit to France\" by The White House is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What plant symbolized the love between Andie and Benjamin in the 2003 romantic comedy How to Lose a Guy in 10 Days?",
+      "options": [
+        "Fern",
+        "Geranium",
+        "Thornapple",
+        "Rose"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2828/11263686834_936443a5cc_b.jpg",
+      "imageAttribution": "\"Blechnum NZ Fern.\" by Bernard Spragg is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Can you name the 2004 television series the following quote is from: Me and 4,399 of my closest friends popped out of a ball of light right about here.",
+      "options": [
+        "Taken",
+        "Threshold",
+        "V",
+        "The 4400"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/4400-logo.svg",
+      "imageAttribution": "4400 – Die Rückkehrer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 2004 the United States elected their _____ President.",
+      "options": [
+        "42nd",
+        "30th",
+        "43rd",
+        "40th"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Great_Seal_of_the_United_States_%28reverse%29.svg",
+      "imageAttribution": "Ipankonin / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In 2004, this famous show business family became the second clan to have three generations of Oscar winners.",
+      "options": [
+        "The Douglases",
+        "The Coppolas",
+        "The Howards",
+        "The Weavers"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Francis_Ford_Coppola_2007.jpg",
+      "imageAttribution": "\"Francis Ford Coppola 2007\" by photo taken by flickr user squidish is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In February 2004, In Romania the relatives of a dead man called Toma Petre were terrified of the thought that he had become a vampire. What did they do?",
+      "options": [
+        "They exhumed his corpse.",
+        "They hired a priest to keep an eye on his grave at night.",
+        "All of these",
+        "They planted garlic on his grave and all around the graveyard."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Riesumazione_dei_corpi_dell%27ecidio_di_Ronchidoso.jpg",
+      "imageAttribution": "Força Expedicionária Brasileira / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the 2004  Dennis Quaid / Sela Ward movie The Day After Tomorrow, books are burned in order to avoid freezing. Why were some characters in the movie angry?",
+      "options": [
+        "They only burned religious books.",
+        "They burned the encyclopedias first.",
+        "They burned the oldest books first.",
+        "They did not burn the furniture."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Our_country%27s_leaders%2Cand_what_they_did_for_America%2C_%28IA_ourcountrysleade00leff%29.pdf",
+      "imageAttribution": "Lefferts, Walter, 1875- / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Indian Ocean Earthquake of 2004 did not spark a tsunami.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "This 61* and The Punisher actor was born Thomas Elliott III in Baltimore, MD. He studied at the Lee Strasburg Theatre Institute in Hollywood. He married actress Patricia Arquette in 2004.",
+      "options": [
+        "Mark Wahlberg",
+        "Thomas Jane",
+        "Will Patton",
+        "Nicolas Cage"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Thomas_Jane_2019_by_Glenn_Francis.jpg",
+      "imageAttribution": "Toglenn / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What award was given to President George W. Bush in 2004?",
+      "options": [
+        "The Stillman Award for Leadership",
+        "The Raspberry Award for worst leading actor",
+        "The Hendley Award for Great Americans",
+        "The Thurbridge Award  for Freedom"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What female musician released the single Red Blooded Woman in 2004?",
+      "options": [
+        "Beyonce Knowles",
+        "Britney Spears",
+        "Christina Aguilera",
+        "Kylie Minogue"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/69/202106077_5e62d4292c_b.jpg",
+      "imageAttribution": "\"Kylie Minogue live in Paris - On the Horse - April 20th 2005\" by law_keven is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these schemes from the 2004 movie Oceans Twelve requires a trained cat to be carried out?",
+      "options": [
+        "Bakers Dozen",
+        "Crazy Larry",
+        "Hell in a Handbasket",
+        "Soft Shoulder"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who did Allie Hamilton meet while working as a nurse in the 2004 romance film The Notebook?",
+      "options": [
+        "her old flame Noah Calhoun",
+        "her future fiance Lon Hammond",
+        "none of these",
+        "her future fiance and eventual husband Lon Hammond"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

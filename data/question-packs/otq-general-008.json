@@ -1,0 +1,688 @@
+{
+  "id": "otq-general-008",
+  "title": "General Knowledge — Pack 8",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "This comedy troupe started Something Completely Different on BBC Channel 1 in 1969.",
+      "options": [
+        "Monty Pythons Flying Circus",
+        "Oscar Alices Comedy Revue",
+        "Arsenic and Old Laces",
+        "The Benny Hill Show"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5815/21875502775_136b48864d_b.jpg",
+      "imageAttribution": "\"Film Censor's Office Correspondence - Monty Python's Flying Circus\" by Archives New Zealand is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This song about a paralyzed war veteran whose wife cheats on him was written by Mel Tillis and performed by Kenny Rogers and the First Edition in 1969. It has also been recorded by CAKE, The Killers, Waylon Jennings, Roger Miller and Wolfsheim.",
+      "options": [
+        "Leave the Bourbon on the Shelf",
+        "Ruby, Dont Take Your Love to Town",
+        "Reuben James",
+        "Never There"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was the first word addressed to Mission Control by Neil Armstrong, when his craft landed on the Moon on July 20, 1969?",
+      "options": [
+        "One",
+        "Buzz",
+        "Roger",
+        "Houston"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3252/2441327582_1991168bfa_b.jpg",
+      "imageAttribution": "\"Houston Social Media all-stars at HTC\" by eschipul is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "After three unsuccessful runs, this socialist was elected President in 1970.",
+      "options": [
+        "Salvador Allende",
+        "Miquel Noriega",
+        "Dmitri Kerensky",
+        "Ivan Beria"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Salvador_Allende_Gossens.jpg",
+      "imageAttribution": "\"Salvador Allende Gossens\" by Biblioteca del Congreso Nacional de Chile is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/cl/deed.en/. (BY)"
+    },
+    {
+      "question": "The Bhola Cyclone of 1970 destroyed much of Pakistan.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "This Japanese car make was established in 1970, but the first automobile of the brand was released in 1917.",
+      "options": [
+        "Mazda",
+        "Nissan",
+        "Mitsubishi",
+        "Suzuki"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7169/6823268087_d19a46dac6_b.jpg",
+      "imageAttribution": "\"Mitsubishi Lancer Evolution IV RS\" by MSVG is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which device was patented in 1970 by  Douglas Engelbart, an American inventor of Norwegian descent?",
+      "options": [
+        "The traffic light",
+        "The computer mouse",
+        "The internal combustion engine",
+        "The can opener"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7242/6848810640_95f2076266_b.jpg",
+      "imageAttribution": "\"Computer Mouse Isolated on White Background\" by Trostle is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1971 David Bowies song Life on Mars? appeared on which of his albums?",
+      "options": [
+        "Hunky Dory",
+        "Young Americans",
+        "Space Oddity",
+        "Earthling"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7021/6432501747_c5194efe7e_b.jpg",
+      "imageAttribution": "\"DAVID BOWIE, HUNKY DORY,\" by badgreeb RECORDS - art -photos is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1971 one of the classics of the Film Noir genre was made in color - Chinatown.  The cast was stellar, as well as the director.  Can you name him?",
+      "options": [
+        "William Friedkin",
+        "John Huston",
+        "Roman Polanski",
+        "Billy Wilder"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Roman_Polanski_C%C3%A9sars_2011.jpg",
+      "imageAttribution": "\"Roman Polanski Césars 2011\" by Roman_Polanski_Emmanuelle_Seigner_Césars_2011.jpg: Georges Biard derivative work: César (talk) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1971, this programmer implemented the first email system capable of sending mail between users on different hosts connected to the ARPANET.",
+      "options": [
+        "David Thomson",
+        "John Tomlinson",
+        "Mark Thomson",
+        "Ray Tomlinson"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ray_Tomlinson.jpg",
+      "imageAttribution": "\"Ray Tomlinson\" by Andreu Veà, WiWiW.org is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In this year, Led  Zeppelin  released Stairway to Heaven and  Andrew Lloyd Webbers Jesus Christ Superstar opened.",
+      "options": [
+        "1971",
+        "1977",
+        "1973",
+        "1975"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year did Stanley Kubrick direct his Oscar-nominated film A Clockwork Orange?",
+      "options": [
+        "1971",
+        "1970",
+        "1972",
+        "1969"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "One of these actors did not star in the 1971 movie A Clockwork Orange.",
+      "options": [
+        "Michael Bates",
+        "Patrick Magee",
+        "Warren Brown",
+        "Malcolm McDowell"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3652/3478049413_f4f3b6bd58_b.jpg",
+      "imageAttribution": "\"Warren Brown at the BAFTA's\" by damo1977 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actor portrayed James Bond in the 1971 movie Diamonds Are Forever?",
+      "options": [
+        "George Lazenby",
+        "Roger Moore",
+        "Timothy Dalton",
+        "Sean Connery"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2120/1544299808_0efa6a3966_b.jpg",
+      "imageAttribution": "\"Sean Connery\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the last statement made by Alex at the end of the 1971 Stanley Kubrick movie A Clockwork Orange?",
+      "options": [
+        "I was cured, all right!",
+        "Everything looks blurred...",
+        "Nothing on this planet is what it seems to be.",
+        "I see the tunnel clearly now."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7122/7802738368_ee73d7f643_b.jpg",
+      "imageAttribution": "\"Lily of the Valley Perfume Absolute Oil ~ Aromatherapy Essential Oils ~ Bridal Perfume\" by Naomi King is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the title of a 1971 Academy Award-nominated movie directed by John Schlesinger?",
+      "options": [
+        "Monday Bloody Monday",
+        "Sunday Bloody Sunday",
+        "Wednesday Bloody Wednesday",
+        "Thursday Bloody Thursday"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/594/23069116265_6300e5d2b6_b.jpg",
+      "imageAttribution": "\"Sunday Bloody Sunday\" by robin.vintevogel is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which group recorded the hit single Sugar Daddy in 1971?",
+      "options": [
+        "Jackson 5",
+        "Bread",
+        "Journey",
+        "The Mamas and the Papas"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2795/4032887471_d7f716bef9_b.jpg",
+      "imageAttribution": "\"Jackson 5 - Michael Jackson\" by Michael Jacksonfan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was/were the featured artist/group in Mad Dogs and Englishmen, a 1971 movie about an American music tour?",
+      "options": [
+        "Elton John",
+        "Joe Cocker",
+        "The Commitments",
+        "The Rolling Stones"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Joe_Cocker_-_Kiel%2C_Nordmarksportfeld%2C_1992.07.29_%286%29.jpg",
+      "imageAttribution": "Derzsi Elekes Andor / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Chuck Berry recorded this song in 1972 and used to call it My Alma Mater. Mary Whitehouse, a British morality campaigner, made an unsuccessful attempt to get the song banned.",
+      "options": [
+        "Johnny B. Goode",
+        "My Ding-a-Ling",
+        "Roll Over Beethoven",
+        "Maybelline"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Dorje-Ling_%28IA_dli.granth.37777%29.pdf",
+      "imageAttribution": "Bayley H. V. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Originally entitled Desert Song and released in 1972 by the band America, this song was banned in Kansas City for its supposed drug references.",
+      "options": [
+        "Im Waiting for the Man",
+        "A Horse with No Name",
+        "Puff the Magic Dragon",
+        "Heart of Gold"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6158/6184090118_6f39d7564f_b.jpg",
+      "imageAttribution": "\"horse with no name\" by brdonovan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The U.S. Supreme Court ruled in 1972, that capital punishment was unconstitutional.  What was the name of the case?",
+      "options": [
+        "Hammer v. Illinois",
+        "Gregg v. Georgia",
+        "Dagenhart v. Texas",
+        "Furman  v. Florida"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "This Louisville-born actor was called the busiest actor in Hollywood because he got so many roles in so many movies. His most famous roles were in Deliverance in 1972, Network  in 1976, and Superman in 1978.",
+      "options": [
+        "Ned Beatty",
+        "William Holden",
+        "Gene Hackman",
+        "Burt Reynolds"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Ned_Beatty_cropped.jpg",
+      "imageAttribution": "\"Ned Beatty cropped\" by Ned Beatty.jpg: Dan derivative work: Connormah (talk | contribs) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which famous rock musician directed Born to Boogie a 1972 movie about English rock band T. Rex?",
+      "options": [
+        "Elton John",
+        "Mickey Finn",
+        "Marc Bolan",
+        "Ringo Starr"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3751/13374057484_f0f5f53d24_b.jpg",
+      "imageAttribution": "\"Ringo Starr\" by Ian Sane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "1973 Pink Floyd album,entitled Dark Side of _____.",
+      "options": [
+        "... the Sun",
+        "... Darkness.",
+        "... the Moon",
+        "... Parapsychology"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FullMoon2010.jpg",
+      "imageAttribution": "Gregory H. Revera / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In what 1973 James Bond movie has actress Jane Seymour appeared as a Bond girl?",
+      "options": [
+        "The Spy Who Loved Me",
+        "The Man with the Golden Gun",
+        "Diamonds Are Forever",
+        "Live and Let Die"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7051/7082953387_1666269ab6_b.jpg",
+      "imageAttribution": "\"Playing Live and Let Die - Paul McCartney | ON THE RUN | 120416-9624-jikatu\" by jikatu is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the title of a 1973 song by The Rolling Stones?",
+      "options": [
+        "Silver Boat",
+        "Silver Car",
+        "Silver Ride",
+        "Silver Train"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2684/4396722894_8814a847e4_b.jpg",
+      "imageAttribution": "\"Day 57 - Silver Train\" by DaGoaty is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What nations gas group, PEMEX, made headlines in 1974?",
+      "options": [
+        "United Arab Emirates",
+        "Venezuela",
+        "Mexico",
+        "Panama"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8147/7176065195_0c814342a8_b.jpg",
+      "imageAttribution": "\"World Naked Bike Ride (Mexico City) 59\" by Carl Campbell is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the special speaker system used during the 1974 theatrical release of the movie Earthquake?",
+      "options": [
+        "Tremor speaker simulators",
+        "Seismaseats",
+        "Sensurround",
+        "Tremorsound"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Sensurround_speaker_diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "imageAttribution": "\"Sensurround speaker diagram\" by 4throck is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Where did the Turkish Airlines Flight 981 McDonnell Douglas DC-10 crash on On March 3, 1974?",
+      "options": [
+        "Close to Paris",
+        "Nearby Rome",
+        "Nearby London",
+        "Istanbul"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Sequana_Accorhotels.jpg",
+      "imageAttribution": "Maibp85 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In 1975 Archie Griffin became the first two-time Heisman Trophy Winner.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Not Ready For Primetime Players debuted on Saturday Night Live in 1975. Which of these was not part of the original cast?",
+      "options": [
+        "Garrett Morris",
+        "Jim Belushi",
+        "Jane Curtin",
+        "Chevy Chase"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Jim_Belushi_Unveils_Belushi_Performance_Hall_at_MAC_Motown_2015.jpg",
+      "imageAttribution": "\"Jim Belushi Unveils Belushi Performance Hall at MAC Motown 2015\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The vanishing hitchhiker is an urban legend about people who suddenly disappear after they have been offered a lift. What kind of person was the vanishing hitchhiker from 1975 who reportedly scared a number of people by vanishing from their vehicles close to the Austrian-German border?",
+      "options": [
+        "A nun",
+        "A teenager",
+        "A beautiful young lady",
+        "A farmer"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Nun_and_Family_in_front_of_50%27s_Chevrolet%2C_1950%27s.png",
+      "imageAttribution": "Kathy Vreeland / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "This 1975 television movie, starring James Earl Jones and Estelle Parsons, was based on the supposed abduction in 1961 of an inter racial couple living in New Hampshire.",
+      "options": [
+        "The UFO Incident",
+        "Alien Autopsy",
+        "X-Files",
+        "Abducted"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Haydon_article%2C_Aurora%2C_Texas%2C_UFO_incident%2C_1897.jpg",
+      "imageAttribution": "S. E. Haydon\n\n(Life time: fl. 1897) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What kind of shark is the scary man-eating monster in the 1975 horror movie Jaws directed by Steven Spielberg?",
+      "options": [
+        "Tiger shark",
+        "Great white shark",
+        "Whale shark",
+        "Grey shark"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7326/10346101216_f55a3fbd70_b.jpg",
+      "imageAttribution": "\"Great White Shark in South Africa\" by travelbagltd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who played the role of Tommy in the 1975 movie Tommy”?",
+      "options": [
+        "Eric Clapton",
+        "Elton John",
+        "Roger Daltrey",
+        "Keith Moon"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Roger_Daltrey_-_May_2016.jpg",
+      "imageAttribution": "Davidwbaker / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What did H. Taylor Howard invent in 1976?",
+      "options": [
+        "The QWERTYU keyboard",
+        "Windows XP",
+        "The cell phone",
+        "Satellite dish"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4055/4713341299_4b00e50499_b.jpg",
+      "imageAttribution": "\"satellite dishes\" by fennfoot is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Daddy Warbucks is a character in this popular musical that opened in April 21, 1977.",
+      "options": [
+        "Annie",
+        "Xanadu",
+        "Phantom of the Opera",
+        "Cats"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Annie_Besant%2C_LoC.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What event did the terrorists target in the 1977 movie Black Sunday?",
+      "options": [
+        "Super Bowl",
+        "Democratic Convention",
+        "Times Square Ball Drop",
+        "Macys Thanksgiving Parade"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7421/11856379103_171426386d_b.jpg",
+      "imageAttribution": "\"Super Bowl MetroCards\" by MTAPhotos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the cause of the Malaysia Airlines Flight 653 crash on 4 December 1977?",
+      "options": [
+        "Storm",
+        "All of these",
+        "Engine malfunction",
+        "Hijacking"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5131/5479081228_30d0e193a5_b.jpg",
+      "imageAttribution": "\"Newcastle craftivists hijacking valentines day\" by craftivist collective is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the reason for the Tenerife airplane disaster of March 27, 1977?",
+      "options": [
+        "The airplane crashed into a hospital",
+        "Two airplanes collided on the runway before takeoff",
+        "The airplane exploded in midair",
+        "Two airplanes collided in midair"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Birds_and_aircraft_on_Midway_Islands-_1959-63_investigations._-_DPLA_-_fdd4754f849e3208f29ffdd25267ee3f.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which video game console is credited with popularizing the use of game cartridges in 1977?",
+      "options": [
+        "ColecoVision",
+        "Atari 2600",
+        "NES/Famicom",
+        "Sega Master System"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2502/3988564792_92d18c07be_b.jpg",
+      "imageAttribution": "\"Atari 2600\" by moparx is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Great Britains first test tube baby was born in what year?",
+      "options": [
+        "1962",
+        "1980",
+        "1978",
+        "1975"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Name the 1978 thriller in which a Nazi death-camp doctor attempts to clone Adolf Hitler.",
+      "options": [
+        "Heaven Can Wait",
+        "The Boys from Brazil",
+        "Foul Play",
+        "Every Which Way But Loose"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/The_Boys_from_Brazil_1978_TV_advertisement.jpg",
+      "imageAttribution": "Unknown authorUnknown author, distributed by: 20th Century Fox / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This musical group debuted on Saturday Night Live in 1978 and released an album called Briefcase Full of Blues that same year.",
+      "options": [
+        "The Blues Brothers",
+        "Sunglasses and Briefcases",
+        "Dead Men Walking",
+        "The Killer Bees"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5458/9563672996_8361bd8395_b.jpg",
+      "imageAttribution": "\"St James's Park - July 2013 - Blues Brothers and Sisters\" by Gareth1953 All Right Now is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What record label was established in 1978 and included New Order, The Durutti Column and Happy Mondays in its stable?",
+      "options": [
+        "Fall records",
+        "Fire Records",
+        "Factory Records",
+        "Fiction records"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2810/9366105759_d17cb4d691_b.jpg",
+      "imageAttribution": "\"The former home of Factory Records\" by Gene Hunt is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In December of 1979 the World Health Organization announced the eradication of what infectious disease?",
+      "options": [
+        "Measles",
+        "Tuberculosis (TB)",
+        "Malaria",
+        "Small Pox"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Child_with_Smallpox_Bangladesh.jpg",
+      "imageAttribution": "Photo Credit:\nContent Providers(s): CDC/James Hicks / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This is the title of a 1979 James Bond film.",
+      "options": [
+        "Moonspinners",
+        "Moonshadow",
+        "Moonraker",
+        "Moondogs"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7317/9310651805_87fc1855f7_b.jpg",
+      "imageAttribution": "\"Lytham St Annes. The Moonraker...\" by ronsaunders47 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What year was rock singer Pink born?",
+      "options": [
+        "1983",
+        "1969",
+        "1979",
+        "1971"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "William Moggridge is commonly credited with the creation of the first true laptop computer, in this year.",
+      "options": [
+        "1979",
+        "1984",
+        "1963",
+        "1634"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Joe Barry Carroll was drafted by the Golden Gate Warriors in 1980. He was the first choice in that draft. Who did they give up to get him?",
+      "options": [
+        "Dennis Rodman and John Paxson",
+        "Robert Parrish and Kevin McHale",
+        "Charles Barkley and Tim McCormick",
+        "Michael Jordan"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Computing_resources_of_the_Division_of_Computer_Research_and_Technology_%28IA_computingresourc00nati%29.pdf",
+      "imageAttribution": "National Institutes of Health (U.S.). Division of Computer Research and Technology / Wikimedia Commons (Public domain)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

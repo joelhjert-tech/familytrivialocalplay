@@ -1,0 +1,702 @@
+{
+  "id": "otq-general-039",
+  "title": "General Knowledge — Pack 39",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "This US President was an instructor in classical languages. Being ambidextrous, he could simultaneously write in Greek with one hand and in Latin with the other.",
+      "options": [
+        "Garfield",
+        "Chester A. Arthur",
+        "Jefferson",
+        "Teddy Roosevelt"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/25/35651539_13e28b44da_b.jpg",
+      "imageAttribution": "\"Apple II House Garfield\" by itjournalist is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This US city is located at the confluence of the Mississippi River and the Ohio River.",
+      "options": [
+        "Cairo, Illinois",
+        "Pittsburgh, Pennsylvania",
+        "Chicago, Illinois",
+        "Memphis, Tennessee"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3001/2605621633_1689862207_b.jpg",
+      "imageAttribution": "\"Commercial Street Cairo Illinois Closed\" by hickory hardscrabble is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This US city, whose original name was Terminus, is the county seat of Fulton County.",
+      "options": [
+        "Atlanta",
+        "Omaha",
+        "Savannah",
+        "Orono"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3133/2833762556_438358b73e_b.jpg",
+      "imageAttribution": "\"Atlanta Skyline\" by k1ng is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This US states name means People of the south wind. The buffalo and the honeybee are just two of its symbols. It is located equidistant from the Pacific and the Atlantic Ocean. Susanna Salter (the first woman mayor in the US) was elected mayor of a city in this state.",
+      "options": [
+        "Wyoming",
+        "Nebraska",
+        "Utah",
+        "Kansas"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7134/7469668204_9880ef68c6_b.jpg",
+      "imageAttribution": "\"Andy F. Scott and the Anderson Special Race Car, Kansas City, Missouri 1915\" by crackdog is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This United States Army lieutenant general was in command of the American army at the beginning of the American Civil War. He developed the Union strategy popular as the Anaconda Plan, that would be used to defeat the Confederacy.",
+      "options": [
+        "U.S. Grant",
+        "Joseph Longstreet",
+        "Robert E. Lee",
+        "Winfield Scott"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/30/45726769_a4740dde9b_b.jpg",
+      "imageAttribution": "\"General Winfield Scott\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This United States Navy aircraft was used widely during the Second World War.",
+      "options": [
+        "B17 Flying Fortress",
+        "F-5 Tiger",
+        "P47 Thunderbolt",
+        "F4U Corsair"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2902/14112739150_67ab4bf673_b.jpg",
+      "imageAttribution": "\"F4U Corsair - Chino Airshow 2014\" by Airwolfhound is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This abstract strategy board game is the national game of Ghana. The board has two straight rows of six pits or cavities, called houses.",
+      "options": [
+        "Checkers",
+        "Backgammon",
+        "Oware",
+        "Chess"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4526/38641185732_3c16a72d53_b.jpg",
+      "imageAttribution": "\"Oware (Mancala)\" by places_lost is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This actor and director, who took the name Broncho Billy, is best-known as the first star of the Western film genre.",
+      "options": [
+        "Tim Holt",
+        "Max H. Aronson",
+        "Tom Mix",
+        "Charlie Chaplin"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "This actor played Murphy Brown’s son in the Murphy Brown sitcom.",
+      "options": [
+        "Scott Bryce",
+        "Haley Joel Osmont",
+        "Jake Gyllendall",
+        "Jay Thomas"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "This actor was a founding member of Lee Strasbergs Actors Studio. He became famous as District Attorney Adam Schiff, a part he played for ten seasons on a successful NBC drama series.",
+      "options": [
+        "Dennis Farina",
+        "Tom Bosley",
+        "Roy Thinnes",
+        "Steven Hill"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Steven_Hill_-_The_Downsides_of_the_Digital_Job_Market.jpg",
+      "imageAttribution": "\"Steven Hill - The Downsides of the Digital Job Market\" by Stifterverband is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "This actor, who plays Dr. Norman in What Lies Beneath, is also a licensed pilot of both planes and helicopters.",
+      "options": [
+        "John Travolta",
+        "Anthony LaPaglia",
+        "Ralph Finnes",
+        "Harrison Ford"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2857/33403346161_1766088649_b.jpg",
+      "imageAttribution": "\"Harrison Ford\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This actress, best known for playing Ilsa Lund in one of the most popular romantic dramas, defined a kiss as a lovely trick designed by nature to stop speech when words become superfluous.",
+      "options": [
+        "Greta Garbo",
+        "Elizabeth Taylor",
+        "Ingrid Bergman",
+        "Katherine Hepburn"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7452/10377488026_6270b9bc33_b.jpg",
+      "imageAttribution": "\"Ingrid Bergman.\" by Bernard Spragg is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "This aircraft is used widely by the Thunderbirds and Air Force Fighter Wings.",
+      "options": [
+        "F-16",
+        "F-14",
+        "F-15",
+        "F-18"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5228/5577280890_81a801a8c5_b.jpg",
+      "imageAttribution": "\"F-16 Aerial Refueling [Image 15 of 28]\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This amendment of the United States Constitution, which is part of the Bill of Rights, guards against unreasonable searches and seizures.",
+      "options": [
+        "Fourth Amendment",
+        "Fifth Amendment",
+        "Sixth Amendment",
+        "Third Amendment"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Amendment_4.jpg",
+      "imageAttribution": "1st United States Congress / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This ancient thinker, who was the first person to propose a heliocentric model of the Solar system,  considered that the Earth revolves around the Sun.",
+      "options": [
+        "Aristades",
+        "Hippachus",
+        "Heron",
+        "Aristarchus"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/872/26560950377_edd53bf488_b.jpg",
+      "imageAttribution": "\"The Moon's Aristarchus Plateau\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This annual plant, also called brinjal, is native to southern India and Sri Lanka.",
+      "options": [
+        "Eggplant",
+        "Tomato",
+        "Cucumber",
+        "Yam"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6/77078969_22c497ec60.jpg",
+      "imageAttribution": "\"Eggplant Fritters close-up - Molley\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This artistic and architectural movement, formed by Vladimir Tatlin, dismissed pure art in favor of art used as an instrument for social purposes.",
+      "options": [
+        "Production Art",
+        "Structural Art",
+        "Constructivism",
+        "Dadaism"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3892/14827417277_28a26daa75_b.jpg",
+      "imageAttribution": "\"000016-Background Constructivism Art-1\" by Don't Mess With Jim is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This astronaut claimed he was the first man to wet his pants on the moon.",
+      "options": [
+        "Buzz Aldrin",
+        "Gus Grissom",
+        "Neil Armstrong",
+        "Chuck Rollands"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4318/35214203144_0d80c437a2_b.jpg",
+      "imageAttribution": "\"Buzz Aldrin's Spare Apollo Meal\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This author of popular novels, who was a lecturer at Wellesley College, spoke fluent  English, Russian and French and made chess problems in his spare time.",
+      "options": [
+        "Brecht",
+        "Pasternak",
+        "Nabokov",
+        "Steinbeck"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1115/1426010816_afcfb4e5ca_b.jpg",
+      "imageAttribution": "\"Frozen Nabokov\" by pointnshoot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This author penned a novel centered around the mysterious Jay Gatsby who acquired an immense wealth in the hope of winning back his beloved, who married an old money millionaire, named Tom Buchanan.",
+      "options": [
+        "Ernest Hemingway",
+        "Scott Fitzgerald",
+        "Don DeLillo",
+        "William Faulkner"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3755/9394184153_e06298471e_b.jpg",
+      "imageAttribution": "\"F. Scott Fitzgerald House\" by Teemu008 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This author wrote a book in which the story is told from the view poin of the mulatto slave Cynara, born on the plantation Tata.  The book is a parody of  the novel Gone with the Wind.",
+      "options": [
+        "Maya Angelu",
+        "Toni Morrisson",
+        "Valerie Drew Pierce",
+        "Alice Randall"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2529/4016165166_608152d9fe_b.jpg",
+      "imageAttribution": "\"Alice Randall reading, Rebel Yell\" by rexhammock is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This award is the oldest and most prominent film award, given annually for Hindi films in India.",
+      "options": [
+        "The Mombay Gold Award",
+        "The Diamond Star Award",
+        "The Golden Lotus Award",
+        "The Filmfare Award"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Priyanka_Chopra_at_Filmfare_Awards_2013.jpg",
+      "imageAttribution": "Bollywood Hungama / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "This award-winning composer/arranger has written and arranged the themes for St. Elsewhere, Law and Order, NYPD Blue, Toma, The Rockford Files and several other great TV shows.",
+      "options": [
+        "Jack Vita",
+        "Danny Lux",
+        "Danny Elfman",
+        "Mike Post"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Mike_Post_%28cropped%29.jpg",
+      "imageAttribution": "\"Mike Post (cropped)\" by Pupkinvassily (talk) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This book, which bears the printed date 11th May 868, is known as the oldest-dated printed book.",
+      "options": [
+        "The Gutenburg Bible",
+        "The Diamond Sutra scroll",
+        "The first history of China",
+        "The Book of the Dead"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Diamond_Sutra_of_868_AD_-_The_Diamond_Sutra_%28868%29%2C_frontispiece_and_text_-_BL_Or._8210-P.2.jpg",
+      "imageAttribution": "\"Diamond Sutra of 868 AD - The Diamond Sutra (868), frontispiece and text - BL Or. 8210-P.2\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en. (CC0)"
+    },
+    {
+      "question": "This city in the United States claims to house the largest ball of twine which was built by millionaire J. C. Payne.",
+      "options": [
+        "Branson, MO",
+        "Lake Nebagamon, WI",
+        "Darwin, MN",
+        "Cawker City, KS"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3342/3182783436_cbc4021465_b.jpg",
+      "imageAttribution": "\"Positive Country: The Most Positive Shows in Town (Branson, MO)\" by Ethan Prater is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This city state, also called Ragusa, was first to recognize the independence of the newly formed United States of America.",
+      "options": [
+        "Vatican",
+        "Dubrovnik",
+        "Monaco",
+        "Malta"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2070/5782668011_c450455873_b.jpg",
+      "imageAttribution": "\"Wedding in Dubrovnik\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This city, known also as Anvil City, is situated  in Northwest Alaska.",
+      "options": [
+        "Stockton",
+        "Palmer",
+        "Barrow",
+        "Nome"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Lower_Egypt_Nomes_01.png",
+      "imageAttribution": "\"File:Lower Egypt Nomes 01.png\" by Jeff Dahl is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0. (BY-SA)"
+    },
+    {
+      "question": "This color is the national color of the Netherlands. In Canada and the United States it is associated with the field of engineering.",
+      "options": [
+        "Purple",
+        "Black",
+        "Blue",
+        "Orange"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7289/16578433411_ef413f1632_b.jpg",
+      "imageAttribution": "\"Orange tabby\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This comedienne, writer and actress, nicknamed Big S, is famous for performing her act as a caricature of a Jewish-American princess.",
+      "options": [
+        "Sarah Jessica Parker",
+        "Sarah Michelle Gellar",
+        "Sarah Paulson",
+        "Sarah Silverman"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8283/7588066284_e137986cf2_b.jpg",
+      "imageAttribution": "\"Sarah Silverman\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This composer hired cliquers to boo his sons early works at their premier. Eventually, the popularity of his sons works overcame the insults of the father and his stooges. Name the father.",
+      "options": [
+        "Johann  Strauss",
+        "Johannes Brahms",
+        "Johan Sebastian Bach",
+        "Franz Lizst"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3684/9076677104_e54e86484e_b.jpg",
+      "imageAttribution": "\"Austria-00024 - Johann Strauss II Up Close\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This concept was popularized in Dostoevskys Notes from the Underground, Pushkins Eugene Onegin and in many of the works of Turgenev.",
+      "options": [
+        "The Super-Tribe",
+        "The Superfluous Man",
+        "The Total Man",
+        "The Super Race"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4121/4817249627_1c94ed5fb4_b.jpg",
+      "imageAttribution": "\"Henri Matisse - Dance [1910]\" by Gandalf's Gallery is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This country has the highest income tax rate.",
+      "options": [
+        "Norway",
+        "Denmark",
+        "Sweden",
+        "The US"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48006383881_51a30cbe17_b.jpg",
+      "imageAttribution": "\"Denmark\" by Astro_Alex is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This country has the largest number of gum producers, with over 60 gum factories.",
+      "options": [
+        "China",
+        "USA",
+        "Turkey",
+        "Russia"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2924/14253434103_abe3a44f8d_b.jpg",
+      "imageAttribution": "\"What's in My Bag? Two weeks in Turkey\" by brewbooks is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This country is a founding member of the European Union and the United Nations and one of the five permanent members of the United Nations Security Council. It is visited by over 75 millions tourists annually.",
+      "options": [
+        "Germany",
+        "France",
+        "Spain",
+        "England"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4855/45813049321_c56f3c6661_b.jpg",
+      "imageAttribution": "\"President Trump and First Lady Melania Trump's Visit to France\" by The White House is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This country is not a federal republic.",
+      "options": [
+        "Laos",
+        "Austria",
+        "Ethiopia",
+        "Pakistan"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Karst_peaks_and_green_paddy_fields_under_a_stormy_sky%2C_South_view_from_Mount_Nam_Xay%2C_Vang_Vieng%2C_Laos.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This country is the leader in beer consumption (per capita).",
+      "options": [
+        "USA",
+        "Czech Republic",
+        "Austria",
+        "Germany"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/735/32976497366_f83096212c_b.jpg",
+      "imageAttribution": "\"Czech-03624 - Czech Republic Flag\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This country music singer known for his songs about family and religion, had his most success with song writing.  Writing songs such as Forever and Ever Amen by Randy Travis, When You Say Nothing At All by Keith Whitley and Love Can Build a Bridge by the Judds.  Who is this singer/songwriter?",
+      "options": [
+        "Paul Overstreet",
+        "Mark Chestnutt",
+        "Alan Jackson",
+        "George Strait"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1524/23686982023_51dcd8de00_b.jpg",
+      "imageAttribution": "\"20160108-OSEC-AO-0035\" by USDAgov is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This country, whose capital city is Tegucigalpa, uses the lempira as its currency.",
+      "options": [
+        "El Salvador",
+        "Bolivia",
+        "Nicaragua",
+        "Honduras"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Flag_of_Honduras_%282022%E2%80%932026%29.svg",
+      "imageAttribution": "COAmaker17 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This day in April is celebrated as Earth Day in many countries.",
+      "options": [
+        "31",
+        "22",
+        "12",
+        "2"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "This device, named Missing Link,  was invented by twin sisters Kelli and Vanessa Dunn.",
+      "options": [
+        "The remote control locator",
+        "The bookshelf speakers",
+        "The 56K modem",
+        "The microphone"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Otari_MTR-90_Remote_%26_Locator.jpg",
+      "imageAttribution": "lorelei from san francisco, usa / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "This drink contains caffeine.",
+      "options": [
+        "Mineral water",
+        "Orange juice",
+        "Coffee",
+        "Beer"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7246/7760020848_fdd11c7cd2_b.jpg",
+      "imageAttribution": "\"Coffee\" by sk8geek is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This drink was invented for a party given by Winston Churchills mother.",
+      "options": [
+        "The Gibson",
+        "The Sidecar",
+        "The Manhattan",
+        "The Sloe Gin Fizz"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Lower_Manhattan_from_Jersey_City_September_2020_panorama.jpg",
+      "imageAttribution": "King of Hearts / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This duo was formed by Roland Orzabel and Curt Smith in the early 1980s. Their songs Shout and Everybody Wants to Rule the World both hit #1on the US Pop Charts.",
+      "options": [
+        "Tears for Fears",
+        "Dire Straits",
+        "Graduate",
+        "Air Supply"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Tears_for_Fears_2008.jpg",
+      "imageAttribution": "KWa / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This enormous mythical white bird, which appears in 8th-century Middle-Eastern books, is said to be able to lift and eat even elephants.",
+      "options": [
+        "Medusa",
+        "Lordi",
+        "Roc",
+        "Phoenix"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Taiwan_ROC_political_division_map_Miaoli_County.svg",
+      "imageAttribution": "\"Taiwan ROC political division map Miaoli County\" by Luuva is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This entity has been haunting the same area for over 260 years. In this period it has been witnessed 2,000 times. One of the famous eye witnesses - former Spanish King Joseph Bonaparte - saw this flying creature while out hunting. One popular theory is that the creature is the very essence of evil, embodied. What is the name of this creature?",
+      "options": [
+        "Jersey Devil",
+        "Owlman",
+        "Mothman",
+        "Chupacabra"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/108/285367520_66a327c30e_b.jpg",
+      "imageAttribution": "\"The Jersey Devil\" by Sister72 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This famous American writer wrote all of the novel Cannery Row in pencil. He claimed to have used 60 pencils a day for his writings.",
+      "options": [
+        "John Steinbeck",
+        "Henry David Thoreau",
+        "Ernest Hemingway",
+        "Nathaniel Hawthorne"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2418/2565417359_b404581539_b.jpg",
+      "imageAttribution": "\"John Steinbeck on Writing...\" by Jill Clardy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This famous general is considered to be one of the most gifted tactical commanders in United States history. He excelled at the First Battle of Bull Run (where he received his famous nickname), Antietam, and Fredericksburg. Who is he?",
+      "options": [
+        "Robert E Lee",
+        "Ulysses S. Grant",
+        "Tommy Richardson",
+        "Thomas Jonathon Jackson"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "This famous head American football coach at Florida A  M College, used to say: I like my boys to be agile, mobile, and hostile.",
+      "options": [
+        "Joe Paterno",
+        "Knute Rockne",
+        "Jake Gaither",
+        "Peal Bear Bryant"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Jake_Gaither_portrait.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This famous pilot made the first solo flight from Hawaii to the mainland of the USA.",
+      "options": [
+        "Amelia Earhart",
+        "Howard Hughes",
+        "Tex  Johnston",
+        "Charles Lindbergh"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra%2C_small.jpg",
+      "imageAttribution": "Underwood &amp; Underwood (active 1880 – c. 1950)[1] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This famous song was written about a love letter to a girl named Wendy. The writer loves her, but just has to get out of town.  What is the name of the song?",
+      "options": [
+        "Born to Run",
+        "The Letter",
+        "Love on the Rocks",
+        "The Streets of This Town"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/649/23639506091_8afbb8677a_b.jpg",
+      "imageAttribution": "\"Born to run\" by mripp is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

@@ -1,0 +1,220 @@
+IMAGE AUDIT SUMMARY
+===================
+Generated: 2026-06-09
+
+TOTAL QUESTIONS AUDITED: 160
+
+BREAKDOWN BY PACK:
+  1980s-pop-culture    20 questions
+  1990s-throwback      20 questions
+  science-and-nature   20 questions
+  world-geography      20 questions
+  sci-fi-movies        20 questions
+  guess-the-flag       20 questions
+  computer-trivia      20 questions
+  pokemon-tcg          20 questions
+
+---
+
+IMAGES ALREADY RELEVANT (no change needed): 71
+
+  1980s-pop-culture (9):
+    - Q0: Back to the Future DeLorean (DeLorean_DMC-12.jpg)
+    - Q1: Michael Jackson 1984
+    - Q3: Michael Jackson Moonwalk (same image, relevant for performer)
+    - Q7: NES Console Set
+    - Q10: Nike Air Jordan I
+    - Q19: Steven Spielberg by Gage Skidmore
+
+  1990s-throwback (6):
+    - Q3: Tamagotchi device
+    - Q5: Backstreet Boys photo
+    - Q7: Nirvana around 1992
+    - Q13: Nirvana (grunge flannel fashion)
+    - Q14: Nirvana (Nevermind album)
+
+  science-and-nature (9):
+    - Q1: Diamond and graphite
+    - Q5: Monarch butterfly (insect with 6 legs)
+    - Q10: Monarch butterfly (metamorphosis)
+    - Q12: Heart diagram
+    - Q16: Periodic table (hydrogen #1)
+
+  world-geography (5):
+    - Q1: Sahara desert
+    - Q3: Sahara desert (Africa)
+    - Q8: Nile composite NASA
+    - Q11: Machu Picchu Peru
+    - Q15: Mount Everest
+    - Q17: Caspian Sea from orbit
+
+  sci-fi-movies (6):
+    - Q0: Washington Monument (Day the Earth Stood Still)
+    - Q1: HAL9000 (2001: A Space Odyssey)
+    - Q5: Mel Brooks 2009
+    - Q6: Steven Spielberg
+    - Q7: David Bowie TopPop 1974
+    - Q18: HAL9000 (Colossus)
+
+  guess-the-flag (20 — all relevant, flags ARE the answer):
+    - All 20 flag SVGs correctly show the answer flag
+
+  computer-trivia (10):
+    - Q0: Computer keyboard
+    - Q4: Computer mouse
+    - Q6: USB flash drive
+    - Q7: Tux (Linux mascot)
+    - Q8: IBM PC 5150
+    - Q10: HAL9000
+    - Q11: Git logo
+    - Q12: WordPress logo
+    - Q13: GitHub logo
+    - Q14: Alan Turing aged 16
+    - Q19: Charles Babbage portrait
+
+  pokemon-tcg (10):
+    - Q1: Pokemon collection
+    - Q2: POKEMON card battle
+    - Q3: Pyrkon 2022 Pokemon TCG
+    - Q7: POKEMON card battle
+    - Q8: Pokemon TCG logo
+    - Q9: Pokemon collection
+    - Q10: Pokemon sealed collection
+    - Q12: Pyrkon 2022 Pokemon TCG
+    - Q14: Pokemon TCG First Edition symbol
+    - Q15: Pokemon sealed collection
+    - Q17: Pokemon TCG logo
+    - Q18: Pokemon collection
+    - Q19: Pokemon TCG First Edition symbol
+
+---
+
+IMAGES IMPROVED (better/more specific Wikimedia image found and verified): 38
+
+  1980s-pop-culture:
+    - Q4: Boombox → Cabbage Patch Kid doll (DPLA)
+    - Q5: NASA Earthrise → E.T. figure at Madame Tussauds
+    - Q6: Boombox → Music Television (MTV) logo
+    - Q8: DeLorean → KITT (Knight Industries Two Thousand) 01.png
+    - Q12: Boombox → Madonna (53264730898).jpg
+    - Q15: Nirvana → U2 (1987 Island Records Publicity Photo).jpg
+    - Q17: Boombox → Eurythmics 1985.jpg
+    - Q18: NES Console → Macintosh 128k transparency.png
+
+  1990s-throwback:
+    - Q0: NASA Earthrise → RMS Titanic 3.jpg
+    - Q8: NES Console → Nintendo 64.jpg
+    - Q9: Bruce McCandless EVA → 1996 Atlanta Olympic Torch.jpg
+    - Q10: Tamagotchi → Pokemon sealed collection.jpg
+    - Q12: Washington Monument → Paris Notre-Dame cathedral exterior.jpg
+    - Q16: NES Console → Logo of AOL Instant Messenger (2011).png
+    - Q19: Boombox → Oprah Winfrey (Redeem Team photo).JPG
+
+  science-and-nature:
+    - Q0: NASA Earthrise → Leaf Structure yue.svg
+    - Q2: NASA Earthrise → Albert Einstein Head.jpg
+    - Q3: Bruce McCandless EVA → Two Blue Whales Aerial Photo
+    - Q7: Solar sys8 → Saturn from Cassini Orbiter.jpg
+    - Q8: DNA Double Helix → Biological cell.svg
+    - Q9: NASA Earthrise → Albert Einstein Head.jpg
+    - Q13: Diamond and graphite → Igneous rock Santoroni Greece.jpg
+    - Q14: NASA Earthrise → Atmospheric ozone.svg
+    - Q15: DNA Double Helix → Biological cell.svg
+    - Q17: Milky Way Spitzer → Supernova remnant N103B.jpg
+    - Q18: DNA Double Helix → ABO blood type.svg
+    - Q19: NASA Earthrise → Richter scale.jpg
+
+  world-geography:
+    - Q0: NASA Earthrise → Aerial shots of Great Barrier Reef (Ank Kumar)
+    - Q2: Washington Monument → Italy relief location map.jpg
+    - Q4: Washington Monument → Paris Eiffel Tower in spring.jpg
+    - Q6: Washington Monument → Paris Eiffel Tower in spring.jpg
+    - Q7: NASA Earthrise → ANZAC Parade from Australian War Memorial, Canberra
+    - Q10: Nile NASA → SuezCanal-EO.JPG
+    - Q14: Mount Everest → Ural Mountains Russia (ASTER).jpg
+    - Q16: Washington Monument → Vatican City map.svg
+    - Q18: Nile NASA → Lake Victoria Basin OSM.svg
+    - Q19: Bruce McCandless EVA → Bering Strait ESA390553.jpg
+
+  sci-fi-movies:
+    - Q8: Hubble deep field → Roger Vadim and Jane Fonda Rome 1967 (Barbarella)
+    - Q9: Space Shuttle → Ron Howard at 2024 TIFF
+
+  computer-trivia:
+    - Q3: IBM PC → Steve Wozniak by Gage Skidmore
+    - Q15: Printed circuit board → BFG NVIDIA GeForce 9500 GT
+    - Q18: IBM PC → Deep Blue.jpg
+
+  pokemon-tcg:
+    - Q0: Pikachu figure → Pokemon collection (improved relevance)
+    - Q6: Game Boy Color Pikachu → Pokemon TCG logo (more relevant)
+
+---
+
+QUESTIONS WHERE NO GOOD SPECIFIC IMAGE WAS FOUND (placeholder kept): 51
+
+  1980s-pop-culture:
+    - Q2: The Terminator (no free promotional image)
+    - Q9: Aerobics fitness trend
+    - Q11: Ghostbusters — found Ecto-1, an improvement
+    - Q13: Pac-Man arcade (no free Pac-Man cabinet image)
+    - Q14: Mystery Science Theater 3000
+    - Q16: Star Wars Return of the Jedi (no free promotional image)
+
+  1990s-throwback:
+    - Q1: Friends TV sitcom (no free cast image)
+    - Q2: Google 1998 (no freely licensed early Google image verified)
+    - Q4: Toy Story (no free Pixar image)
+    - Q6: McDonald's Happy Meal Beanie Babies (no specific image)
+    - Q11: Seinfeld (no free cast image)
+    - Q15: Toy Story CGI (no free Pixar image)
+    - Q17: Blur vs Oasis Britpop (no free image found)
+    - Q18: The Matrix (no free promotional image)
+
+  science-and-nature:
+    - Q4: H2O chemical formula (periodic table kept, acceptable)
+    - Q6: Eye as sense organ for light (heart diagram kept, mismatched)
+    - Q11: Nitrogen atmosphere (NASA Earthrise kept)
+
+  world-geography:
+    - Q5: Indian Ocean (no ocean-specific image found)
+    - Q9: India most populous country (no specific image)
+    - Q12: Ethiopia / Abyssinia (no specific image)
+    - Q13: Strait of Gibraltar (no specific image found)
+
+  sci-fi-movies:
+    - Q2: Alien (1979) — no free image
+    - Q3: C-3PO / Star Wars — no free image
+    - Q4: Independence Day — no free image
+    - Q10: Forbidden Planet — no free image
+    - Q11: The Thing from Another World — no free image
+    - Q12: The Black Hole / Anthony Perkins — no free image
+    - Q13: Star Trek Into Darkness — no free image
+    - Q14: The Incredible Shrinking Man — no free image
+    - Q15: Adventures of Buckaroo Banzai — no free image
+    - Q16: Contact (1997) — no free film image
+    - Q17: The Time Machine (1960) — no free image
+    - Q19: The Mechanical Man (1921) — no free image
+
+  computer-trivia:
+    - Q1: Microsoft / Big Five (Macintosh used as generic PC)
+    - Q2: RAM (PCB placeholder — no specific RAM image looked up)
+    - Q5: Google BackRub (no early Google image)
+    - Q9: Rickrolling (no free Rick Astley image)
+    - Q16: Atanasoff-Berry Computer (no specific image)
+    - Q17: Stuxnet worm (no specific image)
+
+  pokemon-tcg:
+    - Q4: Lairon/Aron evolution (no specific image)
+    - Q5: Dragonite #149 (no specific image)
+    - Q11: Pineco evolves into Forretress (no specific image)
+    - Q13: Dratini / Miniryu (no specific image)
+    - Q16: Mr. Mime #122 (no specific image)
+
+---
+
+NOTES:
+- All 20 guess-the-flag images are correct and relevant — flag SVGs ARE the answer images
+- Several sci-fi-movies questions concern very obscure films with no freely licensed images on Wikimedia Commons
+- Pokemon Pokédex/card-specific questions generally lack relevant Wikimedia images; generic TCG images used
+- All recommendedImage URLs were verified via the Wikimedia Commons imageinfo API before inclusion

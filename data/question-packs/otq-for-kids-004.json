@@ -1,0 +1,620 @@
+{
+  "id": "otq-for-kids-004",
+  "title": "For Kids — Pack 4",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Kids",
+  "questions": [
+    {
+      "question": "Harry destroyed two Horcruxes in Harry Potter and the Half-Blood Prince.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Has Chase had a crush on Zoey on the sitcom Zoey 101?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Has Quinn dated Marc on the show Zoey 101?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Has Ron ever been dead?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Hermiones cats name is Crookshanks.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Hermoine broke her wrist when she fell off a broom.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "How did Blackstar from the animated series of the same name get stranded in the alien world?",
+      "options": [
+        "After an impact with an asteroid",
+        "Because of his co-pilots incompetence",
+        "After a time rift",
+        "After falling in a black hole"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4353/36568936450_f919cbf764_b.jpg",
+      "imageAttribution": "\"Hubble's Megamaser Galaxy\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How did Riddles Magical Diary go into Ginnys hand in the book Harry Potter and the Chamber of Secrets?",
+      "options": [
+        "She saw it lying on the floor and took it.",
+        "She found it in her trunk.",
+        "Lucius Malfoy put it in Ginnys cauldron.",
+        "She found it in the girls bathroom at Hogwarts"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How did Sirius Black escape from Azkaban, the wizard prison in the third book of the Harry Poter series?",
+      "options": [
+        "None of these",
+        "He was able to contact his cousin Bellatrix who helped him escape from Azkaban.",
+        "He transformed into a dog.",
+        "He was able to control one of the dementors."
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4049/4440462150_cff580036b_b.jpg",
+      "imageAttribution": "\"U.S. Army Africa commander visits South Africa March 2010\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How does Harry Potter go to Hogsmede in the third book of the series?",
+      "options": [
+        "He uses the marauders invisible cloak.",
+        "None of these",
+        "He uses only the marauders map.",
+        "He uses the marauders map and his invisibility cloak."
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7130/7415393618_5e7d0e5c3c_b.jpg",
+      "imageAttribution": "\"The Making of Harry Potter 29-05-2012\" by Karen Roe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How does Malfoy join the Slytherin quidditch team?",
+      "options": [
+        "He was the only candidate.",
+        "He was actually good enough.",
+        "His father bought brooms for the whole team",
+        "He shot a man in Reno just to watch him die."
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How does Peter get to London in the book Peter and the Shadow Thieves?",
+      "options": [
+        "He takes a taxi.",
+        "He goes by boat.",
+        "He flies.",
+        "He swims."
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6084/6080029367_676433e35c_b.jpg",
+      "imageAttribution": "\"DGJ_3827 - Clark's Harbour - Home of the Cape Island Boat.\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How does the nightingale from Oscar Wildes story The Nightingale and the Rose find a red rose for the poor student?",
+      "options": [
+        "It steals one",
+        "It paints a white rose with its blood",
+        "It travels trough many countries and dies from exhaustion",
+        "It prays to God and He sends one"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How is Sirius related to Harry Potter?",
+      "options": [
+        "He is Harrys Godfather.",
+        "He is Harrys uncle.",
+        "He is Harrys cousin.",
+        "He is Harrys half-brother."
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/The_adventures_of_Harry_Revel_%28IA_adventuresofharr00quilrich%29.pdf",
+      "imageAttribution": "Quiller-Couch, Arthur Thomas, Sir, 1863-1944 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How is the wizarding worlds newspaper, The Daily Prophet, delivered each morning in the Harry Potter novels?",
+      "options": [
+        "Workers of the Postal Union 151",
+        "Owl post",
+        "United Parcel Service",
+        "Postal carriage"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4153/5030585254_f03d3ac0ff_b.jpg",
+      "imageAttribution": "\"Owl Post - Wizarding World of Harry Potter - Universal Studios - Islands of Adventure\" by hyku is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How many Horcruxes did Tom Riddle make?",
+      "options": [
+        "10",
+        "7",
+        "2",
+        "5"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many O.W.L.s did Hermione Granger get in the Harry Potter books?",
+      "options": [
+        "15",
+        "9",
+        "10",
+        "8"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many books are in the Harry Potter series?",
+      "options": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many books are there in the L. M. Montgomery Anne series?",
+      "options": [
+        "5",
+        "8",
+        "3",
+        "10"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many champions names came out of the fictional Goblet of Fire?",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many dementors attacked Harry and Hermione in the end of Book 3 of the Harry Potter series?",
+      "options": [
+        "55",
+        "45",
+        "40",
+        "50"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many episodes of the animated series Blackstar ran on American television?",
+      "options": [
+        "16",
+        "13",
+        "20",
+        "10"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many floors are in the fictional Hogwarts school?(excluding the dungeons)",
+      "options": [
+        "9",
+        "8",
+        "6",
+        "7"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many inches are there in a foot?",
+      "options": [
+        "12",
+        "6",
+        "18",
+        "10"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many people are in the fictional student organisation known as Dumbledores Army?",
+      "options": [
+        "25",
+        "26",
+        "29",
+        "28"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many people died at the fictional battle of Hogwarts?",
+      "options": [
+        "51",
+        "53",
+        "54",
+        "55"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many people died in the book Harry Potter and the Sorcerers Stone?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many people died in the fictional Battle of Hogwarts?",
+      "options": [
+        "54",
+        "50",
+        "52",
+        "53"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many people were selected for the Triwizard Tournament in Harry Potter and the Goblet of Fire?",
+      "options": [
+        "5",
+        "1",
+        "4",
+        "3"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many people where at the dinner table before Professor Trelawney joined them?",
+      "options": [
+        "None of these is correct",
+        "9",
+        "13",
+        "12"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many points is a touchdown worth in American football?",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many siblings does Ron Weasley have?",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "6"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many siblings does Ron have?",
+      "options": [
+        "6",
+        "8",
+        "3",
+        "none"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many tokens do you need to access the Wish Machine in Webkinz World?",
+      "options": [
+        "2",
+        "5",
+        "15",
+        "10"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How much is 1 + 1?",
+      "options": [
+        "2",
+        "11",
+        "4",
+        "3"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How much is 765 divided by 10?",
+      "options": [
+        "74.5",
+        "76.5",
+        "76",
+        "75"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "How old was Charlotte, the protagonist of The True Confessions of Charlotte Doyle, when she took the trip from England to her home on Rhode Island?",
+      "options": [
+        "13",
+        "55",
+        "22",
+        "7"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "If Anthony had 8 apples, 2 oranges and 3 pears, how many pieces of fruit does Anthony have altogether?",
+      "options": [
+        "14",
+        "13",
+        "12",
+        "11"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "If Donna bought 5 blowpop lollipops from the candy store and gave her friend 2 of them, how many blowpops would Donna then have?",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "If I have ten apples and I give them all to another person, how many do I have left?",
+      "options": [
+        "9",
+        "0",
+        "10",
+        "7"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "If Jane had $3.00 and went to the store and bought a yo yo for $1.00, how much would Jane have left?",
+      "options": [
+        "$2.25",
+        "$1.50",
+        "$1.00",
+        "$2.00"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jane_Addams_-_Bain_News_Service.jpg",
+      "imageAttribution": "Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "If Joe had $900 dollars in life savings and he bought a refrigerator for $600 dollars, how much money would he have left?",
+      "options": [
+        "$200",
+        "$350",
+        "$300",
+        "$400"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1010/838605088_19a35ee592_b.jpg",
+      "imageAttribution": "\"Sen. Joe Biden attends a Creston house party\" by IowaPolitics.com is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "If Lindsay had $20.00 and bought 3 tickets to the Mets game, how much money would Lindsay have left if each ticket cost 5 dollars?",
+      "options": [
+        "5 dollars",
+        "10 dollars",
+        "8 dollars",
+        "15 dollars"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Davenport_Lindsay.jpg",
+      "imageAttribution": "Donna &amp; Keith / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "If T.J. went to the circus with 10 dollars and bought some fruit snacks for 3 dollars, how much money would T. J. then have left over?",
+      "options": [
+        "8 dollars",
+        "3 dollars",
+        "7 dollars",
+        "5 dollars"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Confederate_100_Dollars.jpg",
+      "imageAttribution": "Confederate States of America. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "If one of Voldemorts Horcruxes is destroyed, will he know?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "If you add 3 to 5, what would be the result?",
+      "options": [
+        "6",
+        "8",
+        "5",
+        "7"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "If you put 1 gram of steel on one scale and 1 gram of feathers on another one, which one would weigh more?",
+      "options": [
+        "The steel",
+        "The feathers",
+        "None of these",
+        "They would be equal"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/32775975717_28d1901fe7.jpg",
+      "imageAttribution": "\"I’ve seen the Mozzer seven times, in five different cities and two different countries. I hope to one day see him in Mexico City or Manchester (either would be equally glorious). Was most definitely in top form tonight! • • • #igerstoronto #morrissey #moz\" by JasonParis is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "If your dog is licking him/herself, he/she is actually doing this.",
+      "options": [
+        "Scratching him/herself",
+        "Trying to get attention",
+        "Playing around",
+        "Taking a bath"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3275/2936660201_486fca80e4_b.jpg",
+      "imageAttribution": "\"Just another way to take a bath @ Saigon\" by ePi.Longo is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In A Series of Unfortunate Events, Klaus was the best inventor out of all the Baudelaires.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In A Series of Unfortunate Events, what type of game did Fionas brother invent?",
+      "options": [
+        "Ball game",
+        "Card game",
+        "Board game",
+        "Word game"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2764/4182561961_f51b379259_b.jpg",
+      "imageAttribution": "\"All Star Comics Playing Card Game (1934) -\" by andertoons is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "For Kids",
+  "theme": "For Kids"
+}

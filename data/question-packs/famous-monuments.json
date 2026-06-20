@@ -1,0 +1,122 @@
+{
+  "id": "famous-monuments",
+  "title": "Famous Monuments",
+  "description": "Guess the famous monument or building from the image.",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "Which famous monument is shown?",
+      "options": [
+        "Eiffel Tower",
+        "Big Ben",
+        "Leaning Tower of Pisa",
+        "Burj Khalifa"
+      ],
+      "correctIndex": 0,
+      "category": "Monuments",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/monuments/eiffel-tower.svg"
+    },
+    {
+      "question": "Which famous clock tower is shown?",
+      "options": [
+        "CN Tower",
+        "Big Ben",
+        "Space Needle",
+        "Tokyo Tower"
+      ],
+      "correctIndex": 1,
+      "category": "Monuments",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/monuments/big-ben.svg"
+    },
+    {
+      "question": "Which famous Indian landmark is shown?",
+      "options": [
+        "Hawa Mahal",
+        "Lotus Temple",
+        "Taj Mahal",
+        "Red Fort"
+      ],
+      "correctIndex": 2,
+      "category": "Monuments",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/monuments/taj-mahal.svg"
+    },
+    {
+      "question": "Which ancient amphitheater is shown?",
+      "options": [
+        "Colosseum",
+        "Parthenon",
+        "Pantheon",
+        "Roman Forum"
+      ],
+      "correctIndex": 0,
+      "category": "Monuments",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "/assets/questions/monuments/colosseum.svg"
+    },
+    {
+      "question": "Which monument in New York Harbor is shown?",
+      "options": [
+        "Christ the Redeemer",
+        "Statue of Liberty",
+        "The Thinker",
+        "Nelson's Column"
+      ],
+      "correctIndex": 1,
+      "category": "Monuments",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/monuments/statue-of-liberty.svg"
+    },
+    {
+      "question": "Which ancient wonder area is shown?",
+      "options": [
+        "Machu Picchu",
+        "Petra",
+        "Pyramids of Giza",
+        "Stonehenge"
+      ],
+      "correctIndex": 2,
+      "category": "Monuments",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": "/assets/questions/monuments/pyramids.svg"
+    },
+    {
+      "question": "Which Sydney landmark is shown?",
+      "options": [
+        "Sydney Opera House",
+        "Royal Albert Hall",
+        "The Shard",
+        "Louvre Pyramid"
+      ],
+      "correctIndex": 0,
+      "category": "Monuments",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "/assets/questions/monuments/sydney-opera-house.svg"
+    },
+    {
+      "question": "Which famous Dubai skyscraper is shown?",
+      "options": [
+        "Shanghai Tower",
+        "Burj Khalifa",
+        "Petronas Towers",
+        "Willis Tower"
+      ],
+      "correctIndex": 1,
+      "category": "Monuments",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "/assets/questions/monuments/burj-khalifa.svg"
+    }
+  ],
+  "subcategory": "Landmarks",
+  "theme": "Famous Monuments"
+}

@@ -1,0 +1,616 @@
+{
+  "id": "otq-brain-teasers-004",
+  "title": "Brain Teasers — Pack 4",
+  "description": "47 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Try thinking out a random 3-digit number and writing it twice on a piece of paper, forming a 6-digit number (for example the number is  123, than you will have to put down 123123 on the paper). Now divide this 6-digit number by 7. There will be no remainder, I guarantee. Now divide the result by 11. No remainder again, I guarantee. Now divide the new result by 13.  What happened?",
+      "options": [
+        "The result is your original number",
+        "The result is zero",
+        "There is remainder",
+        "The result is twice your original number"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/156/392175812_0ca9d908a8_b.jpg",
+      "imageAttribution": "\"No Known Restrictions: Gaza Cemetery from Matson Collection, 1917 or 1918 (LOC)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Two children were on their way to school, when they began to question what day of the week it was. They were so confused in their reckoning that one of them gave the following riddle to help sort the matter out: When the day after tomorrow is yesterday, then today will be as far from Sunday as that day was which was today when the day before yesterday was tomorrow! On which day of the week were the children heading to school?",
+      "options": [
+        "Monday",
+        "Sunday",
+        "Friday",
+        "Saturday"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3808/9765554042_e6f2aa9b33_b.jpg",
+      "imageAttribution": "\"258/365 Sunday Morning Dog Walk\" by ruthlesscrab is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Two days ago my son was three years old and next year he will be 6.  This could be a correct statement.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 15
+    },
+    {
+      "question": "Two dice are randomly thrown. What is the possibility that the number, formed by the two digits that come form the dice, is a prime?",
+      "options": [
+        "5:12",
+        "5:18",
+        "19:36",
+        "35:36"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4038/4548610892_1b8c629494_b.jpg",
+      "imageAttribution": "\"What I got to do to make you love me?\" by VanessaO is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Two doctors and two mothers went to an ice cream shop. Each one of them ordered different flavors. The waiter then gave them one chocolate, one vanilla, and one strawberry and everybody on the table had an ice cream. Is this possible?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "Two men were playing for title of  championship of the world for the checkers tournament. They each played five games and they each won three. There were no ties, is this possible?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "Two men were walking towards a river. There was a boat on one of the riverbanks. However, this boat could carry only one man at a time.  Nevertheless, both men managed to cross the river with the boat.  This is possible.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 15
+    },
+    {
+      "question": "Two people get to a river and find a boat capable of accommodating only one person. Using this boat, both of them manage to cross the river. If they crossed without any of the them swiming the river which of the following is true?",
+      "options": [
+        "The river was wider than longer.",
+        "This is impossible.",
+        "They were on different banks of the river.",
+        "There was a bridge on the river."
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3076/2872614368_a1e3ee8d1d_b.jpg",
+      "imageAttribution": "\"Bricks and Windows\" by desertdutchman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "We know very little about the life of the mathematician Diophantus (called the father of algebra) except that he lived around the year 250 B.C. Due to one admirer of his, who described his life by the means of an algebraic riddle, we can at least determine his age at death: Diophantuss youth lasted 1/6 of his life. He had his first beard in the next 1/12 of his life. At the end of the following 1/7 of his life Diophantus got married. Five years from then his son was born. His son lived exactly 1/2 of Diophantuss life. Diophantus died 4 years after the death of his son. How long did Diophantus live?",
+      "options": [
+        "96 years",
+        "84 years",
+        "72 years",
+        "90 years"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Diophantus_sattelite_craters_map.jpg",
+      "imageAttribution": "\"Diophantus sattelite craters map\" by Андрей Щербаков is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Well, I got caught in noon rush hour.  As luck would have it, I saw yet another vanity plate.  This one told me that the driver at least checks in his / her rear view mirror.  What plate did I see?",
+      "options": [
+        "OIUC2",
+        "OIC3",
+        "RU2",
+        "OICU2"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "Were X-rays at one time proposed to be called Röntgen rays?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "What X-word means a colourless, flammable liquid ingredient used to make synthetic resins, dyes and insecticides?",
+      "options": [
+        "Xylose",
+        "Xylem",
+        "Xylene",
+        "Xenon"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Oxidation_p_xylene.svg",
+      "imageAttribution": "\"Oxidation p xylene\" by Simon.KR is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What creature is responsible for the most human deaths?",
+      "options": [
+        "The brown recluse spider",
+        "The hippo",
+        "The great white shark",
+        "The mosquito"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/160/356043378_8115572570_b.jpg",
+      "imageAttribution": "\"Mosquito\" by edans is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What family of animals has species called Oryx, Duiker, Dik-dik and Impala?",
+      "options": [
+        "Llamas",
+        "Antelope",
+        "Deer",
+        "Buffalo"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49401065163_365f04ee0d_b.jpg",
+      "imageAttribution": "\"White-tailed antelope squirrel\" by Monkeystyle3000 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What food can be Chinese, Jerusalem and Globe?",
+      "options": [
+        "Curry",
+        "Cracker",
+        "Artichoke",
+        "Pork"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3531/3256645465_b52073abdd_b.jpg",
+      "imageAttribution": "\"Hunting in the artichokes\" by rebeccakoconnor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is heavier a pound of bricks or a pound of feathers?",
+      "options": [
+        "There is no way to tell",
+        "The feathers",
+        "Their weight is equal",
+        "The bricks"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5187/5751301741_aa8463e472.jpg",
+      "imageAttribution": "\"balance scale\" by winnifredxoxo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the largest county in the US?",
+      "options": [
+        "Bernalillo, NM",
+        "Maricopa, AZ",
+        "Dade, FL",
+        "San Bernadino, CA"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51840924000_6377e4a6fb_b.jpg",
+      "imageAttribution": "\"20220121-OSEC-FS-0001\" by USDAgov is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What is the largest number you can write out with numbers 1, 2, and 3?",
+      "options": [
+        "10,460,353,203",
+        "6",
+        "123",
+        "321"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of the characters that have appeared in Brian Herberts Legends of Dune universe, Disneys Aladdin and the video game System Shock 2?",
+      "options": [
+        "Xebec",
+        "Xeric",
+        "Xerxes",
+        "Xhosa"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/188/434268897_d660062442.jpg",
+      "imageAttribution": "\"300 (the film) Kitten King Leonidas gets a back rub from Xerxes I\" by guano is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the white crystalline sugar found in wood and straw?",
+      "options": [
+        "Xylene",
+        "Xylem",
+        "Xylose",
+        "Xenon"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Structure_and_mechanism_of_xylose_isomerization_2.0.png",
+      "imageAttribution": "\"File:Structure and mechanism of xylose isomerization 2.0.png\" by D.jae.lee is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the next letter in the sequence O, T, T, F, F, S, S, E,   ?",
+      "options": [
+        "N",
+        "O",
+        "T",
+        "E"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the number of men born last year in USA?",
+      "options": [
+        "None",
+        "2 013 841",
+        "6 914 381",
+        "1 502 106"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the only venomous snake native to the British Isles?",
+      "options": [
+        "Fox Snake",
+        "Bog Viper",
+        "Pembrokeshire Whip-snake",
+        "Adder"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Common_European_viper_%28Vipera_berus%29_female_Pieniny.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What letter should be added the group of letters P, N, N, E, S, O, R, H, E, T, and I to form a twelve-letter word that is related to blood?",
+      "options": [
+        "P",
+        "S",
+        "Y",
+        "A"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "What modern slang term once meant a carnival worker who performed disgusting tasks such as biting off the heads of live chickens?",
+      "options": [
+        "Nerd",
+        "Geek",
+        "Dork",
+        "Freak"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4098/5396183088_26eb3d3460_b.jpg",
+      "imageAttribution": "\"Geek Calendar\" by IIun is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What number comes next in the row - 31, 28, 31, 30, ?",
+      "options": [
+        "32",
+        "31",
+        "30",
+        "29"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "What number multiplied by 10 equals the square of the same number, times 5?",
+      "options": [
+        "4",
+        "5",
+        "2",
+        "10"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "What on earth could dance, and live and die? Without legs, or lungs, or being alive?",
+      "options": [
+        "Water",
+        "Darkness",
+        "Fire",
+        "Wind"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3098/2631989519_c0c44e1a14_b.jpg",
+      "imageAttribution": "\"Summer Festival and Fire Works in Adachi-ku\" by Marufish is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What plant tissue conducts water and mineral salts from its roots to other parts of the plant and also provides mechanical support?",
+      "options": [
+        "Xylose",
+        "Xylene",
+        "Xebec",
+        "Xylem"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4217/35207240160_d6548dfe64_b.jpg",
+      "imageAttribution": "\"Monocot Stem: Xylem Vessels in Zea Long Section\" by bccoer is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "When Jack and Jill went to see The Notebook, Jill was surprised at Jacks obvious display of his LACHRYMOSITY. What was Jack doing?",
+      "options": [
+        "talking loudly",
+        "crying",
+        "laughing",
+        "sleeping"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4064/4573567949_dcce7444df_b.jpg",
+      "imageAttribution": "\"When Jack woke up\" by Lifetime Travelmates is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When you add 55 and 45 the sum is 100. When you add 65 and 35 the sum is also 100. But which is greater: 55 multiplied by 45 or 65 multiplied by 35?",
+      "options": [
+        "55 multiplied by 45",
+        "They are equal.",
+        "65 multiplied by 35",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/When_Johnny_Comes_Marching_Home%2C_1898.oga",
+      "imageAttribution": "Singer:John TerrellRecord Producer:Emile BerlinerComposers:Louis Lambert &amp; Patrick Gilmore / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which is the month that allows women to talk the least?",
+      "options": [
+        "February",
+        "December",
+        "August",
+        "March"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Breviarium_Grimani_-_February.jpg",
+      "imageAttribution": "Gerard Horenbout, Alexander &amp; Simon Bening / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which letter behaves as a selfish friend?",
+      "options": [
+        "S",
+        "A",
+        "P",
+        "D"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which letter comes next in this series: W-L-C-N-I-T-?",
+      "options": [
+        "S",
+        "W",
+        "T",
+        "Z"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these is true about the sleep of zebras?",
+      "options": [
+        "All of these",
+        "They sleep standing up.",
+        "They would fall asleep every 5 to 6 hours.",
+        "They need more than 12 hours of sleep a day."
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3574/3848124474_2aeac5cf75_b.jpg",
+      "imageAttribution": "\"Horses sleep standing up.\" by rrrtem is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which term refers to a king or prince in India?",
+      "options": [
+        "raja",
+        "haraj",
+        "majah",
+        "namaste"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/India_roadway_map.svg",
+      "imageAttribution": "This Image was created by User:PlaneMad.\nIf you are using the image under the creative commons share alike license please credit the photo CC-by-sa PlaneMad/Wikimedia and include a link to this page. No explicit permission is needed from me, but id appreciate an email if my work has been of help to you.\nIf you dont want to release your work under a creative commons license, please mail me at arun.planemad@gmail.com or catch me at my Website to negotiate a custom license as per your needs. / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which word refers to a colourless, odourless gaseous element that occurs in trace amounts in air?",
+      "options": [
+        "Xylose",
+        "Xenon",
+        "Xanthene",
+        "Xylene"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Xenon_short_arc_1.jpg",
+      "imageAttribution": "\"Xenon short arc 1\" by I attest that I am the copyright holder for this image and I release it for use under the Creative Commons 2.5 license, provided that proper attribution of my copyright is made. - Atlant 19:15, 26 August 2005 (UTC) is licensed under CC BY 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.5/. (BY)"
+    },
+    {
+      "question": "Why do Chinese people eat more rice than Japanese people?",
+      "options": [
+        "Because Chinese rice ripens more quickly than Japanese rice",
+        "Because Chinese people are more than Japanese people",
+        "Because Japanese people export rice for other countries and the Chinese dont",
+        "Because Chinese rice is more delicious than Japanese rice"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Blood_pond_filled_with_more_than_300_dead_Chinese%2C_Nanjing_Massacre.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "With a red beard, gray mustache and black sideburns, the man had a distinct HIRSUTE quality. What does hirsute mean?",
+      "options": [
+        "hairy, shaggy, covered in hair",
+        "mysterious, always in disguise",
+        "eccentric",
+        "multicolored"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/La_scolie_hirsute_%28Scolia_hirta%29_MHNT_fronton.jpg",
+      "imageAttribution": "Didier Descouens / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Yesterday I heard an interesting conversation in a shop: Client: How much is one? Salesman: Twenty cents. Client: What about ninety four? Salesman: Thirty cents. Client: OK, Ill buy twenty nine. How much is it? Salesman: Twenty cents. Is it possible that it was a real product they were talking about?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "You always wear these flowers.",
+      "options": [
+        "Roses",
+        "Daises",
+        "Tulips",
+        "Poppies"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8404/8697784345_e75913d220_b.jpg",
+      "imageAttribution": "\"Tulips\" by Alexandre Dulaunoy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "You are on a ship and over the side hangs a rope ladder with one foot rungs. The tide rises a one foot per hour. At the end of five hours, how much of the ladder will remain above the water assuming that 12 rungs were above the water when the tide began to rise?",
+      "options": [
+        "none",
+        "7 rungs",
+        "5 rungs",
+        "12 rungs"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Karakteristieke_boerderij%2C_Aldlansdyk_in_Cornjum_02.jpg",
+      "imageAttribution": "Dominicus Johannes Bergsma / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "You are on your way to visit your Grandma, who lives at the end of the valley. Its her birthday, and you want to give her the cakes youve made. Between your house and her house, you have to cross 7 bridges, and as it goes in the land of make believe, there is a troll under every bridge! Each troll, quite rightly, insists that you pay a troll toll. Before you can cross their bridge, you have to give them half of the cakes you are carrying, but as they are kind trolls, they each give you back a single cake. What is the minimum number of cakes you will have to leave home with to make sure that you arrive at Grandmas with exactly 2 cakes?",
+      "options": [
+        "14",
+        "24",
+        "2",
+        "5"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "You can put something between the digits 2 and 3 so that the resultant number is bigger than 2 and smaller than 3.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 15
+    },
+    {
+      "question": "You have a square and a circle and the perimeter of the square is equal to the circumference of the circle. Which of the two figures covers a bigger area?",
+      "options": [
+        "The square",
+        "The circle",
+        "No conclusion can be drawn from the given information.",
+        "Both cover the same are."
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4124/4994363266_e01580e9e7_b.jpg",
+      "imageAttribution": "\"Webtreats Tileable Light Blurs and Abstract Circle Patterns Gold 4\" by webtreats is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "You have two right triangles. The sides of the first one are 3 m, 4 m and 5 m. The sides of the second are 3 m, 4 m and 7 m. The area of the second triangle is bigger.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 15
+    },
+    {
+      "question": "You meet two men who are playing a game. One of them tells only lies on Monday, Tuesday and Wednesday, and during the rest of the week he speaks the truth. The other one lies only on Thursday Friday and Saturday and says the truth the rest of the time. Today they both say they were lying yesterday. Which day of the week is it?",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Sunday",
+        "Thursday"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3218/2785690627_17b2f93e4b_b.jpg",
+      "imageAttribution": "\"(4/365) :: Golf Thursdays\" by chispita_666 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Brain Teasers",
+  "theme": "Brain Teasers"
+}

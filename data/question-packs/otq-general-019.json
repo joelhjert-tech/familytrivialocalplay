@@ -1,0 +1,630 @@
+{
+  "id": "otq-general-019",
+  "title": "General Knowledge — Pack 19",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Diamond is the birthstone of people who were born in this month.",
+      "options": [
+        "April",
+        "March",
+        "June",
+        "February"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Durbuy_-_L%27Ourthe_et_le_ch%C3%A2teau.jpg",
+      "imageAttribution": "JackyM59 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Diamonds’ properties are commonly measured by the so called “four Cs.” What do the four Cs stand for?",
+      "options": [
+        "Chemical balance, color, clarity and carat",
+        "Carat, capacity, color and clarity",
+        "Cut, calcification, carat, and cut",
+        "Carat, clarity, color, and cut"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Diamond_%28GeoDIL_number_-_2727%29.jpg",
+      "imageAttribution": "Darla Sondrol / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Did Frank Sinatra write the classic tune Moonlight Becomes You?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Didaskaleinophobia is the fear of animals that have rabies.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Dinophobia is defined as fear of stories about dinosaurs.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Do all of the U.S. Armed Forces have the rank of General?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Doctor Dolittle is the central character of a series of childrens books by this author.",
+      "options": [
+        "J. K. Rowling",
+        "Lewis Carroll",
+        "L. Frank Baum",
+        "Hugh Lofting"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Hugh_Lofting_at_a_book_signing%2C_1935.jpg",
+      "imageAttribution": "\"Hugh Lofting at a book signing, 1935\" by Los Angeles Times is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "Doctor Zhivago is a character from a novel of the same name by Boris Pasternak. This is the historical background of the story in the book.",
+      "options": [
+        "The USSRs collapse",
+        "WWII",
+        "Russian Revolution",
+        "Brezhnevs reign"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/35mm-Film-Rangefinder-Zorki-4-Special-Edition-50th-Anniversary-of-the-Russian-Revolution.jpg",
+      "imageAttribution": "\"35mm-Film-Rangefinder-Zorki-4-Special-Edition-50th-Anniversary-of-the-Russian-Revolution\" by Sorin Nita-Ciurea is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Does Luxembourg, a small landlocked country situated in the north-west of continental Europe, have three official languages: French, German and Luxembourgish?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Turkey belong only in Asia?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does Xenophobia mean fear of  people you do not know?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does a jellyfish have a brain?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does gamophobia mean fear of marriage?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does ochlophobia mean fear of diseases?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does sciaphobia mean fear of blood?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Does the Bermuda Triangle actually have official boundaries?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Donald Trump wore a solid pink tie in every episode of The Apprentice.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Dr. Mary Edwards Walker was the first American women to be awarded what?",
+      "options": [
+        "The Congressional Medal of Honor",
+        "The Nobel Peace Prize",
+        "The Pulitzer Prize",
+        "The Nobel Prize in Medicine"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2295/2525329726_f4a376150b_m.jpg",
+      "imageAttribution": "\"Congressional Medal of Honor\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Dr. Quinn, Medicine Woman works in this town.",
+      "options": [
+        "Boston",
+        "Denver",
+        "Fort Collins",
+        "Colorado Springs"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/CC_COSPRINGS.jpg",
+      "imageAttribution": "The original uploader was Postoak at English Wikipedia. / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Dr. Ross Geller from the TV show Friends teaches paleontology at this university in New York City.",
+      "options": [
+        "Rockefeller University",
+        "Columbia University",
+        "New York University",
+        "Fordham University"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/New_York_University_the_washington_square_news_daily_student_newspaper_featuring_Tae_Kwon_do_club_led_by_headmaster_Duk_Sung_Son._Image_of_students_of_Tae_Kwon_Do_Association_NYU_branch%2C_including_Ibrahim_Benoh_front_left_of_photo_1989.jpg",
+      "imageAttribution": "Wardiverde / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Dr. Susan Calvin, the main character of many short stories, is a robopsychologist.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Dr. Watson is the sidekick of Sherlock Holmes. Do you know his first name?",
+      "options": [
+        "Oscar",
+        "John",
+        "George",
+        "William"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2359/5798784176_c399750f7d_b.jpg",
+      "imageAttribution": "\"John Young’s Gemini Badge\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Dry air consists mostly of what gas?",
+      "options": [
+        "Carbon Dioxide",
+        "Oxygen",
+        "Nitrogen",
+        "Argon"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Fluessiger_Stickstoff.jpg",
+      "imageAttribution": "Robin Müller / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Due to Silicons similarity with Carbon, some scientists have proposed the possibility of Silicon-based life. Which popular TV production propagated the idea?",
+      "options": [
+        "The Day the Earth Stood Still",
+        "The X files",
+        "Star Trek",
+        "Close Encounters of the Third Kind"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1365/1118374368_f2fd875f55_b.jpg",
+      "imageAttribution": "\"Star Trek cycle\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Due to the presence of trace amounts of this chemical emeralds appear green.",
+      "options": [
+        "Copper",
+        "Mercury",
+        "Zinc",
+        "Chromium"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2614/4120768986_7600c0f139_b.jpg",
+      "imageAttribution": "\"Chromium OS - Signing In\" by okubax is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During The Restoration period blond hair became a symbol of this.",
+      "options": [
+        "Stupidity",
+        "High class",
+        "Intelligence",
+        "Prostitution"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2642/4195006004_14b881ca93_b.jpg",
+      "imageAttribution": "\"Freelance prostitutes at the Thermae, Sukhumvit, Bangkok\" by Blemished Paradise is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "During World War II, Paul Newman applied to become a fighter  pilot. Why was he rejected?",
+      "options": [
+        "He did not pass the written test.",
+        "He was color blind.",
+        "He had an inner ear problem that affected his sense of balance.",
+        "He was too short."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Blind_monks_examining_an_elephant.jpg",
+      "imageAttribution": "Hanabusa Itchō / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "During World War II, no Axis troops landed on any of the 48 American states.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "During World War II, the Polish Second Corps fought bravely against the Axis forces. Which statement about the Second Corps is not true?",
+      "options": [
+        "They fought at Monte Cassino.",
+        "They escaped Europe by going into Iran.",
+        "They landed on Normandy Beach an hour after the first wave hit Omaha Beach.",
+        "There was a brown bear in the corps."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8177/8024822537_855387b7ce_b.jpg",
+      "imageAttribution": "\"Get Your Goose On! - Alaska Style\" by USFWS Mountain Prairie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During the Cold War, which city was the capital of West Germany?",
+      "options": [
+        "Bonn",
+        "Munich",
+        "West Berlin",
+        "Frankfurt"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3107/2296270551_b8fa49a0e4_b.jpg",
+      "imageAttribution": "\"my classroom in bonn\" by austinevan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During the Roman Empire, the Praetorians were the select few men who secretly carried out the desires of the emperor.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "During the Spanish-American War, what US general commanded a division that led the main attack on San Juan Hill?",
+      "options": [
+        "Jacob Kent",
+        "Harry Truman",
+        "Stephen Decatur",
+        "Teddy Roosevelt"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52680795699_f93b643906_b.jpg",
+      "imageAttribution": "\"George The Donkey KENT LIFE\" by JOHN K THORNE is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "During the next change in the course of its stellar evolution, what is the Sun expected to evolve into?",
+      "options": [
+        "Black hole",
+        "Red giant",
+        "Supernova",
+        "White dwarf"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Red_giant_simulation_4_%28cropped%29.jpg",
+      "imageAttribution": "A. Chiavassa, R. Kudritzki, B. Davies, B. Freytag and S. E. de Mink / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "During this battle, which took place towards the end of the American Revolutionary War, Lincoln had to surrender along with 3000 troops.",
+      "options": [
+        "Stroudsburg",
+        "Valley Forge",
+        "Baltimore",
+        "Charleston"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3637/3348335200_54c62bfa7b_b.jpg",
+      "imageAttribution": "\"Charleston Hotel Room\" by Mr.TinDC is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Dwight David Eisenhower was a great US General and the 34th President of the USA. He had thoughts of becoming a football player until he was injured tackling this great athlete.",
+      "options": [
+        "Jim Brown",
+        "Jim Thorpe",
+        "O.J. Simpson",
+        "Red Grange"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1614/24655499834_36e63ee5d1_b.jpg",
+      "imageAttribution": "\"20150901 19 Inn at Jim Thorpe\" by davidwilson1949 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Each king in a deck of playing cards represents a great king from history.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Easter Island, an island in the south Pacific Ocean, is a territory of which country?",
+      "options": [
+        "The United States",
+        "Peru",
+        "Ecuador",
+        "Chile"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2034/2203871408_c81ec8d73d_b.jpg",
+      "imageAttribution": "\"Nuevo mapa de las 15 regiones administrativas de Chile (new map of the 15 administrative regions of Chile).\" by thejourney1972 (South America addicted) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Edaphic deserts can be found on some volcanic islands, in parts of Iceland and on the Colorado plateau in the USA. Which of these most accurately defines an edaphic desert?",
+      "options": [
+        "One that gets less than 2.5 cm of rain a year",
+        "One that gets enough rain but still lacks plants",
+        "One that is so cold that nothing can grow",
+        "One that has been a desert for at least 1 million years"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Eddie Slovik was a soldier killed during World War II. How did he die?",
+      "options": [
+        "He was the last US soldier to die in World War II.",
+        "He was the first soldier killed on D-Day.",
+        "He was shot by the US for desertion.",
+        "He was the only American prisoner of war in Hiroshima when the A-bomb fell."
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Escape_of_a_confederate_officer_from_prison._What_he_saw_at_Andersonville._How_he_was_sentenced_to_death_and_saved_by_the_interposition_of_President_Abraham_Lincoln_%28IA_escapeofconfeder00davi%29.pdf",
+      "imageAttribution": "Davis, Samuel Boyer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Edward Nigma was the name of which fictional character?",
+      "options": [
+        "Friday",
+        "Professor  Moraiarity",
+        "The Riddler",
+        "The  Joker"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4039/4496110114_c96170e652_b.jpg",
+      "imageAttribution": "\"Question vs. Riddler (95/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Eiffel 65 is a trio of Italian musicians who play electronic music. One of their biggest hits is Blue (Da Ba Dee). The album featured this hit.",
+      "options": [
+        "Eiffel 65",
+        "Contact!",
+        "Europop",
+        "Suggested Title - Crash Test"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/201/478261372_054a2c0ecc_b.jpg",
+      "imageAttribution": "\"Dancing At The Wedding\" by Joe Shlabotnik is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Eight years before George Washington was elected  President of the USA, this politician was appointed President of the United States by the Continental Congress.",
+      "options": [
+        "Thomas McKean",
+        "Harry Lightfoot Lee",
+        "Samuel Adams",
+        "John Hancock"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Thomas_Mckean.jpg",
+      "imageAttribution": "\"Thomas Mckean\" by McKean, Thomas, Hutchinson, James, Barclay, John, Dallas, Alexander James is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Elena Andrionovna was born to Andrian Nikolayev and Valentina Tereshkova. Which statement is true about her?",
+      "options": [
+        "Both her parents had been in outer space.",
+        "She was the first child born after the demise of the USSR.",
+        "She was the first child born by a surrogate mother.",
+        "She was the first child born in the offices of the KGB."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/The_principles_of_nature%2C_her_divine_revelations_%28IA_principlesofnatu00davi%29.pdf",
+      "imageAttribution": "Davis, Andrew Jackson, 1826-1910\nFishbough, William, 1814-1881 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Elmer Valo, a Major League Baseball player and coach, is one of the few American major leaguers born in this country.",
+      "options": [
+        "Germany",
+        "The Czech Republic",
+        "Surinam",
+        "Serbia"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Czech_Republic_-_landscape_near_Kory%C4%8Dany.jpg",
+      "imageAttribution": "Pudelek / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Elurophobia means fear of cats.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Elvis Presley, often referred to as the King of Rock and Roll, was born in which southern state?",
+      "options": [
+        "Mississippi",
+        "Alabama",
+        "Tennessee",
+        "North Carolina"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Rolling_Fork%2C_Mississippi_tornado_disaster_area_on_April_12%2C_2023_-_20230412-USDA-RD-MS-LSC-_-_27.jpg",
+      "imageAttribution": "USDAgov / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Emerald is the birthstone for this month.",
+      "options": [
+        "May",
+        "September",
+        "April",
+        "July"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Breviarium_Grimani_-_Mai.jpg",
+      "imageAttribution": "Gerard Horenbout, Alexander &amp; Simon Bening / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Ephebiphobia is the fear of youth.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Erle Stanley Gardner created the great fictional lawyer Perry Mason. On which TV show did the lawyer Perry Mason practice law?",
+      "options": [
+        "The Flintstones",
+        "The Jetsons",
+        "The Stanley Show",
+        "The Brady Bunch"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52449306421_faf19825f1_b.jpg",
+      "imageAttribution": "\"A Flintstone Christmas to replace Arthur's Perfect Christmas in the Holiday lineup on PBS Kids\" by PatrickRich is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Ernest Vincent Wright wrote a book, called Gadsby, which consisted of 50,000 words, none of which contained this letter.",
+      "options": [
+        "O",
+        "I",
+        "E",
+        "A"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

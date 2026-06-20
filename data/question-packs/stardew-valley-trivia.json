@@ -1,0 +1,308 @@
+{
+  "id": "stardew-valley-trivia",
+  "title": "Stardew Valley",
+  "description": "20 questions about farming, friendships, and life in Pelican Town. Images: CC-licensed photos via Wikimedia Commons/Openverse where available.",
+  "category": "Science, Tech & Gaming",
+  "subcategory": "Gaming",
+  "theme": "Stardew Valley",
+  "questions": [
+    {
+      "question": "What does the player character inherit at the start of the game?",
+      "options": [
+        "A run-down farm",
+        "A mine shaft",
+        "A general store",
+        "A fishing boat"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/A_run_down_farm_building_at_Whitgift_-_geograph.org.uk_-_2109824.jpg",
+      "imageAttribution": "Ian S / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Which NPC runs the town's general store?",
+      "options": [
+        "Pierre",
+        "Clint",
+        "Robin",
+        "Marnie"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Greetings_from_Pierre%2C_South_Dakota_-_Large_Letter_Postcard_%284237772942%29.jpg",
+      "imageAttribution": "Steve Shook from Moscow, Idaho, USA / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Which season is the only one during which the player cannot grow most crops outdoors without special items?",
+      "options": [
+        "Spring",
+        "Winter",
+        "Summer",
+        "Fall"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Crater_Lake_winter_pano2.jpg",
+      "imageAttribution": "WolfmanSF / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the name of the abandoned area south of the farm that can be restored through community involvement?",
+      "options": [
+        "The Quarry",
+        "The Sandy Beach",
+        "The Sewers",
+        "Community Center"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Royal_Oak_Community_Hall%2C_Saanich%2C_British_Columbia%2C_Canada_12.jpg",
+      "imageAttribution": "Michal Klajban / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What reward does donating all 95 items to the museum eventually unlock from the town's curator?",
+      "options": [
+        "Ancient Seed",
+        "A Stardrop",
+        "Golden Walnut",
+        "Dwarf Scroll"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Leisure_hours%3B_a_collection_of_poems_%28IA_leisurehourscoll00isac%29.pdf",
+      "imageAttribution": "Isacke, John / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which NPC runs the local saloon?",
+      "options": [
+        "Gus",
+        "Marnie",
+        "Linus",
+        "Pierre"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/8481/8157642855_7e85f5587a_b.jpg",
+      "imageAttribution": "\"Governor is Interviewed by Gus Prager\" by MDGovpics is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which farm animal can produce truffles when allowed to forage outdoors?",
+      "options": [
+        "Cow",
+        "Rabbit",
+        "Goat",
+        "Pig"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6144/5920147794_27cdd3ff45_b.jpg",
+      "imageAttribution": "\"Bearded pig\" by Marie Hale is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What tool is primarily used to till soil for planting?",
+      "options": [
+        "Hoe",
+        "Axe",
+        "Pickaxe",
+        "Scythe"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hoe%2C_wood_-_Museo_Egizio_Turin_P_4420_p01.jpg",
+      "imageAttribution": "Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What is the name of the wizard character who lives in the tower north of the farm?",
+      "options": [
+        "Krobus",
+        "M. Rasmodeus",
+        "Linus",
+        "Rasmodius"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Wizard_of_Oz_game.JPG",
+      "imageAttribution": "VegasCasinoKid at English Wikipedia / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Which animal product is processed in a Loom to create Cloth?",
+      "options": [
+        "Milk",
+        "Truffle",
+        "Wool",
+        "Egg"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Wool%2C_frontages_and_phone_box%2C_High_Street_-_geograph.org.uk_-_1415372.jpg",
+      "imageAttribution": "Chris Downer / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Who is the town's resident doctor?",
+      "options": [
+        "George",
+        "Maru",
+        "Clint",
+        "Harvey"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Harvey_154th_%26_Center.jpg",
+      "imageAttribution": "davidwilson1949 / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What is the name of the alternate farm layout that includes a large river running through it?",
+      "options": [
+        "Wilderness Farm",
+        "Four Corners Farm",
+        "Riverland Farm",
+        "Hill-top Farm"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Soil_Conservation_Service_guide_to_field_activities_%28IA_CAT31392970%29.pdf",
+      "imageAttribution": "United States. Soil Conservation Service, author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which crop is unique to Ginger Island and cannot be grown on the mainland?",
+      "options": [
+        "Sweet Gem Berry",
+        "Ancient Fruit",
+        "Taro Root",
+        "Cranberries"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/2569/4081864732_b05b1457fc.jpg",
+      "imageAttribution": "\"Taro Root Chip - The Delicious Daily 11.06.2009\" by TheDeliciousLife is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What type of enemy is most commonly found in the early levels of the mines?",
+      "options": [
+        "Bat",
+        "Skeleton",
+        "Slime",
+        "Ghost"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/52/131023758_da8c9ca086_b.jpg",
+      "imageAttribution": "\"She slimed me\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which festival in Spring features dancing with a partner around a maypole?",
+      "options": [
+        "Spirit's Eve",
+        "Flower Dance",
+        "Luau",
+        "Egg Festival"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/748/22418967719_8aea7f6159_b.jpg",
+      "imageAttribution": "\"Female Holding Flowers Dancing in Field\" by Image Catalog is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "question": "What is the name of the deep, dangerous area accessed through the Calico Desert mine entrance?",
+      "options": [
+        "Crystal Cave",
+        "Skull Cavern",
+        "Quarry Mine",
+        "Volcano Dungeon"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/1202/1391717411_02d9738d29_b.jpg",
+      "imageAttribution": "\"Walking through the kingdom of Death\" by Pedro Nuno Caetano is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which NPC lives in a tent and is known for being a forager who avoids town life?",
+      "options": [
+        "Linus",
+        "Krobus",
+        "Wizard",
+        "Leo"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8054/8082997472_cc6d6b66d6_b.jpg",
+      "imageAttribution": "\"Linus waits for the Great Pumpkin in the pumpkin patch\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What item must be repaired at the start of the game to access the beach more directly?",
+      "options": [
+        "The bridge",
+        "The dock",
+        "The well",
+        "The bus"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7053/6980712643_463dce0921_b.jpg",
+      "imageAttribution": "\"1971 Concrete Bridge\" by Hugo-90 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which underground creature, found in the Sewers, can be befriended and offers a shop?",
+      "options": [
+        "Dwarf",
+        "Krobus",
+        "Henchman",
+        "Wizard"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    },
+    {
+      "question": "What is the term for a fully grown, watered crop ready to be collected?",
+      "options": [
+        "A wilted crop",
+        "A sprout",
+        "A seedling",
+        "A harvestable crop"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Stardew Valley",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/8892/28109341543_5dfd603709_b.jpg",
+      "imageAttribution": "\"harvested crop field\" by brenkee is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    }
+  ]
+}

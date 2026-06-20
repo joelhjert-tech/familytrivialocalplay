@@ -1,0 +1,634 @@
+{
+  "id": "otq-celebrities-040",
+  "title": "Celebrities — Pack 40",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "Peter Gallagher stars with Michelle Pfeiffer in this movie about a husband who loses his wife in a horrible accident but still spends time on the beach with her spirit, neglecting his teenage daughter, played by Claire Danes.",
+      "options": [
+        "Love Field",
+        "The Deep End of the Ocean",
+        "To Gillian on Her 37th Birthday",
+        "Up Close and Personal"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4466/37876636456_d83f6e7b7c_b.jpg",
+      "imageAttribution": "\"To Gillian on her 37th Birthday 1987-88\" by otterbeintheatre is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Playboy magazine named Raquel Welch the Most Desired Woman of this decade.",
+      "options": [
+        "1990s",
+        "1980s",
+        "1960s",
+        "1970s"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/100/285971688_39cbd96643_b.jpg",
+      "imageAttribution": "\"Raquel Welch\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Popular chef and TV host Jamie Oliver gave this unusual name to his first-born daughter.",
+      "options": [
+        "Poppy Honey",
+        "Caramel Dew",
+        "Tulip Sugar",
+        "Ginger Blossom"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1009/525369414_4b78cc1eb1.jpg",
+      "imageAttribution": "\"Did Jamie Oliver pass this by before naming his kids Poppy Honey and Daisy Boo?\" by nastasja is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Prakazrel Michel, better known simply as Pras, became famous as part of this group.",
+      "options": [
+        "The Fugees",
+        "Black Eyed Peas",
+        "Blackstreet",
+        "Boyz II Men"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4041/4604991768_ea31fd4fef_b.jpg",
+      "imageAttribution": "\"Fuge for 3 strings [page 1]\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Prince can play the drums.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Prior to becoming a well known actress,  what was one of the ways Camryn Mannheim, of  The Practice  earned a living?",
+      "options": [
+        "As a Meter Maid",
+        "As a Food Technician",
+        "As a Landscape Designer",
+        "As a Babysitter"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2533/3894173886_262069465f_b.jpg",
+      "imageAttribution": "\"bands, babysitters, and backrubs: community bulletin board\" by woodleywonderworks is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Prior to her debut as the head spinner, Blair starred in several commercials including this long running commercial, which advertised what?",
+      "options": [
+        "Craftman Tools",
+        "Hostess Twinkies",
+        "Heinz Ketchup",
+        "Guldens Mustard"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/2020-02-14_04_46_38_A_sample_of_Gulden%27s_Spicy_Brown_Mustard_in_the_Dulles_section_of_Sterling%2C_Loudoun_County%2C_Virginia.jpg",
+      "imageAttribution": "Famartin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Professional tennis player Arthur Ashe has a daughter with this unusual name.",
+      "options": [
+        "Picture",
+        "Camera",
+        "Button",
+        "Satellite"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/18/23120655_53a28a50a1.jpg",
+      "imageAttribution": "\"camera 004\" by Filippo C is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Psalm 69",
+      "options": [
+        "Ministry",
+        "Judas Priest",
+        "Exodus",
+        "Testament"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4151/5063726602_bcd7eae4fd_b.jpg",
+      "imageAttribution": "\"Ministry Building, Pyongyang\" by D-Stanley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Quentin Tarantino named his production company A Band Apart after a movie by this legendary French director.",
+      "options": [
+        "Jean-Pierre Jeunet",
+        "François Ozon",
+        "Jean-Luc Godard",
+        "Michel Gondry"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Jean-Luc_Godard_at_Berkeley%2C_1968_%281%29.jpg",
+      "imageAttribution": "\"Jean-Luc Godard at Berkeley, 1968 (1)\" by Gary Stevens is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Quentin Tarantino wrote the script for this crime drama, directed by Tony Scott, and starring Christian Slater and Patricia Arquette.",
+      "options": [
+        "The Fan",
+        "True Romance",
+        "Days of Thunder",
+        "The Last Boy Scout"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8397/8631726606_63c0d83f39_b.jpg",
+      "imageAttribution": "\"True Romance\" by Instant Vantage is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "RB diva Toni Braxton named gave this unusual fabric name to her first-born child.",
+      "options": [
+        "Lace",
+        "Denim",
+        "Tweed",
+        "Organza"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3517/3709313234_aebb3ae399_b.jpg",
+      "imageAttribution": "\"adidas_Men's_ORIGINALS DENIM BY DIESEL_adi-Poiak008SV_front_a\" by adifansnet is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Rachael Ray has appeared on the popular childrens program, Sesame Street.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Rachael Rays first job was at an ice cream shop in New York City.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Radiohead named themselves after a song, featured in which Talking Heads album?",
+      "options": [
+        "True Stories",
+        "Fear of Music",
+        "More Songs About Buildings and Food",
+        "Little Creatures"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2606/4157562747_847357b669_b.jpg",
+      "imageAttribution": "\"Santa Claus True Story Page 1\" by perpetualplum is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Radioheads second album The Bends is dedicated to this late famous comedian.",
+      "options": [
+        "Bill Hciks",
+        "Chris Farley",
+        "Richard Pryor",
+        "John Belushi"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Raquel Welch is the birth name of the popular actress.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Red Skelton battled CBS for a while largely because they said he didnt appeal to younger audiences.  Which network picked Red up for a short time after he left CBS?",
+      "options": [
+        "NBC",
+        "PBS",
+        "ABC",
+        "FOX"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3021/2829714418_4a9c1a3702_b.jpg",
+      "imageAttribution": "\"NBC and CNN Hide Protests Inside McCain Speech\" by Brian Glanz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Redd Foxx was once called Chicago Red so that he would not be confused with another red-headed man called Detroit Red. Who was this man?",
+      "options": [
+        "Malcolm Little",
+        "Charles DuSable",
+        "John W. Bubbles",
+        "Chuck Green"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Malcolm_X_1964_press_photo.jpg",
+      "imageAttribution": "Eddie Adams / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Renée Zellweger was born in Kathy, Texas under this star sign.",
+      "options": [
+        "Taurus",
+        "Gemini",
+        "Aries",
+        "Cancer"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Taurus_symbol_%28planetary_color%29.svg",
+      "imageAttribution": "\"Taurus symbol (planetary color)\" by Kwamikagami is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Reportedly president George W. Bush liked to call himself this, being a big fan of nicknames.",
+      "options": [
+        "The Decider",
+        "The Big Brother",
+        "The Manager",
+        "The Big Bad Boss"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7224/7048280089_7a89106ace_b.jpg",
+      "imageAttribution": "\"Star Eyes Decide This\" by DonkeyHotey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Revolutions studio wanted someone like Vin Diesel to play the part of Hellboy, but it was eventually given to Ron Perlman.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Richard Benjamin, an alumnae of Northwestern University, began as a fine actor and then did fine work behind the camera. His wife also attended NWUs Theatre Program. What is her name?",
+      "options": [
+        "Ann Kellerman",
+        "Paula Prentiss",
+        "Ann Prentiss",
+        "Sally Kellerman"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Richard Hall, better known as Moby, was nicknamed so by his parents due to which of the following?",
+      "options": [
+        "He was a very pale child, as white as Moby Dick.",
+        "He was related to Herman Melville, the author of  Moby Dick.",
+        "He was completely unpredictable, just like Moby Dick.",
+        "All of these"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Moby_Dick%3B_or_The_Whale_%28IA_ost-english-moby-dick-or-the-whale-by-herman-melville%29.pdf",
+      "imageAttribution": "Herman Melville / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Richard Kiel, who is 72 tall, remains best known for which role in the James Bond movies?",
+      "options": [
+        "Jaws",
+        "Mr. Kidd",
+        "Largo",
+        "Mister Big"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7339/14183230803_2e7e881926_b.jpg",
+      "imageAttribution": "\"JAWS\" by Georgie Pauwels is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Richard Widmark appeared on I Love Lucy as himself, in an episode in which Lucy pretends to be infatuated with Widmark.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Richard Widmark starred in this movie in the 70s, that was an adaptation of a book by Agatha Christie.",
+      "options": [
+        "And, Then There Were None",
+        "One Little, Two Little, Three Little Indians",
+        "Darkness Inconvenienced",
+        "Murder on The Orient Express"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7860/46669746324_9a77815708_b.jpg",
+      "imageAttribution": "\"Murder on the Orient Express\" by wolfchung2199 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Richard Widmarks daughter was married to this baseball great.",
+      "options": [
+        "Roger Maris",
+        "Sandy Koufax",
+        "Joe Dimaggio",
+        "Mark McGuire"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Sandy_Koufax_1963_crop.jpg",
+      "imageAttribution": "\"Sandy Koufax 1963 crop\" by Los Angeles Times is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "Richmond Arquette had a part in the movie Seven.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Right after filming the movie Gia, Angelina Jolie quited acting for how long?",
+      "options": [
+        "7 months",
+        "8 months",
+        "6 months",
+        "2 months"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Rivers Cuomo of the band, Weezer, has converted to Buddhism.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Robert De Niro is the co-founder of a film production company.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Robert Duvall and his good friend Dustin Hoffman studied with the same famous acting  teacher. Who was he?",
+      "options": [
+        "Sanford Meisner",
+        "Uta Hagen",
+        "Lee Strassberg",
+        "Tyrone Guthrie"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/BillBarrettaNeighborhoodPlayhouse1990_-_Sanford_Meisner_class_-_Bill_Barretta_first_from_right_after_Meisner.jpg",
+      "imageAttribution": "\"BillBarrettaNeighborhoodPlayhouse1990 - Sanford Meisner class - Bill Barretta first from right after Meisner\" by Billbarretta19 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Robert Duvall is known to be aligned with which political party?",
+      "options": [
+        "The Republican Party",
+        "The Green Party",
+        "The Libertarian Party",
+        "The Democratic Party"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6131/6035865223_81b06dfb62_b.jpg",
+      "imageAttribution": "\"The Tea Party pretends to be a populist party but that is misleading, for it was created with a few thousand “true believers” financed by the rich and powerful within the Republican party, This is exactly what happened in Germany in the 30s; Fascism.\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Robert Duvall was the first actor to play Major Frank Burns.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Robert Duvalls acting teacher got him a part in the play The Midnight Caller. Who was the author of this play?",
+      "options": [
+        "Tom Stoppard",
+        "Sanford Meisner",
+        "David Mamet",
+        "Horton Foote"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8330/8092452043_662cc4c6f1_b.jpg",
+      "imageAttribution": "\"horton foote: three screenplays\" by cdrummbks is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Robin Williams had a serious addiction to cocaine.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Robin Williams passion for a certain sport resulted in his massive collection of these objects.",
+      "options": [
+        "Baseballs",
+        "Boxing gloves",
+        "Tennis rackets",
+        "Bicycles"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Parked_bicycle_with_graffitied_building_facade_and_doors_in_Amsterdam.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Robin Williams started his acting career as a stand-up comedian, performing for tips only.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Ron Perlman did not win an Emmy for the TV series Beauty and the Beast.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Ron Perlman has done s a lot of voice over work in cartoons and games. Which of the following is not one of his projects?",
+      "options": [
+        "Lord Terrence Hood",
+        "Jagger Valance",
+        "Clayface",
+        "Superman"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/75/161052865_46312e872f_b.jpg",
+      "imageAttribution": "\"Bizarro Superman\" by Orange_Beard is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Ron Perlman played Bernie Marx back in the 70s on this daytime soap opera.",
+      "options": [
+        "Knots Landing",
+        "Days of Our Lives",
+        "General Hospital",
+        "Ryans Hope"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5010/5291290872_9be92a92d1.jpg",
+      "imageAttribution": "\"Merry Christmas. Patrick is trying to build a tricycle for Ryan. Hope you are having fun with your family!\" by Robert Scoble is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Ronnie Van Zant, a founding member of the Southern rock band Lynyrd Skynyrd, died in a tragic incident involving what?",
+      "options": [
+        "A vehicle",
+        "An airplane",
+        "Drowning",
+        "Skiing"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8775/17323618152_ef85a96ca1_b.jpg",
+      "imageAttribution": "\"Airplane\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Ryan Gosling started a relationship with fellow Canadian star Rachel McAdams.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Ryan Gosling was part of the notorious crew of the Micky Mouse Club.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Sage Moonblood is the first-born child of what action movie star?",
+      "options": [
+        "Sylvester Stallone",
+        "Jean-Claude Van Damme",
+        "Arnold Schwarzenegger",
+        "Jackie Chan"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Flickr_-_nicogenin_-_66%C3%A8me_Festival_de_Venise_%28Mostra%29_-_Sylvester_Stallone_%2826%29.jpg",
+      "imageAttribution": "nicolas genin from Paris, France / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Sally Field got her start as a surfer girl on the 1960s show Gidget.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 15
+    },
+    {
+      "question": "Sammy Davis Jr. and Sammy Davis Sr. were part of a dance trio. Who was the third party?",
+      "options": [
+        "Will Mastin",
+        "Charles Honi Coles",
+        "John Bubbles",
+        "Stepin Fetchit"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Reece_Mastin_%286553839711%29.jpg",
+      "imageAttribution": "Eva Rinaldi / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Sammy Davis Jr. made his stage debut at an early age. There were laws against someone Sammys age working professionally, (plus he should have been in school), so to get around this, he was billed as which of the following?",
+      "options": [
+        "Little Sam - The Tap Dance Man",
+        "Silent Sam - The Dancing Midget",
+        "Big Sam - The Little Man",
+        "Small Sammy - The Singing Dwarf"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Sammy Davis Jr. played the trumpet and the drums along with everything else he did on stage. He learned to play these instruments from his dad and Will Mastin.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

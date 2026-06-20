@@ -1,0 +1,686 @@
+{
+  "id": "otq-movies-020",
+  "title": "Movies — Pack 20",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Identify the 1999 movie from the quote: Decided to whip up one of my own - a group so hungry for money theyd do anything. I thought youd be more comfortable with your peers.",
+      "options": [
+        "The Faculty",
+        "Deep Rising",
+        "House on Haunted Hill",
+        "Stir of Echoes"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2920/14071814825_64454d22c6_b.jpg",
+      "imageAttribution": "\"Monstrous Marquee - House On Haunted Hill, The - Unknown Theater - Unknown City - 1964 - (With 'Emergo')\" by monstersforsale is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In the 1999 film Ravenous, Captain Boyd (Guy Pierce) resorts to eating Colonel Hart (Jeffrey Jones) to stay alive.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In this 1999 movie, a local Game Warden teams up with a paleontologist to find an unknown creature terrorizing a small town.",
+      "options": [
+        "Teeth 2: Revenge of the Croc",
+        "Lake Placid",
+        "Alligator",
+        "Crocodile"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/92/243447095_2274c3b8a2_b.jpg",
+      "imageAttribution": "\"Ski Jump Lake Placid\" by lifecreations is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year did the movie American Pie hit the theaters?",
+      "options": [
+        "1997",
+        "1998",
+        "2000",
+        "1999"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year was The Blair Witch Project released?",
+      "options": [
+        "1999",
+        "2002",
+        "1997",
+        "2000"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Name the lucky winner of the 1999 Golden Raspberry Award for Worst Picture.",
+      "options": [
+        "Star Wars Episode I: The Phantom Menace",
+        "The Haunting",
+        "Wild Wild West",
+        "The Blair Witch Project"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/33/47093963_de1d275e32.jpg",
+      "imageAttribution": "\"Wild Wild West\" by The unnamed is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Oliver Stones 1999 movie Any Given Sunday is about a fictional team competing in what sport?",
+      "options": [
+        "American football",
+        "Baseball",
+        "Tennis",
+        "Boxing"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Warrior_Games_athletes_honored_at_Navy-Air_Force_football_game_141004-D-DB155-022.jpg",
+      "imageAttribution": "EJ Hersom / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The 1999 movie Cleopatra starred Timothy Dalton, Billy Zane and Elizabeth Taylor.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "These two brothers personally wrote and directed the movies, Matrix (1999), Matrix Reloaded (2003) and Matrix Revolutions (2003).",
+      "options": [
+        "The Spierig Brothers",
+        "The Osmond Brothers",
+        "The Quay Brothers",
+        "The Wachowski Brothers"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Wachowskis%2C_Fantastic_Fest%2C_Cloud_Atlas.jpg",
+      "imageAttribution": "Picture / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "This 1999 movie was written and directed by M. Night Shyamalan.",
+      "options": [
+        "Signs",
+        "American Beauty",
+        "The Sixth Sense",
+        "Unbreakable"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/The_Sixth_Sense_logo.svg",
+      "imageAttribution": "Original:  Hollywood Pictures &amp; Spyglass Entertainment\n\nVectorization:  Logovectorizer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This actor received the Golden Raspberry Award for Worst Actor for his performance in a 1999 movie.",
+      "options": [
+        "Adam Sandler for Big Daddy",
+        "Kevin Kline for Wild Wild West",
+        "Arnold Schwarzenegger for End of Days",
+        "Robin Williams for Bicentennial Man"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What 1999 horror movie is this quote from: We walked for 15 hours today, we ended up in the same place! Theres no one here to help you, THATS your motivation! THATS YOUR MOTIVATION!?",
+      "options": [
+        "Dead Alive",
+        "The Hills Have Eyes",
+        "I Know What You Did Last Summer",
+        "The Blair Witch Project"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Blair_Witch_Logo_Fr.svg",
+      "imageAttribution": "Haxan Films / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What 1999 movie is this excerpt from? Narrator, Mewtwo: Today, Ash, Brock and Misty are taking a break from their * adventures. As always, Ash is determined to become a * master. And, as always, hes ready to endure any hardship, bear any burden... with strength, stamina and a will of steel. Ash Ketchum: Hungry. Need food. Misty: Oh, Ash! You havent done a thing all day! Ash Ketchum: Im too weak to work, Misty. I havent eaten since breakfast. Brock: This lunch is going to be just perfect for you, Ash. Its my lazy-boy no-chew stew.",
+      "options": [
+        "Pokemon: The First Movie",
+        "Digimon Racing",
+        "Pokemon 4Ever",
+        "Digimon: The Movie"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8123/8704682639_15fa78df62_b.jpg",
+      "imageAttribution": "\"Pokemon The First Movie\" by Jim, the Photographer is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1999 movie is this quote from: Their heads werent found severed. Their heads were not found at all.?",
+      "options": [
+        "House on Haunted Hill",
+        "The Blair Witch Project",
+        "Sleepy Hollow",
+        "Ravenous"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5261/5895202765_6ab9178ec8_b.jpg",
+      "imageAttribution": "\"Sleepy Hollow Church\" by patrickhashley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1999 movie received the Academy Award for Best Picture at the 72nd Academy Awards ceremony in 2000?",
+      "options": [
+        "American Beauty",
+        "The Insider",
+        "The Sixth Sense",
+        "The Green Mile"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Lloyd_Hughes_and_Billie_Dove_in_American_Beauty.jpg",
+      "imageAttribution": "First National Pictures, Inc. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What actor was initially offered the role of Neo in the 1999 movie The Matrix?",
+      "options": [
+        "Denzel Washington",
+        "Cuba Gooding, Jr.",
+        "All of these",
+        "Will Smith"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52291377925_a218e97d64_b.jpg",
+      "imageAttribution": "\"Mark Finchem, Joseph Chaplik & Austin Smith with attendees\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What actress appeared in the 1999 drama movie Magnolia, also starring Tom Cruise?",
+      "options": [
+        "Reese Witherspoon",
+        "Julianne Moore",
+        "Julia Roberts",
+        "Minnie Driver"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3119/2835973610_f4f358cb13_b.jpg",
+      "imageAttribution": "\"Actress Julianne Moore signs Autographs out back of the Elgin theater, after the Tiff '08 premiere of her new movie, Blindness\" by christopherharte is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What actress starred opposite Sean Connery in the 1999 movie Entrapment?",
+      "options": [
+        "Salma Hayek",
+        "Catherine Zeta-Jones",
+        "All of these",
+        "Angelina Jolie"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Catherine_Zeta_Jones_Signature.png",
+      "imageAttribution": "\"Catherine Zeta Jones Signature\" by Unknown authorUnknown author is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "What animals are raining from the sky at the end of the 1999 drama movie Magnolia?",
+      "options": [
+        "Fish",
+        "Mice",
+        "Frogs",
+        "Cats and dogs"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3298/5794436540_31fa5b821f_b.jpg",
+      "imageAttribution": "\"MYLF Frog on Rocks\" by Region 5 Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What character did Whoopi Goldberg portray in the 1999 TV movie Alice in Wonderland?",
+      "options": [
+        "The Duchess",
+        "Cheshire Cat",
+        "The Queen of Hearts",
+        "The Mock Turtle"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3642/3417279702_6ca7d86255.jpg",
+      "imageAttribution": "\"Cheshire Cat (Alice in Wonderland)\" by Ken's Oven is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What character is killed in the 1999 movie Star Wars Episode I: The Phantom Menace, which is among the highest-grossing movies of all time?",
+      "options": [
+        "Qui-Gon Jinn",
+        "Jar Jar Binks",
+        "Obi-Wan Kenobi",
+        "Anakin Skywalker"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4117/4922363780_6bd72ebc61_b.jpg",
+      "imageAttribution": "\"Qui-Gon Jinn vs. John 'Hannibal' Smith (235/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What disguise does Captain James West use to distract Loveless in a hilarious scene from the 1999 movie Wild Wild West?",
+      "options": [
+        "A belly dancer",
+        "An old lady",
+        "A nurse",
+        "A doctor"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7207/6950643973_867aa80fd5_b.jpg",
+      "imageAttribution": "\"Belly Dancer\" by HiEtec is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of animal is Mr. Jingles who was resurrected by John in the 1999 movie The Green Mile?",
+      "options": [
+        "Dog",
+        "Cat",
+        "Mouse",
+        "Canary"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5284/5255316003_6fed594dd6_b.jpg",
+      "imageAttribution": "\"Rescued Mouse\" by CJ Isherwood is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What popular Grammy Award-winning female singer and songwriter made her acting debut in the 1999 drama movie Music of the Heart, starring Meryl Streep?",
+      "options": [
+        "Nelly Furtado",
+        "Mary J. Blige",
+        "Rihanna",
+        "Gloria Estefan"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Gloria_Estefan_2009.jpg",
+      "imageAttribution": "\"Gloria Estefan 2009\" by Michele Eve is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of character does Whoopi Goldberg play in the 1999 drama movie Girl, Interrupted?",
+      "options": [
+        "A writer",
+        "A woman with a mental disorder",
+        "A cook",
+        "Nurse"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2677/4302331241_a96bbd9358_b.jpg",
+      "imageAttribution": "\"Nurse J.M Andrew\" by Drregor is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which one of these pairs, movie -- its director is wrong?",
+      "options": [
+        "Hellraiser (1987) - Clive Barker",
+        "Armageddon (1998) - Michael Bay",
+        "Sleepy Hollow (1999) - Francis Ford Coppola",
+        "Rose Red (2002) - Craig R. Baxley"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Bruce Willis claimed this actor helped him get over his divorce with Demi Moore in 2000.",
+      "options": [
+        "Will Smith",
+        "Ashton Kutcher",
+        "Mel Gibson",
+        "Denzel Washington"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52291377925_a218e97d64_b.jpg",
+      "imageAttribution": "\"Mark Finchem, Joseph Chaplik & Austin Smith with attendees\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "I would rather be a ghost drifting by your side as a condemned soul than enter heaven without you. Because of your love, I will never be a lonely spirit. (2000)",
+      "options": [
+        "Don Juan DeMarco",
+        "Ever After",
+        "Crouching Tiger, Hidden Dragon",
+        "Dracula"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Crouching_Tiger%2C_Hidden_Dragon_IMGP1568_%28105665557%29.jpg",
+      "imageAttribution": "Sabrina &amp; Brad from Shanghai, China / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "In 2000 Vin Diesel starred in this movie about marooned space travelers on a strange planet.",
+      "options": [
+        "Riddick",
+        "Doom",
+        "Pitch Black",
+        "Saturn 3"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 2000 William Friedkin directed the movie Rules of Engagement, about a marine colonel who is brought to court-martial after he orders his troops to fire into a crowd in Yemen. Which two actors starred in this movie?",
+      "options": [
+        "Jack Nicholson and Kevin Bacon",
+        "Denzel Washington and Anthony Hopkins",
+        "Samuel L. Jackson and Tommy Lee Jones",
+        "Anthony Hopkins and Meg Ryan"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 2000 this actor starred in the gruesome psychological thriller American Psycho.",
+      "options": [
+        "Christian Bale",
+        "Brad Pitt",
+        "Tom Berringer",
+        "Tom Hanks"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2/1758816_11ca6970fc_m.jpg",
+      "imageAttribution": "\"Christian Bale\" by faster panda kill kill is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the 2000 comedy movie Me, Myself  Irene, starring Jim Carrey and Renee Zellweger, Hank had plastic surgery to change this part of his body.",
+      "options": [
+        "Buttocks",
+        "Lips",
+        "Chin",
+        "Nose"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5547/11579219856_f51a9eb5dd_b.jpg",
+      "imageAttribution": "\"Chin / Aspiration - aspire to help others thereby leading to their and your own success - fire above, earth below\" by Wonderlane is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "In the 2000 movie The Patriot, what was on the necklace that Benjamin gives Gabriels wife?",
+      "options": [
+        "The North Star",
+        "It was a locket with Gabriels face in it.",
+        "Rust and dirt",
+        "A gold and ruby heart"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2193/3527512498_316d9f7946_b.jpg",
+      "imageAttribution": "\"Big Dipper & North Star above Joisey\" by joiseyshowaa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the 2000 movie The Patriot, who was Occam?",
+      "options": [
+        "Occam was commander of the British army.",
+        "Occam was a slave who fought for the Americans to get out of slavery.",
+        "Occam was a French man who helped the Americans improve their skills.",
+        "Occam supplied food for the American army."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the 2000 movie The Patriot, who was the first of Benjamin Martins kids to die?",
+      "options": [
+        "Thomas",
+        "Nathan",
+        "Gabriel",
+        "Susan"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2346/2202475270_20f1ce78bb_m.jpg",
+      "imageAttribution": "\"Teen today as Thomas Edison apprentice\" by judy_breck is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the 2000 movie The Perfect Storm, what is the name of the bar where the crew hangs out when not at sea?",
+      "options": [
+        "The Shipwreck",
+        "The Crows Nest",
+        "The Poopdeck",
+        "The Wheelhouse"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/The_Crow%27s_Nest%2C_Crosby_2.jpg",
+      "imageAttribution": "Rodhullandemu / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In what country was the 2000 Academy Award winning movie Gladiator filed?",
+      "options": [
+        "England",
+        "All of these",
+        "Morocco",
+        "Malta"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what country was the 2000 movie Romeo Must Die filmed?",
+      "options": [
+        "Canada",
+        "United States",
+        "China",
+        "Mexico"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2110/13156906733_27e2f04f8b_b.jpg",
+      "imageAttribution": "\"Canada\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year was the movie Next Friday released?",
+      "options": [
+        "2000",
+        "2002",
+        "1999",
+        "2001"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The nature of what animal does Buddy Love have in the 2000 comedy Nutty Professor II: The Klumps?",
+      "options": [
+        "Dog",
+        "Fish",
+        "Hamster",
+        "Cat"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Human%E2%80%93canine_friendship_-_girl_hugging_her_dog_tightly_at_golden_hour_in_Laos.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This 2000 film is a fictionalized account of the making of 1922s Nosferutu.",
+      "options": [
+        "Shadow of the Vampire",
+        "Embrace of the Vampire",
+        "The Forsaken",
+        "Moon Child"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5096/5533006293_9354b80c5d_b.jpg",
+      "imageAttribution": "\"Shadow-of-the-Vampire-horror-movies-7096094-1024-768\" by FICG.mx is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This award-winning director produced and directed Gladiator (2000), Hannibal (2001) and Kingdom of Heaven (2005).",
+      "options": [
+        "Ridley Scott",
+        "Peter Jackson",
+        "Steven Spielberg",
+        "Clive Barker"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ridley_Scott_by_Gage_Skidmore.jpg",
+      "imageAttribution": "Gage Skidmore / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This trio of talented ladies starred in the 2000 movie Chocolat.",
+      "options": [
+        "Kathy Bates, Sharon Stone, Carrie-Anne Moss",
+        "Cher, Susan Sarandon, Julia Roberts",
+        "Kate Blanchet, Judi Dench, Juliette Binoche",
+        "Juliette Binoche, Lena Olin, Judi Dench"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Fonthill_Lake_-_geograph.org.uk_-_1702290.jpg",
+      "imageAttribution": "\"Fonthill Lake - geograph.org.uk - 1702290\" by Trish Steel is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What actor plays the evil Mac in the 2000 movie Romeo Must Die?",
+      "options": [
+        "Edoardo Ballerini",
+        "Isaiah Washington",
+        "Delroy Lindo",
+        "Anthony Anderson"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/Isaiah_Washington.JPG",
+      "imageAttribution": "\"Isaiah Washington\" by Original uploader was Biznus1 at en.wikipedia is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What actor received the award for Best Actor in a Supporting Role at the 72nd Academy Awards 2000?",
+      "options": [
+        "Michael Clarke Duncan",
+        "Tom Cruise",
+        "Michael Caine",
+        "Jude Law"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4073/4784602694_1ecfd69a5f_b.jpg",
+      "imageAttribution": "\"The Establishing Shot: INCEPTION WORLD PREMIERE - JOSH BERGER INTRODUCES THE CAST OF INCEPTION TOM HARDY, CILLIAN MURPHY, MARION COTILLARD, JOSEPH GORDON-LEVITT, ELLEN PAGE, KEN WATANABE, SIR MICHAEL CAINE & LEONARDO DICAPRIO\" by Craig Grobler is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actor starred alongside Sandra Bullock as her partner and love interest in the 2000 comedy movie Miss Congeniality?",
+      "options": [
+        "Benjamin Bratt",
+        "Keanu Reeves",
+        "Ben Afleck",
+        "Vince Vaughn"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Benjamin_Bratt_-_parade_Grand_Master.jpg",
+      "imageAttribution": "\"Benjamin Bratt - parade Grand Master\" by Frank Kovalchek is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actor took the award for Best Actor in a Leading Role at the 72nd Academy Awards 2000?",
+      "options": [
+        "Denzel Washington",
+        "Russell Crowe",
+        "Kevin Spacey",
+        "Sean Penn"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Kevin_Spacey%2C_May_2013.jpg",
+      "imageAttribution": "\"Kevin Spacey, May 2013\" by Maryland GovPics is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actress won the Oscar for Best Actress in a Supporting Role at the 72nd Academy Awards 2000?",
+      "options": [
+        "Helen Hunt",
+        "Angelina Jolie",
+        "Jennifer Garner",
+        "Anne Heche"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Angelina_Jolie_by_Gage_Skidmore.jpg",
+      "imageAttribution": "Gage Skidmore / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What brilliant American actor starred in the 2000 drama movie Cast Away?",
+      "options": [
+        "Leonardo DiCaprio",
+        "Tom Hanks",
+        "Robert De Niro",
+        "Tom Cruise"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2150/2071457619_0d39f4db56_b.jpg",
+      "imageAttribution": "\"Tom Hanks\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What do the tattoos on Jesse and Chesters backs say in the 2000 comedy movie Dude, Wheres My Car?",
+      "options": [
+        "Eat and sleep",
+        "Chicks and dudes",
+        "Kitty and Bunny",
+        "Dude and sweet"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8536/8693424377_08352f53d8.jpg",
+      "imageAttribution": "\"Gah, he's such a handsome dude. And sweet too. Hope he always will give me unlimited hugs.\" by CandyTX is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

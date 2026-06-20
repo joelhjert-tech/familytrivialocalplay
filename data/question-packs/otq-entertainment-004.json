@@ -1,0 +1,692 @@
+{
+  "id": "otq-entertainment-004",
+  "title": "Entertainment — Pack 4",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "This ancient circus, situated between the Palatine and Aventine hills, was both the first and the largest circus in Rome.",
+      "options": [
+        "Circus of Maxentius",
+        "Circus Maximus",
+        "Circus Neronis",
+        "Circus Flaminius"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Palatine_Hill_from_across_the_Circus_Maximus_April_2019.jpg",
+      "imageAttribution": "\"Palatine Hill from across the Circus Maximus April 2019\" by Lil Herodotus is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This comedic superhero, created by Ben Edlund, met an accountant named Arthur, after taking a long bus ride into The City.",
+      "options": [
+        "The Tick",
+        "Thor",
+        "The Shadow",
+        "Darkman"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/511/18479816573_6da95c9b70_b.jpg",
+      "imageAttribution": "\"Lone star tick, U, Ventral, Arkansas, Hot Springs Village_2015-06-05-15.27.21 ZS PMax\" by Sam Droege is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This member of the Hellfire Clubs inner circle, known as the White Queen, once fought against the X-Men.",
+      "options": [
+        "Emma Frost",
+        "Jean Grey",
+        "Calypso",
+        "Phoenix"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Sleeping_Beauty_Castle_Disneyland_Anaheim_2013.jpg",
+      "imageAttribution": "Tuxyso / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This superhero, who first appeared in the comic book Tales of Suspense, used his own invention to keep his heart pumping.",
+      "options": [
+        "Mr. Fantastic",
+        "Ant Man",
+        "Iron Man",
+        "The Hulk"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8532/8595887663_8e85b6d424_b.jpg",
+      "imageAttribution": "\"Custom Lego Deep Space Suit Iron Man\" by AntMan3001 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "WWE DIVA Ashley was actually born in Los Angles, California.",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "WWE wrestler Triple H is the brother of Stephanie McMahon.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "What Batman villain formerly worked as a zoologist?",
+      "options": [
+        "Poison Ivy",
+        "The Penguin",
+        "ManBat",
+        "Killer Croc"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/NYCC_2014_-_Man-Bat_%2815324593919%29.jpg",
+      "imageAttribution": "Docking Bay 93 / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What SeaWorld attraction allows you to walk through a tube in which sharks swim all around you?",
+      "options": [
+        "Sharktastic!",
+        "Mission: Shark",
+        "Shark Adventure",
+        "Shark Encounter"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/The_Coral_Island_-_Terrible_encounter_with_a_Shark.png",
+      "imageAttribution": "R. M. Ballantyne / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What are the names of the four theme parks that make up Disney World?",
+      "options": [
+        "Magic Kingdom, Epcot, Animal Kingdom, Disney Hollywood Studios",
+        "Universal Studies, Animal Safari,  Epcot",
+        "Cedar Point, Holiday World, Magic Kingdom, Wilderness Park",
+        "Walt Disney World, Sea World, Busch Gardens, Circus World"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8877/17899628468_a2e6ef00ff.jpg",
+      "imageAttribution": "\"Florida Tour, August 2006\" by If you didn't film it, it didn't happen! is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What country are the Andy Capp comic strips set in?",
+      "options": [
+        "Britain",
+        "Ireland",
+        "America",
+        "Canada"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Satellite_image_of_Great_Britain_and_Northern_Ireland_in_April_2002.jpg",
+      "imageAttribution": "Jacques Descloitres, MODIS Land Rapid Response Team, NASA/GSFC / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What does comic strip character Calvin like to do during recess?",
+      "options": [
+        "Play Baseball",
+        "None of these",
+        "Play Hide-and-Seek",
+        "Play Tag"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Piazza_Cavour%2C_urban_square_in_None%2C_Italy.jpg",
+      "imageAttribution": "K.Weise / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What famous comic book company published Aquaman Comics?",
+      "options": [
+        "More Fun Comics",
+        "Marvel Comics",
+        "DC Comics",
+        "Action Comics"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8581/15879611835_220871f58e_b.jpg",
+      "imageAttribution": "\"Wonder Woman by María Emegé - DC Comics\" by no_birds_sing is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What feature makes Kenshi different from all other Mortal Kombat characters?",
+      "options": [
+        "He can fly.",
+        "He is a mute.",
+        "He is blind.",
+        "He is deaf."
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1763/43174010181_1bf8269585_b.jpg",
+      "imageAttribution": "\"Today is Link’s 13th year. He is blind and deaf but still gets around. He does like to sleep a lot. HAPPY BIRTHDAY LINK\" by Tobyotter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What hero do these words belong to: I fear no death, I fear no enemy, our strength is eternal",
+      "options": [
+        "Tessadar",
+        "Artanis",
+        "Fenix",
+        "Zeratul"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Fenix_2017.jpg",
+      "imageAttribution": "Mike Kalasnik / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What hero does the phrase Moonlight shines upon the guilty and the innocent alike belong to?",
+      "options": [
+        "Maiev Shadowsong",
+        "Jeana Proudmoore",
+        "Tyrande Whisperwind",
+        "Naisha"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/54934005323_149a0e682b_b.jpg",
+      "imageAttribution": "\"port antwerp (74) msc naisha III 2524 teu\" by indyraf is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What hero or unit does the this phrase belong to?",
+      "options": [
+        "Muradin Bronzebeard",
+        "Knight",
+        "Mountian Giant",
+        "Dwarf Rifleman"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is Calvins favorite subject according to the popular comics Calvin and Hobbes?",
+      "options": [
+        "Mammals",
+        "Plants",
+        "Space",
+        "Dinosaurs"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/46/154877897_a299d80baa_b.jpg",
+      "imageAttribution": "\"Dinosaur\" by InfoMofo is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is Captain Americas secret identity?",
+      "options": [
+        "Nick Fury",
+        "Peter Parker",
+        "Steve Rogers",
+        "Tony Stark"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7187/7073627273_b67e39f555_b.jpg",
+      "imageAttribution": "\"Captain America (Steve Rogers)\" by marvelousRoland is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is Judge Dredds first name?",
+      "options": [
+        "Guido",
+        "None of these, nobody knows his first name",
+        "Joseph",
+        "Johnathan"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52291377925_a218e97d64_b.jpg",
+      "imageAttribution": "\"Mark Finchem, Joseph Chaplik & Austin Smith with attendees\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is The Undertakers signature finishing move?",
+      "options": [
+        "Graveyard Smash",
+        "Death Wish",
+        "Tombstone Pile Driver",
+        "Casket Drop"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%22No._6%22%3B_a_few_pages_from_the_diary_of_an_ambulance_driver_%28IA_no6fewpagesfromd01flor%29.pdf",
+      "imageAttribution": "Florez, C. de / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the Indiana Beach slogan?",
+      "options": [
+        "A beach in the middle of nowhere",
+        "A beach in the middle of a corn field",
+        "Come and walk on the boardwalk!",
+        "Theres more than corn in Indiana."
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the Shafer Queen?",
+      "options": [
+        "Fine dining restaurant",
+        "Mini golf course",
+        "Antique auto",
+        "River boat"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8384/8452224764_ce72b80036_b.jpg",
+      "imageAttribution": "\"Grand Canyon National Park: Colorado River Boating 3767\" by Grand Canyon NPS is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the ending move used by former champion Randy Orton called?",
+      "options": [
+        "Panther",
+        "the Legend Killer",
+        "RKO",
+        "TKO"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Charles_Coburn_in_1939_%28studio_portrait_by_Ernest_Bachrach_for_RKO_Pictures%29.jpg",
+      "imageAttribution": "Ernest A. Bachrach via RKO / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the first amusement park with four roller coasters that are taller than 200 feet (61 m)?",
+      "options": [
+        "Kings Dominion Doswell, Virginia, USA",
+        "Canadas Wonderland Vaughan, Ontario, Canada",
+        "Cedar Point Sandusky, Ohio, USA",
+        "Six Flags Magic Mountain Valencia, California, USA"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Cedar_Point_Power_Tower_from_below.jpg",
+      "imageAttribution": "\"Cedar Point Power Tower from below\" by James is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the first modern roller coaster to have a vertical loop?",
+      "options": [
+        "Shockwave, Six Flags Great America, Gurnee, Illinois, United  states",
+        "Dragon Khan, Port Aventura, Salou, Spain",
+        "Revolution, Six Flags Magic Mountain, Valencia, California",
+        "Corkscrew, Knotts Berry Farm, Buena Park, California"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4814/45277065035_ca65d142e3_b.jpg",
+      "imageAttribution": "\"Revolution\" by Prayitno / Thank you for (12 millions +) view is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the first tubular steel track roller coaster?",
+      "options": [
+        "Revolution Six Flags Magic Mountain",
+        "Storm Runner Hershey Park",
+        "Matterhorn Bobsleds, Disneyland",
+        "Corkscrew Knotts Berry Farm"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Matterhorn_Bobsleds_and_Skyway_at_Disneyland.jpg",
+      "imageAttribution": "Gene Spesard from Tucson, AZ, USA / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What is the main icon of the Animal Kingdom park?",
+      "options": [
+        "The Tree of Life",
+        "Habitat Habit",
+        "Silverback Gorillas",
+        "Dinosaur Ride"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3667/11359987095_106220deb2_b.jpg",
+      "imageAttribution": "\"Tree of Life\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the main icon of the Magic Kingdom park?",
+      "options": [
+        "Cinderellas Castle",
+        "Cinderellas Stagecoach",
+        "Spaceship Earth",
+        "The Tree of Life"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2061/2166622562_306255224c_b.jpg",
+      "imageAttribution": "\"Cinderella's Castle with Icicles - Walt Disney World\" by hyku is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of Dilberts coworker in the comic strip Dilbert, who believes he has psychic powers?",
+      "options": [
+        "Asok",
+        "Wally",
+        "Carol",
+        "Alice"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/210/31552448425_9fba1a363d_b.jpg",
+      "imageAttribution": "\"Asok mall\" by edwardquizon is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of Dilberts sometimes girlfriend in the comic strip Dilbert?",
+      "options": [
+        "Tina",
+        "Alice",
+        "Carol",
+        "Liz"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52340173237_d083c4a9e1_b.jpg",
+      "imageAttribution": "\"The Prime Minister Liz Truss chairs her first Cabinet\" by UK Prime Minister is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of Garfields veterinarian on the self-titled comic strip?",
+      "options": [
+        "Liz Arbuckle",
+        "Liz Wilson",
+        "Liz Davis",
+        "Julie Payne"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1274/971988577_c529537e04_b.jpg",
+      "imageAttribution": "\"Liz Wilson in rally action\" by portableantiquities is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of Peters girlfriend in the comics FoxTrot?",
+      "options": [
+        "Ashley",
+        "Sarah",
+        "Abbey",
+        "Denise"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/76/205033157_3236b4b9df_b.jpg",
+      "imageAttribution": "\"Alise & Denise\" by April L. Sanders is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the SeaWorld Orlando amusement ride that is a combination of a water ride and a roller coaster?",
+      "options": [
+        "The Lost City of Atlantis",
+        "Atlantis the Lost Continent",
+        "Journey to Atlantis",
+        "Atlantis: The Lost World"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Journey_to_Atlantis_-_SeaWorld_Orlando.jpg",
+      "imageAttribution": "Joe Busby / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What is the name of the creator of Bloom County?",
+      "options": [
+        "Berkely Brethed",
+        "Simon Pimon",
+        "Chris Claremont",
+        "Charle Schultz"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of the fan club dedicated to Homestar Runner character Strong Bad?",
+      "options": [
+        "The Deleteheads",
+        "The Trogdorians",
+        "The Geddup Noise",
+        "The Lucho Libres"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of the well from which Night Elfs originally obtained their magical powers?",
+      "options": [
+        "MoonWell",
+        "Well of Magic",
+        "Well of Eternity",
+        "Well of Power"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the presenter of a traditional circus show called?",
+      "options": [
+        "coiffeur",
+        "contortionist",
+        "chapeaugrapher",
+        "ringmaster"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7293/8728958532_2ee4bcc915_b.jpg",
+      "imageAttribution": "\"Mercers Lake - May 2013 - The Ringmaster\" by Gareth1953 All Right Now is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the profession of Irma, one of the supporting characters on the comic strip Garfield?",
+      "options": [
+        "cook",
+        "waitress",
+        "vet",
+        "She is unemployed."
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Irma_2011.jpg",
+      "imageAttribution": "Georges Biard / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the real name of Gambit who first appeared in the comic book The Uncanny X-Men?",
+      "options": [
+        "Remy LeBeau",
+        "Bobby LeBeau",
+        "Scott Summers",
+        "Alex Summers"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3640/3492427881_f622276f97_b.jpg",
+      "imageAttribution": "\"Day 119: Remy LeBeau\" by tsmall is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the real name of X-Men member Wolverine?",
+      "options": [
+        "Victor Creed",
+        "James Howlett",
+        "Mikhail Rasputin",
+        "Logan"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Hugh_Jackman_as_Wolverine.png",
+      "imageAttribution": "The Wolverine / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "What is the signature finishing move performed by EDGE of SmackDown?",
+      "options": [
+        "the Spoke",
+        "the Poke",
+        "the Spear",
+        "the Spike"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/A_smoky_day_at_the_Sugar_Bowl--Hupa.jpg",
+      "imageAttribution": "Edward S. Curtis / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the title, given to employees at Disney World?",
+      "options": [
+        "Disney Friends",
+        "Directors",
+        "Mickey Mouse Helpers",
+        "Cast Members"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7128/6893078576_5ac91f25f6_b.jpg",
+      "imageAttribution": "\"Austin and Ally Cast Members\" by davitydave is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What issue did the Joker originally appear in?",
+      "options": [
+        "The Man Who Laughs",
+        "Detective Comics #168",
+        "Detective Comics #34",
+        "Batman#1"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/DC_Bullet_%28SVG%29.svg",
+      "imageAttribution": "DC Comics (Warner Bros. Discovery) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What kind of radiation was Dr. Banner exposed to that causes him to turn into the Hulk?",
+      "options": [
+        "Beta",
+        "Gamma",
+        "Delta",
+        "Alpha"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5096/5421837955_63f30bc516_b.jpg",
+      "imageAttribution": "\"Create-Learning & Gamma Phi Beta Rochester NY TeamBuilding & Leadership (80)\" by Mike Cardus Organization Development is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What name was Charles Schulz originally going to give to Charlie Browns dog Snoopy?",
+      "options": [
+        "Sneaky",
+        "Snookums",
+        "Sniffy",
+        "Sneakers"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5758/22521318813_4be9ec79b2_b.jpg",
+      "imageAttribution": "\"Sniffy (lock)\" by Brett Jordan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What position did cartoon character Snoopy play in Charlie Browns Little League baseball team?",
+      "options": [
+        "Pitcher",
+        "Catcher",
+        "First base",
+        "Short Stop"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5024/5608650749_0965328319_b.jpg",
+      "imageAttribution": "\"Short Stop menu\" by BurgerAustin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What rock group is featured in the Rock n Roller Coaster?",
+      "options": [
+        "Metallica",
+        "Aerosmith",
+        "Guns n Roses",
+        "Motley Crew"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3083/3140527836_184d0ccdfa_b.jpg",
+      "imageAttribution": "\"All Xbox 360 Guitar Hero Games World Tour, 3, 2, Aerosmith\" by PhilipRood.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What sentence does Judge Dredd frequently utter during his duties?",
+      "options": [
+        "Thank Grudd its Friday!",
+        "Shop smart, shop S-Mart!",
+        "I am the law!",
+        "Respect my authority!"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2592/4091782118_c6c44bd41b_b.jpg",
+      "imageAttribution": "\"I AM the law!\" by mynameisharsha is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What super villain once broke Batmans back, leaving him crippled and wheelchair-bound?",
+      "options": [
+        "Clayface",
+        "Bane",
+        "Killer Croc",
+        "Ras Al Ghul"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bane_Velike_Lasce_Slovenia.jpg",
+      "imageAttribution": "Doremo / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What villain did Captain America and Bucky fight in the very first issue of Captain America Comics?",
+      "options": [
+        "Viper",
+        "Red Skull",
+        "Baron Zemo",
+        "Just Nazi soldiers"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2869/9295110366_05c8c189c6_b.jpg",
+      "imageAttribution": "\"Custom lego Red Skull\" by AntMan3001 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Entertainment",
+  "theme": "Entertainment"
+}

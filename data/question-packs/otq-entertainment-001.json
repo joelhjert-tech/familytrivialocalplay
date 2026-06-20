@@ -1,0 +1,638 @@
+{
+  "id": "otq-entertainment-001",
+  "title": "Entertainment — Pack 1",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "How many health points does the Mountian Giant unit have?",
+      "options": [
+        "1400",
+        "1500",
+        "1600",
+        "1200"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "In which state did the first circus building in the USA open in 1793?",
+      "options": [
+        "Pennsylvania",
+        "California",
+        "Illinois",
+        "Oklahoma"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/ISS033-E-22378_-_View_of_Pennsylvania.jpg",
+      "imageAttribution": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Name the Frenchman who invented the flying trapeze in 1859.",
+      "options": [
+        "Monty Python",
+        "Guy Laliberté",
+        "Daniel Gauthier",
+        "Jules Leotard"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Jules_L%C3%A9otard_1861.jpg",
+      "imageAttribution": "\"File:Jules Léotard 1861.jpg\" by Photographed by Pesme of Paris. is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Nintendo is undoubtedly one of the most successful and best known console manufacturers. Nintendo has created several TV consoles and many handheld portables, such as the Game Boy and the Game  Watch. When was the company originally founded?",
+      "options": [
+        "1953",
+        "1985",
+        "1983",
+        "1889"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "When was the Miss America pageant first held?",
+      "options": [
+        "July 6, 1920",
+        "July 4, 1919",
+        "September 5, 1925",
+        "September 7, 1921"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Boston_Evening_Transcript_September_07%2C_1921_-_DPLA_-_65fa622eea796a59e86eeabfce146ad4_%28page_7%29.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Circus performer Emmet Kelly started his trapeze act in 1923 with the John Robinson Circus.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "What year did Indiana Beach open?",
+      "options": [
+        "1996",
+        "1929",
+        "1955",
+        "1926"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "Emmett Kelly, who initially was a trapeze artist, started working as a clown in what year?",
+      "options": [
+        "1931",
+        "1921",
+        "1935",
+        "1928"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "Circus performer Emmet Kelly is depicted in a famous photograph trying to put out the fire that occurred shortly after the San Francisco Earthquake in 1938.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "What year was the character of Robin first introduced?",
+      "options": [
+        "1940",
+        "1950",
+        "1941",
+        "1951"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following movies premiered in 1948?",
+      "options": [
+        "Olive Oyl for President",
+        "Popyes Romance",
+        "Olive and Popeye",
+        "The Lovely Olive Oyl"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year did Snoopy first make his first appearance in a comic strip?",
+      "options": [
+        "1948",
+        "1952",
+        "1954",
+        "1950"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1952, A.S. Douglas developed the first graphical game to run on a computer.  It ran on the EDSAC.  What was the name of this game?",
+      "options": [
+        "Go",
+        "Check It",
+        "OXO",
+        "Tennis For Two"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8714/16962881589_bef2d95fc4_b.jpg",
+      "imageAttribution": "\"OXO Tower\" by Mickyboyc is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What year was the Miss America competition televised for the very first time?",
+      "options": [
+        "1980",
+        "1952",
+        "1926",
+        "1955"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year did comic strip character Snoopy first walk upright?",
+      "options": [
+        "1960",
+        "1962",
+        "1958",
+        "1956"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1957, Cecil B. DeMilles hired Emmett Kelly to perform in I, Clowns.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "What year did Andy Capp make his comic strip debut?",
+      "options": [
+        "1969",
+        "1957",
+        "1963",
+        "1972"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year did comic strip character Snoopy first appear sleeping on top of his doghouse?",
+      "options": [
+        "1953",
+        "1958",
+        "1956",
+        "1954"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year did The Incredible Hulk debut?",
+      "options": [
+        "1965",
+        "1960",
+        "1971",
+        "1962"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year did the Andy Capp comic strips reach the U.S.?",
+      "options": [
+        "1959",
+        "1963",
+        "1960",
+        "1971"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "What team of superheroes discovered Captain Americas body frozen in a block of ice in 1964?",
+      "options": [
+        "Fantastic Four",
+        "Defenders",
+        "Avengers",
+        "All-Star Squadron"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1442/24732734185_2ebf9f1254_b.jpg",
+      "imageAttribution": "\"Lego Avengers Review!\" by AntMan3001 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1972 a company named Waco released the first handheld electronic game. What was its name?",
+      "options": [
+        "Cross",
+        "Tic Tac Toe",
+        "Tetris",
+        "Microvision"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Tic-Tac-Toe_M%C3%B6dlareuth_20201003_DSC4494.jpg",
+      "imageAttribution": "PantheraLeo1359531 / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Nolan Bushnell is considered to be the father of the video arcade industry. In 1972 he founded his own game company and together with Ted Dabney and Al Alcorn released the first arcade video game with major success- Pong. What was the name of his company?",
+      "options": [
+        "Nutting Associates",
+        "Nintendo",
+        "Sega",
+        "Atari"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Atari-2600-Wood-4Sw-Set.jpg",
+      "imageAttribution": "Evan-Amos / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In what year did SeaWorld Orlando open?",
+      "options": [
+        "1965",
+        "1973",
+        "1968",
+        "1970"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year was the debut of the comic strip Hagar the Horrible?",
+      "options": [
+        "1968",
+        "1965",
+        "1973",
+        "1970"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1978 Taito released one of the most influential arcade video games. It was called Space Invaders and marked the beginning of the Golden Age of arcade games. What was the thing that the player controlled in Space Invaders?",
+      "options": [
+        "An alien",
+        "An anti-aircraft gun",
+        "A movable laser cannon",
+        "A cowboy"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Case_study_of_the_development_of_the_Apache_attack_helicopter_%28AH-64%29_%28IA_casestudyofdevel109454003%29.pdf",
+      "imageAttribution": "Ference, Edward W. \\\"Bill\\\", Jr. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What year saw the debut of The Incredible Hulk TV series?",
+      "options": [
+        "1982",
+        "1975",
+        "1978",
+        "1980"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "When did the comic strip Garfield come out?",
+      "options": [
+        "1978",
+        "2000",
+        "1952",
+        "1995"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "Emmett Kelly died of heart attack in 1979 at age of 80.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "In what year did Hulk Hogan make his debut in the World Wrestling Federation?",
+      "options": [
+        "1980",
+        "1983",
+        "1977",
+        "1979"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who played the title role in the 1979 TV movie Captain America?",
+      "options": [
+        "Reb Brown",
+        "Dick Purcell",
+        "Matt Salinger",
+        "Scott Paulin"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Reb_Brown.jpg",
+      "imageAttribution": "\"Reb Brown\" by Cornstalker is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In the  1980 movie Popeye, which pair portrayed Popeye and Olive?",
+      "options": [
+        "Robin Williams and  Shelley Duvall",
+        "Robin Williams and Carol Lynnely",
+        "Robin Williams and  Lily Tomlin",
+        "Ray Walston and  Lily Tomlin"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "Mario, probably the best-known video game character, first appeared in Donkey Kong in 1981.  His brother Luigi first appeared in Mario Bros.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "What is the name of Hulk Hogans wife, whom he married in 1983?",
+      "options": [
+        "Jessica",
+        "Ruth",
+        "Brooke",
+        "Linda"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7055/6904801789_0060f83214_b.jpg",
+      "imageAttribution": "\"Linda\" by Sirsnapsalot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "O and Ovo are among the shows performed by this circus group founded in 1984.",
+      "options": [
+        "Cirque du Soleil",
+        "Circus Smirkus",
+        "Circus Amok",
+        "Archaos"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4043/4503253718_dea05650a5_b.jpg",
+      "imageAttribution": "\"Cirque du Soleil's TOTEM Press Conference\" by CarlosPacheco is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the 1989 TV movie The Trial of he Incredible Hulk, the Hulk co-stars with what fellow superhero?",
+      "options": [
+        "Spider-man",
+        "Thor",
+        "Captain America",
+        "Daredevil"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5325/17041215800_834df40735_b.jpg",
+      "imageAttribution": "\"Daredevil Gets a Second Season!!\" by AntMan3001 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What circus was founded in 1995 by a duo named Fireplay?",
+      "options": [
+        "Silvers Circus",
+        "Albert  Friends Instant Circus",
+        "The Bindlestiff Family Cirkus",
+        "Chipperfields Circus"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/2025_Summer_Streets%2C_August_9%2C_144th_St_rest_stop_04.jpg",
+      "imageAttribution": "\"2025 Summer Streets, August 9, 144th St rest stop 04\" by SWinxy is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "In 1996, a phone-in poll was held to ask the public if they should continue with the swimsuit portion of the Miss America Pageant. What percentage of voters wanted the swimsuit portion to continue?",
+      "options": [
+        "75%",
+        "99%",
+        "87%",
+        "14%"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Miss_America_contestants_visit_Andrews_2003.jpg",
+      "imageAttribution": "U.S. Air Force photo by Bobby Jones / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "When in 1996 3dfx released the Voodoo chipset, it made high-resolution and more-detailed 3D games possible. One of the first games to take advantage of this was Quake. Do you know which company released this marvelous game?",
+      "options": [
+        "Microsoft",
+        "Valve",
+        "id Software",
+        "Blizzard"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/2_custom_made_lanyards%2C_and_3_multicoloured_id_card_holders_-_LesarUK.png",
+      "imageAttribution": "Samanthyer / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Judge Dredd is 2000 ADs longest-running character, appearing from the first issue in 1977.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Judge Dredds visual appearance was loosely based on the character of Frankenstein from the film Death Race 2000.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Which one of these pairs roller coaster- year of opening is wrong?",
+      "options": [
+        "Kraken- 2000",
+        "Megafobia- 1996",
+        "Nitro- 2000",
+        "Ozark Wildcat- 2003"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/91/239998882_ecc519edb2_b.jpg",
+      "imageAttribution": "\"double trouble\" by Slideshow Bruce is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Top Thrill Dragster was opened in 2003 and it was the tallest and fastest roller coaster in the world until 2005 (this is true). It was the first roller coaster to break the 300 ft (91.4 m) barrier.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Until 2004 ABC aired the Miss America pageant , it then switched to what station?",
+      "options": [
+        "NBC",
+        "CBS",
+        "CMT",
+        "USA"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Schachcomputertisch-CMT.jpg",
+      "imageAttribution": "\"Schachcomputertisch-CMT\" by Erdmann Schleinitz is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In what year was Hulk Hogan inducted into the WWE Hall of Fame?",
+      "options": [
+        "2003",
+        "2000",
+        "2005",
+        "1999"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who bought the rights to the name Hulk Hogan in 2005?",
+      "options": [
+        "Marvel Comics",
+        "Hulk Hogan",
+        "Vince McMahon",
+        "Hiro Matsuda"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3382/3415258483_ec9b38bb73_b.jpg",
+      "imageAttribution": "\"hulk hogan\" by hodgers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "October 2006 saw the release of which Mortal Kombat game?",
+      "options": [
+        "10th",
+        "8th",
+        "12th",
+        "9th"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/53/388912157_02ab4877f0.jpg",
+      "imageAttribution": "\"Mortal Kombat\" by ManuelSagra is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of walk-through attraction at Indiana Beach was voted the worlds #1 in 2006?",
+      "options": [
+        "a house of mirrors",
+        "a petting zoo",
+        "a haunted house",
+        "a funhouse"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3847/14882873705_4e840bc621_b.jpg",
+      "imageAttribution": "\"Indiana Beach\" by Roller Coaster Philosophy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Diva was one of the best WWE Divas ever, but unfortunately, she retired in 2007.",
+      "options": [
+        "Stacy Keibler",
+        "Trish Stratus",
+        "Ashley",
+        "Lita"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Lita_Ford.jpg",
+      "imageAttribution": "\"Lita Ford\" by Shadowgate is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When did WWE wrestler Ric Flairs career end?",
+      "options": [
+        "March 17 2008",
+        "February 27, 2008",
+        "March 24 2008",
+        "March 31 2008"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2165/2384071524_7ea6b37a41_b.jpg",
+      "imageAttribution": "\"FMC Chemical Stacks, early am March 31, 2008 in Newark, Delaware, USA\" by PBoGS is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Entertainment",
+  "theme": "Entertainment"
+}

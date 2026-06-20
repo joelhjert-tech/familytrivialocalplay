@@ -1,0 +1,660 @@
+{
+  "id": "otq-general-001",
+  "title": "General Knowledge — Pack 1",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "For over 1000 years most people believed that the sun circled the Earth. The  scientific basis for this  came from the book The Almagest written by this thinker.",
+      "options": [
+        "Aristarchus",
+        "Hipparchus",
+        "Aristotle",
+        "Ptolemy"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Ptolemy_II_MAN_Napoli_Inv5600.jpg",
+      "imageAttribution": "\"Ptolemy II MAN Napoli Inv5600\" is licensed under CC BY 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.5/. (BY)"
+    },
+    {
+      "question": "If the world were a village of 1000 people, how many acres of land would be in the village?",
+      "options": [
+        "6000",
+        "12000",
+        "4000",
+        "25000"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 1000 people, how many would be doctors?",
+      "options": [
+        "16",
+        "29",
+        "1",
+        "5"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 1000 people, how many would be from Asia?",
+      "options": [
+        "125",
+        "505",
+        "610",
+        "450"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 1000 people, how many would be from the African continent?",
+      "options": [
+        "24",
+        "149",
+        "85",
+        "239"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 1000 people, how many would be from the North American continent?",
+      "options": [
+        "79",
+        "152",
+        "224",
+        "363"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 1000 people, how many would be in the workforce?",
+      "options": [
+        "762",
+        "895",
+        "484",
+        "225"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 1000 people, how many would be non-religious (that is: Atheist, Agnostic, Secular Humanist, No preference)?",
+      "options": [
+        "482",
+        "2",
+        "23",
+        "171"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 1000 people, how many would be teachers?",
+      "options": [
+        "7",
+        "16",
+        "89",
+        "36"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 1000 people, how many would own an automobile?",
+      "options": [
+        "425",
+        "200",
+        "70",
+        "350"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 1000 people, how many would speak English as their first language?",
+      "options": [
+        "352",
+        "59",
+        "154",
+        "659"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 1000 people, how many would speak Hindi as their first language?",
+      "options": [
+        "101",
+        "5",
+        "21",
+        "463"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 1000 people, how many would speak Mandarin as their first language?",
+      "options": [
+        "26",
+        "74",
+        "432",
+        "132"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 1000 people, what would the life expectancy of the villagers be?",
+      "options": [
+        "76",
+        "66",
+        "82",
+        "71"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 1000 people, what would the per capita income (in USD, Atlas method) of the villagers be?",
+      "options": [
+        "$12500",
+        "$7000",
+        "$45000",
+        "$26000"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4134/4791385567_72f5cd9bfd.jpg",
+      "imageAttribution": "\"Money-Euro-USD-LEI_53073-480x360\" by Public Domain Photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the first pitcher in major league baseball history to strike out over 3000 batters but to have less than 1000 bases on balls?",
+      "options": [
+        "Ferguson Jenkins",
+        "Don Newcombe",
+        "Sandy Koufax",
+        "Nolan Ryan"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ferguson_Jenkins%27_Cy_Young_Award%2C_Canadian_Baseball_Hall_of_Fame%2C_St._Marys_Ontario_2944_%284871384701%29.jpg",
+      "imageAttribution": "\"Ferguson Jenkins' Cy Young Award, Canadian Baseball Hall of Fame, St. Marys Ontario 2944 (4871384701)\" by Robert Taylor from Stirling, ON, Canada is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "if the world were a village of 1000 people, how many would be age 65 or older?",
+      "options": [
+        "223",
+        "195",
+        "74",
+        "364"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "This person, who was High King of Ireland from 1002 to 1014, is popular as the ruler who managed to unify the regional leaders of Ireland, in order to free the land from Danish occupation.",
+      "options": [
+        "Brian Boru",
+        "Henry II",
+        "Campbell of Munster",
+        "Patrick of Kearney"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3158/2717136374_936cca6f52.jpg",
+      "imageAttribution": "\"Ireland's Golden Age (In the Reign of King Brian Boru 1000), in A Popular History of Ireland : From the earliest period to the emancipation of the Catholics, by Thomas D'Arcy McGee / L’âge d’or de l’Irlande (durant le règne du roi Brian Boru en ...\" by BiblioArchives / LibraryArchives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Some sources claim the youngest pope was Benedict IX (1032 A.D.), elected at this age.",
+      "options": [
+        "21",
+        "9",
+        "16",
+        "12"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year did the Catholic Church split with the Orthodox Church?",
+      "options": [
+        "1645",
+        "1054",
+        "33",
+        "1491"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1078, a battle between two rulers was averted because of a chess game.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "What historical drama, set during Christmas 1183, stars Peter OToole as King Henry II and Katharine Hepburn as Queen Eleanor?",
+      "options": [
+        "Lion of the Desert",
+        "The Young Lions",
+        "The Lion in Winter",
+        "The Wind and the Lion"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7375/12074425834_065d979d94_b.jpg",
+      "imageAttribution": "\"The Lion in Winter\" by Thad Zajdowicz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which answer best describes how many Congressional Medal of Honor medals were awarded during the Civil War",
+      "options": [
+        "Less than 600",
+        "Between 1200 and 2000",
+        "Between 2000 and 4000",
+        "Between 600 and 1200"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/NAMA_Tablette_1287.jpg",
+      "imageAttribution": "\"File:NAMA Tablette 1287.jpg\" is licensed under CC BY 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.5. (BY)"
+    },
+    {
+      "question": "The Magna Carta went into effect in 1215.  Who signed it?",
+      "options": [
+        "Eleanor of Aquitaine",
+        "King John aka John Lackland",
+        "nobody",
+        "King Richard the Lion Hearted"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5507/11909741145_42096148eb_b.jpg",
+      "imageAttribution": "\"Magna Carta Memorial\" by ttwff is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Russian city, founded by Grand Duke George II of Russia in 1221, was called Gorky from 1932 to 1990.",
+      "options": [
+        "Nizhny Novgorod",
+        "Okastock",
+        "Vladivostock",
+        "St. Okasburgh"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Coat_of_arms_of_Nizhny_Novgorod_Region.svg",
+      "imageAttribution": "\"File:Coat of arms of Nizhny Novgorod Region.svg\" by Евгений Катышев is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0. (BY-SA)"
+    },
+    {
+      "question": "The town of Pilsen, famous for the production of beer, is situated in western Bohemia, in the Czech Republic. It became a town in 1295 when it received its civic charter from which ruler?",
+      "options": [
+        "Jan Hus",
+        "Napoleon",
+        "King Wenceslaus II",
+        "Rudolf II"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8228/29254019305_e26ac873a3_b.jpg",
+      "imageAttribution": "\"Portrait of Charles II after Abraham van Diepenbeeck. Etching by Wenceslaus Hollar (1607-1677)\" by Swallowtail Garden Seeds is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "The bad name of both Friday and number 13 can be explained by many historical and religious facts. However, the reason why they are linked together to form this powerful superstition, cant be explained so easily. According to one theory, the ill-fame of Friday 13th dates back to 13 October 1307, when King Philip IV of France arrested most of the knights of one famous Order. What was the name of the Order?",
+      "options": [
+        "The Ancient and Illustrious Order Knights of Malta",
+        "Ancient Order Knights of the Mystic Chain",
+        "The Knights Templar",
+        "Teutonic Order"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Flag_of_the_Knights_Templar.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "imageAttribution": "\"Flag of the Knights Templar\" by Lexicon at English Wikipedia is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The Hundred Years War -- a series of related conflicts between France and England, started in 1337 and lasted how many years?",
+      "options": [
+        "100",
+        "115",
+        "117",
+        "116"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1386, a cow in France was executed by public hanging for the murder of a child.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "How tall is Chicago’s Sears Tower?",
+      "options": [
+        "1095 ft (334 m)",
+        "1811 ft (552 m)",
+        "1211 Ft (369 m)",
+        "1453 ft (443 m)"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3177/3013235262_8f75c04656_b.jpg",
+      "imageAttribution": "\"Chicago Skyline\" by Nimesh M is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which English king was born in Pembroke Castle, Wales in 1457?",
+      "options": [
+        "Henry IV",
+        "Henry I",
+        "Henry VIII",
+        "Henry VII"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Heinrich_von_Bayern.jpg",
+      "imageAttribution": "Gustav Adelbert Seyler / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The tradition of proposing with a diamond engagement ring can be dated back to 1477 when the Archduke Maximilian of Hamburg gave one to Mary of Burgundy.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The first Europeans to see this beautiful Caribbean island were on the boat of  Alonzo Pinzon, who separated from Columbus to explore on his own, in 1492. It is the smallest of the Greater Antilles.  What island is it ?",
+      "options": [
+        "Barbuda",
+        "Puerto Rico",
+        "Grand Cayman",
+        "Dominica"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2664/3897994191_87034348d8_b.jpg",
+      "imageAttribution": "\"Rincon Beach Resort Puerto Rico\" by fortherock is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1494, Luca Pacioli, a close friend of Leonardo da Vinci, wrote the book Summa de arithmetica, geometrica, proportioni et proportionalita, which contained what?",
+      "options": [
+        "A study of mathematical and artistic proportion",
+        "A list of DaVincis inventions",
+        "The first biography of DaVinci",
+        "A description of a method of keeping accounts, known as Double-entry book-keeping"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/199/3264019512_44641e2735.jpg",
+      "imageAttribution": "\"Fra Luca Pacioli\" by nestoralonso is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This country is a democratic, parliamentary republic that has over 1500 islands, 700 rivers and streams, and 1000 lakes. During the winter, the shortest day is only 6 hours long. Smoked trout is a typical food  there.",
+      "options": [
+        "Sweden",
+        "Montenegro",
+        "Denmark",
+        "Estonia"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49703388812_a68d291069_b.jpg",
+      "imageAttribution": "\"Tallinn, Estonia\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This battle represented the farthest Westward advance into Central Europe of the Ottoman Empire.",
+      "options": [
+        "The Conquest of Vlad, 1529",
+        "The Battle of Greece, 1529",
+        "The Battle of Belgrade, 1529",
+        "The Siege of Vienna, 1529"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://ids.si.edu/ids/deliveryService?id=CHSDM-4537A24222012-000001",
+      "imageAttribution": "\"Retreat of the Turks after the Siege of Vienna, 1529\" by Jan van der Straet, called Stradanus, Flemish, 1523–1605 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Since its separation from the Roman Catholic church in 1534, this branch of Christianity acts as a mother branch of the worldwide Anglican Communion.",
+      "options": [
+        "Lutheranism",
+        "Sufism",
+        "Church of  England",
+        "Calvinism"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7416/27236285190_09706696b5_b.jpg",
+      "imageAttribution": "\"Church of England and school ground, First Avenue, Stanley River Township, c 1936\" by Queensland State Archives is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "How did Jane Seymour, wife of King Henry VIII of England, die in 1537?",
+      "options": [
+        "She was executed.",
+        "She committed suicide.",
+        "She was poisoned.",
+        "Of natural causes"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Publicity_material_for_Natural_Causes_documentary.jpg",
+      "imageAttribution": "\"Publicity material for Natural Causes documentary\" by Open Media Ltd. is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Lady Jane Grey was the uncrowned Queen of England for what period of time in 1553?",
+      "options": [
+        "Nine days",
+        "Fifteen days",
+        "One day",
+        "One month"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7339/14132367384_525d253cb5_b.jpg",
+      "imageAttribution": "\"After nine days I let the horse run free\" by Cristian Ştefănescu is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The oldest surviving violin, date-stamped on the inside, is the Charles IX, made in 1564 by which luthier?",
+      "options": [
+        "Antonio Stradivari",
+        "Pietro Guarneri",
+        "Andrea Amati",
+        "Andrea Guarneri"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Andrea_Amati_violin_-_Met_Museum_NY.jpg",
+      "imageAttribution": "\"Andrea Amati violin - Met Museum NY\" by Jaime Ardiles-Arce is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1565, this German-Swiss naturalist became the first person to document and describe the pencil.",
+      "options": [
+        "Edward  Naime",
+        "William Munroe",
+        "Nicolas Conte",
+        "Conrad Gesner"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Conrad_Gesner_-_Conradi_Gesneri_Historia_plantarum_Walderbeere.jpg",
+      "imageAttribution": "\"Conrad Gesner - Conradi Gesneri Historia plantarum Walderbeere\" by Roland zh, upload on 4. Oktober 2008 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Under whose rule was the island of Cyprus when it was conquered by the Ottoman Empire in 1571?",
+      "options": [
+        "France",
+        "Greece",
+        "The Papal States",
+        "Venice"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1588/23512532274_d8c4e495eb_b.jpg",
+      "imageAttribution": "\"Venice\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This English shipbuilder, merchant and navigator, whose innovative measures made the new English ships fast and highly maneuverable, was one of the main commanders of the English fleet against the Spanish Armada in 1588.",
+      "options": [
+        "Martin Hawkins",
+        "John Hawkins",
+        "Francis Hawkins",
+        "William Blake"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2555/3773673794_0649df9445.jpg",
+      "imageAttribution": "\"Admiral Sir John Hawkins\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "A fire killed over 1600 people in 1845 in what Chinese city?",
+      "options": [
+        "Hong Kong",
+        "Guangzhou (Canton)",
+        "Beijing",
+        "Shanghai"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5326/10118510444_081d4c4a53_b.jpg",
+      "imageAttribution": "\"Guangzhou / Canton Tower\" by macchi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "With witches, ghosts, and murder this play by Shakespeare has nearly all the elements of horror fiction.  First performed around 1606, it is called simply The Scottish Play by many actors who consider calling the play by its real title bad luck.",
+      "options": [
+        "Macbeth",
+        "King Lear",
+        "The Merchant of Venice",
+        "The Tempest"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Thomas_Keene_in_Macbeth_1884_Wikipedia_crop.png",
+      "imageAttribution": "W.J. Morgan &amp; Co. Lith. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Lawrence Bohune was the first doctor in the British Colony of Virginia. When did he arrive?",
+      "options": [
+        "1689",
+        "1704",
+        "1610",
+        "1622"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "The Virginia General Assembly was founded in Jamestown in what year?",
+      "options": [
+        "1774",
+        "1719",
+        "1819",
+        "1619"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "This Dutch naval officer, who became a folk hero during the Eighty Years War between the Dutch republic and Spain, sailed out to capture the Spanish treasure fleet in 1628.",
+      "options": [
+        "Pieter Heyn",
+        "Heindrich Van Duten",
+        "Henry Hudson",
+        "Petyr Stuvessant"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/ENI_02010879_PIETER_HEYN_III_%2801%29.JPG",
+      "imageAttribution": "\"ENI 02010879 PIETER HEYN III (01)\" by S.J. de Waard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Rene Descartes, who is given credit for the invention of analytic geometry in 1637, may have been preceded in this regard by which French mathematician?",
+      "options": [
+        "Fourier",
+        "Fermat",
+        "LaPLace",
+        "LaGrange"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Beaumont-de-Lomagne_-_H%C3%B4tel_de_Fermat-_IA00038971.jpg",
+      "imageAttribution": "\"Beaumont-de-Lomagne - Hôtel de Fermat- IA00038971\" by Didier Descouens is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In what year were pencils first mass-produced?",
+      "options": [
+        "1662 A.D.",
+        "476 A.D.",
+        "1812 A.D.",
+        "1821 A.D."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/C._H._Matthews_-_Woolwich%2C_A.D._1662_-_B1977.14.18487_-_Yale_Center_for_British_Art.jpg",
+      "imageAttribution": "C. H. Matthews / Wikimedia Commons (CC0)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

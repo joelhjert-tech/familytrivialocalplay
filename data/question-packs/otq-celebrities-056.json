@@ -1,0 +1,700 @@
+{
+  "id": "otq-celebrities-056",
+  "title": "Celebrities — Pack 56",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "Where is The Caribe Cannibal heading?",
+      "options": [
+        "Off, on an Around the World  Cruise",
+        "Off to Dry Dock in Seattle",
+        "Off to Barbados, just for the ride",
+        "Off to St. Thomas, for a weeks sailing"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Where is Tom Savinis Special Effects Make-Up school?",
+      "options": [
+        "Boston, Massachusetts",
+        "Monessen, Pennsylvania",
+        "Pittsburgh, Pennsylvania",
+        "Wheeling, Connecticut"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Monessen_High_School_Quaterback_Sam_Havrilak.jpg",
+      "imageAttribution": "SVR0228 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Where is the Northwestern University situated?",
+      "options": [
+        "Evanston, Illinois, USA",
+        "South Bend, indiana, USA",
+        "Lafayette, Indiana, USA",
+        "Chicago, Illinois, USA"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Chicago_Skyline_-_Evanston%2C_Illinois%2C_USA_-_October_9%2C_2023_02.jpg",
+      "imageAttribution": "\"Chicago Skyline - Evanston, Illinois, USA - October 9, 2023 02\" by Giorgio Galeotti is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Where is the name of alternative rock band, Weezer derived from?",
+      "options": [
+        "Rivers Cuomos childhood nickname",
+        "The street one of the members lived on",
+        "It doesnt mean anything",
+        "Patrick Wilsons grandfather"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Where was American billionaire Mark Cuban born?",
+      "options": [
+        "California",
+        "Utah",
+        "Texas",
+        "Pennsylvania"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/ISS033-E-22378_-_View_of_Pennsylvania.jpg",
+      "imageAttribution": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Where was Angelina Jolie born?",
+      "options": [
+        "Long Beach, CA",
+        "London",
+        "Los Angeles, CA",
+        "Canada"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/50995357532_2171e7687f_b.jpg",
+      "imageAttribution": "\"Hollywood Citizen News Building, Hollywood, Los Angeles, CA - Now Closed\" by Onasill - Bill Badzo - OFF- VACATION is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where was Debra Messing born?",
+      "options": [
+        "Brooklyn, New York",
+        "Santa Monica, California",
+        "Boston, Massachusetts",
+        "Providence, Rhode Island"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3556/4596910377_03933c9d53_b.jpg",
+      "imageAttribution": "\"Brooklyn, New York\" by Dougtone is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where was Donald Trump born?",
+      "options": [
+        "Woodhaven, New York",
+        "New York City",
+        "Los Angeles, California",
+        "London, England"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/149/424710073_18f6701cea_b.jpg",
+      "imageAttribution": "\"New York City Public Library front\" by melanzane1013 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where was Emmy-winning actor Larry David born?",
+      "options": [
+        "Brooklyn",
+        "The Bronx",
+        "Queens",
+        "Manhattan"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52536580573_f83677b4f0_b.jpg",
+      "imageAttribution": "\"Brooklyn Bus Network Redesign\" by MTAPhotos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where was Jennifer Love Hewitt born?",
+      "options": [
+        "Harker Heights, Texas",
+        "Waco, Texas",
+        "Los Angeles, California",
+        "New York City, New York"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Waco_Central_Fire_Station%2C_Waco%2C_Texas.jpg",
+      "imageAttribution": "Myotus / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Where was Jude Law born?",
+      "options": [
+        "Ottawa",
+        "London",
+        "New York",
+        "Canberra"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8402/8708492522_8335056d28_b.jpg",
+      "imageAttribution": "\"Ice Cream Van, Royal Victoria Docks, London\" by EEPaul is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where was Kellie Pickler born?",
+      "options": [
+        "Albemarle, North Carolina",
+        "Nashville, Tennessee",
+        "Columbus, Ohio",
+        "Topeka, Kansas"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Where was M. Night Shyamalan raised?",
+      "options": [
+        "Bosten",
+        "New York",
+        "Philadelphia",
+        "India"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Brown_Rat_%28Rattus_norvegicus%29_also_called_Norway_Rat_or_Common_Rat_-with_food_container_-_Mathias_Baldwin_Park%2C_Philadelphia%2C_Pennsylvania%2C_USA.jpg",
+      "imageAttribution": "Chuck Homler d/b/a Focus On Wildlife / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Where was Milla Jovovich born?",
+      "options": [
+        "Russia",
+        "Kiev, USSR",
+        "Los Angeles, CA",
+        "London, UK"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/St._Volodymyr%27s_Cathedral_in_Kiev.jpg",
+      "imageAttribution": "Petar Milošević / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Where was Richard Dreyfus born?",
+      "options": [
+        "Santa Monica, California",
+        "Beverly Hills",
+        "Brooklyn",
+        "Boston"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52536580573_f83677b4f0_b.jpg",
+      "imageAttribution": "\"Brooklyn Bus Network Redesign\" by MTAPhotos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where was Tom Hanks born?",
+      "options": [
+        "Toronto, Canada",
+        "Kiev, Ukraine",
+        "Sacramento, California USA",
+        "Concord, California USA"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Concord_%28California%29_banner.jpg",
+      "imageAttribution": "MARELBU / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Where was actor Adam Sandler born?",
+      "options": [
+        "Boston, Mass",
+        "Brooklyn, New York",
+        "Chicago, Illinois",
+        "New York, New york"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3556/4596910377_03933c9d53_b.jpg",
+      "imageAttribution": "\"Brooklyn, New York\" by Dougtone is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where was actor Morris Chestnut born?",
+      "options": [
+        "Los Angeles, CA",
+        "Cerritos, CA",
+        "San Diego, CA",
+        "New York City, NY"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Flag_of_Cerritos%2C_California.jpg",
+      "imageAttribution": "City of Cerritos / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Where was actor Will Ferrell born?",
+      "options": [
+        "Virginia",
+        "Carolina",
+        "Detroit",
+        "California"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2796/4051232045_9220e349e6_b.jpg",
+      "imageAttribution": "\"Ventura, California (13)\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where was actor/director/writer/producer Peter Riegert born?",
+      "options": [
+        "Los Angeles, CA",
+        "Bethesda, MD",
+        "Chicago, IL",
+        "New York City, NY"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8890/18461755852_06bf9898aa_b.jpg",
+      "imageAttribution": "\"Hollow Sidewalk Will Not Support Vehicles sign, New York City, NY, USA\" by gruntzooki is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where was the junkyard located in the TV series Sanford and Son?",
+      "options": [
+        "San Francisco",
+        "Los Angeles",
+        "New York City",
+        "Kansas City, MO"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1930/45620529611_910ce1234c_b.jpg",
+      "imageAttribution": "\"Los Angeles on early morning\" by Söki is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where was the majority of Iron Maidens album Live After Death recorded?",
+      "options": [
+        "Long Beach, USA",
+        "London, England",
+        "Manchester, England",
+        "Warsaw, Poland"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3478/3180941571_81dc973d8d_b.jpg",
+      "imageAttribution": "\"Try to maintain perfectly pure thoughts in all circumstances, so that even the most insignificant of your acts will preserve their positive energy until you attain enlightenment. A drop of water that falls into the ocean will last as long as the ocean ...\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where were Aaron Carter and his twin sister Angel born?",
+      "options": [
+        "California",
+        "South Dakota",
+        "Florida",
+        "Kentucky"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8586/15851643105_39bb6bb780_b.jpg",
+      "imageAttribution": "\"NASA Kennedy Space Center, Cape Canaveral (Florida)\" by Traveller-Reini is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which Aerosmith song are the following lyrics from: Sing with me, sing for the year, sing for the laughter, sing for tear..?",
+      "options": [
+        "Walk This Way",
+        "I Dont Want To Miss A Thing",
+        "Dream On",
+        "Rag Doll"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Elephants_Dream_%282006%29.webm",
+      "imageAttribution": "Orange Open Movie Team / Wikimedia Commons (CC BY 2.5)"
+    },
+    {
+      "question": "Which Arquette sibling is the oldest?",
+      "options": [
+        "Rosanna",
+        "Richmond",
+        "David",
+        "Patricia"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/2016-02-01_Rosanna_Davison.jpg",
+      "imageAttribution": "\"2016-02-01 Rosanna Davison\" by 9EkieraM1 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which Australian born actress named her child Banjo?",
+      "options": [
+        "Rachel Griffiths",
+        "Toni Collette",
+        "Naomi Watts",
+        "Nicole Kidman"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Rachel_Griffith.png",
+      "imageAttribution": "\"Rachel Griffith\" by THauschildt is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which Australian city would you be in if you saw the Yarra River?",
+      "options": [
+        "Melbourne",
+        "Darwin",
+        "Bendigo",
+        "Adelaide"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Melbourne_%28AU%29%2C_Melbourne_City_Centre_--_2019_--_1530-4.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which Australian state or territory would you be in if you visited Ayres Rock?",
+      "options": [
+        "Queensland",
+        "Tasmania",
+        "Australian Capital Territory",
+        "Northern Territory"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Darwin_%28AU%29%2C_Darwin_Waterfront_--_2019_--_4423-5.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which Beatles album is the song featured in the sound clip found on?",
+      "options": [
+        "Rubber Soul",
+        "The White Album",
+        "Abbey Road",
+        "Let It Be"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Let_It_Be%2C_The_Beatles_album_logo_%281970%29.svg",
+      "imageAttribution": "Moheen Reeyad / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which Buffalo Spriengfield member never sang lead on any of the bands recordings?",
+      "options": [
+        "Dewey Martin",
+        "Bruce Palmer",
+        "Jim Messina",
+        "None of them ever sang lead."
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/The_Mynah_Birds%2C_Bruce_Palmer%2C_Rickman_Mason%2C_Rickey_James_Matthews%2C_Neil_Young%2C_John_Taylor%2C_Detroit_Michigan_Jan_20_1966.jpg",
+      "imageAttribution": "\"The Mynah Birds, Bruce Palmer, Rickman Mason, Rickey James Matthews, Neil Young, John Taylor, Detroit Michigan Jan 20 1966\" by Burbankvideo is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which Chevy Chase movie was released first?",
+      "options": [
+        "Fletch",
+        "Caddy Shack",
+        "National Lampoons Vacation",
+        "Three Amigos!"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7299/8746571721_8816a9d494_b.jpg",
+      "imageAttribution": "\"Caddy Shack\" by DaMongMan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Disney Channel movie features The Jonas Brothers?",
+      "options": [
+        "Cheetah Girls",
+        "High School Musical",
+        "Thats So Raven",
+        "Camp Rock"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Jonas_Brothers_and_Demi_Lovato.jpg",
+      "imageAttribution": "Garry Knight from Bromley, Kent, England / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Which English king was of Danish origin?",
+      "options": [
+        "Canute the Great",
+        "Alfred the Great",
+        "William the Conqueror",
+        "Edred"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Canute_and_%C3%86lfgifu_cropped_%28Canute%29.jpg",
+      "imageAttribution": "See Description (unknown) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which Hootie and the Blowfishs song from the album Musical Chairs includes these lines: Dont go down to the station Somehow we wont live that long Dont go now, desert flower Cause you just wont bloom?",
+      "options": [
+        "Time",
+        "She Crawls Away",
+        "Only Lonely",
+        "Las Vegas Nights"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7057/6926115530_95ed79754a_b.jpg",
+      "imageAttribution": "\"Las Vegas night time\" by billy kerr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Jackson did Terrence Howard play in The Jacksons: An American Dream?",
+      "options": [
+        "Marlon",
+        "Tito",
+        "Jackie",
+        "Randy"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Jackie_Robinson%2C_Brooklyn_Dodgers%2C_1954.jpg",
+      "imageAttribution": "Photo by Bob Sandberg, Look photographer\nRestoration by Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which John Wayne character is correctly matched with the movie?",
+      "options": [
+        "Cord McNally - Rio Bravo",
+        "John T. Chance - Rio Lobo",
+        "J.B. Books - The Shootist",
+        "Chance Buckman - The Undefeated"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which KISS song is about a real fan who was killed in a car accident on his way to a KISS concert?",
+      "options": [
+        "Shout It Out Loud",
+        "Flaming Youth",
+        "Detroit Rock City",
+        "King of the Night Time World"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5475/11577902854_a099fcfb8c_b.jpg",
+      "imageAttribution": "\"KISS ~ Detroit, Rock City!\" by Dusty J is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which R  B songstress named her child Puma?",
+      "options": [
+        "Toni Braxton",
+        "Erykah Badu",
+        "Lauryn Hill",
+        "Mary J. Blige"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/515/19425362778_f3660e0164_b.jpg",
+      "imageAttribution": "\"Eva Mena street art - Erykah Badu, SUTTON, Surrey, Greater London\" by tonymonblat is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which Red Hot Chili Peppers band member dated Irish singer Sinead OConnor, known for her shaved head?",
+      "options": [
+        "John Frusciante",
+        "Michael Flea Balzary",
+        "Anthony Kiedis",
+        "Chad Smith"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/87/248704314_0a297ae1a3_b.jpg",
+      "imageAttribution": "\"Anthony Kiedis and John Frusciante\" by hugochisholm is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which Styx song from the album Equinox features these lyrics: Brighter than the stars forever, Lorelei let’s live together, brighter than the stars forever?",
+      "options": [
+        "Brighter Than the Stars",
+        "Lets Live Together",
+        "Lorelei",
+        "I Can Hardly Wait"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Loreley_2025.jpg",
+      "imageAttribution": "Jörg Braukmann / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which Styx song, written by Glen Burtnik, contains these lines: Pretty thing All dressed up for the main attraction Like a baby doll looking for love?",
+      "options": [
+        "Looking  for Love",
+        "Pretty Thing",
+        "Love is the Ritual",
+        "Call to the Wild"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3911/15151049022_a9097618bd.jpg",
+      "imageAttribution": "\"Loving the new Ritual Coffee remodel, and Les Cordes chandelier!\" by BitBoy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which actor co-starred with Ashley Judd in the movies Kiss the Girls and High Crimes?",
+      "options": [
+        "Morgan Freeman",
+        "Ewan McGregor",
+        "James Caviezel",
+        "Ashton Kutcher"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Academy_Award-winning_actor_Morgan_Freeman_narrates_for_the_opening_ceremony_%2826904746425%29_%28cropped%29_3.jpg",
+      "imageAttribution": "DoD News Features / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which actor comedian spotted Red Skelton selling newspapers and helped him with the start of his career?",
+      "options": [
+        "Ed Wynn",
+        "George Burns",
+        "Charlie Chaplin",
+        "W.C. Fields"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2070/1536142668_55ee867120.jpg",
+      "imageAttribution": "\"Ed Wynn\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which actress co-starred with Lindsay Wagner in the TV movies Bionic Ever After and Nurses On The Line: The Crash of Flight 7?",
+      "options": [
+        "Angie Dickenson",
+        "Farrah Forke",
+        "Olympia Dukakis",
+        "Nancy McKeon"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which actress did not appear with Jack Nicholson in the film The Witches of Eastwick?",
+      "options": [
+        "Michelle Phiffer",
+        "Jessica Lange",
+        "Susan Sarandon",
+        "Cher"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Jessica_Lange_%28Cropped%29.JPG",
+      "imageAttribution": "\"Jessica Lange (Cropped)\" by diChroma Photography is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which actress has had at least four songs written about her?",
+      "options": [
+        "Claire Danes",
+        "Rose McGowan",
+        "Kirsten Dunst",
+        "Rosana Arquette"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Claire_Danes_in_2015.jpg",
+      "imageAttribution": "\"Claire Danes in 2015\" by iDominick is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which actress played Nikki Reed Newman on the CBS soap opera The Young and the Restless?",
+      "options": [
+        "Melody Thomas Scott",
+        "Serena Scott Thomas",
+        "Kristin Scott Thomas",
+        "Tonja Lee Williams"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Melody_Thomas_Scott_-_Monte-Carlo_Television_Festival.jpg",
+      "imageAttribution": "\"Melody Thomas Scott - Monte-Carlo Television Festival\" by Frantogian is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which actress played the younger sister in 1999s 10 Things I Hate About You?",
+      "options": [
+        "Gabrielle Union",
+        "Julia Stiles",
+        "Larisa  Oleynik",
+        "Michelle Williams"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Larisa_Oleynik_%282015%29_crop.jpg",
+      "imageAttribution": "\"Larisa Oleynik (2015) crop\" by greg2600 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which actress was Elviss love interest in Blue Hawaii?",
+      "options": [
+        "Joan Blackman",
+        "Judy Tyler",
+        "Debra Paget",
+        "Carolyn Jones"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Joan_Blackman_%281965%29.jpg",
+      "imageAttribution": "CBS Television / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which artist was not ever a member of Led Zeppelin?",
+      "options": [
+        "Roger Daltry",
+        "Robert Plant",
+        "John Bonham",
+        "John Paul Jones"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8536/8629692070_08d9db42bb_b.jpg",
+      "imageAttribution": "\"Roger Daltry, The Who, Winterland, SF CA USA, 3/28/1076\" by wbaiv is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

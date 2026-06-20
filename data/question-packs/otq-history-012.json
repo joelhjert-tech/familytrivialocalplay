@@ -1,0 +1,696 @@
+{
+  "id": "otq-history-012",
+  "title": "History — Pack 12",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "History",
+  "questions": [
+    {
+      "question": "What American rapper was born on October 4, 1989 in New York City?",
+      "options": [
+        "Lil Mama",
+        "Chris Brown",
+        "Soulja Boy",
+        "Bow Wow"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Lil_Mama_Wiki_%28cropped%29.jpg",
+      "imageAttribution": "drivingthenortheast / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What British actor was born on 23 July, 1989 in London, United Kingdom?",
+      "options": [
+        "Daniel Radcliffe",
+        "Jamie Waylett",
+        "Nicholas Hoult",
+        "Hugh Mitchell"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6019/6345945115_23c85a9358_b.jpg",
+      "imageAttribution": "\"Daniel Radcliffe\" by ellasportfolio is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What movie won the Academy Award for Best Picture at the 61st Academy Awards ceremony held on March 27, 1989?",
+      "options": [
+        "My Left Foot: The Story of Christy Brown",
+        "Working Girl",
+        "Rain Man",
+        "Driving Miss Daisy"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4245/34867873555_738be0d872_b.jpg",
+      "imageAttribution": "\"It's raining, man!\" by mripp is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What name is commonly used to refer to the political events that took place in 1989 and are also known as Revolutions of 1989?",
+      "options": [
+        "Autumn of Nations",
+        "The Red Veil",
+        "The Liberty Wave",
+        "All of these"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/2025-10-09-Revolution-1989-Jubilaeum-00-Liste-der-Gruessenden.jpg",
+      "imageAttribution": "Oliver Kloss / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What notable event happened in New York City on November 7, 1989?",
+      "options": [
+        "The city was visited by the Pope.",
+        "A grizzly bear on the loose fell asleep on Times Square.",
+        "An earthquake struck the city.",
+        "The first African American mayor of the city was elected."
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/The_first_American_Civil_War%2C_first_period_1775-1778%2C_with_chapters_on_the_continental_or_revolutionary_army_and_on_the_forces_of_the_crown_%28IA_firstamericanciv02belcuoft%29.pdf",
+      "imageAttribution": "Belcher, Henry / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What popular artist passed away on January 23, 1989?",
+      "options": [
+        "Man Ray",
+        "Max Ernst",
+        "Pablo Picasso",
+        "Salvador Dali"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Salvador_Dali_NYWTS.jpg",
+      "imageAttribution": "Roger Higgins, World Telegram staff photographer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the name of the 1989 film, directed by Brian De Palma, in which a Vietnamese girl is kidnapped, raped and murdered by US troops?",
+      "options": [
+        "Platoon",
+        "The Village",
+        "Apocalypse Now",
+        "Casualties of War"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1044/3170983903_762f3f6701_b.jpg",
+      "imageAttribution": "\"The Casualties of War\" by MacJewell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When and where did the Velvet Revolution take place?",
+      "options": [
+        "2000 ; Belgrade ; Yugoslavia",
+        "2003 ; Tbilisi ; Georgia",
+        "1989 ; Tiananmen Square, Beijing; China",
+        "1989 ; Prague ; Czechoslovakia"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5052/5587127810_15140165ab_b.jpg",
+      "imageAttribution": "\"Pilsner Urquell\" by roger4336 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When did the Berlin Wall fall, ending symbolically the Cold War?",
+      "options": [
+        "1991",
+        "1992",
+        "1990",
+        "1989"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who directed the 1989 movie Casualties of War?",
+      "options": [
+        "Brian DePalma",
+        "Oliver Stone",
+        "Stanley Kubrick",
+        "Ray Kellogg"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5526/9294330915_4930915f21.jpg",
+      "imageAttribution": "\"Sisters. Brian DePalma. 1973. #psychodrama\" by lazzarello is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who was awarded the 1989 Nobel Prize for Peace?",
+      "options": [
+        "The 14th Dalai Lama, Tenzin Gyatso",
+        "Mikhail Sergeyevich Gorbachev",
+        "Nelson Mandela",
+        "Yasser Arafat"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8460/8052874579_e51e046386.jpg",
+      "imageAttribution": "\"'Bye bye' signs His Holiness the Great 14th Dalai Lama, Tenzin Gyatso, the presence, the great being, the Bodhisattva, the simple world famed monk, After His Holiness the Great 14th Dalai Lama bestowed Medicine Buddha initiation via the Internet, teaching\" by Wonderlane is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "In 1990 the new NC-17 replaced the X movie rating. What does NC stand for?",
+      "options": [
+        "Need Consideration",
+        "Non Conforming",
+        "No Children",
+        "Need Confirmation"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2760/4311000102_124bfa3ace_b.jpg",
+      "imageAttribution": "\"Children\" by Drregor is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1990, this 5000 year old body was found in the Alps. Scientists discovered some tattoos on his leg which indicated that acupuncture was used as far back as the Copper-stone Age.",
+      "options": [
+        "Big Foot",
+        "Sasquatch",
+        "Nessie",
+        "Oetzi"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Otzi-Quinson.jpg",
+      "imageAttribution": "120 / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Steve Bochco had many successes on TV. However, this 1990 ABC police drama, that also featured the cast breaking out in song, was a failure.",
+      "options": [
+        "Cop Rock",
+        "City Cop",
+        "Cop Song",
+        "A Policemans Day"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2011/2451056038_653beafacc_b.jpg",
+      "imageAttribution": "\"Cop Rock\" by Steve Isaacs is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "These became more advanced and more popular in the 1990, with some of the most influential ones being  the Super Nintendo Entertainment System, the Sony Playstation, and the Sega Dreamcast.",
+      "options": [
+        "Dating sites",
+        "Virtual reality systems",
+        "Video Game consoles",
+        "Computer games"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2917/14482782276_36c92ea5ed_b.jpg",
+      "imageAttribution": "\"Part 4: The History of Video Gaming Consoles 1972 - 2014\" by iluvs1udk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This kind of music became largely popular in Europe and America in the 1990s. It is a melodic, free form combination between techno and house, having hypnotic qualities. The first distinctive track of this kind was Age Of Love, released in 1990.",
+      "options": [
+        "Electro",
+        "Trance",
+        "Techno",
+        "Dance"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Martha_Hatfield%2C_who_had_a_trance_from_which_she_gained_divi_Wellcome_V0007121.jpg",
+      "imageAttribution": "Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What city became the capital after the unification of Germany in 1990?",
+      "options": [
+        "Bonn",
+        "Berlin",
+        "Bremen",
+        "Dresden"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/26/93222089_c3e7e72f0d.jpg",
+      "imageAttribution": "\"The fall of the Berlin Wall - November 1989\" by gavinandrewstewart is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "After unsuccessful  talks about oil production and debt repayment, Iraq occupied Kuwait.  In January 1991 the US launched an air attack against military targets in Iraq and Kuwait in this operation.",
+      "options": [
+        "Matador",
+        "BOLERO",
+        "Determined Force",
+        "Desert Storm"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg",
+      "imageAttribution": "US Air Force / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 1991 Pfizer came out with the medicine Sildenafil, designed to stop angina pectoris. It was a flop as it had little effect on angina. What was good about this medicine?",
+      "options": [
+        "It lead to the development of Oxycontin.",
+        "It was an inexpensive medicine that could lower LDL cholesterol.",
+        "It was an inexpensive medicine that could lower HDL cholesterol.",
+        "It lead to the development of Viagra."
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1991, a cyclone, unofficially known as Cyclone Gorky, struck this country leaving at least 138.000 people dead.",
+      "options": [
+        "China",
+        "Bangladesh",
+        "Srilanka",
+        "Indonesia"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51650035961_cb078d8fc1_b.jpg",
+      "imageAttribution": "\"First Minister Nicola Sturgeon meets with Bangladesh Prime Minister Sheikh Hasina\" by Scottish Government is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In February 1992 this treaty was signed. It established the European Union.",
+      "options": [
+        "Merger Treaty",
+        "Maastricht Treaty",
+        "Treaty of Rome",
+        "Treaty of Amsterdam"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/GER_%E2%80%94_BY_%E2%80%94_Regensburg_-_Donaumarkt_1_%28Museum_der_Bayerischen_Geschichte%3B_Vertrag_von_Maastricht%29_%28cropped%29.JPG",
+      "imageAttribution": "User:Mateus2019 / Wikimedia Commons (CC BY 2.0 de)"
+    },
+    {
+      "question": "The Treaty on European Union, that proclaims the creation of the European Union, was signed on February 7, 1992 in this city.",
+      "options": [
+        "Belfast",
+        "Geneva",
+        "Paris",
+        "Maastricht"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3414/3183401040_a23b75d2a5_b.jpg",
+      "imageAttribution": "\"Maastricht\" by Bert Kaufmann is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This union, made up of European countries, was established by the Maastricht Treaty in 1992. Starting as a trade body it is now an economic and political partnership between its members.",
+      "options": [
+        "American Labor Union",
+        "Oxford Union",
+        "The European Union",
+        "European Trade Union"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3711/12697975934_7cc27f9f04_b.jpg",
+      "imageAttribution": "\"European Union House\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1993 Chevy Chase got his own talk show. How many episodes of The Chevy Chase Show were aired?",
+      "options": [
+        "one",
+        "four",
+        "three",
+        "two"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8101/8531414012_5fb307db7a_b.jpg",
+      "imageAttribution": "\"www.aadesignbuild.com, A&A Design Build Remodeling, Master Bathroom, Washington DC, Chevy Chase, Bethesda, Corner Shower, Silver Spring, Aging in Place\" by A&A Design Build Remodeling, Inc. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Many in Hollywood were nervous when this lady was arraigned on charges of pandering and tax evasion on August 9, 1993. Who was known as the Hollywood Madam or Madam to the Stars?",
+      "options": [
+        "Sydney Biddle Barrows",
+        "Heidi Fleiss",
+        "Polly Adler",
+        "Mona Stangley"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Dennis_Hof%2C_Heidi_Fleiss%2C_Ron_Jeremy.jpg",
+      "imageAttribution": "\"Dennis Hof, Heidi Fleiss, Ron Jeremy\" by Daniel Dacumos, from Valencia, USA, robotgoboom at Flickr. is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1994, which political party won the majority in the US congress for the first time in 40 years?",
+      "options": [
+        "Republican Party",
+        "Constitution Party",
+        "Democratic Party",
+        "Libertarian Party"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Development_of_Political_Parties_in_the_United_States.svg",
+      "imageAttribution": "Scooteristi / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In what year did the popular sitcom, Friends, first air?",
+      "options": [
+        "1994",
+        "1992",
+        "1993",
+        "1995"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "On August 12 of this year, the Major League Baseball players went on strike which resulted in the cancellation of the World Series.",
+      "options": [
+        "1991",
+        "1993",
+        "1994",
+        "1996"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "On June 17, 1994 actor and football legend O. J. Simpson, instead of turning himself into the authorities to be charged for the murder of his wife Nicole and her friend Ron Goldman, led the police on a slow speed chase on Interstate 405. O. J. Simpson was a passenger in the white Ford Bronco. Who drove the white Bronco?",
+      "options": [
+        "Robert Kardashian",
+        "Robert Shapiro",
+        "John McKay",
+        "Al Cowlings"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/53844638011_c863c108ec_b.jpg",
+      "imageAttribution": "\"Al cowlings June 17 1994 Mugshot\" by Bored1994bored is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "The 1990s introduced us all to grunge music. Which popular grunge band are known for their 1994 song Black Hole Sun?",
+      "options": [
+        "Alice in Chains",
+        "Nirvana",
+        "Soundgarden",
+        "Pearl Jam"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Soundgarden_at_Paramount_Theatre.jpg",
+      "imageAttribution": "\"Soundgarden at Paramount Theatre\" by David Lee is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This 15,000 ton, German-built ship maintained a route from Tallinn to Stockholm.  In 1994, it sunk to the bottom of the Baltic Sea due to a badly designed bow door.",
+      "options": [
+        "Estonia Ferry",
+        "Blak Bark of Ostend",
+        "Barge of Calais",
+        "Castor to Circe"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/MS_Estonia_model.jpg",
+      "imageAttribution": "Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What nation, subject of the 1994 Operation Uphold Democracy, is the only nation whose independence was gained as part of a successful slave rebellion?",
+      "options": [
+        "Haiti",
+        "Gabon",
+        "Barbados",
+        "Nigeria"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2697/4304099382_ee24b6cc24_b.jpg",
+      "imageAttribution": "\"USS Normandy Provides Aid in Haiti\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When was this headline breaking news: Two people found murdered outside a condominium on South Bundy Drive in the Brentwood area of Los Angeles.?",
+      "options": [
+        "May 10, 1994",
+        "June 10, 1994",
+        "June 13, 1994",
+        "May 13, 1994"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Federal_Register_1994-06-13-_Vol_59_Iss_112_%28IA_sim_federal-register-find_1994-06-13_59_112%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "It was a 1995 movie about a female pirate, played by Geena Davis, who races other pirates to find hidden  gold. It starred Frank Langella, Mathew Modine, Maury Chaykin and Stan Shaw.",
+      "options": [
+        "Skull Island",
+        "Cutthroat Island",
+        "Pirate Survivors",
+        "Pirate Wars"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Long_Island_7146.jpg",
+      "imageAttribution": "Chris Light / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The European Space Agency (ECA) had some setbacks too. Two workers died, while inspecting the umbilical mast of the launch pad of Ariane 5. Later,  Luc Celle and  Jean-Claude Dhainaut were reported to have died of asphyxiation, because of a nitrogen leak.  When did this accident take place?",
+      "options": [
+        "13 May 2005",
+        "12 June 1989",
+        "5 May 1995",
+        "6 December 1996"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8669/16670762796_da895b8c44_b.jpg",
+      "imageAttribution": "\"1995 Proton Perdana 2.0\" by Aero7MY is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The grave of Jesse James was exhumed in 1995 and it was found out that the person buried there was actually Jesse James.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "In 1996 President Clinton was re-elected as the first two-term Democrat since what former US President?",
+      "options": [
+        "Dwight D. Eisenhower",
+        "Jimmy Carter",
+        "Franklin Roosevelt",
+        "Ronald Reagan"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Vincenzo_Laviosa_-_Franklin_D._Roosevelt_-_Google_Art_Project.jpg",
+      "imageAttribution": "Vincenzo Laviosa / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 1996, TWA Flight 800 exploded and crashed into the Atlantic Ocean shortly after take off, killing all 230 aboard.  The flight was bound from New York to what popular European destination?",
+      "options": [
+        "Paris",
+        "Vienna",
+        "Athens",
+        "London"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2834/8969633553_ce8d4cc4a7.jpg",
+      "imageAttribution": "\"Reef offices, Paris, June 2000\" by simonov is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1996, U.S. anti-terrorist investigators learned of an organization called al-Qaeda for the very first time from which one of the following?",
+      "options": [
+        "Sudanese informer",
+        "captured Taliban fighter",
+        "Israeli Mossad agent",
+        "released American hostage"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/OJ_C_175_of_2018_-_HR_Croatian.pdf",
+      "imageAttribution": "Publications Office of the European Union / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "It is the process of producing identical copies of a DNA segment asexually.  In 1996 the first successful one of an animal was made. The animals name was Dolly.  Dolly later died, but Richard Seed announced that he intended try it on humans.",
+      "options": [
+        "Organ Transplant",
+        "Cloning",
+        "Bloodless Surgery",
+        "Laser Surgery"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Human_cell-line_colony_being_cloned_in_vitro_through_use_of_cloning_rings.jpg",
+      "imageAttribution": "The original uploader was Paphrag at English Wikipedia. / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "May 10, 1996 is considered the single deadliest day in the history of Mount Everest. Eight people lost their lives, including famed Everest mountain guides Rob Hall and Scott Fischer. Outside Magazine had contracted a writer to be a part of Rob Halls accent of Mount Everest. What writer turned his experience on Mount Everest into the non-fiction bestseller Into Thin Air?",
+      "options": [
+        "Jon Krakauer",
+        "Beak Weathers",
+        "Anatoli Boukreev",
+        "Sebastian Junger"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Jon_Krakauer_speaking_in_2009.jpg",
+      "imageAttribution": "\"Jon Krakauer speaking in 2009\" by Devon Christopher Adams is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In February 1997 the first movie without commercial interruption was shown on US TV. This is the movie.",
+      "options": [
+        "Saving Private Ryan",
+        "Schindlers List",
+        "Back to the Future",
+        "The Civil War"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7069/7113711005_d0fb8926d7_b.jpg",
+      "imageAttribution": "\"Holocaust survivor recounts being on Schindler’s list\" by Fort George G. Meade is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In this year the Green Bay Packers won the Super Bowl, Foolish Games/You Were Meant for Me by Jewel was the number 2 song, and the movie Titanic came out.",
+      "options": [
+        "1992",
+        "1999",
+        "1995",
+        "1997"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "On July 1, 1997, the former British colony of Hong Kong reunified with the Peoples Republic of China. This man was the last governor of Hong Kong.",
+      "options": [
+        "Henry Tang",
+        "Chris Patten",
+        "Tung Chee Hwa",
+        "Donald Tsang"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Chris_Patten_-2008-10-31-.jpg",
+      "imageAttribution": "\"Chris Patten -2008-10-31-\" by James Yuanxin Li is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This womans death was arguably the most shocking one of the decade. She died in 1997 in a car crash while evading paparazzi. The woman was taken to a hospital, but the two-hour efforts of surgeons to save her life were unsuccessful.",
+      "options": [
+        "Greta Garbo",
+        "Nancy Marchand",
+        "Madam C. J. Walker",
+        "Princess Diana"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Bloemknop_van_een_Clematis_texensis_%C2%B4Princess_Diana%C2%B4._20-07-2021_%28actm.%29.jpg",
+      "imageAttribution": "Agnes Monkelbaan / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What famous department chain closed it last stores on July 17, 1997?",
+      "options": [
+        "Woolworths",
+        "Burdines",
+        "Montgomery Ward",
+        "Eckerds"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Woolworths_Johannesburg.jpg",
+      "imageAttribution": "Jeff Attaway / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Which country transferred sovereignty of Hong Kong to China in 1997?",
+      "options": [
+        "Japan",
+        "France",
+        "USA",
+        "Great Britain"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/George-IV-of-Great-Britain-cropped.png",
+      "imageAttribution": "\"George-IV-of-Great-Britain-cropped\" by Wikimedia Commons is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "The 1998 film, Theres Something About Mary, helped make this model turned actress one of the highest paid actresses in Hollywood. Who said Is that ...is that hair gel?",
+      "options": [
+        "Hilary Swank",
+        "Drew Barrymore",
+        "Cameron Diaz",
+        "Reese Witherspoon"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Cameron_Diaz_2016_%28cropped%29.jpg",
+      "imageAttribution": "https://www.flickr.com/photos/greg2600 / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "The first major act of terrorism attributed to bin Ladens al-Qaeda group was in 1998 when it blew up which of these?",
+      "options": [
+        "U.S. embassies in Tanzania and Kenya",
+        "USS Cole destroyer in Yemen",
+        "Khobar Towers housing complex in Dhahran, Saudi Arabia",
+        "a parking garage of the World Trade Center"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Secretary_Blinken_Participates_in_a_Ceremony_to_Commemorate_the_25th_Anniversary_of_the_U.S._Embassy_Bombings_in_Kenya_and_Tanzania_-_53100035944.jpg",
+      "imageAttribution": "U.S. Department of State / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This movie was begun in 1998 but released in 2001. Its big all-star cast included Warren Beatty,  Diane Keaton, Charlton Heston, Gary Shandling, Andie MacDowell, Goldie Hawn and Jenna Elfman. It was  designed to be a simple romantic comedy about making lifes big  decisions. It is now considered to be one of the biggest movie flops.",
+      "options": [
+        "The Postman",
+        "Ishtar",
+        "Heavens gate",
+        "Town and Country"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Town_and_Country%2C_Missouri.jpg",
+      "imageAttribution": "LittleT889 / Wikimedia Commons (CC BY-SA 4.0)"
+    }
+  ],
+  "subcategory": "History",
+  "theme": "History"
+}

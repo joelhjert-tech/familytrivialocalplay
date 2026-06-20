@@ -1,0 +1,696 @@
+{
+  "id": "otq-movies-081",
+  "title": "Movies — Pack 81",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Who did David McCallum portray in the film The Great Escape?",
+      "options": [
+        "Archibald Ives, the Mole",
+        "Lt. Cmdr. Eric Ashley-Pitt, Dispersal",
+        "Lt. MacDonald, Intelligence",
+        "Lt. Cavendish, the Surveyor"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who directed Episode V:  The Empire Strikes Back?",
+      "options": [
+        "None of the above",
+        "George Lucas",
+        "Irvin Kershner",
+        "Steven Spielberg"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Star_Wars_Celebration_V_-_Empire_Strikes_Back_director_Irvin_Kershner_sends_a_message_to_the_Celebration_V_crowd_%284940405009%29.jpg",
+      "imageAttribution": "\"File:Star Wars Celebration V - Empire Strikes Back director Irvin Kershner sends a message to the Celebration V crowd (4940405009).jpg\" by The Conmunity - Pop Culture Geek from Los Angeles, CA, USA is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who directed Its a Mad, Mad, Mad, Mad World and Rat Race, respectively?",
+      "options": [
+        "Federico Fellini and Tim Burton",
+        "Stanley Kramer and Jerry Zucker",
+        "Robert Aldrich and Garry Marshall",
+        "Blake Edwards and Stephen Spielberg"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who directed Return of the Magnificent Seven, the first sequel to The Magnificent Seven?",
+      "options": [
+        "Larry Cohen",
+        "Burt Kennedy",
+        "Ted Richmond",
+        "Elmer Bernstein"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Burt_Bacharach_2000.jpg",
+      "imageAttribution": "\"Burt Bacharach 2000\" by John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who directed The Battleship Potemkin, one of the first great political movies?",
+      "options": [
+        "Andrej Munk",
+        "Sergei Eisenstein",
+        "Andrei Tarkovsky",
+        "Stefano Murkovsky"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3949/15571915285_32c2df37f8.jpg",
+      "imageAttribution": "\"Броненосец Потемкин Sergei Eisenstein's Battleship Potemkin\" by blondinrikard is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who directed The Princess Bride?",
+      "options": [
+        "Christopher Guest",
+        "Rob Reiner",
+        "Ron Howard",
+        "Tony Scott"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Rob_Reiner_MFF_2016.jpg",
+      "imageAttribution": "\"Rob Reiner MFF 2016\" by Montclair Film Festival is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who directed Traffic, Oceans11 and Erin Brockovich?",
+      "options": [
+        "Paul Greengrass",
+        "Steve Soderbergh",
+        "George Clooney",
+        "Don Siegel"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3254/2850727116_72f959bf84.jpg",
+      "imageAttribution": "\"Director Steven Soderbergh and actor Benicio Del Toro Sign Autographs for fans at the Press cconference for Che\" by christopherharte is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who directed and starred in the comedy movie The Ladies Man?",
+      "options": [
+        "Jerry Lewis",
+        "Ben Stiller",
+        "John Witherspoon",
+        "Rob Schneider"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Los_Angeles_%28California%2C_USA%29%2C_Hollywood_Boulevard%2C_Jerry_Lewis_--_2012_--_4973.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Who directed the blockbuster movie Forrest Gump?",
+      "options": [
+        "Steven Soderbergh",
+        "Robert Zemeckis",
+        "Tony Scott",
+        "John Hughes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Robert_Zemeckis_by_David_Shankbone.jpg",
+      "imageAttribution": "David Shankbone / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Who directed the classic movie The Sound of Music?",
+      "options": [
+        "Robert Wise",
+        "Fred Zinnemann",
+        "Billy Wilder",
+        "Frank Capra"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Robert_wise_1990.jpg",
+      "imageAttribution": "Alan Light / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Who directed the cult comedy Anchorman: The Legend of Ron Burgundy, produced by Judd Apatow?",
+      "options": [
+        "Adam McKay",
+        "Will Ferrell",
+        "Harold Ramis",
+        "Ben Stiller"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Adam_McKay-7784_%28cropped%29.jpg",
+      "imageAttribution": "\"Adam McKay-7784 (cropped)\" by Harald Krichel is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who directed the dramatic movie The Color Purple?",
+      "options": [
+        "Spike Lee",
+        "Ron Howard",
+        "Steven Spielberg",
+        "Robert Zemeckis"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Steven_Spielberg_Masterclass_Cin%C3%A9math%C3%A8que_Fran%C3%A7aise_2_cropped.jpg",
+      "imageAttribution": "\"Steven Spielberg Masterclass Cinémathèque Française 2 cropped\" by Romain DUBOIS is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who directed the film Over Her Dead Body?",
+      "options": [
+        "Judd Apatow",
+        "James Benning",
+        "None of these",
+        "Jeff Lowell"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2869/9346362577_e253ca704d_b.jpg",
+      "imageAttribution": "\"Jeff Jensen\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who directed the film The Man with the Golden Gun?",
+      "options": [
+        "John Hough",
+        "Martin Campbell",
+        "William Friedkin",
+        "Guy Hamilton"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Opnamen_James_Bond_film_Amsterdam_voor_Diamonds_are_for_ever%2C_Bestanddeelnr_924-7004.jpg",
+      "imageAttribution": "Rob Mieremet / Anefo / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Who directed the film version of Watchmen?",
+      "options": [
+        "Zack Snyder",
+        "Tim Burton",
+        "Ralph Maccio",
+        "Chris Nolan"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/515/19712135475_d9bf8d24f7_b.jpg",
+      "imageAttribution": "\"Aisha Tyler, Zack Snyder, Holly Hunter, Jeremy Irons, Gal Gadot, Jesse Eisenberg, Amy Adams, Henry Cavill & Ben Affleck\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who directed the hit movie from the 80s Raging Bull?",
+      "options": [
+        "Stanley Kubrick",
+        "Martin Scorcese",
+        "Francis Ford Coppolla",
+        "George Lucas"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/110/255272284_ac67ac72f0.jpg",
+      "imageAttribution": "\"Martin Scorcese\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who directed the movie Blood Diamond?",
+      "options": [
+        "Robert Altman",
+        "Robert Zmicks",
+        "Edward Zwick",
+        "Johnny Wu"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Edward_Zwick_2016.jpg",
+      "imageAttribution": "\"Edward Zwick 2016\" by Dick Thomas Johnson from Tokyo, Japan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who directed the movie Sleepless in Seattle?",
+      "options": [
+        "Rob Reiner",
+        "Nora Ephron",
+        "Penny Marshall",
+        "Gary Marshall"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Nora_Ephron.jpg",
+      "imageAttribution": "\"Nora Ephron\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Who directed the movie The Godfather?",
+      "options": [
+        "Francis Ford Coppola",
+        "Al Pacino",
+        "Vito Corleone",
+        "Steven Spielberg"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Francis_Ford_Coppola_2007.jpg",
+      "imageAttribution": "\"Francis Ford Coppola 2007\" by photo taken by flickr user squidish is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who directed the movie Whats Love Got to Do With It?",
+      "options": [
+        "F. Gary Gray",
+        "Brian Gibson",
+        "Tina Turner",
+        "Laurence Fishburne"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/145/390104316_151e49ff74_b.jpg",
+      "imageAttribution": "\"44.BrianGibson.Funeral.SE.WDC.10February1997\" by Elvert Barnes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who do Benjamins children go to stay with in the movie The Patriot?",
+      "options": [
+        "The Howard family",
+        "Aunt Charlotte",
+        "The Smith family",
+        "Uncle Sam"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49281225136_2721d78d19_b.jpg",
+      "imageAttribution": "\"'Aunt Charlotte Hastings Nevins'\" by smallcurio is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Who does Craig say he plays for when asked if he plays sports by the mailman in Next Friday?",
+      "options": [
+        "Cracker Killers",
+        "Chimichanga Killers",
+        "Cucamunga Cracker-Killers",
+        "Cockaroach Killers"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who does Daniel name the New Boston well after in the movie, There Will Be Blood?",
+      "options": [
+        "Eli Sunday",
+        "Himself",
+        "H.W Plainview",
+        "Mary Sunday"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5164/5239569426_ea9ecfafb3_b.jpg",
+      "imageAttribution": "\"Bloody Mary Sunday\" by ottofocus13 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who does Duckie fight with in the hallway after he overhears him talking badly about Andie in the movie Pretty in Pink?",
+      "options": [
+        "Steff",
+        "Blane",
+        "Pete",
+        "Tom"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7579/15433618073_6935e712df_b.jpg",
+      "imageAttribution": "\"Gerald and Laura Steffes of Yorba Linda, Christmas, circa 1954\" by Orange County Archives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who does Evan like in the film Superbad?",
+      "options": [
+        "Cindy",
+        "Becka",
+        "Natalie",
+        "Marry"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/49/191223365_36823095a0_b.jpg",
+      "imageAttribution": "\"Becka Likes to Stick Her Tongue Out\" by mikegoren is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who does Jett, George Lucas son, play in Episode III:  Revenge of the Sith?",
+      "options": [
+        "a clone trooper",
+        "General Grievous",
+        "Nute Gunray",
+        "Zett Jukassa"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who does Lt. Cmdr. Matt T. Sherman marry in Operation Petticoat?",
+      "options": [
+        "Maj. Edna Heywood, RN",
+        "Lt. Reid, RN",
+        "Lt. Barbara Duran, RN",
+        "Lt. Dolores Crandall, RN"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/The_banyan_%28IA_banyan1914brig%29.pdf",
+      "imageAttribution": "Brigham Young University\nBrigham Young University\nAssociated Students of Brigham Young University / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who does Mia have a crush on in the movie The Princess Diaries?",
+      "options": [
+        "Josh",
+        "Joe",
+        "Michael",
+        "Bobby Bad"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2265/2377678639_36cedfbf28.jpg",
+      "imageAttribution": "\"baby Josh\" by ~Pawsitive~Candie_N is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who falls in love with the monster in the comedy film Young Frankenstein?",
+      "options": [
+        "Elizabeth",
+        "Inga",
+        "no one",
+        "Inspector Kemp"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1243/1096429080_9a53db4c07_b.jpg",
+      "imageAttribution": "\"Elizabeth Taylor\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who hired the vigilantes to kill Leroy in The last Dragon?",
+      "options": [
+        "Rocko",
+        "The Shogun",
+        "Eddie Arkadian",
+        "Beast"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Sandspur%2C_Vol._22_No._17%2C_February_26%2C_1921._%28IA_dp0008631%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who hosted the 79th Academy Awards?",
+      "options": [
+        "Whoopi Goldberg",
+        "Billy Crystal",
+        "David Letterman",
+        "Ellen Degeneres"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/93/210976075_5801959d90_b.jpg",
+      "imageAttribution": "\"Ellen DeGeneres\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who informs Hoover that the guys from Delta missed all the questions on their exam in the movie Animal House?",
+      "options": [
+        "Neidermeyer and Marmalarde",
+        "The boys from the Omega House",
+        "Dean Wormers secretary",
+        "The boys from the Jewish House"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who is Darth Vaders superior?",
+      "options": [
+        "Grand Moff Tarkin",
+        "Emporer Palpatine",
+        "Obi-Wan Kenobi",
+        "No One"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Star_Wars_Celebration_IV_-_Luke_Skywalker%2C_Emporer_Palpatine_%284878883128%29.jpg",
+      "imageAttribution": "\"File:Star Wars Celebration IV - Luke Skywalker, Emporer Palpatine (4878883128).jpg\" by The Conmunity - Pop Culture Geek from Los Angeles, CA, USA is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is Don Corleones bodyguard when he is shot at the fruit stand?",
+      "options": [
+        "Paulie",
+        "Tessio",
+        "Micheal",
+        "Fredo"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8530/8645184505_ea09408548_b.jpg",
+      "imageAttribution": "\"fredo cracks\" by clive sax is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is Drew Barrymores godfather?",
+      "options": [
+        "Alfred Hitchcock",
+        "Steven Spielberg",
+        "Robert De Niro",
+        "Marlon Brando"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Steven_Spielberg_Masterclass_Cin%C3%A9math%C3%A8que_Fran%C3%A7aise_2_cropped.jpg",
+      "imageAttribution": "\"Steven Spielberg Masterclass Cinémathèque Française 2 cropped\" by Romain DUBOIS is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is Gold Leader in the Battle of Endor in Episode VI:  Return of the Jedi?",
+      "options": [
+        "Luke Skywalker",
+        "Lando Calrissian",
+        "Han Solo",
+        "Admiral Ackbar"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4052/4319732135_5981f68544_b.jpg",
+      "imageAttribution": "\"Lando Calrissian vs. Two-Face (31/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is Han Solos partner in smuggling in the Star Wars saga?",
+      "options": [
+        "Greedo",
+        "Boba Fett",
+        "Chewbacca",
+        "Jabba the Hutt"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4438/36510786166_e36d74a704_b.jpg",
+      "imageAttribution": "\"Chewbacca cosplayer with attendees\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is James Bonds female ally, in A View to a Kill, who helps him discover the villain’s real purpose?",
+      "options": [
+        "Stacey Sutton",
+        "Doris Pritchard",
+        "Carolyn Leach",
+        "Kim Faraday"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4252/33916017974_f0f3793026_b.jpg",
+      "imageAttribution": "\"Violence in the Caribbean & What Can be Done\" by InterAmericanDialogue is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is Mias worst enemy in the film The Princess Diaries?",
+      "options": [
+        "Fontana",
+        "Anna",
+        "Lana",
+        "Lilly"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Lana_Del_Rey_%40_Grammy_Museum_10_13_2019_%2849311023203%29.jpg",
+      "imageAttribution": "\"Lana Del Rey @ Grammy Museum 10 13 2019 (49311023203)\" by Justin Higuchi from Los Angeles, CA, USA is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is Rasputias dance teacher in the comedy Norbit?",
+      "options": [
+        "Charlie",
+        "Billy",
+        "Buster",
+        "Leroy"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2170/1535284483_e12437c27d_b.jpg",
+      "imageAttribution": "\"Buster Keaton\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is Seaman Hornsby in the film Operation Petticoat?",
+      "options": [
+        "The Captian",
+        "A Pig",
+        "The supply officer",
+        "A Nurse"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6144/5920147794_27cdd3ff45_b.jpg",
+      "imageAttribution": "\"Bearded pig\" by Marie Hale is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is credited for the initial idea of the Back to the Future movies?",
+      "options": [
+        "Michael J Fox",
+        "Bob Gale",
+        "Steven Speilberg",
+        "Robert Zemeckis"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8510/8392704086_d6ca47fb58_b.jpg",
+      "imageAttribution": "\"Bob Gale, Western North Carolina Alliance\" by USFWS/Southeast is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is regarded as  The first Latin lover?",
+      "options": [
+        "Ricardo Montalban",
+        "Antonio Moreno",
+        "Miguel de Servantez",
+        "Rudolph Valentino"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2326/1548689508_fa149055dc_b.jpg",
+      "imageAttribution": "\"Rudolph Valentino\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the Clone Commander of the 501st legion in the Star Wars movies?",
+      "options": [
+        "Joe",
+        "Bob",
+        "Collin",
+        "Cody"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2141/2341144817_fca9988b9c.jpg",
+      "imageAttribution": "\"Brenda Song on set of The Suite Life of Zack and Cody\" by haleyr123 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the Drama Club teacher, portrayed by Alyson Reed in the movie High School Musical?",
+      "options": [
+        "Ms. Smith",
+        "Ms. Darbus",
+        "Ms. Ryan",
+        "Ms. Danforth"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/OJ_C_333_of_2023_-_LT_Lithuanian.pdf",
+      "imageAttribution": "Publications Office of the European Union / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Who is the Mexican-born director of the Golden Globe-winning movie Babel?",
+      "options": [
+        "Guillermo Del Toro",
+        "Maria Elaidia",
+        "Alejandro Gonzalez Inarritu",
+        "Alfonso Cuaron"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Alejandro_Gonzalez_Inarritu_%28edit%29.jpg",
+      "imageAttribution": "\"Alejandro Gonzalez Inarritu (edit)\" by Mario Antonio Pena Zapatería from Irun, Spain is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the New Zealand-born director of the Academy Award-nominated movie North Country?",
+      "options": [
+        "Marleen Gorris",
+        "Nikki Caro",
+        "Julie Dash",
+        "Josee Dayan"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Who is the actress who starred in Vanilla Sky, Dont Move, Volaverunt and All about my Mother?",
+      "options": [
+        "Yolanda Alvarez",
+        "Lucia Sanchez",
+        "Salma Hayek",
+        "Penelope Cruz"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4106/4988655409_2ab586fc27_m.jpg",
+      "imageAttribution": "\"penelope-cruz-with-chanel-handbag\" by AshleyCooper is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is the author of the musical theme of the movie?",
+      "options": [
+        "Phillip Glass",
+        "Paul Anka",
+        "Maurice Jarre",
+        "John Williams"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Paul_Anka_1995.jpg",
+      "imageAttribution": "\"Paul Anka 1995\" by Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the beach drug dealers connection in the movie Fletch?",
+      "options": [
+        "Ted Underhill",
+        "Frank Walker",
+        "Chief Jerry Karlin",
+        "Dr. Joseph Dolan"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

@@ -1,0 +1,640 @@
+{
+  "id": "otq-history-023",
+  "title": "History — Pack 23",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "History",
+  "questions": [
+    {
+      "question": "The Mayan language is still alive and spoken by about 300,000 people.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Messinian salinity crisis occurred when the Mediterranean sea evaporated completely during the Pliocene epoch.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Ming Dynasty established the Forbidden City in Beijing. Do you know what ming means in Chinese?",
+      "options": [
+        "bright",
+        "cruel",
+        "conqueror",
+        "builder"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ming_Dynasty_Administrative_division.jpg",
+      "imageAttribution": "\"Ming Dynasty Administrative division\" by The original uploader was Jason22 at Chinese Wikipedia. is licensed under CC BY 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.5/. (BY)"
+    },
+    {
+      "question": "The North and South (between Maryland and Pennsylvania) were separated by what famous line?",
+      "options": [
+        "The Dixon Divide",
+        "The Underground Railroad",
+        "The Line of Freedom",
+        "The Mason-Dixon Line"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/2016-06-25_07_42_17_Pennsylvania_State_Highway_Department_marker_for_the_Mason-Dixon_Line_on_northbound_U.S._Route_220_%28Bedford_Road%29_entering_Cumberland_Valley_Township%2C_Bedford_County%2C_Pennsylvania_from_Allegany_County%2C_Maryland.jpg",
+      "imageAttribution": "\"2016-06-25 07 42 17 Pennsylvania State Highway Department marker for the Mason-Dixon Line on northbound U.S. Route 220 (Bedford Road) entering Cumberland Valley Township, Bedford County, Pennsylvania from Allegany County, Maryland\" by Famartin is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "The Punic Wars were a series of three wars fought between these two powers.",
+      "options": [
+        "Rome and Athens",
+        "Athens and Sparta",
+        "Carthage and Athens",
+        "Rome and Carthage"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Map_of_Rome_and_Carthage_at_the_start_of_the_Second_Punic_War.svg",
+      "imageAttribution": "\"Map of Rome and Carthage at the start of the Second Punic War\" by Rome carthage 218.jpg: .mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url('https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png');background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir='ltr'] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir='ltr'] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url('https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png');background-position:left center}.mw-parser-output .commons-creator-table[dir='rtl'] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir='rtl'] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url('https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png');background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-ba is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The Qin Dynasty was the first dynasty to embrace Confucianism.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Roman empire was revived when Pope Leo III crowned a king of the Franks as Imperator Augustus on 25 December 800. Under what name is this king known?",
+      "options": [
+        "William the Conqueror",
+        "Louis the Pious",
+        "Charlemagne",
+        "Alexander the Great"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Charlemagne_Agostino_Cornacchini_Vatican_2.jpg",
+      "imageAttribution": "Myrabella / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "The Rosetta stone helped scientists to decipher the alphabet of this ancient civilization.",
+      "options": [
+        "Ancient China",
+        "Ancient Rome",
+        "Ancient Greece",
+        "Ancient Egypt"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/71/199855755_9b8fd448dc_b.jpg",
+      "imageAttribution": "\"Immersive Archeology - Aura Lily breathes life into the architecture and culture of Ancient Egypt\" by John 'Pathfinder' Lester is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The San Francisco 49ers are an NFL team named after the prospectors that took part in the California Gold Rush.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Shuttle consisted of 2.5 million parts, including more than 1,000 plumbing valves, 1,400 circuit breakers and 230 miles of wire. The most complex job of building the Shuttle went to this company in Southern California.  They had to design and assemble the orbiter itself.",
+      "options": [
+        "Space Systems LORAL",
+        "Rockwell International",
+        "SAIC",
+        "Raytheon Systems"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Alexandre_Rockwell_%2841412%29.jpg",
+      "imageAttribution": "Rhododendrites / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The Soviets, having lost the race for the Moon, redirected their efforts towards the construction of space stations. They became quite good at this uneasy task, but also experienced a great deal of problems. Due to a fatal malfunction of a valve, all three crew members of this space station died.",
+      "options": [
+        "Soyuz 7",
+        "Soyuz 6",
+        "Soyuz 1",
+        "Soyuz 11"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8308/7756218512_6094ee48bc_b.jpg",
+      "imageAttribution": "\"Flown Soyuz Soft Landing Thruster\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The TV-series Taxi was first released during this period.",
+      "options": [
+        "1990s",
+        "1960s",
+        "1970s",
+        "1980s"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5226/5679536888_9617738bc1_b.jpg",
+      "imageAttribution": "\"TV WEEK LOGIES 2011\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Tet Offensive was the first major defeat for the US/ARVN military forces in the Vietnam War.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The US  became convinced that Soviet nuclear missiles were in Cuba by which of the following?",
+      "options": [
+        "photos taken by a U-2 spy plane",
+        "a Cuban defectors report and pictures of missiles sites",
+        "a CIA spys report",
+        "Soviet announcement of the instillation of nuclear missiles in Cuba"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "The US gained some legality for their blockade of Cuba during the Cuban Missile Crisis, when they received strong approval and support from this organization.",
+      "options": [
+        "The United Nations",
+        "The Organization of American States",
+        "The North Atlantic Treaty Organization",
+        "The European Union"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Organization_of_American_States_%28orthographic_projection%29.svg",
+      "imageAttribution": "\"Organization of American States (orthographic projection)\" by Keepscases is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The US, Britain and Germany were the main belligerents at Normandy during WWII, but three other nations had troops there who fought in their own organized national units. Which of the following was NOT one of those three nations?",
+      "options": [
+        "Canada",
+        "Poland",
+        "Japan",
+        "France"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7428/11509008454_6f3d7f000b_b.jpg",
+      "imageAttribution": "\"Tokyo, Japan\" by Atif Johari is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The United Islamic Front for the Salvation of Afghanistan is also known as?",
+      "options": [
+        "Northern Alliance",
+        "Al-Qaeda",
+        "Taliban",
+        "Amir al-MuMinin"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Flag_of_Ouetsu_Reppan_Domei_or_the_Northern_Alliance_in_Japan.svg",
+      "imageAttribution": "\"Flag of Ouetsu Reppan Domei or the Northern Alliance in Japan\" by Pentacube (talk) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The United States Supreme Court declared that this man invented the radio.",
+      "options": [
+        "H. Hertz",
+        "N. Tesla",
+        "A. G. Bell",
+        "G. Marconi"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Nikola_Tesla%2C_with_his_equipment_EDIT.jpg",
+      "imageAttribution": "Photographer: Dickenson V. Alley\n\nRestored by Lošmi / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Vietnam War is viewed not just as a conflict between South Vietnam and North Vietnam, but as a conflict of ideology between the communist block and western values. Which of these countries did not belong to the coalition of forces that supported the western-oriented, South Vietnam?",
+      "options": [
+        "The United Kingdom",
+        "Australia",
+        "New Zealand",
+        "South Korea"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Royal_coat_of_arms_of_the_United_Kingdom_%28St._Edward%27s_Crown%29.svg",
+      "imageAttribution": "Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "The acronym ANZAC means Australian New Zealand Army Corps.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The allies of WW2 initially consisted of three countries, which were later joined by others. Which of these countries never joined the Allies?",
+      "options": [
+        "Japan",
+        "Italy",
+        "China",
+        "France"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7428/11509008454_6f3d7f000b_b.jpg",
+      "imageAttribution": "\"Tokyo, Japan\" by Atif Johari is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The appearance of free oxygen in the atmosphere caused a mass extinction of anaerobic organisms.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The atmospheric oxygen content during the late Paleozoic era was greater than that of today.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The base of the Mesozoic is established by what major event in the history of life on Earth?",
+      "options": [
+        "A mass extinction 251 million years ago",
+        "The formation of a super-continent",
+        "An increase in biodiversity",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1664/25773015974_754d67618b_b.jpg",
+      "imageAttribution": "\"Encrinite (crinoidal limestone) (Ft. Payne Limestone, Lower Mississippian; Lake Cumberland, Kentucky, USA) 2\" by James St. John is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The battle that is generally considered the turning point of the Pacific War was fought on and near this island.",
+      "options": [
+        "Palau",
+        "Midway",
+        "Iwo Jima",
+        "Kiska"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52306125661_92c3a910b6.jpg",
+      "imageAttribution": "\"Chicago Midway Airport - Chicago Air - Fokker F-27\" by twa1049g is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The commander of the Unions 24th Massachusetts Colored Infantry was Colonel Robert Gould Shaw.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The country of Russia was named for the Vikings.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The crossing of the Delaware, that preceded the Battle of Trenton, was aided by a regiment of boatmen from this Massachusetts town.",
+      "options": [
+        "Wooster",
+        "Boston",
+        "Marblehead",
+        "Salem"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "The crusaders considered themselves sort of pilgrims and so, before joining a Crusade, they swore a vow to do this.",
+      "options": [
+        "Not to steal any gold",
+        "To successfully reach Jerusalem",
+        "To preach Christianity to Muslim prisoners",
+        "To kill at least ten Muslims"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/42/86747223_04e0a49fc7_b.jpg",
+      "imageAttribution": "\"mesopotamia, iraq - babylon relief\" by Xuan Che is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The death of Michael J. Adams on-board the X-15-3 rocket plane is internationally recognized as a spaceflight accident.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The decline of samurai warriors began in this period of Japanese history. Even though they were still allowed to carry their swords and could behead any commoner not willing to pay proper respect, they were no longer warriors. Samurai became bureaucrats and administrators, because there were no wars to fight and no rebellions to suppress.",
+      "options": [
+        "Heian Period",
+        "Feudal Period",
+        "Edo Period",
+        "Sengoku Period"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2830/11038868416_ce0fb48562_b.jpg",
+      "imageAttribution": "\"Closeup of Samurai wearing Tachidō Armor Early Edo period 17th century CE Japan iron, gold, lacing, bear fur, silver, wood\" by mharrsch is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The events of 9/11 occurred on the Tuesday after Labor Day.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The famous rhyme I had a little bird. Its name was Enza. I opened the window. And In-flew-Enza refers to what disaster?",
+      "options": [
+        "The Sleeping Disease",
+        "Ebola",
+        "The Spanish Flu",
+        "The Bird flu"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3297/3525486602_ca81e3e569.jpg",
+      "imageAttribution": "\"Caring for Spanish flu victims\" by British Red Cross. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The father of all Norse or Viking gods was Thor the God of Thunder.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The final German goal of the Battle of Britain was a successful invasion of Britain, but before that the Germans had to achieve this intermediate goal.",
+      "options": [
+        "Gaining air superiority over the English channel so that a German invasion fleet could cross the channel protected by the German air force.",
+        "Destroying the British arms manufacturing industries",
+        "Destroying the French underground guerrilla warfare",
+        "Defeating the British surface fleet in a great sea battle"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4109/5070963521_a990487699.jpg",
+      "imageAttribution": "\"German nurse\" by timefornurses is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The first Crusade was initiated by Emperor Alexius I, when he appealed to Pope Urban II for help in defending against the Muslims.   Alexius I was the ruler of this great empire.",
+      "options": [
+        "The Holy Roman Empire",
+        "The Byzantine Empire",
+        "The Chinese Empire",
+        "The Western Roman Empire"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Byzantine_Empire_animated.gif",
+      "imageAttribution": "\"Byzantine Empire animated\" by Original: Various - Derivative work: Roke~commonswiki is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The first animal launched into space was one of these.",
+      "options": [
+        "Monkey",
+        "Mouse",
+        "Guinea pig",
+        "Dog"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5284/5255316003_6fed594dd6_b.jpg",
+      "imageAttribution": "\"Rescued Mouse\" by CJ Isherwood is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The first bodice was invented not to dress women, but to make them more attractive to men by pushing breast up and out. Where was it invented?",
+      "options": [
+        "In Russia",
+        "In Italy",
+        "In Spain",
+        "On the island of Crete"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4066/4688508973_fc9301e473_b.jpg",
+      "imageAttribution": "\"Illuminated Manuscript, Map of the Island of Crete from Book on Navigation, Walters Art Museum Ms. W.658, fol.352a\" by Walters Art Museum Illuminated Manuscripts is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "The first bra was announced in this fashion magazine.",
+      "options": [
+        "Vogue",
+        "Glamour",
+        "Marie Claire",
+        "Elle"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Vog%C3%BC%C3%A9_Flussblick_1.jpg",
+      "imageAttribution": "Superbass / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The first cloned mammal, Dolly, was named after country singer Dolly Parton.  Why?",
+      "options": [
+        "Dolly Parton had just released a single named Dolly",
+        "Dolly Parton is famously busty",
+        "Dolly Parton was an outspoken supporter of  stem cell research",
+        "Dolly Parton was the embryologists favorite singer"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "The first evidence of human existence in Europe dates back to approximately how many years ago?",
+      "options": [
+        "50 000",
+        "100 000",
+        "10 000",
+        "35 000"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "The first military submarine (Turtle) could accommodate this number of people.",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "0 as it was unmanned"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "The first novel ever is believed to have been written in this century by the Japanese Lady Murasaki Shikibu.",
+      "options": [
+        "5th century AD",
+        "2nd century BC",
+        "3rd century AD",
+        "11th century AD"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Maniyur_inscription_%28c._11th_century_AD%29%2C_Kerala.png",
+      "imageAttribution": "Ouṃkāra / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The first person who lost his life in a space flight was the Soviet cosmonaut, Vladimir M. Komarov. How did he die?",
+      "options": [
+        "The capsule of his Soyuz 1 spacecraft burned upon re-entry, due to damage to the heat shields.",
+        "His Soyuz 1 capsule landed on hard ground rather than making a soft, water landing.",
+        "His Soyuz 1 capsule burnt up in space because the heat shields were inadequate.",
+        "The parachutes on his Soyuz 1 capsule did not deploy and the hard entry caused his death."
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Soviet_POWs.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The first recorded Viking raid in Britain was in 763.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The first terrestrial plants evolved during the Silurian period. Which of the following is an example of these primitive floras?",
+      "options": [
+        "None of these",
+        "Cooksonia",
+        "Archaeopteris",
+        "Lepidodendron"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Cooksonia.png",
+      "imageAttribution": "\"Cooksonia\" is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The first traces of womens underwear were found on this island.",
+      "options": [
+        "Australia",
+        "Wales",
+        "Madagascar",
+        "Crete"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Kommos_archaeological_site_Crete_Greece.jpg",
+      "imageAttribution": "Jebulon / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "The first true Homo sapiens (human) appeared in Africa about how many years ago?",
+      "options": [
+        "5 million years ago",
+        "12,000 years ago",
+        "250,000 years ago",
+        "1 million years ago"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://images.memorix.nl/rce/thumb/fullsize/80f6c8f1-03d7-dde6-8019-58145b56d898.jpg",
+      "imageAttribution": "\"Exterieur gevelsteen boven ingang ; wapens Doornick, Bylandt, Homoed\" is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The following words belong to which famous World War II general: Crete was the grave of the German parachutists.”?",
+      "options": [
+        "General Henri Giraud",
+        "General Friedrich Paulus",
+        "General Kurt Student",
+        "General Erwin Rommel"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Bundesarchiv_Bild_146-1979-128-26%2C_Bernhard-Hermann_Ramcke%2C_Kurt_Student_crop.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (CC BY-SA 3.0 de)"
+    },
+    {
+      "question": "The head crusher was used as a swift and humane form of execution for the nobleman. It was designed in such a manner that upon impact it would cause immediate death of its victim.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "History",
+  "theme": "History"
+}

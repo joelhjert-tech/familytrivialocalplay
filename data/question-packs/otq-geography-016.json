@@ -1,0 +1,706 @@
+{
+  "id": "otq-geography-016",
+  "title": "Geography — Pack 16",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "Which of the following is NOT an Oklahoma city?",
+      "options": [
+        "Peoria",
+        "Burbank",
+        "St. Louis",
+        "Toledo"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3628/3393047365_7349512556_b.jpg",
+      "imageAttribution": "\"Monasterio de San Juan de los Reyes (Toledo) España\" by Catedrales e Iglesias is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following is NOT located in the country of Madagascar?",
+      "options": [
+        "Nosy-Be",
+        "Antananarivo",
+        "Antsirabe",
+        "Bodrum"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/179/431722043_82e033e005_b.jpg",
+      "imageAttribution": "\"Bodrum\" by yilmaz ovunc is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following is a traditional Vietnamese clothing, worn primarily by women?",
+      "options": [
+        "Qipao",
+        "Áo dài",
+        "Nhu",
+        "Raglan"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%C3%81o_d%C3%A0i_hoa_ph%C6%B0%E1%BB%A3ng_-_Ph%C3%A1t_Tr%C6%B0%C6%A1ng_-_51231007393_%28cropped%29.jpg",
+      "imageAttribution": "\"Áo dài hoa phượng - Phát Trương - 51231007393 (cropped)\" by Phát Trương is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following is present on the national flag of Norway?",
+      "options": [
+        "Star",
+        "Cross",
+        "Sun",
+        "Mountain"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2154/2350566557_80bd2bcca8_b.jpg",
+      "imageAttribution": "\"Cross\" by Glen's Pics is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following maxims, meaning The people rule, is the official state motto of Arkansas?",
+      "options": [
+        "Esto perpetua",
+        "Regnat populus",
+        "Dirigo",
+        "Ditat Deus"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Seal_of_Arkansas.svg",
+      "imageAttribution": "State of Arkansas / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the following metropolitan areas is the largest in terms of population?",
+      "options": [
+        "London",
+        "New York City",
+        "Paris",
+        "Los Angeles"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/149/424710073_18f6701cea_b.jpg",
+      "imageAttribution": "\"New York City Public Library front\" by melanzane1013 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following oceans is the worlds largest?",
+      "options": [
+        "Indian Ocean",
+        "Arctic Ocean",
+        "Atlantic Ocean",
+        "Pacific Ocean"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/ISS034E016601_-_Stratocumulus_Clouds_-_Pacific_Ocean.jpg",
+      "imageAttribution": "ISS Expedition 34 Crew\nImage Science &amp; Analysis Laboratory, NASA Johnson Space Center\nDerivative work including grading, lens profile correction and noise removal.: Julian Herzog / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the following organizations is Luxembourg a member of?",
+      "options": [
+        "OECD",
+        "United Nations",
+        "European Union",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following paths is one of the two most popular climbing routes to Mount Everest?",
+      "options": [
+        "The south ridge from Tibet",
+        "The east ridge from Pakistan",
+        "The west ridge from India",
+        "The southeast ridge from Nepal"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1736/28937411128_231e8f6a73_b.jpg",
+      "imageAttribution": "\"Mount Makalu, Himalayas\" by europeanspaceagency is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following places in Greece is NOT an island?",
+      "options": [
+        "Alonissos",
+        "Ithaka",
+        "Kavala",
+        "Kythira"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Osman_Kavala_2015.jpg",
+      "imageAttribution": "\"Osman Kavala 2015\" by Janbazian is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following states borders South Carolina?",
+      "options": [
+        "Alabama",
+        "Tennessee",
+        "Virginia",
+        "Georgia"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8345/8187912420_4cd9a514e8_b.jpg",
+      "imageAttribution": "\"Georgia May Jagger\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following states has an official motto In God we trust, which is also the official motto of the United States of America?",
+      "options": [
+        "Georgia",
+        "Washington",
+        "South Dakota",
+        "Florida"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8586/15851643105_39bb6bb780_b.jpg",
+      "imageAttribution": "\"NASA Kennedy Space Center, Cape Canaveral (Florida)\" by Traveller-Reini is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following states of America is an inland one and has an official motto that does not come from Latin?",
+      "options": [
+        "Montana",
+        "Virginia",
+        "Oklahoma",
+        "South Carolina"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3585/3468797943_5aab020c94_b.jpg",
+      "imageAttribution": "\"U-Valley, Going-to-the-Sun Road, Glacier National Park, Montana\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these European countries shares a land border with Sweden?",
+      "options": [
+        "Switzerland",
+        "Denmark",
+        "Lithuania",
+        "Norway"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6240/6340766344_56e8cae039_b.jpg",
+      "imageAttribution": "\"Norway\" by Nouhailler is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these Mediterranean islands belongs to Croatia and is home of the endangered Griffon Vulture?",
+      "options": [
+        "Filfla",
+        "Procida",
+        "Cres",
+        "Gorgona"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52388197861_1f08b14fce_b.jpg",
+      "imageAttribution": "\"CRE - Comissão de Relações Exteriores e Defesa Nacional\" by Senado Federal is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these US cities is largest (by population)?",
+      "options": [
+        "Houston",
+        "Phoenix",
+        "Philadelphia",
+        "San Antonio"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3252/2441327582_1991168bfa_b.jpg",
+      "imageAttribution": "\"Houston Social Media all-stars at HTC\" by eschipul is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these celebrities is not Swedish?",
+      "options": [
+        "the members of ABBA",
+        "Lars Ulrich",
+        "Greta Garbo",
+        "Ingrid Bergman"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Metallica_at_the_Library_of_Congress_Gershwin_Prize_for_Popular_Song_ceremony%2C_2024_%28Lars_Ulrich_crop%29.jpg",
+      "imageAttribution": "Library of Congress Life / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Which of these cities was established first?",
+      "options": [
+        "New York City (New York)",
+        "Copenhagen (Denmark)",
+        "Madrid (Spain)",
+        "Boston (Massachusetts)"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8330/8121884607_77d61c29f2_b.jpg",
+      "imageAttribution": "\"Madrid, Spain\" by rick ligthelm is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these colors is not present on the national flag of the Italian Republic?",
+      "options": [
+        "White",
+        "Red",
+        "Blue",
+        "Green"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2775/4177103525_865a276fb7.jpg",
+      "imageAttribution": "\"blue water texture\" by ErrorTribune is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these continents is largest (by territory)?",
+      "options": [
+        "South America",
+        "Antarctica",
+        "North America",
+        "Europe"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/BK_North_America_%28orthographic_projection%29.png",
+      "imageAttribution": "\"BK North America (orthographic projection)\" by North_America_(orthographic_projection).svg: Heraldry derivative work: Jeremy (blah blah • I did it!) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these countries is smallest (by territory)?",
+      "options": [
+        "Seychelles",
+        "Liechtenstein",
+        "San Marino",
+        "Marshall Islands"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/San_Marino.png",
+      "imageAttribution": "\"San Marino\" by Aotearoa is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these deserts is largest?",
+      "options": [
+        "Chihuahuan",
+        "Syrian",
+        "Thar",
+        "Great Sandy"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Damascus%2C_Syria%2C_Panoramic_view_of_Damascus.jpg",
+      "imageAttribution": "Vyacheslav Argenberg / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Which of these events is regularly performed only in North Korea?",
+      "options": [
+        "Mass games",
+        "Senior citizens beauty pageant",
+        "Politicians athletics",
+        "Binoculars football games"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1086/1027912132_d1bf8ef6d7_b.jpg",
+      "imageAttribution": "\"North Korea — Pyongyang, Arirang (Mass Games)\" by (stephan) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these famous philosophers was of Swiss descent?",
+      "options": [
+        "Jean-Jacques Rousseau",
+        "Michel Foucault",
+        "Friedrich Schiller",
+        "Jean-Paul Sartre"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3354/3539638592_a0fde5f491_b.jpg",
+      "imageAttribution": "\"Jean-Jacques Rousseaus Bett\" by Rosmarie Voegtli is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these inhabited places is wettest?",
+      "options": [
+        "Moulein",
+        "Sylhet",
+        "Baguio",
+        "Lae"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these is a section of the famous Niagara Falls?",
+      "options": [
+        "Horseback Falls",
+        "Horseshoe Falls",
+        "Horsetail Falls",
+        "Horseman Falls"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Maid_of_the_Mist_VII_approaching_the_Horseshoe_Falls%2C_West_view_20170418_1.jpg",
+      "imageAttribution": "DXR / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of these is not a type of map projection?",
+      "options": [
+        "Robinson",
+        "Crusoe",
+        "Mercator",
+        "Interrupted"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Archpielago_Juan_Fernandez_%28Vista_hacia_Robinson_Crusoe%29.jpg",
+      "imageAttribution": "\"Archpielago Juan Fernandez (Vista hacia Robinson Crusoe)\" by No machine-readable author provided. Serpentus~commonswiki assumed (based on copyright claims). is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these is the capital and the largest city in North Korea?",
+      "options": [
+        "Nampho",
+        "Hungnam",
+        "Sinuiju",
+        "Pyongyang"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4103/5063726598_43af6e1f9c_b.jpg",
+      "imageAttribution": "\"Reunification Arch, Pyongyang\" by D-Stanley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is the largest in terms of area?",
+      "options": [
+        "Georgia",
+        "Florida",
+        "Germany",
+        "Finland"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1355/1243968682_42adfa2a6c.jpg",
+      "imageAttribution": "\"Germany Lindau\" by Fr Antunes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these islands is shared by three countries?",
+      "options": [
+        "Luzon",
+        "Ireland",
+        "Madagascar",
+        "Borneo"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Sapong_Sabah_Gereja-Sidang-Injil-Borneo-SIB-Sapong-05.jpg",
+      "imageAttribution": "CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which of these lakes is deepest?",
+      "options": [
+        "Caspian Sea",
+        "Malawi or Nyasa",
+        "Tanganyika",
+        "Issyk-Kul"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Fisherman_on_Lake_Tanganyika.jpg",
+      "imageAttribution": "\"Fisherman on Lake Tanganyika\" by Worldtraveller is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these mountains is highest?",
+      "options": [
+        "Puncak Jaya",
+        "Mount McKinley",
+        "Mount Elbrus",
+        "Mount Kilimanjaro"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mount_McKinley_Alaska.jpg",
+      "imageAttribution": "\"Mount McKinley Alaska\" by Nic McPhee from Morris, MN, USA is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these musicians became the first US musical group ever to perform in North Korea?",
+      "options": [
+        "The Black Eyed Peas",
+        "The New York Philharmonic Orchestra",
+        "The Helen Henderson Choir of Victory Baptist Church",
+        "Linkin Park"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7597/16736480257_dd8763815b.jpg",
+      "imageAttribution": "\"Prokofiev Romeo And Juliet Op. 64 -excerpts From The Suites- The New York Philharmonic Orchestra Harrison James Music\" by iClassicalCom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these national costumes does not belong to a European nation?",
+      "options": [
+        "Hanfu",
+        "Tracht",
+        "Kilt",
+        "Kroje"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these national costumes is closely related to Sikhism - a religion that comes from 16th-century northern India?",
+      "options": [
+        "Khalsa",
+        "Sari",
+        "Turban",
+        "Sayyid"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8154/7608614084_68a3d8b9d1_b.jpg",
+      "imageAttribution": "\"Turban Friends From The North!\" by VinothChandar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these natural disasters is known to hit the lands of North Korea on the regular?",
+      "options": [
+        "All of these",
+        "Droughts",
+        "Floods",
+        "Typhoons"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these nicknames has been given to the U.S. state of Colorado?",
+      "options": [
+        "Sweden of America",
+        "Himalayas of America",
+        "All of these",
+        "Switzerland of America"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8351/8290033237_b9f8a398fb_b.jpg",
+      "imageAttribution": "\"Greetings from Colorful Colorado, The Switzerland of America - Large Letter Postcard\" by Shook Photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these nicknames has been given to the U.S. state of Illinois?",
+      "options": [
+        "Corn State",
+        "Rubber State",
+        "Cotton State",
+        "Paper State"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Greetings_from_Iowa%2C_The_Tall_Corn_State_-_Large_Letter_Postcard_%284481407488%29.jpg",
+      "imageAttribution": "\"Greetings from Iowa, The Tall Corn State - Large Letter Postcard (4481407488)\" by Steve Shook from Moscow, Idaho, USA is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these nicknames refers to the U.S. state of Idaho?",
+      "options": [
+        "Emerald State",
+        "Pearl State",
+        "Gem State",
+        "Golden State"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3352/4600014025_f0253551a0_b.jpg",
+      "imageAttribution": "\"AmNav Tugs Move the SS Gem State in Alameda\" by pmarkham is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these oceans has the greatest depth?",
+      "options": [
+        "Pacific Ocean",
+        "Indian Ocean",
+        "Atlantic Ocean",
+        "Arctic Ocean"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/ISS034E016601_-_Stratocumulus_Clouds_-_Pacific_Ocean.jpg",
+      "imageAttribution": "ISS Expedition 34 Crew\nImage Science &amp; Analysis Laboratory, NASA Johnson Space Center\nDerivative work including grading, lens profile correction and noise removal.: Julian Herzog / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these peaks is the highest?",
+      "options": [
+        "Grossglockner (Austria)",
+        "McKinley (Alaska)",
+        "Mont Blanc (France)",
+        "Mount Elbert (Colorado)"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Afluente_del_r%C3%ADo_Nenana%2C_McKinley_Park%2C_Alaska%2C_Estados_Unidos%2C_2017-08-31%2C_DD_06.jpg",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of these pieces of clothing is worn on the head?",
+      "options": [
+        "Fez",
+        "Mitumba",
+        "Koto",
+        "Kiondo"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4036/4663260999_07f43e74d5_b.jpg",
+      "imageAttribution": "\"Colorful Cloth for Sale - Medina (Old City) - Fez, Morocco\" by Adam Jones, Ph.D. - Global Photo Archive is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these popular musicians was not born in Spain?",
+      "options": [
+        "Paco de Lucia",
+        "Shakira",
+        "Alejandro Sanz",
+        "Enrique Iglesias"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Shakira_-_Glastonbury_Festival_2010.jpg",
+      "imageAttribution": "\"Shakira - Glastonbury Festival 2010\" by jaswooduk from UK is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these religious movements has many adherents among the people of North Korea?",
+      "options": [
+        "Korean shamanism",
+        "Cheondoism",
+        "All of these",
+        "Buddhism"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these rivers is longest?",
+      "options": [
+        "Lena",
+        "Huang",
+        "Amur",
+        "Ob-Irtysh"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4070/4636691437_76d8995f43_m.jpg",
+      "imageAttribution": "\"Huang He River\" by huneycuttaddison is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these rivers runs through the Czech Republic and Germany?",
+      "options": [
+        "Elbe River",
+        "Rhine River",
+        "Danube River",
+        "Rhone River"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4539/26775488549_06459b8c0c_b.jpg",
+      "imageAttribution": "\"Elbe-River + Paddle-Wheelers\" by marcostetter is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which of these seas is largest?",
+      "options": [
+        "Bering",
+        "Arabian Sea",
+        "Mediterranean",
+        "Gulf of Mexico"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Mediterranean_chart_fourteenth_century2.jpg",
+      "imageAttribution": "anonymous, probably Genoan / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these seas surrounds the Korean Peninsula, in the northern part of which North Korea is located?",
+      "options": [
+        "All of these",
+        "East China Sea",
+        "Sea of Japan",
+        "Yellow Sea"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these statements is true about Madagascar?",
+      "options": [
+        "It is slightly smaller than France.",
+        "It is the worlds 56th-largest country in terms of area.",
+        "None of these",
+        "It is the fifth largest island in the world."
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Piazza_Cavour%2C_urban_square_in_None%2C_Italy.jpg",
+      "imageAttribution": "K.Weise / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which of these statements is true about the division of Korea into two parts?",
+      "options": [
+        "Korea was divided at the 38th parallel.",
+        "North Korea was to be administered by the Soviet union.",
+        "All of these",
+        "It followed the end of World War II."
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Geography",
+  "theme": "Geography"
+}

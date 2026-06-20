@@ -1,0 +1,672 @@
+{
+  "id": "otq-movies-016",
+  "title": "Movies — Pack 16",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "What actor portrayed Count Dracula in the 1992 horror movie Dracula?",
+      "options": [
+        "Richard E. Grant",
+        "Gary Oldman",
+        "Keanu Reeves",
+        "Anthony Hopkins"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7449/13948520473_521e55d716_b.jpg",
+      "imageAttribution": "\"Gary Oldman\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What actress portrayed Catwoman in the 1992 movie Batman Returns?",
+      "options": [
+        "Meg Ryan",
+        "Michelle Pfeiffer",
+        "Nicole Kidman",
+        "Kim Basinger"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2299/2076490251_48b00e4c7b_b.jpg",
+      "imageAttribution": "\"Michelle Pfeiffer\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of company did Lillian found after the death of her husband Oscar in the 1992 comedy movie Brain Donors?",
+      "options": [
+        "Charitable foundation",
+        "Donor foundation",
+        "Law firm",
+        "Ballet company"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What popular actress made a cameo appearance in the 1992 movie The Player, starring Whoopi Goldberg?",
+      "options": [
+        "Julia Roberts",
+        "Cher",
+        "Susan Sarandon",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What year did the  great movie A Few Good Men first hit the theatres?",
+      "options": [
+        "1990",
+        "1991",
+        "1994",
+        "1992"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What year did the first Waynes World movie come out?",
+      "options": [
+        "1988",
+        "1994",
+        "1992",
+        "1990"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "When was the animated feature Aladdin released?",
+      "options": [
+        "November 25, 1992",
+        "June 10, 1993",
+        "September 24, 1992",
+        "April 14, 1991"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Steroidogenesis.svg",
+      "imageAttribution": "\"Steroidogenesis\" by David Richfield (Slashme) and Mikael Häggström. Derived from previous version by Hoffmeier and Settersr. In external use, this diagram may be cited as: (2014). 'Diagram of the pathways of human steroidogenesis'. WikiJournal of Medicine 1 (1). DOI:10.15347/wjm/2014.005. ISSN 20018762. is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Which of these actors starred in Rob Reiners 1992 movie A Few Good Men?",
+      "options": [
+        "Jack Nicholson",
+        "Robert De Niro",
+        "Bruce Willis",
+        "Denzel Washington"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Jack_Nicholson_cropped_2010.jpg",
+      "imageAttribution": "Angela George at https://www.flickr.com/photos/sharongraphics/ (cropped by user:LeeGer) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Who is the vengeful murderer in the 1992 thriller movie The Hand That Rocks the Cradle?",
+      "options": [
+        "The gardener",
+        "The nanny",
+        "Dr. Victor Mott",
+        "The real estate agent"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/50/150287237_ce67d9e570.jpg",
+      "imageAttribution": "\"The Nanny\" by Sharon Mollerus is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "A Belgian-born British actress, this Broadway stage performer won an Emmy in 1993 and a Grammy in 1994. She won a 1954 Tony for her acting in Ondine” and a 1968 Tony Special Award. She won the 1953 Best Actress Oscar for Roman Holiday” and the Jean Hersholt Humanitarian Award (an Oscar) in 1993. Who was this beauty?",
+      "options": [
+        "Katherine Hepburn",
+        "Audrey Hepburn",
+        "Rita Hayworth",
+        "Helen Hayes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2630/3677047191_119fe97bae.jpg",
+      "imageAttribution": "\"Audrey Hepburn\" by ElizaPeyton is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Debra Winger starred in the 1993 Australian movie The Piano and played most of the piano sequences herself.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "From 1993-1996 John Larroquette starred in a TV comedy show about a man who runs a bus terminal in St. Louis, Missouri. What was the name of this show? It also had Chi McBride, Liz Torres,  Darryl Mitchell, Omri Katz, and  Mayik Bialik in the cast.",
+      "options": [
+        "Now  Boarding",
+        "Going Home",
+        "McBride",
+        "The John Larroquette Show"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In a 1993 comedy/drama, Johnny Depp starred as the son of a morbidly obese woman with this last name.",
+      "options": [
+        "Grape",
+        "Appleby",
+        "Orange",
+        "Pearson"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Wine_grapes03.jpg",
+      "imageAttribution": "Fir0002 / Wikimedia Commons (GFDL 1.2)"
+    },
+    {
+      "question": "In the 1993 romantic movie Sleepless in Seattle, Little Jonah compares the laughter of Victoria to the sounds produced by this animal.",
+      "options": [
+        "Hyena",
+        "Mare",
+        "Sow",
+        "Crow"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8453/8049550433_5a137a9879_b.jpg",
+      "imageAttribution": "\"Wild Hyena, Harar\" by Rod Waddington is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the comedy hit Wedding Crashers, Jeremy was taught how to crash weddings by this friend who passed the wedding crashing torch to Jeremy in 1993.",
+      "options": [
+        "Chazz  Palminteri",
+        "Chazz Reinhold",
+        "Judge Reinhold",
+        "John Gibson"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In this 1993 drama, based on Richard Speights book Desperate Justice, a girl is beaten and raped by the janitor of her school, but he doesnt go to prison because there is no proof that he had committed the crime.",
+      "options": [
+        "A Mothers Fight for Justice",
+        "A Mothers Prayer",
+        "Justice",
+        "A Mothers Revenge"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2360/2127423193_5b64174884_b.jpg",
+      "imageAttribution": "\"Mothers Revenge\" by Paul J Everett is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In this 1993 movie Angelina Jolie played her first ever leading role.",
+      "options": [
+        "Without Evidence",
+        "Cyborg 2",
+        "Hackers",
+        "Lookin to Get Out"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7429/14081208396_45f1f3a71c_b.jpg",
+      "imageAttribution": "\"Cyborg 2\" by ahisgett is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what 1993 sci-fi movie does Jeff Goldblum portray mathematician and chaos theorist, Dr. Ian Malcolm?",
+      "options": [
+        "Jurassic Park",
+        "The Fly",
+        "Independence Day",
+        "Holy Man"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7177/6945966710_be7ee28855_b.jpg",
+      "imageAttribution": "\"Jurassic Park CUUSOO\" by psiaki is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year was Jurassic Park released on the big screen?",
+      "options": [
+        "1994",
+        "1993",
+        "1997",
+        "1995"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The 1993 movie Jurassic Park was produced by Steven Spielberg.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The fictional dinosaur-inhabited island Isla Nublar from the 1993 movie Jurassic Park is located close to this country.",
+      "options": [
+        "The Philippines",
+        "Cuba",
+        "Australia",
+        "Costa Rica"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/46/133056124_8748a11582.jpg",
+      "imageAttribution": "\"DSC02103, Limon, Costa Rica\" by lyng883 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The island where the 1993 movie Jurassic Park is set is called Isla Nublar. What does this mean in Spanish?",
+      "options": [
+        "Cloudy island",
+        "Sunset island",
+        "Dark island",
+        "Secret island"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8097/8506453686_7a83f73509_b.jpg",
+      "imageAttribution": "\"See-through driftwood on a gray and green coast, Pacific waves, cold weather, cloudy, islands at a distance, Discovery Park, Seattle, Washington, USA\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 1993 movie was honored with a Golden Raspberry Award for Worst Picture.",
+      "options": [
+        "Last Action Hero",
+        "Indecent Proposal",
+        "Cliffhanger",
+        "Body of Evidence"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Indecent_proposal_%2833440794802%29.jpg",
+      "imageAttribution": "Vlad Podvorny / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Thomas Lennon starred on the MTV comedy show The State. What year was that show first aired?",
+      "options": [
+        "1997",
+        "1994",
+        "2000",
+        "1993"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Vietnamese-born French film director, Anh Hung Tran, directed this great movie in 1993.",
+      "options": [
+        "The Scent of Green Papaya",
+        "Freedom of the Forest",
+        "The Day of Wild Orchids",
+        "The Day of Ho Chi Minh"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7248/6946969898_e8f0d6dd75.jpg",
+      "imageAttribution": "\"The Scent of Green Papaya (1993)\" by Susanlenox is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What 1993 film was honored with the Academy Award for Best Picture at the 66th Academy Awards ceremony in 1994?",
+      "options": [
+        "Schindlers List",
+        "The Remains of the Day",
+        "The Fugitive",
+        "In the Name of the Father"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7069/7113711005_d0fb8926d7_b.jpg",
+      "imageAttribution": "\"Holocaust survivor recounts being on Schindler’s list\" by Fort George G. Meade is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1993 movie contains this quote: The young carpenter from Nazareth? I know him well. Promising young man. He died badly.?",
+      "options": [
+        "Warlock",
+        "The Prophecy",
+        "In the Mouth of Madness",
+        "Needful Things"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3070/2785581356_b6c47a7bd1_b.jpg",
+      "imageAttribution": "\"Needful Things - Door Knocker\" by Dominic's pics is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1993 tear jerker starring Christian Slater and Marisa Tomei is this dialog from? Tomei: You love with your mind and soul, not you heart. Slater: [Touching his chest] Then how come I hurt here when youre not with me?",
+      "options": [
+        "Bed of Roses",
+        "K-9",
+        "Untamed Heart",
+        "Very Bad Things"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2704/4104269734_8c077b5bde_b.jpg",
+      "imageAttribution": "\"untamed heart hibiscus\" by Stacy Spensley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actor portrayed \tOskar Schindler in Steven Spielbergs 1993 drama movie Schindlers List?",
+      "options": [
+        "Sean Penn",
+        "Mickey Rourke",
+        "Liam Neeson",
+        "Tom Cruise"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Liam_Neeson_Deauville_2012_2.jpg",
+      "imageAttribution": "\"Liam Neeson Deauville 2012 2\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What actress starred in the 1993 movie Flesh and Bone, also featuring Dennis Quaid, James Caan and Gwyneth Paltrow?",
+      "options": [
+        "Melanie Griffith",
+        "Uma Thurman",
+        "Heather Graham",
+        "Meg Ryan"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Meg_Ryan_2009_portrait.jpg",
+      "imageAttribution": "\"Meg Ryan 2009 portrait\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "What character did Sean Connery voice in the 1993 animated movie The Thief and the Cobbler?",
+      "options": [
+        "Zigzag the Grand Vizier",
+        "King Nod",
+        "The Thief",
+        "Tack the Cobbler"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Glossocardia_bidens_leaves_%2813797104605%29.jpg",
+      "imageAttribution": "\"Glossocardia bidens leaves (13797104605)\" by John Tann from Sydney, Australia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What character does Tom Cruise portray in the 1993 thriller movie The Firm?",
+      "options": [
+        "Businessman",
+        "Attorney",
+        "FBI agent",
+        "Assassin"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7323/9624639014_0e9ca38f66_b.jpg",
+      "imageAttribution": "\"City Attorney D.P. Jenkins\" by Seattle Municipal Archives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is Mrs. Doubtfires first name in the 1993 comedy movie Mrs. Doubtfire?",
+      "options": [
+        "Wilhelmina",
+        "Gertrude",
+        "Ruth",
+        "Euphegenia"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the occupation of Daniel Day-Lewis character Newland Archer in the 1993 romantic drama movie The Age of Innocence, directed by Martin Scorsese?",
+      "options": [
+        "Lawyer",
+        "Banker",
+        "Businessman",
+        "Painter"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2678/5853340082_857157b92c_b.jpg",
+      "imageAttribution": "\"Breakfield & Associates, Lawyers\" by mblumenthal is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the occupation of Robin Williams character, Daniel Hillard, in the 1993 comedy movie Mrs. Doubtfire?",
+      "options": [
+        "Pastry chef",
+        "Hairdresser",
+        "Ophthalmologist",
+        "Voice actor"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Voice_actor_Kim_dong-hyeon.jpg",
+      "imageAttribution": "Sim1992 / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What popular female musician appeared alongside Whoopi Goldberg in the 1993 comedy movie Sister Act 2: Back in the Habit?",
+      "options": [
+        "Mary J. Blige",
+        "Brandy",
+        "Lauryn Hill",
+        "Mariah Carey"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Lauryn_Hill_-_2014.jpg",
+      "imageAttribution": "\"Lauryn Hill - 2014\" by The Come Up Show from Canada is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What problem of human society is largely treated in the 1993 drama movie Philadelphia, starring Tom Hanks?",
+      "options": [
+        "Discrimination",
+        "Illiteracy",
+        "Corruption",
+        "War"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2447/3972229723_cd56ff49b6_b.jpg",
+      "imageAttribution": "\"Graphic Dead Dogs, killed by the hate and discrimination city of the world, Denver CO., This is Breed Specific Legislation, BSL\" by Beverly & Pack is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of fish does Axel see in his dreams in the 1993 movie Arizona Dream?",
+      "options": [
+        "Salmon",
+        "Pike",
+        "Trout",
+        "Halibut"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/134/434662467_b3fec00605_b.jpg",
+      "imageAttribution": "\"Halibut with mango salsa on coconut brown rice\" by sporkist is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What year did the movie Benny and Joon come out?",
+      "options": [
+        "1993",
+        "1990",
+        "1996",
+        "1987"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "When was the movie Eight Below set?",
+      "options": [
+        "1984",
+        "1893",
+        "1993",
+        "2006"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "When was the movie Sleepless in Seattle released?",
+      "options": [
+        "1993",
+        "2004",
+        "1972",
+        "1985"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "When was the movie Whats Love Got To Do With It released?",
+      "options": [
+        "1996",
+        "1993",
+        "1995",
+        "1990"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these actors did not appear in the 1993 movie The Fugitive?",
+      "options": [
+        "Harrison Ford",
+        "Tommy Lee Jones",
+        "Julianne Moore",
+        "Jack Nicholson"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Jack_Nicholson_cropped_2010.jpg",
+      "imageAttribution": "Angela George at https://www.flickr.com/photos/sharongraphics/ (cropped by user:LeeGer) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which of these is a 1993 black and white movie that won the Best Picture Award?",
+      "options": [
+        "Citizen Kane",
+        "Schindlers List",
+        "Black and White in Color",
+        "The Manchurian Candidate"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7069/7113711005_d0fb8926d7_b.jpg",
+      "imageAttribution": "\"Holocaust survivor recounts being on Schindler’s list\" by Fort George G. Meade is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who directed and starred in the 1993 drama movie The Man Without a Face?",
+      "options": [
+        "Tom Hanks",
+        "John Travolta",
+        "Mel Gibson",
+        "Nicolas Cage"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Why is Tom Hankss character, Sam Baldwin, a lonely father in the 1993 romantic comedy Sleepless in Seattle?",
+      "options": [
+        "His wife left him because he cheated on her.",
+        "He is a widower.",
+        "He never had a wife, he adopted his son.",
+        "He asked his wife for some time out."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5503/11462239865_2c50bcd45a.jpg",
+      "imageAttribution": "\"Norfolk, Foulsham - as a 3rd son he married heiress widows\" by jmc4 - Church Explorer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "After appearing in movies like Arachnophobia and Speed actor Jeff Daniels starred in this 1994 Farrelly brothers film.",
+      "options": [
+        "Dumb and Dumber",
+        "Something Wild",
+        "Kingpin",
+        "Fargo"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2043/2079121875_296581a624.jpg",
+      "imageAttribution": "\"Dumb and Dumber (1994)\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "After fairly positive reviews and minor financial success with 1987s Rampage and 1990s The Guardian, in 1994 William Friedkin released this movie starring David Caruso, Linda Fiorentino, and Chazz Palminteri.",
+      "options": [
+        "Unforgettable",
+        "Jade",
+        "Kiss of Death",
+        "The Last Seduction"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2334/2390918633_bedf293a79_b.jpg",
+      "imageAttribution": "\"Jade's belly\" by another sergio is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Did the 1994 movie Forrest Gump win an Oscar for Best Picture?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1994 John starred in a comedy film  about the adventures of a very wealthy child. What was the name of this movie that starred Macauley Caulkin, Ed Herrmann, Ben Stein, and Mike McShane?",
+      "options": [
+        "Scrooge McDuck",
+        "Richie Rich",
+        "Misplaced Mansion",
+        "Trading Places"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2942/33231925520_ebece23014_b.jpg",
+      "imageAttribution": "\"MiMo, Mike Mozart paintings of Mr Monopoly Guy, Uncle Scrooge McDuck, and Richie Rich hand painted onto Louis Vuitton bags!\" by JeepersMedia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

@@ -1,0 +1,704 @@
+{
+  "id": "otq-history-027",
+  "title": "History — Pack 27",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "History",
+  "questions": [
+    {
+      "question": "What African American Regiment helped to assault Fort Wagner in South Carolina during the American Civil War?",
+      "options": [
+        "31st Connecticut",
+        "22nd Pennsylvania",
+        "52nd New York",
+        "54th Massachusetts"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6223/6244390216_243d359717_b.jpg",
+      "imageAttribution": "\"Dana Smith, National Park Service Ranger, at the 54th Massachusetts Monument Boston (MA) October 8, 2011\" by Ron Cogswell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Batavian led the ill-fated uprising against the Romans AD 69-70?",
+      "options": [
+        "Atilla",
+        "Claudius Civilis",
+        "Dipo Negoro",
+        "Spartacus"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Conspiracy_of_Claudius_Civilis_by_Rembrandt_van_Rijn.jpg",
+      "imageAttribution": "Rembrandt / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What Celtic chieftain fought Julius Caesar in Gaul, in the first century B.C.?",
+      "options": [
+        "Vercingetorix",
+        "Odoacer",
+        "Hasdrubal",
+        "Leonidas"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Alise-Sainte-Reine_statue_Vercingetorix_par_Millet_2crop.jpg",
+      "imageAttribution": "\"File:Alise-Sainte-Reine statue Vercingetorix par Millet 2crop.jpg\" by File:Alise-Sainte-Reine_statue_Vercingetorix_par_Millet_2.jpg: Myrabella derivative work: Myrabella is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What Chinese warrior and strategist wrote The Art of War?",
+      "options": [
+        "Sun Bin",
+        "Sun Tzu",
+        "Mao Zedong",
+        "Genghis Khan"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Sun_Tzu_Chinese_remainder_theorem.svg",
+      "imageAttribution": "\"Sun Tzu Chinese remainder theorem\" by Cmglee is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What Civil War general is alleged to have sucked on lemons before going into a battle?",
+      "options": [
+        "James Longstreet",
+        "Robert E. Lee",
+        "JEB Stuart",
+        "Thomas Jackson"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8480/8165244120_d127c4e5cf_b.jpg",
+      "imageAttribution": "\"B46130_358 Private Arnold Thomas Jackson\" by State Library of South Australia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Dutch city was repeatedly plundered by the Vikings?",
+      "options": [
+        "Dorestad",
+        "Roodeschool",
+        "Elburg",
+        "Goes"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Karolingische_denier_Lotharius_Dorestad.jpg",
+      "imageAttribution": "\"Karolingische denier Lotharius Dorestad\" by Numisantica is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en/. (BY-SA)"
+    },
+    {
+      "question": "What Eastern philosophy has greatly influenced the Japanese samurai culture?",
+      "options": [
+        "Jainism",
+        "Sufism",
+        "Zoroastrianism",
+        "Buddhism"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2309/2215175530_ee1fc5a8d7_b.jpg",
+      "imageAttribution": "\"India-5127 - Buddhism Started Here.......\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What English Queen was daughter of Henry VIII and Anne Boleyn?",
+      "options": [
+        "Catherine II",
+        "Louse Elizabeth",
+        "Elizabeth I",
+        "Anne"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3381/3471555783_a51c27e57a.jpg",
+      "imageAttribution": "\"Elizabeth I as princess\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What English sailor is believed to be the first Caucasian to receive the honor of becoming a samurai?",
+      "options": [
+        "Francis Drake",
+        "John Smith",
+        "John Franklin",
+        "William Adams"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2737/4164520122_7161a71807_b.jpg",
+      "imageAttribution": "\"Unity Works - 36 - 46 Vittoria Street - Jewellery Quarter, Birmingham - William Adams Ltd - sign\" by ell brown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What European nation received US aid  to try to put down the communist insurgency in Indochina in the late 1940s and early 1950s?",
+      "options": [
+        "Britain",
+        "Netherlands",
+        "Belgium",
+        "France"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4855/45813049321_c56f3c6661_b.jpg",
+      "imageAttribution": "\"President Trump and First Lady Melania Trump's Visit to France\" by The White House is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What French monarch was known as the Sun King?",
+      "options": [
+        "Louis X",
+        "Charles VII",
+        "Louis XIV",
+        "Henry III"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5595/14848074913_d94b4a4d2a_b.jpg",
+      "imageAttribution": "\"France-000319 - Louis XIV\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What King of England had his nephews put into the Tower of London?",
+      "options": [
+        "Henry VIII",
+        "Richard III",
+        "William I the Conqueror",
+        "Eduard IV"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3381/3473317431_618aebb842_b.jpg",
+      "imageAttribution": "\"Richard III, uncle of Elizabeth of York, great uncle of Henry VIII\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What King of France was popularly known as the Sun King?",
+      "options": [
+        "Louis XVI",
+        "Louis X",
+        "Louis XV",
+        "Louis XIV"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5595/14848074913_d94b4a4d2a_b.jpg",
+      "imageAttribution": "\"France-000319 - Louis XIV\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What Mariah Carey and quartet Boyz II Men song remained at the top of the U.S. Billboard Hot 100 for 16 weeks?",
+      "options": [
+        "One Sweet Day",
+        "Hero",
+        "Without You",
+        "Dreamlover"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Strucla_sweet_bread02.jpg",
+      "imageAttribution": "This file is published under the following Creative Commons license:Attribution NonCommercial Unported 3.0 / Wikimedia Commons (GFDL 1.2)"
+    },
+    {
+      "question": "What Merovingian became king in the fifth century A.D.?",
+      "options": [
+        "Arpad",
+        "Clovis",
+        "Ethelred",
+        "Belisarius"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Fresno_County_California_Incorporated_and_Unincorporated_areas_Clovis_Highlighted.svg",
+      "imageAttribution": "\"Fresno County California Incorporated and Unincorporated areas Clovis Highlighted\" by Arkyan is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What Renaissance humanist historian coined the term Middle Age?",
+      "options": [
+        "Leonardo Bruni",
+        "Dante",
+        "Flavio Biondo",
+        "Petrarch"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Flavio-Biondo-A-Hercolani.png",
+      "imageAttribution": "Antonio Hercolani / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What Soviet General and Hero of the Soviet Union led the Red Army during the Battle of Stalingrad and the Battle of Kursk?",
+      "options": [
+        "Vasliy Blyukher",
+        "Field Marshall Von Manstein",
+        "Walther Model",
+        "Marshal Georgy Zhukov"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Monument_to_Marshal_Georgy_Zhukov.jpg",
+      "imageAttribution": "\"Monument to Marshal Georgy Zhukov\" by Chongkian is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What U.S. President gave a speech beginning with the phrase Four score and seven years ago?",
+      "options": [
+        "Ronald Reagan",
+        "Theodore Roosevelt",
+        "George Washington",
+        "Abraham Lincoln"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1290/1198169487_efd63004b1_b.jpg",
+      "imageAttribution": "\"Abraham Lincoln\" by Androfire is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Union General in charge was defeated during the First Battle of Bull Run, the first major land battle of the American Civil War?",
+      "options": [
+        "Fremont",
+        "Hunter",
+        "McClellan",
+        "McDowell"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51739319845_f2ed15e17e_b.jpg",
+      "imageAttribution": "\"McDowell Creek\" by dsgetch is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Union naval ship sank Confederate raider CSS Alabama during the American Civil War?",
+      "options": [
+        "USS Washington",
+        "USS New York",
+        "USS Monitor",
+        "USS Kearsarge"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "What ancient Greek vessel was used to mix wine and water?",
+      "options": [
+        "krater",
+        "hydria",
+        "amphorae",
+        "kylix"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51816668322_315848da53_b.jpg",
+      "imageAttribution": "\"Sunset at Greek theater of Taormina\" by radkuch.13 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What author broke the record for book sales when the last book in her famous series sold 15 million copies in 24 hours?",
+      "options": [
+        "Dan Brown",
+        "Norman Mailer",
+        "C. S. Lewis",
+        "J. K. Rowling"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/J._K._Rowling_2010.jpg",
+      "imageAttribution": "\"J. K. Rowling 2010\" by Daniel Ogren is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What brilliant Carthaginian general defeated the Romans in the Second Punic War at the Battle of Cannae in 216 B.C.?",
+      "options": [
+        "Paullus",
+        "Alexander",
+        "Hannibal",
+        "Xerxes"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Hannibal_Slodtz_Louvre_MR2093.jpg",
+      "imageAttribution": "Sébastien Slodtz (French, 1655–1726) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What caused the Cambrian-Ordovician mass extinction?",
+      "options": [
+        "A drop in oxygen levels during the late Cambrian",
+        "Glaciation",
+        "None of these",
+        "Global warming"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8360/8441581510_bc14fbe26c_b.jpg",
+      "imageAttribution": "\"Glaciation\" by Bradley H is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What century marked the fall of the Western Roman Empire?",
+      "options": [
+        "9th century AD",
+        "5th century AD",
+        "3rd century AD",
+        "7th century AD"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1671/24882234860_747662fd00_b.jpg",
+      "imageAttribution": "\"Head of Buddha from Tapa Sardar, Afghanistan (3rd to 5th century AD). As shown in the exhibition 'Afghanistan - Rescued Treasures of Buddhism' at Náprstek Museum of Asian, African and American Cultures, Prague\" by Czech Traveller is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What century witnessed the reign of the so-called Five Good Emperors of Rome?",
+      "options": [
+        "3rd century AD",
+        "2nd century AD",
+        "3rd century BC",
+        "4th century AD"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7204/6786976168_73a99b3f09_b.jpg",
+      "imageAttribution": "\"Borghese Hermaphroditus, Roman copy of the 2nd century AD after a Hellenistic original of the 2nd century BC, from Rome, Louvre Museum\" by Following Hadrian is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What city was the Russian capital before Tsar Peter the Great founded St. Petersburg?",
+      "options": [
+        "Odessa",
+        "Moscow",
+        "Kiev",
+        "Novgorad"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5653/20643796452_6e6008beab_b.jpg",
+      "imageAttribution": "\"Moscow-Sheremetyevo airport, early 1980s\" by CeriC is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What city-state was the primary rival of Athens during the Peloponnesian war of 431 BC?",
+      "options": [
+        "Byzantium",
+        "Sumer",
+        "Sparta",
+        "Babylon"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Helmed_Hoplite_Sparta_2.png",
+      "imageAttribution": "\"Helmed Hoplite Sparta 2\" by Modifications by myself of a picture by de:Benutzer:Ticinese is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What common feature do all of the entrances of the Pyramids in Giza share?",
+      "options": [
+        "They all face the exact north.",
+        "They all face the exact west.",
+        "They all face the Nile River bank.",
+        "They are all oriented towards the Sphinx."
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/384/32715911581_ff0d3a6973_b.jpg",
+      "imageAttribution": "\"Sphecodes species, F, Face, HI, Maui County_2014-08-22-19.03\" by Sam Droege is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What company unveiled the unsuccessful PCjr?",
+      "options": [
+        "Tandy",
+        "Apple",
+        "Commodore",
+        "International Business Machines (IBM)"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/IBM_Watson.PNG",
+      "imageAttribution": "Clockready / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What conflict was initiated by a self-proclaimed mystic, named Hong Xiuquan, who claimed that he was the new Messiah?",
+      "options": [
+        "Taiping Rebellion",
+        "Turko-Russian War",
+        "Opium Wars",
+        "Boxer Revolution"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAyL2xyL3djamE1N2pxdTItaW1hZ2UuanBn.jpg",
+      "imageAttribution": "\"Taiping Rebellion, China: place Guangzhou\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What country did Osama bin Laden live in and operate al-Qaeda from before he found sanctuary back in Afghanistan?",
+      "options": [
+        "Sudan",
+        "Saudi Arabia",
+        "Yemen",
+        "Iraq"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Western_Deffufa_-_Kerma.jpg",
+      "imageAttribution": "walter callens / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What countrys elections pit Jose Napoleon Duarte against Roberto DAubuisson in the first freely elected presidency of more than 50 years.",
+      "options": [
+        "El Salvador",
+        "Panama",
+        "Guatemala",
+        "Ecquador"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Windows_Iglesia_de_El_Salvador_-_Santa_Cruz_de_La_Palma.jpg",
+      "imageAttribution": "H. Zell / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What decade saw the Great Depression, Adolf Hitlers election as Chancellor of Germany, and the outbreak of World War II?",
+      "options": [
+        "1950s",
+        "1920s",
+        "1940s",
+        "1930s"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3059/2882358170_f0e6ae5806.jpg",
+      "imageAttribution": "\"Great Depression\" by Koshyk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What decade saw the launch of the Internet for mass usage, the fall of the the Soviet Union and the implementation of the Euro currency?",
+      "options": [
+        "2000s",
+        "1980s",
+        "1990s",
+        "1970s"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Internet-problems.svg",
+      "imageAttribution": "الطنطاوي / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What decade saw the the end of the Enlightenment, the invention of canned food, and the publishing of the atomic theory?",
+      "options": [
+        "1800s",
+        "1880s",
+        "1840s",
+        "1860s"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3264/3172647615_ec30b68b83_b.jpg",
+      "imageAttribution": "\"Kinkara, Citipati, The Dancing Enlightened Skeletons, Lords of the Cemetery, Pharping in the Gelugpa Monastery on the hill below Padmasambhava's cave, Nepal\" by Wonderlane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What decade was nicknamed the Jazz Age in the United States, Canada and the United Kingdom?",
+      "options": [
+        "1960s",
+        "1820s",
+        "1920s",
+        "1940s"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6186/6091069700_1b81120a60_b.jpg",
+      "imageAttribution": "\"Jazz Age Lawn Party\" by allisonmeier is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What decade was nicknamed the Mauve Decade, and saw the discovery of the X-rays by Wilhelm Rontgen?",
+      "options": [
+        "1920s",
+        "1940s",
+        "1820s",
+        "1890s"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7591/16592713029_22cc2b210a_b.jpg",
+      "imageAttribution": "\"mauve decade\" by romana klee is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What decade witnessed the publishing of Charles Darwins The Origin of Species, and the first official game of baseball?",
+      "options": [
+        "1890s",
+        "1850s",
+        "1800s",
+        "1790s"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Charles_Darwin%2C_The_origin_of_species_Wellcome_L0029117.jpg",
+      "imageAttribution": "\"<div class='fn'> Charles Darwin, The origin of species</div>\" is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "What did American children often do during WWII to contribute to the war effort?",
+      "options": [
+        "They took part in basic military training",
+        "Gathered scrap metal, rubber, etc. that could be recycled.",
+        "They worked part time in munitions factories.",
+        "Provided aircraft observers to help their adult counterparts spot enemy airplanes."
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "What did Ivan Getting and Bradford Parkinson develop?",
+      "options": [
+        "The transistor radio",
+        "The automatic transmission for automobiles",
+        "FM radio",
+        "GPS"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Figure_3-_Global_Positioning_System_%28GPS%29%E2%80%93Based_Offender_Tracking_System_%2823355849050%29.jpg",
+      "imageAttribution": "U.S. Government Accountability Office from Washington, DC, United States / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What did people do in medieval times to make their skin appear more translucent?",
+      "options": [
+        "They painted blood vessels on their skin.",
+        "They used medications to enlarge their blood vessels.",
+        "They never liked translucent skin.",
+        "They made cuts in their skin."
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/On_diseases_of_the_skin_%28IA_101504801.nlm.nih.gov%29.pdf",
+      "imageAttribution": "Wilson, Erasmus, Sir, 1809-1884 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What did rich Egyptian women place on top of their heads and kept it there all day?",
+      "options": [
+        "A small mirror",
+        "A cone of scented grease",
+        "A jewel made of serpents skin",
+        "A golden pendant"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "What did the Inca officials wear in order to indicate their status?",
+      "options": [
+        "sword",
+        "hat",
+        "tunic",
+        "belt"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2485/3818251940_cf2ba5d6c4_b.jpg",
+      "imageAttribution": "\"Peru Travel: Inca stonework at Machu Picchu\" by Latin America For Less is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What did the name Caligula originally refer to?",
+      "options": [
+        "a type of Roman shield",
+        "a type of pasta",
+        "little boots",
+        "toy sword"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Gaius_Caesar_Caligula.jpg",
+      "imageAttribution": "\"Gaius Caesar Caligula\" by Louis le Grand is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What do the letters in laser stand for?",
+      "options": [
+        "Long amplitude static electric rays",
+        "Light amplification by stimulated emission of radiation",
+        "Low amplitude synchronous electric rays",
+        "Light amplification and synchronic electric radiance"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/519/18884211028_fd2ebbf7d3_b.jpg",
+      "imageAttribution": "\"light amplification by stimulated emission of radiation.\" by Ryan Hallock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does the Arabic term Al Qaeda mean?",
+      "options": [
+        "the revenge",
+        "the base, or foundation",
+        "the struggle",
+        "justice"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/CMB_Timeline75_%28Arabic_version%29.jpg",
+      "imageAttribution": "MR.HJH / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What does the German word Blitzkrieg mean?",
+      "options": [
+        "holy war",
+        "lightning war",
+        "patriotic war",
+        "speed war"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4109/5070963521_a990487699.jpg",
+      "imageAttribution": "\"German nurse\" by timefornurses is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What does the term Cenozoic mean?",
+      "options": [
+        "Mammalian life",
+        "Ancient life",
+        "Recent life",
+        "Middle life"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1470/26170694613_d2a6de10a0_b.jpg",
+      "imageAttribution": "\"COD Students Learn About Real-Life Finance at Recent ‘Life Happens’ 2016 1\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does the term Mesozoic mean?",
+      "options": [
+        "Ancient life",
+        "Middle life",
+        "Age of ancient reptiles",
+        "Recent life"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://iiif.wellcomecollection.org/image/L0079771.jpg/full/512,/0/default.jpg",
+      "imageAttribution": "\"Louise Jane Butler, wife of Francis Galton in middle life.\" is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    }
+  ],
+  "subcategory": "History",
+  "theme": "History"
+}

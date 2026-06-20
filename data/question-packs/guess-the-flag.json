@@ -1,0 +1,290 @@
+{
+  "id": "guess-the-flag",
+  "title": "Guess the Flag",
+  "description": "Identify the country from its national flag. 20 questions, evenly split across Easy, Medium, and Hard. Flag images courtesy of Wikimedia Commons (public domain / freely licensed national flag designs).",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "South Korea",
+        "China",
+        "Bangladesh",
+        "Japan"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Flag_of_Japan.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "United States",
+        "Austria",
+        "Peru",
+        "Canada"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Flag_of_Canada.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "Jamaica",
+        "Cameroon",
+        "Senegal",
+        "Brazil"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Flag_of_Brazil.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "New Zealand",
+        "Fiji",
+        "United Kingdom",
+        "Australia"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Flag_of_Australia.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "Mexico",
+        "Ireland",
+        "Hungary",
+        "Italy"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Flag_of_Italy.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "Belgium",
+        "Romania",
+        "Chad",
+        "Germany"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Flag_of_Germany.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "Japan",
+        "Taiwan",
+        "Mongolia",
+        "South Korea"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Flag_of_South_Korea.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "Italy",
+        "Hungary",
+        "Bulgaria",
+        "Mexico"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Flag_of_Mexico.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "Niger",
+        "Ivory Coast",
+        "Nigeria",
+        "India"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Flag_of_India.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "Colombia",
+        "Venezuela",
+        "Ecuador",
+        "Spain"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Flag_of_Spain.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "Uruguay",
+        "Israel",
+        "Finland",
+        "Greece"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_Greece.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "Uruguay",
+        "Greece",
+        "Guatemala",
+        "Argentina"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Flag_of_Argentina.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "Tunisia",
+        "Pakistan",
+        "Singapore",
+        "Turkey"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Flag_of_Turkey.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "Luxembourg",
+        "Russia",
+        "France",
+        "Netherlands"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Flag_of_the_Netherlands.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "Iceland",
+        "Denmark",
+        "Sweden",
+        "Norway"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Flag_of_Norway.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "Tanzania",
+        "South Sudan",
+        "Malawi",
+        "Kenya"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Flag_of_Kenya.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "Iraq",
+        "Syria",
+        "Yemen",
+        "Egypt"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Flag_of_Egypt.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "Cape Verde",
+        "Angola",
+        "Mozambique",
+        "Portugal"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_Portugal.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "Costa Rica",
+        "Slovakia",
+        "Cuba",
+        "Thailand"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_Thailand.svg"
+    },
+    {
+      "question": "Which country does this flag belong to?",
+      "options": [
+        "Eswatini",
+        "Lesotho",
+        "Botswana",
+        "South Africa"
+      ],
+      "correctIndex": 3,
+      "category": "Flags",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Flag_of_South_Africa.svg"
+    }
+  ],
+  "subcategory": "Flags",
+  "theme": "Flags"
+}

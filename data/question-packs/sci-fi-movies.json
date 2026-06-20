@@ -1,0 +1,290 @@
+{
+  "id": "sci-fi-movies",
+  "title": "Sci-Fi Movies",
+  "description": "Classic and cult science fiction films from the silver screen — robots, aliens, time travel, and beyond. 20 questions, evenly split across Easy, Medium, and Hard. Images: NASA/ESA public domain; CC-licensed photos via Wikimedia Commons.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "In the 1951 film 'The Day the Earth Stood Still', which US city does the alien spaceship land in?",
+      "options": [
+        "New York City",
+        "Los Angeles",
+        "Washington D.C.",
+        "Chicago"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Washington_Monument_Dusk_Jan_2006.jpg"
+    },
+    {
+      "question": "Which 1968 Stanley Kubrick sci-fi film features the HAL 9000 computer and a mission toward Jupiter?",
+      "options": [
+        "Fantastic Voyage",
+        "Barbarella",
+        "Planet of the Apes",
+        "2001: A Space Odyssey"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/HAL9000.svg"
+    },
+    {
+      "question": "The iconic tagline 'In space, no one can hear you scream' belongs to which 1979 Sigourney Weaver film?",
+      "options": [
+        "The Black Hole",
+        "Outland",
+        "Event Horizon",
+        "Alien"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Bruce_McCandless_II_during_EVA_in_1984.jpg"
+    },
+    {
+      "question": "In Star Wars, which golden protocol droid — built by Anakin Skywalker — was fluent in over six million forms of communication?",
+      "options": [
+        "R2-D2",
+        "BB-8",
+        "K-2SO",
+        "C-3PO"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Sputnik_asm.jpg"
+    },
+    {
+      "question": "In which 1996 blockbuster do alien spacecraft the size of cities appear over the world's major cities?",
+      "options": [
+        "Men in Black",
+        "Mars Attacks!",
+        "The Day After Tomorrow",
+        "Independence Day"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Milky_Way_IR_Spitzer.jpg"
+    },
+    {
+      "question": "Who directed the 1987 sci-fi comedy 'Spaceballs', a parody of the Star Wars franchise?",
+      "options": [
+        "John Hughes",
+        "Wes Anderson",
+        "Tim Burton",
+        "Mel Brooks"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Mel_Brooks_2009.jpg"
+    },
+    {
+      "question": "Steven Spielberg directed 'Close Encounters of the Third Kind' (1977). Which other beloved alien film did he direct in 1982?",
+      "options": [
+        "Contact",
+        "The Abyss",
+        "Signs",
+        "E.T. the Extra-Terrestrial"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Steven_Spielberg_by_Gage_Skidmore.jpg"
+    },
+    {
+      "question": "Which rock star played the alien lead in the 1976 cult film 'The Man Who Fell to Earth'?",
+      "options": [
+        "Mick Jagger",
+        "Elton John",
+        "Lou Reed",
+        "David Bowie"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/David_Bowie_-_TopPop_1974_05.png"
+    },
+    {
+      "question": "Which 1968 campy sci-fi film stars Jane Fonda as a 41st-century astronaut sent to find a missing scientist?",
+      "options": [
+        "Logan's Run",
+        "Buck Rogers",
+        "Flash Gordon",
+        "Barbarella"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Roger_Vadim_and_Jane_Fonda_%28Rome%2C_1967%29.jpg"
+    },
+    {
+      "question": "Which future Hollywood director appeared as a teenager in the 1965 B-movie 'Village of the Giants'?",
+      "options": [
+        "Steven Spielberg",
+        "John Landis",
+        "Francis Ford Coppola",
+        "Ron Howard"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ron_Howard_at_the_2024_Toronto_International_Film_Festival_01.jpg"
+    },
+    {
+      "question": "In the 1956 film 'Forbidden Planet', what powers the massive underground city built by the long-dead Krell civilisation?",
+      "options": [
+        "Solar panels",
+        "Antimatter engines",
+        "Geothermal vents",
+        "Thermonuclear reactors"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/HAL9000.svg"
+    },
+    {
+      "question": "Which actor — best known as Marshal Dillon in the western TV series 'Gunsmoke' — played The Thing in the 1951 horror film 'The Thing from Another World'?",
+      "options": [
+        "Hugh O'Brian",
+        "Chuck Connors",
+        "Lorne Greene",
+        "James Arness"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg"
+    },
+    {
+      "question": "Which performer, famous for playing Norman Bates in 'Psycho', was attacked by a robot in the 1979 Disney sci-fi film 'The Black Hole'?",
+      "options": [
+        "Tony Curtis",
+        "Rod Steiger",
+        "Robert Vaughn",
+        "Anthony Perkins"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Bruce_McCandless_II_during_EVA_in_1984.jpg"
+    },
+    {
+      "question": "In 'Star Trek Into Darkness' (2013), how does a dead tribble play a key role in saving a character's life?",
+      "options": [
+        "It self-destructs, creating a distraction",
+        "Its fur absorbs a deadly poison",
+        "It comes back to life after being injected with Khan's blood, confirming the serum works on humans",
+        "It triggers an alert by squeaking"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Sputnik_asm.jpg"
+    },
+    {
+      "question": "In 'The Incredible Shrinking Man' (1957), what first confirms to the main character that he is mysteriously shrinking?",
+      "options": [
+        "His shoes no longer fit",
+        "His wedding ring slides off his finger",
+        "He can walk under a table",
+        "His clothes are several sizes too big"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Milky_Way_IR_Spitzer.jpg"
+    },
+    {
+      "question": "In the 1984 cult film 'The Adventures of Buckaroo Banzai', what THREE careers does the title character simultaneously hold?",
+      "options": [
+        "Astronaut, chef, and spy",
+        "Physicist, neurosurgeon, and rock star",
+        "Wrestler, lawyer, and inventor",
+        "Pilot, senator, and martial artist"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Hubble_ultra_deep_field_high_rez_edit1.jpg"
+    },
+    {
+      "question": "In the 1997 film 'Contact', young Ellie makes her first amateur radio contact. Where does the other operator say he is broadcasting from?",
+      "options": [
+        "Miami",
+        "Houston",
+        "Pensacola",
+        "Tampa"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg"
+    },
+    {
+      "question": "In the 1960 film 'The Time Machine', what object does inventor George place inside the miniature machine as a test, sending it into the future?",
+      "options": [
+        "A pocket watch",
+        "A lit candle",
+        "A cigar",
+        "A flower"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Washington_Monument_Dusk_Jan_2006.jpg"
+    },
+    {
+      "question": "In the 1970 film 'Colossus: The Forbin Project', a super-computer seizes control of the world's nuclear weapons. Who plays its creator, Dr. Forbin?",
+      "options": [
+        "Charlton Heston",
+        "Yul Brynner",
+        "James Coburn",
+        "Eric Braeden"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/HAL9000.svg"
+    },
+    {
+      "question": "Which 1921 silent film, directed by André Deed, features two rival mechanical men and is considered one of cinema's earliest robot science fiction films?",
+      "options": [
+        "Homunculus",
+        "The Golem",
+        "Dr. M",
+        "The Mechanical Man"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi Movies",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Space_Shuttle_Columbia_launching.jpg"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Sci-Fi"
+}

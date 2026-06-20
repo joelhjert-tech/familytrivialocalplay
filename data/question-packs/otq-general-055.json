@@ -1,0 +1,706 @@
+{
+  "id": "otq-general-055",
+  "title": "General Knowledge — Pack 55",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Which French phrase can mean tastes differ?",
+      "options": [
+        "Pret-a-porter",
+        "Pour encourager les autres",
+        "Chacun a son gout",
+        "Idee fixe"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8529/8624811041_7741d65854_b.jpg",
+      "imageAttribution": "\"reflection\" by BettyNudler is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Hall of Fame is located in Cleveland, Ohio?",
+      "options": [
+        "Hockey",
+        "Rock and Roll",
+        "Basketball",
+        "Ohio"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5534/11093168263_c58c1061d4_b.jpg",
+      "imageAttribution": "\"Rock n roll drummer\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Hall of Fame is located in Oklahoma City, Oklahoma ?",
+      "options": [
+        "Sooner Hall of Fame",
+        "Cowboy Hall of Fame",
+        "College Football hall of Fame",
+        "Oil Industry Hall of Fame"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3749/9359164549_59c9b399ea_b.jpg",
+      "imageAttribution": "\"cowboy hall of fame museum\" by scott1346 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Hall of Fame is located in Stillwater, Oklahoma ?",
+      "options": [
+        "American Track and Field Hall of Fame",
+        "American Softball hall of Fame",
+        "National Wrestling Hall of Fame",
+        "National Museum of College Football"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7156/6550874477_7736fcf81c_m.jpg",
+      "imageAttribution": "\"2010 National Wrestling Hall of Fame Induction Ceremony\" by Danbury Hatters Wrestling is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Japanese car brand is also a word in Spanish?",
+      "options": [
+        "Toyota",
+        "Honda",
+        "Nissan",
+        "Mazda"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Honda_Airblade_125_scooters._Cambodia%2C_Sihanoukville.jpg",
+      "imageAttribution": "Dmitry Makeev / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which Latin expression means actions speak louder than words?",
+      "options": [
+        "quid edere  posseum",
+        "mei capelli sunt  flagrantes",
+        "non rape me si placet",
+        "facta non verba"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5093/5427798395_4b40e21c75_b.jpg",
+      "imageAttribution": "\"Illuminated Manuscript, Book of Hours, The Arrest of Christ, Walters Art Museum Ms. W.165, fol. 13v\" by Walters Art Museum Illuminated Manuscripts is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Which Major League Baseball pitcher was nicknamed, The Spaceman?",
+      "options": [
+        "Dennis Rodman",
+        "Bill Romanowski",
+        "Mark Fidrytch",
+        "Bill Lee"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Bill_Lee_2020.jpg",
+      "imageAttribution": "\"Bill Lee 2020\" by Maryland GovPics is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which Odd film was set in Northern Ireland?",
+      "options": [
+        "Odd Jobs",
+        "Odd Couple",
+        "Odds Against Tomorrow",
+        "Odd Man Out"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1492/26547343132_cdb89a4d58_b.jpg",
+      "imageAttribution": "\"Odd 'man' out - Explored\" by Clint__Budd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which President ended Reconstruction ?",
+      "options": [
+        "Hayes",
+        "Grant",
+        "Garfield",
+        "Arthur"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7295/12116129586_b18d93b7fd_b.jpg",
+      "imageAttribution": "\"Sun will set over Hayes Inlet-2=\" by Sheba_Also 48,000 photos incl private is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which President of the United States does Anthony Hopkins portray in Steven Spielbergs historical drama Amistad?",
+      "options": [
+        "John Adams",
+        "John Quincy Adams",
+        "Abraham Lincoln",
+        "Martin Van Buren"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Coat_of_Arms_of_John_Quincy_Adams.svg",
+      "imageAttribution": "\"Coat of Arms of John Quincy Adams\" by Glasshouse using elements by Sodacan is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which U.S. President attempted to purchase Cuba from Spain?",
+      "options": [
+        "Johnson",
+        "Pierce",
+        "Tyler",
+        "Taylor"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/82/261293446_0b0ff0cd96_b.jpg",
+      "imageAttribution": "\"Piercing\" by arriba is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which U.S. President is famous for saying I choose not to run?",
+      "options": [
+        "Calvin Coolidge",
+        "Herbert Hoover",
+        "John Tyler",
+        "Warren G. Harding"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Walter_Johnson_and_Calvin_Coolidge_shake_hands_FINAL.jpg",
+      "imageAttribution": "National Photo Company Collection / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which U.S. President settled the North Western border dispute with Canada and England?",
+      "options": [
+        "Hayes",
+        "Polk",
+        "Mckinley",
+        "Pierce"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/34/92477340_101ea03447_b.jpg",
+      "imageAttribution": "\"President James K. Polk tomb, Nashville\" by SeeMidTN.com (aka Brent) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which U.S. president had the first bowling alley put in the White House?",
+      "options": [
+        "Nixon",
+        "Eisenhower",
+        "Taft",
+        "Truman"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3105/2544447858_812fb4ec4e_b.jpg",
+      "imageAttribution": "\"Dewey Defeats Truman\" by scriptingnews is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which U.S. state is nicknamed The Golden State?",
+      "options": [
+        "Alaska",
+        "Florida",
+        "Colorado",
+        "California"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2796/4051232045_9220e349e6_b.jpg",
+      "imageAttribution": "\"Ventura, California (13)\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which U.S. writer of detective fiction worked for the famous Pinkerton National Detective Agency?",
+      "options": [
+        "Mickey Spillane",
+        "Mary Higgins Clark",
+        "Dashiell Hammett",
+        "Louis LAmour"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5621/31215780552_a8131c0648_b.jpg",
+      "imageAttribution": "\"Lunch with Dashiell Hammett.\" by Ethan Prater is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which US President invented the baseball seventh inning stretch?",
+      "options": [
+        "Hoover",
+        "Taft",
+        "Wilson",
+        "Harding"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3550/3354880331_9de092a076_b.jpg",
+      "imageAttribution": "\"The Mouse Invasion of 1926- Taft Oil Museum display - Taft California\" by tkksummers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which US President signed the law, which established the Congressional Medal of Honor - the highest military decoration awarded by the United States?",
+      "options": [
+        "Lincoln",
+        "Grant",
+        "A. Johnson",
+        "John Adams"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1403/1437635296_140a069ea5.jpg",
+      "imageAttribution": "\"Lincoln Christ’s Hospital School, Lincoln, England\" by Lincolnian (Brian) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which US President was nicknamed Young Hickory?",
+      "options": [
+        "Polk",
+        "Jackson",
+        "Taylor",
+        "Martin Van Buren"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/34/92477340_101ea03447_b.jpg",
+      "imageAttribution": "\"President James K. Polk tomb, Nashville\" by SeeMidTN.com (aka Brent) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which US city is nicknamed The Venice of  America?",
+      "options": [
+        "Fort Lauderdale, Florida",
+        "Punta Gorda, Florida",
+        "Key West, Florida",
+        "Biloxi, Mississippi"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5496/9054492289_e2d6d318ea_b.jpg",
+      "imageAttribution": "\"La PAPEA en el Festival Aéreo de Fort Lauderdale, Florida\" by Ejército del Aire Ministerio de Defensa España is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which United States President related a story about a murderous Bigfoot in a Wilderness Magazine?",
+      "options": [
+        "Harry Truman",
+        "U.S. Grant",
+        "Billy Carter",
+        "Teddy Roosevelt"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3476/3742021254_8668d28796_b.jpg",
+      "imageAttribution": "\"President Teddy Roosevelt's (and wife Edith's) Grave\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which World War One battles were the first ever fought by the Australian and New Zealand Army Corps (ANZAC) as a joint force?",
+      "options": [
+        "Galicia battles",
+        "Gallipoli battles",
+        "Ghent battles",
+        "Georgetown battles"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5552/14836799921_a6e4c8ca63_b.jpg",
+      "imageAttribution": "\"Landing troops at Gaba Tepe, Gallipoli (ANZAC Cove) 25 April 1915\" by Archives New Zealand is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which actor played the sinister Gabriel Sylar Gray in the TV series Heroes?",
+      "options": [
+        "Zachary Quinto",
+        "Zachery Ty Bryan",
+        "Zac Efron",
+        "Zach Braff"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6117/6340771235_8548dd74e3.jpg",
+      "imageAttribution": "\"Kvote de Zachary Quinto\" by МОЛОКО is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which actor plays a 121 years old character who tells a news reporter about his life with the Indians and the battle of Little Big Horn?",
+      "options": [
+        "Robert Duvall",
+        "Gene Hackman",
+        "Sir Laurence Olivier",
+        "Dustin Hoffman"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Dustin_Hoffman_Quartet_avp_2013_2.jpg",
+      "imageAttribution": "Georges Biard / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which actor sued a Los Angeles magazine for publishing a computer-generated image of him wearing a dress?",
+      "options": [
+        "Al Pacino",
+        "Patrick Swayze",
+        "Dustin Hoffman",
+        "Weslery Snipes"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Dustin_Hoffman_Quartet_avp_2013_2.jpg",
+      "imageAttribution": "Georges Biard / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which actor/actress who starred in the film The Poseidon Adventure appeared in the TV series The Hardy Boys/Nancy Drew Mysteries?",
+      "options": [
+        "Pamela Sue Martin",
+        "Pamela Sue Anderson",
+        "Roddy McDowell",
+        "David Cassidy"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which actress and dancer appeared in Bon Jovis video Always?",
+      "options": [
+        "Kiersten Dunst",
+        "Katie Holmes",
+        "Claire Danes",
+        "Keri Russell"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Keri_Russell_%2831481731266%29_%28cropped%29.jpg",
+      "imageAttribution": "Greg2600 / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Which actress played the part of Teresa di Vicenzo in the James Bond film On Her Majestys Secret Service?",
+      "options": [
+        "Nadja Regin",
+        "Diana Rigg",
+        "Denise Richards",
+        "Tanya Roberts"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7267/6903127994_09bafda774_b.jpg",
+      "imageAttribution": "\"Emma peel, Tara king, Diana rigg, linda thorson doll\" by randcrazy66 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which anatomical term defines the midline groove connecting the upper lip to the nose?",
+      "options": [
+        "Tachyon",
+        "Edaphadium",
+        "Serein",
+        "Philtrum"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Philtrum.jpg",
+      "imageAttribution": "Original uploader was Author at en.wikipedia / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which ancient language is often referred to as the the mother of all languages?",
+      "options": [
+        "Sanskrit",
+        "Tamil",
+        "Latin",
+        "Hebrew"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3132/2672901260_48548f9089.jpg",
+      "imageAttribution": "\"my sanskrit tattoo\" by romana klee is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which animal is the record holder for the largest male genital organ-to-body length ratio in nature?",
+      "options": [
+        "Starfish",
+        "Horse",
+        "Slug",
+        "Elephant"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1060/5107870026_94dbfb0911_b.jpg",
+      "imageAttribution": "\"banana slug!\" by megankhines is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which are the only  two states in the USA that do not allow drivers to pump their own gas?",
+      "options": [
+        "Utah and Wyoming",
+        "New Jersey and Oregon",
+        "New Jersey and Utah",
+        "Oregon and Wyoming"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1359/1469984189_902b21053b_b.jpg",
+      "imageAttribution": "\"white sneakers\" by joiseyshowaa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which baseball pitcher pitched 11 perfect innings, only to lose the game in the 12th?",
+      "options": [
+        "Warren Sphan",
+        "Harvey Haddix",
+        "Lew Burdette",
+        "Johnnie Sain"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5307/5798414869_847e0c1c08_b.jpg",
+      "imageAttribution": "\"Hardy Haddix Haworthia (1)\" by sirqitous is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which battleship was used by the US Navy during World War II, the Korean War, and the Vietnam War?",
+      "options": [
+        "USS New Jersey (BB-62)",
+        "USS Arizona (BB-39)",
+        "USS Missouri (BB-63)",
+        "USS Iowa (BB-61)"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/80-G-82700_USS_NEW_JERSEY_%28BB-62%29.jpg",
+      "imageAttribution": "Naval History and Heritage Command / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which best defines the word Sanhedrin?",
+      "options": [
+        "The condition of being without mental faculties",
+        "The religious book on which the Jain religion is based",
+        "The ancient spice used in Egypt to counter bad omens",
+        "The court of 23  judges biblically required to be present in every city"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/THE_BIBLICAL_WORLD_1904-05-_Vol_23_Iss_5_%28IA_sim_biblical-world_1904-05_23_5%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which blood constituent is involved in the formation of blood clots but has a shelf-life of only 5 days?",
+      "options": [
+        "platelets",
+        "red blood cells",
+        "plasma",
+        "white blood cells"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Giant_platelets.JPG",
+      "imageAttribution": "\"Giant platelets\" by Bobjgalindo is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which brand of paper is the The Quilted Quicker Picker-upper?",
+      "options": [
+        "Bounty",
+        "Sparkle",
+        "Scotts",
+        "Browny"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2340/2228963572_7ee79c344e_b.jpg",
+      "imageAttribution": "\"DSCN4404 - HMS Bounty - GONE\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which cast member of the TV drama Dallas starred in the film Earthquake?",
+      "options": [
+        "Larry Hagman",
+        "Victoria Principal",
+        "Patrick Duffy",
+        "Mary Crosby"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/114/254109648_ea07aa0e0d_b.jpg",
+      "imageAttribution": "\"Victoria Principal\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which cat is the advertising mascot for the 9Lives cat food?",
+      "options": [
+        "Garfield",
+        "Odie",
+        "Mermal",
+        "Morris"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3767/8934653044_40d32c8925_b.jpg",
+      "imageAttribution": "\"Kirtlington Lamb Ale 2013 - KBO Morris\" by muffinn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which cat is the co-author of Rita Mae Browns Mrs. Murphy series?",
+      "options": [
+        "Cleopatra",
+        "Sneaky Pie Brown",
+        "Little Guy",
+        "Mrs. Calabash"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which cat was not referenced in the documentary Grey Gardens by either of the women?",
+      "options": [
+        "Whiskers",
+        "Pinky",
+        "Champion",
+        "Snowflake"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Snowflake_%28lumehelves%29.jpg",
+      "imageAttribution": "Janek Lass / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Which character from J. R. R. Tolkien’s The Lord of The Rings: The Two Towers was also known as Fangorn and was the oldest of his kind?",
+      "options": [
+        "Théoden",
+        "Tobold Old Toby Hornblower",
+        "Treebeard",
+        "Tom Bombadil"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/TREEBEARD.jpg",
+      "imageAttribution": "TTThom / Wikimedia Commons (CC BY 2.5)"
+    },
+    {
+      "question": "Which characters drink tea together with the March Hare at the neverending tea party in Alices Adventures in Wonderland?",
+      "options": [
+        "The Duchess and the Mad Hatter",
+        "Dinah and the Duchess",
+        "The Dormouse and the Mad Hatter",
+        "The Gryphon and the Dormouse"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8362/8428744497_726cff577f_b.jpg",
+      "imageAttribution": "\"TOP TABLE AT SALTHOLME RSPB RESERVE\" by summonedbyfells is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which cities were the original endpoints of the Orient Express railway?",
+      "options": [
+        "Moscow and Vladivostok",
+        "Chicago and Los Angeles",
+        "Paris and Istanbul",
+        "Tokyo and Kyoto"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52051270347_347a2968e7_b.jpg",
+      "imageAttribution": "\"Turkish Airlines A321-271(NX), TC-LST, MSN 9326 (07/2020), as TK 1830 Paris (CDG) - Istanbul (IST), Flight Time: 2:58\" by usf1fan2 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which city has a Pink Line rail service?",
+      "options": [
+        "Chicago",
+        "Denver",
+        "Atlanta",
+        "Washington DC"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3177/3013235262_8f75c04656_b.jpg",
+      "imageAttribution": "\"Chicago Skyline\" by Nimesh M is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which city hosts the International Clown Hall of Fame?",
+      "options": [
+        "West Hollywood, CA",
+        "Saratoga, NY",
+        "Sarasota, Florida",
+        "West Allis, Wisconsin"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/50234996331_4edace50c7_b.jpg",
+      "imageAttribution": "\"20191110 18 Milwaukee Train Fest, West Allis, Wisconsin\" by davidwilson1949 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which city used to be called Lutetia?",
+      "options": [
+        "Paris",
+        "Leiden",
+        "Madrid",
+        "London"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2834/8969633553_ce8d4cc4a7.jpg",
+      "imageAttribution": "\"Reef offices, Paris, June 2000\" by simonov is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which collective noun denotes a group of owls?",
+      "options": [
+        "parliament",
+        "descent",
+        "dule",
+        "covey"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5089/5283517961_3cc6142411_b.jpg",
+      "imageAttribution": "\"Parliament in winter\" by almost witty is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which collective noun denotes a group of storks?",
+      "options": [
+        "a rafter",
+        "a mustering",
+        "a smack",
+        "a flight"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Disentis_von_MompeM.jpg",
+      "imageAttribution": "Albinfo / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Which college did William Shakespeare attend?",
+      "options": [
+        "He did not go to college",
+        "Cambridge",
+        "UCLA",
+        "Stanford"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4133/5182279122_521c531ec9_b.jpg",
+      "imageAttribution": "\"the smithsons, garden building, st. hilda's college, oxford 1967-1970\" by seier+seier is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

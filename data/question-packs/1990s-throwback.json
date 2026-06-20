@@ -1,0 +1,291 @@
+{
+  "id": "1990s-throwback",
+  "title": "1990s Throwback",
+  "description": "Grunge, dial-up internet, boy bands, and blockbuster movies — relive the decade. 20 questions, evenly split across Easy, Medium, and Hard.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "Which 1997 film became the first to gross over $1 billion worldwide?",
+      "options": [
+        "Jurassic Park",
+        "Titanic",
+        "The Lion King",
+        "Independence Day"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/RMS_Titanic_3.jpg"
+    },
+    {
+      "question": "Which sitcom followed six friends living in New York City throughout the decade?",
+      "options": [
+        "Seinfeld",
+        "Frasier",
+        "Friends",
+        "Cheers"
+      ],
+      "correctIndex": 2,
+      "category": "TV",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Boombox.jpg"
+    },
+    {
+      "question": "Which search engine, founded in 1998, would go on to dominate the internet?",
+      "options": [
+        "Yahoo",
+        "Google",
+        "AltaVista",
+        "Bing"
+      ],
+      "correctIndex": 1,
+      "category": "Technology",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/NES-Console-Set.jpg"
+    },
+    {
+      "question": "What virtual pet, encased in a small egg-shaped device, became a global craze in 1996?",
+      "options": [
+        "Furby",
+        "Tamagotchi",
+        "Giga Pet",
+        "Neopet"
+      ],
+      "correctIndex": 1,
+      "category": "Toys",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Tamagotchi_0124_ubt.jpeg"
+    },
+    {
+      "question": "Which animated film about toys coming to life was the first fully computer-animated feature?",
+      "options": [
+        "Shrek",
+        "Toy Story",
+        "Antz",
+        "A Bug's Life"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/NES-Console-Set.jpg"
+    },
+    {
+      "question": "Which boy band sang 'I Want It That Way' in 1999?",
+      "options": [
+        "NSYNC",
+        "Backstreet Boys",
+        "98 Degrees",
+        "Boyz II Men"
+      ],
+      "correctIndex": 1,
+      "category": "Music",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Backstreet_Boys.jpg"
+    },
+    {
+      "question": "Which fast-food toy promotion, tied to a 1990s blockbuster, caused massive collector frenzy?",
+      "options": [
+        "Happy Meal Beanie Babies",
+        "Jurassic Park toys",
+        "Furby giveaways",
+        "Pokémon cards"
+      ],
+      "correctIndex": 0,
+      "category": "Toys",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Tamagotchi_0124_ubt.jpeg"
+    },
+    {
+      "question": "Which Seattle band, fronted by Kurt Cobain, defined the grunge movement?",
+      "options": [
+        "Pearl Jam",
+        "Soundgarden",
+        "Nirvana",
+        "Alice in Chains"
+      ],
+      "correctIndex": 2,
+      "category": "Music",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Nirvana_around_1992.jpg"
+    },
+    {
+      "question": "Which console war rival to the Sony PlayStation launched in 1996?",
+      "options": [
+        "Sega Saturn",
+        "Nintendo 64",
+        "Dreamcast",
+        "Game Boy Color"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Nintendo_64.jpg"
+    },
+    {
+      "question": "Which major sporting event did the USA host in 1996?",
+      "options": [
+        "FIFA World Cup",
+        "Summer Olympics",
+        "Super Bowl XXX",
+        "Ryder Cup"
+      ],
+      "correctIndex": 1,
+      "category": "Sports",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/1996_Atlanta_Olympic_Torch.jpg"
+    },
+    {
+      "question": "Which trading card game, featuring pocket monsters, became a worldwide phenomenon in 1996?",
+      "options": [
+        "Yu-Gi-Oh!",
+        "Pokémon",
+        "Magic: The Gathering",
+        "Digimon"
+      ],
+      "correctIndex": 1,
+      "category": "Toys",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Pok%C3%A9mon_sealed_collection.jpg"
+    },
+    {
+      "question": "Which sitcom was famously 'about nothing' and starred a comedian as a fictionalized version of himself?",
+      "options": [
+        "Frasier",
+        "Seinfeld",
+        "Friends",
+        "Mad About You"
+      ],
+      "correctIndex": 1,
+      "category": "TV",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Boombox.jpg"
+    },
+    {
+      "question": "Which 1996 animated Disney film was set in Paris and featured a bell-ringer?",
+      "options": [
+        "Beauty and the Beast",
+        "The Hunchback of Notre Dame",
+        "Pocahontas",
+        "Hercules"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Paris_Notre-Dame_cathedral_exterior%2C_west_facade_01.jpg"
+    },
+    {
+      "question": "What clothing brand was famous for its plaid flannel shirts that became a grunge staple?",
+      "options": [
+        "Patagonia",
+        "Pendleton",
+        "L.L. Bean",
+        "Carhartt"
+      ],
+      "correctIndex": 1,
+      "category": "Fashion",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Nirvana_around_1992.jpg"
+    },
+    {
+      "question": "Which 1991 album by a Seattle band is often credited with bringing grunge to the mainstream?",
+      "options": [
+        "Nevermind",
+        "Ten",
+        "Dirt",
+        "Badmotorfinger"
+      ],
+      "correctIndex": 0,
+      "category": "Music",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Nirvana_around_1992.jpg"
+    },
+    {
+      "question": "Which 1995 film was the first feature-length film made entirely with CGI?",
+      "options": [
+        "Jurassic Park",
+        "Toy Story",
+        "The Mask",
+        "Casper"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/NES-Console-Set.jpg"
+    },
+    {
+      "question": "Which messaging service, launched in 1996, popularized real-time online chat with its 'door open/close' sound?",
+      "options": [
+        "MSN Messenger",
+        "AOL Instant Messenger",
+        "ICQ",
+        "Yahoo Messenger"
+      ],
+      "correctIndex": 1,
+      "category": "Technology",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Logo_of_AOL_Instant_Messenger_%282011%29.png"
+    },
+    {
+      "question": "Which British rock band's rivalry with Oasis became known as 'The Battle of Britpop' in 1995?",
+      "options": [
+        "Radiohead",
+        "Blur",
+        "Pulp",
+        "The Verve"
+      ],
+      "correctIndex": 1,
+      "category": "Music",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Backstreet_Boys.jpg"
+    },
+    {
+      "question": "Which 1999 film popularized the 'bullet time' visual effect of slowing time around a moving camera?",
+      "options": [
+        "Fight Club",
+        "The Matrix",
+        "The Sixth Sense",
+        "Blade"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Space_Shuttle_Columbia_launching.jpg"
+    },
+    {
+      "question": "Which talk show host launched her self-titled program into national syndication in 1986, dominating daytime TV through the 1990s?",
+      "options": [
+        "Rosie O'Donnell",
+        "Oprah Winfrey",
+        "Ellen DeGeneres",
+        "Sally Jessy Raphael"
+      ],
+      "correctIndex": 1,
+      "category": "TV",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/20080903_Oprah_Winfrey_with_the_Redeem_Team.JPG"
+    }
+  ],
+  "subcategory": "Pop Culture",
+  "theme": "90s Throwback",
+  "decade": "1990s"
+}

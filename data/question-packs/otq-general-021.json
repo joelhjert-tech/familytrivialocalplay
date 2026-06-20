@@ -1,0 +1,682 @@
+{
+  "id": "otq-general-021",
+  "title": "General Knowledge — Pack 21",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "German, Italian, French this language, are all official languages of Switzerland.",
+      "options": [
+        "Catalan",
+        "Romansh",
+        "Flemish",
+        "Suomi"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Romansh_language_composite.png",
+      "imageAttribution": "\"Romansh language composite\" by Terfili is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Ghosts have taken a significant place in literature and art since this period.",
+      "options": [
+        "Renaissance",
+        "Middle Ages",
+        "Romanticism",
+        "Baroque"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Sandro_Botticelli_046.jpg",
+      "imageAttribution": "Sandro Botticelli / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Goats milk is the most consumed milk in the world.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Gollum was a marvel of computer graphics in The Lord of the Rings. What actor gave Gollum his movements?",
+      "options": [
+        "Andy Serkis",
+        "Eddie Deezen",
+        "Fat Joe",
+        "Savion Glover"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3918/14786660724_e73018a68a_b.jpg",
+      "imageAttribution": "\"Stephen Colbert, Peter Jackson, Philippa Boyens, Benedict Cumberbatch, Cate Blanchett, Orlando Bloom, Evangeline Lilly, Luke Evans, Lee Pace, Graham McTavish, Elijah Wood & Andy Serkis\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Goren solves every case, but this is the name of the A.D.A. who convicts the perps on Law and Order: Criminal Intent.",
+      "options": [
+        "Lionel Hutz",
+        "Mike Cuthrie",
+        "Billy Flynn",
+        "Ron Carver"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/FO_Michael_Herbert_and_Flt_Lt_Ron_Aitken_with_60%2C000th_bomb_dropped_by_No._2_Squadron.jpg",
+      "imageAttribution": "RAAF Photographer / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Greenland is part of this country.",
+      "options": [
+        "Denmark",
+        "Iceland",
+        "Norway",
+        "United Kingdom"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48006383881_51a30cbe17_b.jpg",
+      "imageAttribution": "\"Denmark\" by Astro_Alex is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Gunnery sergeant John Basilone of the US Marine Corps, was awarded the Medal of Honor for what reason?",
+      "options": [
+        "Outstanding heroism during the attack on Pearl Harbour",
+        "Outstanding heroism during the Vietnam War",
+        "Outstanding heroism at Guadalcanal during World War II",
+        "Outstanding heroism during the Gulf Wars"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Hailed as a trash masterpiece and directed by Vincente Minelli, Two Weeks In Another Town is the story about how hard it is to make quality films in Hollywood.  Who played the main character, Jack Andrus?",
+      "options": [
+        "Edward G. Robinson",
+        "Barry Sullivan",
+        "Dick Powell",
+        "Kirk Douglas"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Kirk_douglas_photo_signed.JPG",
+      "imageAttribution": "Unknown photographer / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Hairy man-apes seem to be everywhere. Which of these names is not used for them?",
+      "options": [
+        "Yowie",
+        "Yeti",
+        "Sasquatch",
+        "Hairyman"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7466/29959987090_3b8eb070d5_b.jpg",
+      "imageAttribution": "\"Matthews The Hairyman #hermit\" by Lloyd Davis is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Hammer v. Dagenhart  was an important Supreme Court case, which dealt what topic?",
+      "options": [
+        "Segragation",
+        "The right to privacy",
+        "Abortion rights",
+        "Child labor vis-a-vis interstate commerce"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Railway_and_locomotive_engineering_-_a_practical_journal_of_railway_motive_power_and_rolling_stock_%28IA_railwaylocomotiv25newy%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Hammerfest, which is often referred to as the northernmost town in Europe, is located in this Scandinavian country.",
+      "options": [
+        "Finland",
+        "Switzerland",
+        "Sweden",
+        "Norway"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6240/6340766344_56e8cae039_b.jpg",
+      "imageAttribution": "\"Norway\" by Nouhailler is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Hannah means grace and charm.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Harrison Ford stars in Blade Runner.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Have the Yankees played in over 30 World Series?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Having in mind the mysterious background of Black Friday, it is quite natural that the TV series Friday the 13th were so popular. The main character, Jason, is one of the biggest celebrities in the world of horror movies. What is Jasons family name?",
+      "options": [
+        "Hardy",
+        "Vorhees",
+        "Christy",
+        "Burrell"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3464/3826222102_cd04330592_b.jpg",
+      "imageAttribution": "\"Ralph Vorhees House\" by Jeffrey Beall is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Having won 6 Tony Awards, including Best Musical, this 1950s production is a modern retelling of the Faust legend. Its main characters are Mr. Applegate, Joe Boyd and Lola.",
+      "options": [
+        "Hello, Dolly!",
+        "The Music Man",
+        "Guys and Dolls",
+        "Damn Yankees"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/53928732127_f7cd26aa82_b.jpg",
+      "imageAttribution": "\"The Skids\" by conall.. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "He invented the idea of an ATM in the late 1930s and persuaded what is now Citicorp to give it a trial.",
+      "options": [
+        "Luther George Simjian",
+        "James Goodfellow",
+        "Allen Bred",
+        "John Shepherd-Barron"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Simjian_1929.png",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "He is a very popular American entertainer.  His wife, Compton Maalak, operates a full service non-profit salon giving free services to women trying to get off welfare and going into jobs.  He was in Beverly Hills Cop II” and voiced a role in Madagascar. Who is he?",
+      "options": [
+        "Will Smith",
+        "Tommy  Tiny  LIster",
+        "Eddie Murphy",
+        "Chris Rock"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3092/3139322507_43bff5f378_b.jpg",
+      "imageAttribution": "\"Chris Rock\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "He was a great silent screen star.  He was well known as the best pie thrower in the movies.  He was a great athlete and did almost all of his own stunts.  He was famous for rarely showing emotion in his face.  Who was he?",
+      "options": [
+        "Buster Keaton",
+        "Joseph Schenck",
+        "Charlie  Chaplin",
+        "Fatty Arbuckle"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2170/1535284483_e12437c27d_b.jpg",
+      "imageAttribution": "\"Buster Keaton\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "He was called Big Train. He was the first baseball player whose last name began with a J to be elected to the Baseball Hall of Fame. Who was he?",
+      "options": [
+        "Judy Johnson",
+        "Ban Johnson",
+        "Addie Joss",
+        "Walter Johnson"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48046941517_d77400125d_b.jpg",
+      "imageAttribution": "\"Sunset over Walter Johnson High School\" by John Brighenti is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "He was first sail the length of the Amazon River and it was on this voyage that the Amazon got its name.",
+      "options": [
+        "Francisco de Orellana",
+        "Pascal",
+        "Francisco Pizarro",
+        "de Gassett"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Flag_of_Puerto_Francisco_de_Orellana.svg",
+      "imageAttribution": "\"Flag of Puerto Francisco de Orellana\" by David C. S. is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "He was the first African-American pitcher in Major League Baseball.",
+      "options": [
+        "Larry Doby",
+        "Dan Bankhead",
+        "Joe Black",
+        "Don Newcombe"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Grave_of_Dan_Robert_Bankhead.jpg",
+      "imageAttribution": "U.S. Department of Veterans Affairs / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "He was the first Major League Baseball manager to win a World Series in both the National and American Leagues.",
+      "options": [
+        "Sparky Anderson",
+        "John McGraw",
+        "Jim Leyland",
+        "Joe Torre"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Sparky_Anderson.jpg",
+      "imageAttribution": "\"Sparky Anderson\" by grgbrwn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "He was the first NHL player to buy his former team.",
+      "options": [
+        "Mario Lemieux",
+        "Wayne Gretsky",
+        "Gordie Howe",
+        "Patrick Roy"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Mario_Lemieux_2001.jpg",
+      "imageAttribution": "\"Mario Lemieux 2001\" by Rick Dikeman is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "He was the first child born in the White House in Washington, D.C.",
+      "options": [
+        "James  Franklin Jefferson",
+        "James  Lee Washington",
+        "James Quincy Adams",
+        "James Madison Randolph"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/The_Writings_of_James_Madison_Volume_02.pdf",
+      "imageAttribution": "James Madison / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "He was the first person nominated for the Oscar for Producer (Best Picture), Director, Actor and Screenwriter for the same movie.",
+      "options": [
+        "John Huston",
+        "Otto Preminger",
+        "William Wyler",
+        "Orson Welles"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2727/4489787620_ed65c266db_b.jpg",
+      "imageAttribution": "\"03-08-1952_10329 Orson Welles\" by IISG is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "He was the first person to portray James Bond in a visual medium, thus eliminating actors who voiced James Bond on radio.",
+      "options": [
+        "Peter Sellers",
+        "David Niven",
+        "Woody Allen",
+        "Barry Nelson"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "He was the founder of the Red Army, as well as a founding member of the Politburo.",
+      "options": [
+        "Trotsky",
+        "Kerensky",
+        "Potemkin",
+        "Lenin"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Memorial_-_Leon_Trotsky_House_Museum_-_Coyoacan_-_Mexico_City_-_Mexico.jpg",
+      "imageAttribution": "This picture has been taken by Oleg Yunakov. Contact e-mail: yunakovgmail.com. Image can be used in accordance with the terms of the СС-BY-SA license. Other photos can be seen here. / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "He was the luckless lawyer for Cosmo Kramer in Seinfeld.",
+      "options": [
+        "Jimmy Lee Cofield",
+        "Joey Chadwick",
+        "Jackie Chiles",
+        "Johnny Childress"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4819/45743839382_a1bb554ccb_b.jpg",
+      "imageAttribution": "\"Yukiya Amano meets the new Ambassadors (01911141)\" by IAEA Imagebank is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "He was the only US President to win the Pulitzer Prize.",
+      "options": [
+        "Woodrow Wilson",
+        "Dwight D. Eisenhower",
+        "Lyndon B. Johnson",
+        "John F. Kennedy"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/John_F_Kennedy_Official_Portrait.jpg",
+      "imageAttribution": "Aaron Shikler / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "He was the young, honest lawyer who won the case in the movie and novel The Rainmaker.",
+      "options": [
+        "Rudy Baylor",
+        "Ted Buckland",
+        "Billy Flynn",
+        "Sydney Carton"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/316/19297095083_39d4297e1c_b.jpg",
+      "imageAttribution": "\"Kenny Garrett, Corcoran Holt, Rudy Bird and Marcus Baylor\" by Angelus_YODASON is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Helminthophobia is the fear of what?",
+      "options": [
+        "of scientific terminology",
+        "of not going to heaven",
+        "of seeing blood or bloody objects",
+        "of being infested with worms"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2919/14320768221_28e0c64971_b.jpg",
+      "imageAttribution": "\"ixora infestation\" by dotun55 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Henry Wheeler Shaw is responsible for this eponym.",
+      "options": [
+        "josh",
+        "trouser",
+        "scrimshaw",
+        "tuxedo"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Josh_Billings.jpg",
+      "imageAttribution": "Sarony, New York / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Hes quite the chef but if he asks you to bring a nice Chianti to his little dinner party, better stay home. He is incredibly lethal and totally amoral. He is guilty of murder, seduction and cannibalism. Which monsters only weakness is one pretty FBI agent?",
+      "options": [
+        "Dr. Victor Frankenstein",
+        "Jack Torrance",
+        "Michael Myers",
+        "Hannibal Lecter"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7241/7179722969_939fbbb094.jpg",
+      "imageAttribution": "\"Hannibal Lecter eyes DDC_3377\" by Abode of Chaos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "His brother was boxing heavyweight champ. He fought Tyson for the heavyweight title, but lost in an early round KO.  Who was he?",
+      "options": [
+        "Michal Spinks",
+        "Steve Norton",
+        "Johnny Fullmer",
+        "Danny Lewis"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Historians often attribute Napoleons defeat at Waterloo to which of these reasons?",
+      "options": [
+        "Napoleon had hemorrhoids",
+        "All of these reasons",
+        "Wellington took a big risk and it paid off",
+        "Marshall Ney had special ties to Wellington and intentionally did not turn Wellingtons right flank"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7363/11999467093_458c7482e3_b.jpg",
+      "imageAttribution": "\"difficult reading (for all sorts of reasons!) of match report Hearts 1 Aberdeen 1, 20 April 1986\" by alljengi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "History records the fact that a Roman senator named Nonius chose exile rather than surrender his precious stone to Mark Anthony. This is Nonius gem stone.",
+      "options": [
+        "Ruby",
+        "Opal",
+        "Tourmaline",
+        "Zircon"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7707/16963580278_c483191573_b.jpg",
+      "imageAttribution": "\"Precious opal (Lightning Ridge, New South Wales, Australia) 1\" by James St. John is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Homers epic poems, The Iliad and The Odyssey, are made up of this many books each.",
+      "options": [
+        "24",
+        "3",
+        "61",
+        "15"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How are mermaids portrayed in the collection of stories Arabian Nights, or One Thousand and One Nights?",
+      "options": [
+        "As identical to humans",
+        "As having a fish body and a human head",
+        "As having a fish tail",
+        "As having serpent bodies"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Chimeric_and_humanized_antibodies.svg",
+      "imageAttribution": "Antibody_je2.neutral.svg: Of this SVG version, Roland Geider (Ogre), of the original PNG version, User Je at uwo on en.wikipedia\nderivative work: ἀνυπόδητος (talk) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How are the people having rectangular palms, flushed skin and short fingers classified according to palmistry?",
+      "options": [
+        "Dragon",
+        "Storm",
+        "Fire",
+        "Summer"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3098/2631989519_c0c44e1a14_b.jpg",
+      "imageAttribution": "\"Summer Festival and Fire Works in Adachi-ku\" by Marufish is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How big is a firkin?",
+      "options": [
+        "9 pounds",
+        "9 square miles",
+        "9 gallons",
+        "9 yards"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Emergency_telephone_numbers_in_the_world.svg",
+      "imageAttribution": "The RedBurn / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "How big was the first telephone book?",
+      "options": [
+        "1 page",
+        "50 pages",
+        "100 pages",
+        "10 pages"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8284/7797417098_602931b6d1_b.jpg",
+      "imageAttribution": "\"Continuous Mediation Without Armistice. Page 1 / Page 1 de la brochure intitulée « Continuous Mediation Without Armistice »\" by BiblioArchives / LibraryArchives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How did Jerome Napoleon Charles Bonaparte, the last member of the Bonaparte family, die?",
+      "options": [
+        "He died of starvation in a German prisoner.",
+        "He drowned off the coast of the Island of Elba.",
+        "He died a natural death in 1995 at the age of 106.",
+        "He died of injuries sustained when he tripped over his dogs leash."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_Gem%2C_a_token_of_affection_for_1851_%28IA_gemtokenofaffect00phil%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How did Michael Moore finance his movie „Roger and Me?”",
+      "options": [
+        "He sold hunting equipment.",
+        "He sold over 100% of the film to investors",
+        "He ran bingo games.",
+        "He managed a Walmart in Flint, Michigan."
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How did the alien invasion in Herbert Wells well-known science fiction novel, The War of the Worlds eventually come to a halt?",
+      "options": [
+        "All nations united and together, repelled the invasion.",
+        "The aliens were unexpectedly killed by a terrestrial disease.",
+        "The alien invaders took possession of Earth.",
+        "Aliens and humans reached an agreement to coexist on Earth."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "How do mermaids enchant people according to legends and myths?",
+      "options": [
+        "By sprinkling them with magic powder",
+        "By dancing",
+        "With their eyes",
+        "By singing"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7298/8726823636_c33fd4fd24.jpg",
+      "imageAttribution": "\"Singing Cartoon\" by UBC Learning Commons is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How do you say apple in Spanish?",
+      "options": [
+        "apio",
+        "arroz",
+        "uva",
+        "manzana"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Spanish_Civil_War_-_Mass_grave_-_Est%C3%A9par%2C_Burgos.jpg",
+      "imageAttribution": "Mario Modesto Mata / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "How do you say snow in French?",
+      "options": [
+        "neige",
+        "vent",
+        "soleil",
+        "pluie"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6014/5896775761_006361cd9b_b.jpg",
+      "imageAttribution": "\"French bulldog\" by br1dotcom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How is a latecomer punished in Russian traditions?",
+      "options": [
+        "They are seated away from the table.",
+        "They are not allowed to sit.",
+        "They are forced to drink a full glass of alcohol.",
+        "They are forbidden to take off their coat."
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5004/5347915147_63a3ddb450_b.jpg",
+      "imageAttribution": "\"The Evil Twin Soft Dookie\" by Bernt Rostad is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How is the white woman appearing at the Belchen Tunnel in Switzerland described according to the urban legend?",
+      "options": [
+        "Headless woman wearing a white dress",
+        "Pregnant woman in white clothes",
+        "African woman in white dress",
+        "Old woman in white clothes"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3350/3432086929_8457975d55_b.jpg",
+      "imageAttribution": "\"I sure am good looking in my pajamas ... Vintage Picture of a Cute Young Boy Looking at His Reflection in the Mirror\" by Beverly & Pack is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

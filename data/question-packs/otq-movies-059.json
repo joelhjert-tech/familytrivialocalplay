@@ -1,0 +1,666 @@
+{
+  "id": "otq-movies-059",
+  "title": "Movies — Pack 59",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "The tagline for the movie A Fistful of Dollars was: For Three Men The Civil War Wasnt Hell. It Was Practice!",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The thriller The Happening stars John Leguizamo, Zoey Dechanel and this former member of Marky Mark and the Funky Bunch.",
+      "options": [
+        "Scott Tracy",
+        "Donnie Gee",
+        "Mark Wahlberg",
+        "Donnie Wahlberg"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7205/6908704315_ff48e05474_b.jpg",
+      "imageAttribution": "\"Mark Wahlberg\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The timeline in the story takes place between which 2 significant Holidays? (roughly)",
+      "options": [
+        "Between Easter Sunday and Memorial Day",
+        "Between the 4th of July and Labor day",
+        "Between Secretarys Day and Bosses Day",
+        "Between Christmas and New Years"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Dennison%27s_Christmas_book_-_suggestions_for_Christmas%2C_New_Years_and_Twelfth_night_parties_%28IA_dennisonschristm00dennrich%29.pdf",
+      "imageAttribution": "Dennison Manufacturing Company / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The title of the movie The Lost Boys was inspired by this childrens novel.",
+      "options": [
+        "Peter Pan",
+        "The Wizard of Oz",
+        "Peter Rabbit",
+        "The Secret Garden"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2060/2542232270_ef53310f8e_b.jpg",
+      "imageAttribution": "\"MICHAEL JACKSON MJJINNOCENT JANET PETER PAN\" by tipoyock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The trademarks of Stallone- sarcastic smile, lazy eyes, and slurred speech, are the result of paralysis of the right side of his face.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The two main groups of students in the movie Grease 2 are The Pink Ladies and this boys group.",
+      "options": [
+        "The T-Birds",
+        "The T-Bones",
+        "The T-Squares",
+        "The T-Shirts"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3633/3319804699_7723038f08_b.jpg",
+      "imageAttribution": "\"T-Birds\" by acebal is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The use of puppets for animation was first developed in this country.",
+      "options": [
+        "Spain",
+        "Italy",
+        "Russia",
+        "Belgium"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7498/29580038603_815e0c7f87_b.jpg",
+      "imageAttribution": "\"Autumn, Moscow, Russia\" by Lex Kravetski is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The voice of Piglet on many Winnie the Pooh programs, this actor played juror #2 in the movie 12 Angry Men.",
+      "options": [
+        "Lee J. Cobb",
+        "Joseph Sweeney",
+        "Martin Balsam",
+        "John Fiedler"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3803/10290687255_2564465c11_b.jpg",
+      "imageAttribution": "\"Composer Richard Rodgers, Boston Pops Orchestra conductor Arthur Fiedler, and Mayor John F. Collins at the dedication of the War Memorial Auditorium, where Rodgers and Fiedler became first recipients of Boston Medal for Distinguished Achievement\" by Boston City Archives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The winner  of the 27th Razzie for Worse Director for his film Lady in the Water used to be a darling of the film critics. What director should be saying I see dead box office.?",
+      "options": [
+        "M. Night Shyamalan",
+        "David Lynch",
+        "Tim Burton",
+        "Ron Howard"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/M._Night_Shyamalan_%2828769148857%29_%28cropped_2%29.jpg",
+      "imageAttribution": "Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "The word zombie is never used in any of the Resident Evil movies.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The writer and director of Office Space, Mike Judge, made a cameo appearance in the film.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "There actually was a pink submarine in WWII, like the one featured in the movie Operation Petticoat.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "There are a total of 10 siblings in the talented Wayans family.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "There is a major lightsaber battle in every Star Wars film. Where did the one in the film, The Empire Strikes Back take place?",
+      "options": [
+        "Hoth",
+        "Imperial Star Destroyer",
+        "Cloud City",
+        "Death Star"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8074/8401382859_1ba23653a7_b.jpg",
+      "imageAttribution": "\"Crowded & Clouded City\" by hilighters is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "There is a real place called Cape Fear.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "There is an asteroid named Bambi.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "There was a sequel to the 80s action comedy 48 Hrs..",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "There was a sequel to the movie The Blair Witch Project.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "These actors both portrayed Vito Corleone in The Godfather trilogy, and won Academy Awards for their performances.",
+      "options": [
+        "Steve Buscemi and Harvey Keitel",
+        "Joe Pesci and Ray Liotta",
+        "Marlon Brando and Robert De Niro",
+        "John Belushi and Dan Aykroyd"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6196/6102167952_883e732646.jpg",
+      "imageAttribution": "\"Vision Of Elvis\" by Striplight is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "These lines from the movie A Cinderella Story were delivered by Fiona and addressed to Gabriela: Theres something Ive always wanted to tell you and I think youre ready to hear it. Youre not very pretty and youre not very bright. Im so glad we had that talk.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "These words were said by which actor: I’m a zit, get it??",
+      "options": [
+        "John Belushi in Animal House",
+        "Woody Allen in Bananas",
+        "Jerry Lewis in Hardly Working",
+        "Marty Feldman in Young Dr.Frankenstein"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4117/4860162326_a1186db229.jpg",
+      "imageAttribution": "\"John Belushi\" by tonynetone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Alan Carr movie was the first movie to win the Razzie for Years Worst Movie.",
+      "options": [
+        "Grease",
+        "Magic Night",
+        "Grease 2",
+        "Cant Stop the Music"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Darkness_cant_stop_music_and_dance.jpg",
+      "imageAttribution": "Aubry Arihona / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This Alfred Hitchcock movie has some of the most memorable chase scenes in movie history including a scene where Cary Grant is chased by a crop duster. Which Hitchcock movie ends with a climatic chase across the face of Mt. Rushmore?",
+      "options": [
+        "North by Northwest",
+        "Spellbound",
+        "Suspicion",
+        "Rope"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2633/3775431662_c4293c746b.jpg",
+      "imageAttribution": "\"Wright-inspired home in Hitchcock's “North-by-Northwest”\" by elphotographo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This American-born actors father was a French diplomat with the United Nations, so he grew up in Geneva, Switzerland, then moved to France at 16. He is most famous for his role as Connor MacLeod.",
+      "options": [
+        "Christopher Lambert",
+        "Johnny Depp",
+        "Eric Beaumard",
+        "Laurence Olivier"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Christophe_Lambert_et_Jean_Dujardin_%28Cropped%29.jpg",
+      "imageAttribution": "\"Christophe Lambert et Jean Dujardin (Cropped)\" by Georges Biard is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "This Camp Rock character, played by Jasmine Richards, sings on her own at Final Jam surprising everyone with her voice.",
+      "options": [
+        "Tess Tyler",
+        "Mitchie",
+        "Connie",
+        "Margaret"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Margaret_Hamilton_-_restoration.jpg",
+      "imageAttribution": "Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This Diner actor has turned down lead roles in Pulp Fiction, 48 Hrs, The Untouchables, Platoon, and Beverly Hills Cop.",
+      "options": [
+        "Bruce Willis",
+        "Mickey Rourke",
+        "Micheal Biehn",
+        "Charlie Sheen"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Mickey_Rourke_10_December_2010_%28cropped%29.jpeg",
+      "imageAttribution": "\"Mickey Rourke 10 December 2010 (cropped)\" by Premier.gov.ru is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "This English actor and portrayer of detective Hercule Poirot played Julia Roberts boss in the movie Erin Brockovich.",
+      "options": [
+        "Terence Stamp",
+        "Albert Finney",
+        "Alan Bates",
+        "Aaron Eckhart"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5127/5380281758_82908c5132_b.jpg",
+      "imageAttribution": "\"Albert Finney\" by classic film scans is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This English actress, who has starred in television commercials for Weight Watchers, played the title character Georgy in 1967s Georgy Girl.",
+      "options": [
+        "Elizabeth Taylor",
+        "Julie Andrews",
+        "Lynn Redgrave",
+        "Judith Dench"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Lynn_Redgrave_1999.jpg",
+      "imageAttribution": "\"Lynn Redgrave 1999\" by John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This English born director had worked for television for years before his breakthrough with Saturday Night Fever. His filmography includes movies such as, Dracula, Point of No Return and Brothers Keeper.",
+      "options": [
+        "Stanley Kubrick",
+        "Gene Carr",
+        "Oliver Stone",
+        "John Badham"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7239/6979728104_84f074da59.jpg",
+      "imageAttribution": "\"Granted this shot is terrible, but it's with the director of War Games and Short Circuit, John Badham :) #latergram #geekswoon\" by TikTik is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This Harvard graduate and Oscar winner for Mister Roberts played the piano, the harmonica and the bass fiddle.",
+      "options": [
+        "Jack Lemmon",
+        "Henry Fonda",
+        "Oliver Stone",
+        "Billy Wilder"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Jack_Lemmon_1988_ArM.jpg",
+      "imageAttribution": "\"Jack Lemmon 1988 ArM\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Italian horror film, directed by Lucio Fulci, is about a series of murders that take place in a New England home.",
+      "options": [
+        "Mulberry Street",
+        "Mutation",
+        "The House by the Cemetery",
+        "King of the Zombies"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7081/7296238260_6724024146_b.jpg",
+      "imageAttribution": "\"Slavery exhibition 02 - South Slave Quarters - Arlington House - Arlington National Cemetery - 2012-05-19\" by Tim Evanson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This Michael Mann movie was adapted from the Vanity Fair article The Man Who Knew Too Much by Marie Brenner.",
+      "options": [
+        "Frailty",
+        "The Insider",
+        "Eyes Wide Shut",
+        "The Hurricane"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5301/5613332104_cc1c86c53e_b.jpg",
+      "imageAttribution": "\"Inside the Sunland Baobab tree, Limpopo, South Africa\" by South African Tourism is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Oscar-winning motion picture, starring Joe Pesci and Robert De Niro, is based on the book Wiseguy by Nicholas Pileggi.",
+      "options": [
+        "Wiseguy: The Movie",
+        "Goodfellas",
+        "Bad People",
+        "Me and the Mafia"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Goodfellas-logo.svg",
+      "imageAttribution": "\"Goodfellas-logo\" by IJohnKennady is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This Soviet agent is the villain in the movie For Your Eyes Only.",
+      "options": [
+        "Borislav  Vadic",
+        "Aristotle Kristatos",
+        "Joao Pereira",
+        "Laszlo Falkenstein"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2628/4240266267_ce7a03453d_b.jpg",
+      "imageAttribution": "\"For your eyes only...\" by BingoBangoGringo is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This actor is the first one  to win 10 Razzies.",
+      "options": [
+        "Kevin Costner",
+        "Andrew Dice Clay",
+        "Sylvester Stallone",
+        "Rob Lowe"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Flickr_-_nicogenin_-_66%C3%A8me_Festival_de_Venise_%28Mostra%29_-_Sylvester_Stallone_%2826%29.jpg",
+      "imageAttribution": "nicolas genin from Paris, France / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "This actor played Deke Thornton, the man trying to capture The Wild Bunch. He was also the  pessimistic Colonel in The Dirty Dozen.",
+      "options": [
+        "Ernest Borgnine",
+        "Lee Marvin",
+        "William Holt",
+        "Robert Ryan"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5817/20925601360_89ffa1b7fe.jpg",
+      "imageAttribution": "\"Robert Ryan - DLI - Pelton (Prisoner of War)\" by illustratedchroniclesoldiers is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This actor plays Mac MacGuff in Juno. He is Spidermans boss in the Spiderman movies and a shrink on Law and Order.",
+      "options": [
+        "Rainn Wilson",
+        "Daniel Clark",
+        "Michael Cera",
+        "J.K. Simmons"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/J.K_Simmons.jpeg",
+      "imageAttribution": "\"J.K Simmons\" by GabboT is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This actor was the male lead in The Wild Bunch and also starred in The Bridge on the River Kwai.",
+      "options": [
+        "William Holden",
+        "William Gargan",
+        "William Holt",
+        "William Berenger"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2580/5739418797_a538c5f39d.jpg",
+      "imageAttribution": "\"Sabrina (1954) cast – Photo of Humphrey Bogart, Audrey Hepburn and William Holden\" by kndynt2099 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This actor won an Academy Award for portraying Atticus Finch, a character from Harper Lees only novel, who represents the ideal of a lawyer and father.",
+      "options": [
+        "Humphrey Bogart",
+        "Philip Seymour Hoffman",
+        "Gregory Peck",
+        "Robert Duvall"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Los_Angeles_%28California%2C_USA%29%2C_Hollywood_Boulevard%2C_Gregory_Peck_--_2012_--_4975.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This actor, famous as Dwight Shrute on The Office, plays Rollo in Juno.",
+      "options": [
+        "Rainn Wilson",
+        "J.K. Simmons",
+        "Jason Bateman",
+        "Michael Scott"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Rainn_Wilson_2011_Shankbone.JPG",
+      "imageAttribution": "\"Rainn Wilson 2011 Shankbone\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "This actor, screenwriter, professor and director of The Firemens Ball was born in Čáslav, Czechoslovakia.",
+      "options": [
+        "John Malkovich",
+        "Paul Verhoeven",
+        "Milos Forman",
+        "Wolfgang Petersen"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Milos_Forman.jpg",
+      "imageAttribution": "che (Please credit as \"Petr Novák, Wikipedia\" in case you use this outside Wikimedia projects.) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This actor, who later went on to bigger and better roles, played DEA agent Deets in Point Break.",
+      "options": [
+        "John McGinley",
+        "Gary Busey",
+        "Daniel Baldwin",
+        "Tom Sizemore"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Tom_Sizemore_2_crop.jpg",
+      "imageAttribution": "Jayel Aheram; cropped by Beyond My Ken (talk) 05:33, 7 June 2012 (UTC) / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "This actor, who played Juror #4 in the movie 12 Angry Men, also starred as Ev Hillman in the The Tommyknockers.",
+      "options": [
+        "Lee J. Cobb",
+        "E. G. Marshall",
+        "Karl Malden",
+        "John Fiedler"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/E._G._Marshall_1996.jpg",
+      "imageAttribution": "\"E. G. Marshall 1996\" by John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This actor, who played the brother, Dwayne, in Little Miss Sunshine, won rave reviews for his  role in L.I.E.",
+      "options": [
+        "Bobby Danes",
+        "Don Newcombe",
+        "Robert Newsome",
+        "Paul Dano"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Paul_Dano_Cannes_2015.jpg",
+      "imageAttribution": "Georges Biard / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This actor, who starred in the film Marty and on the sitcom McHales Navy, played Duke Engstrom in the movie The Wild Bunch.",
+      "options": [
+        "William Holt",
+        "Ben Ryan",
+        "Ernest Borgnine",
+        "Kelsey Grammar"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Grace_Kelly_%26_Ernest_Borgnine_1956.jpg",
+      "imageAttribution": "\"Grace Kelly & Ernest Borgnine 1956\" by Los Angeles Times is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "This actor, who stars as the teenage father in Juno, was also in at least 53 episodes of Arrested  Development as George-Michael Bluth.",
+      "options": [
+        "Daniel Clark",
+        "J.K. Simmons",
+        "Michael Cera",
+        "Daniel Wilson"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Michael_Cera_2012_%28Cropped%29.jpg",
+      "imageAttribution": "Eva Rinaldi / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "This actor, whose children are named Jane and Peter, was Juror # 8 in 12 Angry Men.",
+      "options": [
+        "Lee J. Cobb",
+        "Henry Fonda",
+        "James Stewart",
+        "Ed Begley Sr."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2188/1556669355_3865d140d7_b.jpg",
+      "imageAttribution": "\"Henry Fonda\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This actor, winner of a life achievement Oscar, appeared in Alfred Hitchcocks movies: Rope, Vertigo, Rear Window and The Man Who Knew Too Much",
+      "options": [
+        "James Stewart",
+        "Cary Grant",
+        "John Dall",
+        "Cedric Hardwicke"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2323/1539482344_3f9919b4bd_b.jpg",
+      "imageAttribution": "\"James Stewart\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This actress first crossed the screen in a remake of The Parent Trap. In Mean Girls, she played the new student, Cady Heron.",
+      "options": [
+        "Mischa Barton",
+        "Lindsay Lohan",
+        "Hilary Duff",
+        "Miley Cyrus"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1206/945361205_e90f6db0d7_b.jpg",
+      "imageAttribution": "\"Lindsay Lohan\" by AZRainman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This actress plays Vanessa Loring, the woman who wants to adopt Junos child in the movie Juno. She acted in Felicity with first husband Scott Foley but has a child with second husband, Ben Affleck.",
+      "options": [
+        "Dana Clark",
+        "Jennifer Garner",
+        "Kerri Russell",
+        "Jennifer Anniston"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Jennifer_Garner_at_the_Fast_Company_Innovation_Festival_-_44972951114_%28cropped%29.jpg",
+      "imageAttribution": "Nan Palmero / Wikimedia Commons (CC BY 2.0)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

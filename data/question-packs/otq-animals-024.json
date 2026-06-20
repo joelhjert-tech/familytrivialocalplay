@@ -1,0 +1,706 @@
+{
+  "id": "otq-animals-024",
+  "title": "Animals — Pack 24",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "Which cartoon dog is one of Mickey Mouses best friends?",
+      "options": [
+        "Happy",
+        "Minnie",
+        "Doggie",
+        "Goofy"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3328/4602450365_0907ec977c_b.jpg",
+      "imageAttribution": "\"Goofy vs. Krusty the Clown (132/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which continent does the turtle-dove migrate to in the colder winter months?",
+      "options": [
+        "Africa",
+        "Australia",
+        "North America",
+        "Asia"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5515/10677199886_146792d40f_b.jpg",
+      "imageAttribution": "\"Satellite Captures Eclipse Passing Over Africa\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which continents does the natural habitat of the jaguar span upon?",
+      "options": [
+        "Europe and Africa",
+        "South America and Africa",
+        "Africa and Asia",
+        "North and South America"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3484/3459618353_c58896df04_b.jpg",
+      "imageAttribution": "\"Brochures, From North to South America\" by Criterion is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which country does the Clydesdale horse originate from?",
+      "options": [
+        "Scotland",
+        "Ireland",
+        "Spain",
+        "England"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3199/2536398784_f02cebfb35_b.jpg",
+      "imageAttribution": "\"Nature (Scotland)\" by orgthingy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which elephant subspecies is the largest on the planet?",
+      "options": [
+        "Sri Lankan Elephant",
+        "Indian Elephant",
+        "Forest Elephant",
+        "Savanna Elephant"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52511988757_097e87c086_b.jpg",
+      "imageAttribution": "\"Savanna Elephant (Loxodonta africana) young bull, angry because of a passing car !!!\" by Bernard DUPONT is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which is the largest subspecies of ostrich on the planet?",
+      "options": [
+        "Southern Ostrich",
+        "Masai Ostrich",
+        "Red-necked Ostrich",
+        "Middle Eastern Ostrich"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Struthio_camelus_camelus_290501518.jpg",
+      "imageAttribution": "Justin Philbois / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Which is the smallest elephant subspecies on the planet?",
+      "options": [
+        "Forest Elephant",
+        "Sumatran Elephant",
+        "Indian Elephant",
+        "Sri Lankan Elephant"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8197/8262925417_0dcb946522_b.jpg",
+      "imageAttribution": "\"Sumatran elephant in Tesso Nilo National Park, Indonesia\" by @NonprofitOrgs is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which is the smallest species of dolphin?",
+      "options": [
+        "Maui Dolphin/Hectors Dolphin",
+        "The Spinner Dolphin",
+        "The Pacific White-Sided Dolphin",
+        "The Bottlenose Dolphin"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8005/7465800818_6b68d0b4fd.jpg",
+      "imageAttribution": "\"Maui's dolphin\" by vivtony00 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which is the wrong statement about chinchilla breeding?",
+      "options": [
+        "Chinchilla litters predominately consist of twins.",
+        "Chinchillas can breed any time of the year.",
+        "Little chinchillas are born furred and with eyes open.",
+        "Chinchillas have a 45-day gestation period."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/The_chinchilla_as_a_novel_animal_model_of_pregnancy.pdf",
+      "imageAttribution": "Mikkelsen, Emmeli; Lauridsen, Henrik; Nielsen, Per Mose; Qi, Haiyun; Nørlinger, Thomas; Andersen, Maria Dahl; Uldbjerg, Niels; Laustsen, Christoffer; Sandager, Puk; Pedersen, Michael / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Which is true about elephants?",
+      "options": [
+        "The elephant is a good jumper.",
+        "The elephant is not a protected species.",
+        "An elephants skin is 2.5 inches thick.",
+        "The elephant is a good swimmer."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4049/4613620830_99629496d4_b.jpg",
+      "imageAttribution": "\"Elephant swimming\" by Jorge Lascar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which kangaroo species is the largest on the planet?",
+      "options": [
+        "Antilopine Kangaroo",
+        "Western Grey Kangaroo",
+        "Eastern Grey Kangaroo",
+        "Red Kangaroo"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Red_Kangaroos_at_Sturt_National_Park_NSW.jpg",
+      "imageAttribution": "PotMart186 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which lizard can squirt blood from the corners of its eyes in order to confuse and drive back its enemies?",
+      "options": [
+        "Anole",
+        "Gila monster",
+        "Horned lizard",
+        "Komodo dragon"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3822/12488937245_bbd70b0c93_b.jpg",
+      "imageAttribution": "\"Desert horned lizard (Phrynosoma platyrhinos) near Pinto Wells\" by Joshua Tree National Park is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which of  the following statements is true about mosquitoes?",
+      "options": [
+        "Only female mosquitoes suck blood.",
+        "Only male mosquitoes suck blood.",
+        "All mosquitoes on the planet drink blood.",
+        "Only baby mosquitoes drink blood."
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following animals is the least related to the octopus?",
+      "options": [
+        "Scallop",
+        "Snail",
+        "Eel",
+        "Clam"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/219/497311484_25edae788d.jpg",
+      "imageAttribution": "\"wolf eel\" by Dan Hershman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following behaviors is not typical for the Chinese Crested dog?",
+      "options": [
+        "Pant to keep cool",
+        "Bark",
+        "Lift a leg to urinate",
+        "Wag their tail when happy"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49276100796_a876db6306_b.jpg",
+      "imageAttribution": "\"Three juvenile great frigatebirds (Fregata minor) sit in a beach naupaka (Scaevola taccada) bush, panting to keep cool\" by ericdalecreative is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which of the following best defines the octopus related word midden?",
+      "options": [
+        "a pile of shells",
+        "a burrow in the sand used as a den",
+        "a hole in the rock face or corral used as a den",
+        "a chemical in the ink sprayed from an octopus siphon"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Large_pile_of_shells_in_Shell_Pile%2C_New_Jersey.jpg",
+      "imageAttribution": "Scientific29 / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which of the following cartoon dogs was a beagle?",
+      "options": [
+        "Courage",
+        "Scooby Doo",
+        "Snoopy",
+        "Clifford"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2340/1772912287_655a415b38_b.jpg",
+      "imageAttribution": "\"snoopy 001\" by -l.i.l.l.i.a.n- is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following characters is a chicken?",
+      "options": [
+        "Dori",
+        "Foghorn Leghorn",
+        "Daffy",
+        "Kermit"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/9/13444147_19d43ba986_b.jpg",
+      "imageAttribution": "\"Foghorn Leghorn\" by crschmidt is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following color of egg is incorrect for a chicken egg?",
+      "options": [
+        "black",
+        "white",
+        "pink",
+        "blue"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2129/2094032782_8f075ed396_b.jpg",
+      "imageAttribution": "\"hand in black\" by beegHead is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following do orca NOT do with their food?",
+      "options": [
+        "Regurgitate it for their young",
+        "Throw it",
+        "Use it as a teaching tool for young orca",
+        "Slam it on the surface of the water"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6145/5920623305_1dc88eccb5_b.jpg",
+      "imageAttribution": "\"The Last of the Mohicans\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following is a characteristic of the nutria?",
+      "options": [
+        "Webbed front feet",
+        "Huge black eyes",
+        "Large orange teeth",
+        "Flat beaver like tale"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/The_Orange_Fairy_Book.djvu",
+      "imageAttribution": "Andrew Lang / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the following is a characteristic of the tiger shark?",
+      "options": [
+        "They can breath above water.",
+        "They have eyelids.",
+        "They give birth to live young.",
+        "They have body hair."
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Vivipary_in_Kalanchoe_daigremontiana.jpg",
+      "imageAttribution": "Gmihail at Serbian Wikipedia / Wikimedia Commons (CC BY-SA 3.0 rs)"
+    },
+    {
+      "question": "Which of the following is believed to be an ancestor of the trilobites?",
+      "options": [
+        "Onega",
+        "None of these",
+        "Spriggina",
+        "Trichophycus"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Spriggina_Floundensi_4.png",
+      "imageAttribution": "No machine-readable author provided. Merikanto~commonswiki assumed (based on copyright claims). / Wikimedia Commons (CC BY 2.5)"
+    },
+    {
+      "question": "Which of the following is not a breed of chicken?",
+      "options": [
+        "Australorp",
+        "Cubalaya",
+        "Houdan",
+        "Chinese Crested"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Chinese_crested_dog_on_the_beach_%2813200%29.jpg",
+      "imageAttribution": "Rhododendrites / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of the following is not a breed of dog?",
+      "options": [
+        "Pom-a-poo",
+        "Lakeland terrier",
+        "Fox terrier",
+        "Ferret terrier"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4070/4633090609_ff734c7a7f.jpg",
+      "imageAttribution": "\"13104812_600\" by illuminator999 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following is not a breed of pig?",
+      "options": [
+        "Norwegian Yorkshire",
+        "Vietnamese pot-belly",
+        "Ridgeback",
+        "Tokyo-X"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/24/99815873_5167241219.jpg",
+      "imageAttribution": "\"As though we hadn't known it all along: Ridgebacks are fashionable dogs!\" by automat is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following is not a nickname for a polar bear?",
+      "options": [
+        "White bear",
+        "Great bear",
+        "Northern bear",
+        "Sea bear"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3513/3752810682_2cd72fa83b_b.jpg",
+      "imageAttribution": "\"Route of the Land Arctic Expedition under the Command of Captn. J Franklin, R. N. from Great Slave Lake to Great Bear Lake River (1825)\" by Manitoba Historical Maps is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following is not a type of chipmunk?",
+      "options": [
+        "Bushy-tailed",
+        "Long-eared",
+        "Eastern",
+        "Sonoma"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Bushy_tailed_olingo.jpg",
+      "imageAttribution": "\"Bushy tailed olingo\" by Jeremy Gatten is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following is not a type of spider?",
+      "options": [
+        "Glass spider",
+        "Trapdoor spider",
+        "Brown recluse spider",
+        "Bird-dropping spider"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2336/1953639215_01081f70a1.jpg",
+      "imageAttribution": "\"the glass spider\" by vanz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following is the name for an octopuss tongue?",
+      "options": [
+        "Siphon",
+        "Hemetoy",
+        "Mantle",
+        "Radula"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Fulguropsis_radula_01.JPG",
+      "imageAttribution": "H. Zell / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which of the following is used as a cleansing remedy?",
+      "options": [
+        "Cherry Plum",
+        "Gentian",
+        "None of these",
+        "Crab Apple"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2832/9757531364_339da5fd9f_b.jpg",
+      "imageAttribution": "\"crab apples\" by Jon Bunting is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following makes the turtle-dove different from other birds?",
+      "options": [
+        "They suck to drink instead of tilting their heads back.",
+        "When they hatch they can fly within 2 days.",
+        "They cannot make any sound.",
+        "They can fly backwards."
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Elements_of_health%2C_and_principles_of_female_hygiene_%28IA_elementsofhealth00tilt%29.pdf",
+      "imageAttribution": "Tilt, Edward John, 1815-1893 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the following octopi has the scientific name Enteroctopus Dofleini?",
+      "options": [
+        "None of these",
+        "Giant Pacific Octopus",
+        "Common Octopus",
+        "Blue Ringed Octopus"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7004/6553841929_58a7439d9a_b.jpg",
+      "imageAttribution": "\"giant pacific octopus\" by BioDivLibrary is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which of the following octopuses could most easily kill a human?",
+      "options": [
+        "The Common Octopus",
+        "The Blue Ringed Octopus",
+        "The Giant Pacific Octopus",
+        "Seven Armed Octopus"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Blue_Ringed_Octopus.png",
+      "imageAttribution": "MurkySeb / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of the following should be avoided in the pet chinchillas diet?",
+      "options": [
+        "Fresh vegetables",
+        "Hay",
+        "Water",
+        "Raisin"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Illuminated_facade_of_a_restaurant_serving_traditional_food_with_fresh_vegetables_in_Chiyoda%2C_Tokyo.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of the following statements about echidnas, mammals native to Australia, is wrong?",
+      "options": [
+        "Echidnas are covered with spines.",
+        "Echidnas have snouts.",
+        "Echidnas lay eggs.",
+        "Echidnas are marsupials."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2795/4121244926_83b4f4371d_b.jpg",
+      "imageAttribution": "\"Aardwolf under blacklight\" by Dallas Krentzel is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following statements about snakes is not true?",
+      "options": [
+        "Snakes can strike upto half their length.",
+        "A fully grown king cobra can rear up so it looks a human in the eyes.",
+        "Not all venomous snakes are capable of killing a man.",
+        "Snakes will attack almost always they sense the presence of a human."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/The_poisonous_snakes_of_North_America_%28IA_poisonoussnakeso00stej%29.pdf",
+      "imageAttribution": "Stejneger, Leonhard, 1851-1943\nUnited States National Museum / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the following statements is not true about the reproduction of jaguars?",
+      "options": [
+        "Jaguars gestation period is 93 - 105 days.",
+        "Female jaguars reach maturity earlier than males.",
+        "Both males and females provide parenting of the cubs.",
+        "Jaguars mate throughout the whole year."
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following statements is true about Hummingbirds?",
+      "options": [
+        "Hummingbirds heart can beat as fast as 300 times per minute.",
+        "When Hummingbirds are flying they have the fastest metabolism of all animals, except for insects.",
+        "All of these",
+        "Hummingbirds often consume very large amounts of food and they are not able to lift off."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4069/4700774401_f166536687.jpg",
+      "imageAttribution": "\"Hummingbird\" by AnnCam is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following statements is true about ants eyes and eyesight?",
+      "options": [
+        "The eyesight of most ants ranges from poor to average, and a number of species that live underground are completely blind.",
+        "All of these",
+        "Ants have compound eyes which consist of multiple small lenses.",
+        "Ants have three simple eyes called ocelli on the top of their heads that detect light levels and polarization"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of the following statements is true about scorpions?",
+      "options": [
+        "They give birth to their young one by one.",
+        "They lay the eggs and they hatch almost immediately.",
+        "They lay eggs which hatch after 2 weeks.",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/A_badger_and_her_kit_stroll_through_the_prairie._Badgers_give_birth_to_one_to_five_young_at_a_time._%28f014a4b4-aaf4-48af-8922-43f85084460e%29.jpg",
+      "imageAttribution": "NPS Photo / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the following statements is true about snails?",
+      "options": [
+        "None of these",
+        "Snails do have tooth-like formations.",
+        "Snails do not have any teeth or tooth-like formations.",
+        "Snails have real teeth very similar to those of mammals."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Civilization_not_the_cause_of_tooth_decay_-_an_essay_%28IA_101205384.nlm.nih.gov%29.pdf",
+      "imageAttribution": "Patrick, John J. R., 1828-1895, author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of the following statements is true about the turtle-dove?",
+      "options": [
+        "They are not related to the pigeon.",
+        "They have never been domesticated.",
+        "They are flightless",
+        "They are viewed as a symbol of love."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Seal_with_goose_as_a_symbol_of_love.jpg",
+      "imageAttribution": "historia / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of the following statements is wrong?",
+      "options": [
+        "There are seven living species of sloths.",
+        "Two-toed sloths have only six cervical vertebrae instead of seven.",
+        "Sloths hairs grow away from their extremities instead of towards them.",
+        "Three-toed sloths have nine cervical vertebrae instead of seven."
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Atlas_of_zoogeography%3B_a_series_of_maps_illustrating_the_distribution_of_over_seven_hundred_families%2C_genera%2C_and_species_of_existing_animals_%281911%29_%2820351201781%29.jpg",
+      "imageAttribution": "Internet Archive Book Images / Wikimedia Commons (No restrictions)"
+    },
+    {
+      "question": "Which of the following words is NOT related to the octopus?",
+      "options": [
+        "Chemoreceptors",
+        "Chromatophores",
+        "Ambush",
+        "Tentacles"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1185/1231990047_dfd9bb1a43_b.jpg",
+      "imageAttribution": "\"octopus tentacle\" by tamburix is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the senses of zebras is generally underdeveloped and the animal cannot rely very much on it?",
+      "options": [
+        "Smell",
+        "None of these",
+        "Hearing",
+        "Eyesight"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Piazza_Cavour%2C_urban_square_in_None%2C_Italy.jpg",
+      "imageAttribution": "K.Weise / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which of these American zoos does NOT house Komodo Dragons?",
+      "options": [
+        "Honolulu Zoo",
+        "Disneys Animal Kingdom",
+        "Memphis Zoo",
+        "Bronx Zoo"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lophotibis_cristata_-Bronx_Zoo-8.jpg",
+      "imageAttribution": "\"Lophotibis cristata -Bronx Zoo-8\" by Eric Savage is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these Asian tortoise species is a very popular pet in many countries around the world?",
+      "options": [
+        "Cuora",
+        "Russian Tortoise",
+        "Keeled Box Turtle",
+        "Rafetus"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Testudo_horsfieldii%3B_Baikonur_001.jpg",
+      "imageAttribution": "Yuriy75 / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which of these European countries is not home to any wild native reindeer?",
+      "options": [
+        "Finland",
+        "Switzerland",
+        "Russia",
+        "Scotland"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4119/4882931163_838fc79992_b.jpg",
+      "imageAttribution": "\"Switzerland\" by Grzegorz Jereczek is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these Presidents had the most pets?",
+      "options": [
+        "Franklin Delano Roosevelt",
+        "Theodore Roosevelt",
+        "Bill Clinton",
+        "Woodrow Wilson"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7660/17066245621_b9926ae4cd_b.jpg",
+      "imageAttribution": "\"USS Theodore Roosevelt IDF Officers visit Aircraft Carrier in Mediterranean\" by U.S. Embassy Jerusalem is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

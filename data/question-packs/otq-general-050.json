@@ -1,0 +1,692 @@
+{
+  "id": "otq-general-050",
+  "title": "General Knowledge — Pack 50",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "What is true about all objects that emit heat?",
+      "options": [
+        "They are all composed of plasmas.",
+        "They all emit infra-red waves.",
+        "They all emit ultraviolet rays.",
+        "They obey Snells Law"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Infra-red_spectra_of_helium_%28IA_infraredspectrao92121megg%29.pdf",
+      "imageAttribution": "Meggers, W.F.; Dieke, G.H. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is unusual about the curriculum of St. Helens School in Newbury, Ohio?",
+      "options": [
+        "Except for Advanced Placement  classes, all classes are taught in Latin.",
+        "Studying at least four foreign languages is mandatory.",
+        "Unicycling is a mandatory subject.",
+        "Although it is a Catholic school, Hebrew is a required subject."
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What island is often referred to as the Emerald Isle, the green color being its symbol?",
+      "options": [
+        "Sicily",
+        "Iceland",
+        "Jamaica",
+        "Ireland"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Ireland_%28MODIS%29.jpg",
+      "imageAttribution": "Jeff Schmaltz / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What kind of creature was the extinct Plesiosaur, which is usually said to be similar to the monster of Loch Ness?",
+      "options": [
+        "Dinosaur",
+        "Mesozoic reptile",
+        "Humanoid",
+        "Fish"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Pathologic_lesions_on_Mesozoic_reptiles_Wellcome_M0008860.jpg",
+      "imageAttribution": "\"File:Pathologic lesions on Mesozoic reptiles Wellcome M0008860.jpg\" is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0. (BY)"
+    },
+    {
+      "question": "What kind of object does the term black hole refer to in physics?",
+      "options": [
+        "A collapsed star",
+        "All of these",
+        "A space storm",
+        "A gap between time and space"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Illustration_of_a_Short_Gamma-Ray_Burst_Caused_by_a_Collapsing_Star_%28noirlab2121a%29.tiff",
+      "imageAttribution": "\"Illustration of a Short Gamma-Ray Burst Caused by a Collapsing Star (noirlab2121a)\" by International Gemini Observatory/NOIRLab/NSF/AURA/J. da Silva Image processing: M. Zamani (NSF's NOIRLab) is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "What kind of person is described by the expression green around the gills?",
+      "options": [
+        "Physically ill",
+        "New at fishing",
+        "Gardner novice",
+        "Jealous over someone"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5497/13924442839_435a5122ab.jpg",
+      "imageAttribution": "\"By @mayanengr 'Wood carving of Itzamná patron deity of medicine (among other duties) Mayan medicine: Holistic by its very nature, Mayan medicine is classified as a medico-religious healing tradition. It takes into account not only the physical ills of the\" by Pedro Fanega is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of phobia is defined as fear of high places?",
+      "options": [
+        "Tapephobia",
+        "Acrophobia",
+        "Xenophobia",
+        "Botophobia"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3204/2964612443_60d91f499f_b.jpg",
+      "imageAttribution": "\"Hold on! (Acrophobia)\" by zoutedrop is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of plant is the Angelica?",
+      "options": [
+        "Herb",
+        "Tree",
+        "Fern",
+        "Shrub"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1139/1224527043_e132d2f026_b.jpg",
+      "imageAttribution": "\"Herbs\" by Denis Defreyne is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of presents are considered to be taboo according to Russian superstition?",
+      "options": [
+        "Perfumes",
+        "Black objects",
+        "Sharp objects",
+        "Baby clothes"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/158/412909883_6325082745.jpg",
+      "imageAttribution": "\"Beware, assaults, no smoking and no sharp objects\" by dlisbona is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What long-running radio and television police drama was created by and starred Jack Webb?",
+      "options": [
+        "Dragnet",
+        "Desperate Housewives",
+        "Deadwood",
+        "Dynasty"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Dee_Pollock_in_Dragnet_%28The_Big_War%29.jpg",
+      "imageAttribution": "NBC / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What magazine selects The Person of the Year?",
+      "options": [
+        "Newsweek",
+        "Sports Illustrated",
+        "Time",
+        "Rolling Stones"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/380/18634815839_dd09ca1c8f_b.jpg",
+      "imageAttribution": "\"Time shift\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What make of pistol did actor and Southern sympathizer John Wilkes Booth use to kill President Lincoln?",
+      "options": [
+        "Derringer",
+        "Smith and Wesson",
+        "Winchester",
+        "Colt"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7230/7311809012_64f3cc39f1_b.jpg",
+      "imageAttribution": "\"John Wilkes Booth derringer used to kill Abraham Lincoln 02 - Fords Theatre - 2012-05-20\" by Tim Evanson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What medical term defines the fear of eating?",
+      "options": [
+        "Phagophobia",
+        "Mastophobia",
+        "Foodophobia",
+        "Emetophobia"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What medical term means fear of women?",
+      "options": [
+        "Dendrophobia",
+        "Bibliophobia",
+        "Anthrophobia",
+        "Gynophobia"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What medical term refers to the fear of death or dying?",
+      "options": [
+        "Dinophobia",
+        "Triskadekaphobia",
+        "Thanatophobia",
+        "Brontophobia"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5224/5681120845_d18049bca8_b.jpg",
+      "imageAttribution": "\"Thanatophobia\" by Jade&hearts; is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What medical term refers to the fear of horses?",
+      "options": [
+        "Heliophobia",
+        "Iatrophobia",
+        "Equinophobia",
+        "Dendrophobia"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What model of robot does Arnold Schwarzenegger play in the Terminator series?",
+      "options": [
+        "T-100",
+        "T-101",
+        "T-1000",
+        "T-1001"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2883/11917661946_261d31c916_b.jpg",
+      "imageAttribution": "\"Minolta SR-T 101 & Sony NEX-6\" by Dirk Ahrens is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What month has the garnet for its birthstone and the snowdrop for its birth flower?",
+      "options": [
+        "April",
+        "January",
+        "March",
+        "February"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Elzenproppen_%28kegels_zonder_zaad%29._15-01-2021._%28actm.%29_01.jpg",
+      "imageAttribution": "Agnes Monkelbaan / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What month has the pearl for its birthstone and the rose for its birth flower?",
+      "options": [
+        "May",
+        "July",
+        "March",
+        "June"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1765/27955272657_8e9d4dff3a_b.jpg",
+      "imageAttribution": "\"Powder Pack Catwa June 2018 Edition\" by Izzie Button (Izzie's) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What movie directed by Stanley Kubrick was nominated for seven Academy Awards?",
+      "options": [
+        "Fear and Desire",
+        "2001: A Space Odyssey",
+        "Barry Lyndon",
+        "Spartacus"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6003/5955614455_4f884907a7_b.jpg",
+      "imageAttribution": "\"358/365 : Barry Lyndon is back*\" by Cedrennes is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What movie featured the humanoid robot, named Gort?",
+      "options": [
+        "The Day the Earth Stood Still",
+        "Star Wars Franchise",
+        "Short Circuit",
+        "Batteries Not Included"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1714/24462631350_8359f97a8b_b.jpg",
+      "imageAttribution": "\"the day the earth stood still\" by narghee-la is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What movie popularied the phrase Make My Day?",
+      "options": [
+        "Die Hard",
+        "Midnight Run",
+        "Total Recall",
+        "Sudden Impact"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/50981278873_ffa49c94c2_b.jpg",
+      "imageAttribution": "\"Sudden Impact\" by 35mmMan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What movie soundtrack features Seals Grammy Award-winning song Kiss from a Rose?",
+      "options": [
+        "GoldenEye",
+        "French Kiss",
+        "Batman Forever",
+        "Braveheart"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4067/4593387410_2ecd76125e_b.jpg",
+      "imageAttribution": "\"Roys, Hoveton - Childrens Ride - Batmobile from Batman Forever\" by ell brown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What movie stars George Peppard as a WWI ace pilot?",
+      "options": [
+        "The Blue Max",
+        "The Blue Baron",
+        "The Red Baron",
+        "The Black Knight"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Blue_Max.jpg",
+      "imageAttribution": "\"Blue Max\" by cool valley from gladstone, mo., usa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What musical instrument made jazz performer Lionel Hampton famous?",
+      "options": [
+        "Trombone",
+        "Drums",
+        "Clarinet",
+        "Vibes"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Vibraphone_bar.jpg",
+      "imageAttribution": "Why? I Ask / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What musician is often referred to as The Man in Black?",
+      "options": [
+        "Seal",
+        "Will Smith",
+        "Johnny Cash",
+        "Prince"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7299/9051552933_0d11bdee2b_b.jpg",
+      "imageAttribution": "\"Johnny Cash\" by dancingtarot is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What name was given to the monster created in Mary Shelleys classic novel subtitled The Modern Prometheus?",
+      "options": [
+        "The monster didnt have a name.",
+        "Frankenstein",
+        "Dr. Jekyll",
+        "Victor"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What navy rank corresponds to the rank of land army General in the US military?",
+      "options": [
+        "Marshal",
+        "Commodore",
+        "Admiral",
+        "Commander"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Admiral_%281847_steamboat%29_by_Heyl.jpg",
+      "imageAttribution": "Erik Heyl / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What novel by Russian writer Leo Tolstoy opens with this often quoted line: Happy families are all alike; every unhappy family is unhappy in its own way.?",
+      "options": [
+        "War and Peace",
+        "Doctor Zhivago",
+        "Crime and Punishment",
+        "Anna Karenina"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Anna_Karenina_1935.jpg",
+      "imageAttribution": "MGM / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What number does the Roman Numeral L represent?",
+      "options": [
+        "5",
+        "5000",
+        "50",
+        "500"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What organization was started by Carrie Chapman Catt?",
+      "options": [
+        "League of Women Voters",
+        "National Universal Suffrage League",
+        "Democratic National Committee",
+        "The Right to Life Party"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4124/5107821437_fc894c49f4_b.jpg",
+      "imageAttribution": "\"League of Women Voters\" by NatalieMaynor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What other name is commonly used to refer to sweet and sour sauce in China?",
+      "options": [
+        "The red delight",
+        "The peoples sauce",
+        "The two opposites in one",
+        "Woman and man sauce"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7396/8758580404_10c9f2c0e2_b.jpg",
+      "imageAttribution": "\"Carbonara @ malpasso - WP_20130520_001\" by Nicola since 1972 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What part of the Earths water is fresh water?",
+      "options": [
+        "between 13% and 20%",
+        "between 5% and 11%",
+        "between 20% and 22.4%",
+        "less than 5%"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Earth%27s_City_Lights_by_DMSP%2C_1994-1995_%28large%29.jpg",
+      "imageAttribution": "Data: Marc Imhoff/NASA GSFC, Christopher Elvidge/NOAA NGDC; Image: Craig Mayhew and Robert Simmon/NASA GSFC / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What people worshipped the sun god and god of war Huitzilopochtli?",
+      "options": [
+        "The Aztecs",
+        "The Chinese",
+        "The Celts",
+        "The Cheyenne"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4043/4419055059_60d4cc6dab_b.jpg",
+      "imageAttribution": "\"aztec sun stone\" by Xuan Che is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What percentage of women do not wear the correct bra size?",
+      "options": [
+        "50-75%",
+        "20-40%",
+        "30-40%",
+        "10-15%"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/245/446603864_e70f372969_b.jpg",
+      "imageAttribution": "\"Wall Fragment with Cupids and Psyche making Perfume Roman 50-75 CE Fresco (2)\" by mharrsch is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What phenomenon, observed near the North Pole, is caused by the interaction between solar winds and the Earths magnetic field?",
+      "options": [
+        "Earthquakes",
+        "Northern lights",
+        "Solar eclipse",
+        "Tides"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/039_Northern_lights_over_M%C3%BDvatn_%28Iceland%29_Photo_by_Giles_Laurent.jpg",
+      "imageAttribution": "Giles Laurent / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What phobia is characterized by fear of pins?",
+      "options": [
+        "Entomophobia",
+        "Ephebiphobia",
+        "Enetophobia",
+        "Emetophobia"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Seringue_tenue_en_main_dans_un_centre_de_sant%C3%A9_au_B%C3%A9nin.jpg",
+      "imageAttribution": "Adoscam / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What phobia is defined as fear of darkness?",
+      "options": [
+        "Acousticophobia",
+        "Agliophobia",
+        "Agraphobia",
+        "Achluophobia"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/LED_nightlight_with_switch.JPG",
+      "imageAttribution": "Tetris L / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What phobia is defined as fear of thunder?",
+      "options": [
+        "Coimetrophobia",
+        "Chronomentrophobia",
+        "Ceraunophobia",
+        "Claustrophobia"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Lightning_over_Oradea_Romania_3.jpg",
+      "imageAttribution": "Mircea Madau / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What phobia is described as fear of marriage?",
+      "options": [
+        "Gynophobia",
+        "Gephysrophobia",
+        "Gamophobia",
+        "Gerascophobia"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What phobia is referred as fear of houses?",
+      "options": [
+        "Dishabiliophobia",
+        "Dysmorphophobia",
+        "Domatophobia",
+        "Doraphobia"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What phobia means fear of making decisions?",
+      "options": [
+        "Deipnophobia",
+        "Defecaloesiophobia",
+        "Dementophobia",
+        "Decidophobia"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What physical property of the diamond do carats measure?",
+      "options": [
+        "Purity",
+        "Mass",
+        "Cut",
+        "Color"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6019/6240532198_54e1dd7de9_b.jpg",
+      "imageAttribution": "\"Out of the Mass\" by Ktoine is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What planet has brown clouds floating over its surface?",
+      "options": [
+        "Jupiter",
+        "Neptune",
+        "Uranus",
+        "Saturn"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48514573121_ea8c4ddd13_b.jpg",
+      "imageAttribution": "\"New Hubble Space Telescope view of Jupiter\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What poet noted for his realistic depictions of rural life received four Pulitzer Prizes?",
+      "options": [
+        "Robert Kelly",
+        "Robert Frost",
+        "Robert Browning",
+        "Robert L. Hass"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3416/3435861174_8f5315ed90_b.jpg",
+      "imageAttribution": "\"Robert Frost, 'The Road Not Taken', 1874 - 1963\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What popular gun was invented by General John  T. Thompson?",
+      "options": [
+        "the JT assault rifle",
+        "johnny gun",
+        "sten gun",
+        "tommy gun"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/22/92412975_dbc959635f_b.jpg",
+      "imageAttribution": "\"General John J. Pershing\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What popular nursery rhyme was written by author and editor Sarah Josepha Hale, who campaigned for making Thanksgiving a national holiday in the US?",
+      "options": [
+        "Peter Peter Pumpkin Eater",
+        "Baa Baa Black Sheep",
+        "Twinkle, Twinkle, Little Star",
+        "Mary Had a Little Lamb"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/105/278486192_67049e2146.jpg",
+      "imageAttribution": "\"mary had a little lamb\" by 'Playingwithbrushes' is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What professional team did hockey great Wayne Gretzky start his career with?",
+      "options": [
+        "Los Angeles Kings",
+        "Edmonton Oilers",
+        "St Louis Blues",
+        "New York Rangers"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Edmonton_Oilers_Goalie_%284%29_KHABIBULIN_%283994666853%29.jpg",
+      "imageAttribution": "\"Edmonton Oilers Goalie (4) KHABIBULIN (3994666853)\" by Kaz Andrew from Edmonton,Alberta, Canada is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What prolific 19th century novelist wrote The Leatherstocking Tales, a series of novels featuring frontiersman Natty Bumppo?",
+      "options": [
+        "James Flint",
+        "James Fenimore Cooper",
+        "James Clavell",
+        "James Ellroy"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/James_Fenimore_Cooper_Statue.jpg",
+      "imageAttribution": "\"James Fenimore Cooper Statue\" by R. A. Nonenmacher is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What rock musicians real name is Gordon Matthew Thomas Sumner?",
+      "options": [
+        "Bonos",
+        "Stings",
+        "Kid Rocks",
+        "Dave Matthews"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3696/9448002479_3a8643eddb_b.jpg",
+      "imageAttribution": "\"Stinging creeps!\" by enneafive is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

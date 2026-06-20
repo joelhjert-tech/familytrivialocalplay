@@ -1,0 +1,696 @@
+{
+  "id": "scifi-warhammer-40k",
+  "title": "Warhammer 40,000",
+  "description": "50 questions on the grim darkness of the far future — Space Marines, Chaos Gods, Xenos factions and the eternal war for the Imperium of Man. Images: CC-licensed photos via Wikimedia Commons/Openverse where available.",
+  "category": "Movies & TV",
+  "subcategory": "Sci-Fi Franchises",
+  "theme": "Warhammer 40,000",
+  "questions": [
+    {
+      "question": "Who is the immortal ruler of the Imperium of Man?",
+      "options": [
+        "Roboute Guilliman",
+        "The Emperor of Mankind",
+        "Abaddon the Despoiler",
+        "Leman Russ"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/The_Qianlong_Emperor_in_Ceremonial_Armour_on_Horseback.jpg",
+      "imageAttribution": "Giuseppe Castiglione / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which Primarch led the Horus Heresy against the Emperor?",
+      "options": [
+        "Dorn",
+        "Sanguinius",
+        "Horus",
+        "Magnus the Red"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Horus_standing.svg",
+      "imageAttribution": "Jeff Dahl / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the standard ranged weapon carried by Space Marines?",
+      "options": [
+        "Lasgun",
+        "Plasma Pistol",
+        "Bolter",
+        "Shuriken Catapult"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Usain_Bolt_Olympics_Celebration.jpg",
+      "imageAttribution": "Richard Giles / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What is the home world of the Imperium of Man?",
+      "options": [
+        "Holy Terra",
+        "Macragge",
+        "Cadia",
+        "Baal"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Caverna_Terra_Ronca%2C_Parque_Estadual_Terra_Ronca%2C_S%C3%A3o_Domingos%2C_GO_2.jpg",
+      "imageAttribution": "Caio Ribeiro / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which alien race is a fungal hive-mind that consumes entire worlds?",
+      "options": [
+        "Necrons",
+        "Tau",
+        "Orks",
+        "Tyranids"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Operation_Sci-Fi_Con_2015.jpg",
+      "imageAttribution": "Airman 1st Class Timothy Kim / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of the warp-spawned realm of Chaos gods?",
+      "options": [
+        "The Eye of Terror",
+        "The Warp",
+        "The Maelstrom",
+        "The Webway"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8318/8021937958_680f66dff2_b.jpg",
+      "imageAttribution": "\"Warped Reality Blastoff\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which faction is known for waging 'WAAAGH!' campaigns?",
+      "options": [
+        "Tau Empire",
+        "Eldar",
+        "Tyranids",
+        "Orks"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4024/4307055483_f7d78fa3b4_b.jpg",
+      "imageAttribution": "\"Ork Mega Armor Mk2 #2\" by pasukaru76 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "question": "What is the name of the ancient, robotic, undying race that sleeps in tomb worlds?",
+      "options": [
+        "Orks",
+        "Necrons",
+        "Drukhari",
+        "Tau"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7169/6547574641_fe35da98b3_b.jpg",
+      "imageAttribution": "\"Imho-Tex, the necron ranger\" by 8one6 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which order protects the Imperium from psychic and alien threats through investigation?",
+      "options": [
+        "The Inquisition",
+        "The Ecclesiarchy",
+        "The Adeptus Mechanicus",
+        "The Administratum"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4662/25639193687_0c919ab8b2_b.jpg",
+      "imageAttribution": "\"Inquisitive\" by mikecogh is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is the name of the Chaos God associated with plague and decay?",
+      "options": [
+        "Nurgle",
+        "Tzeentch",
+        "Slaanesh",
+        "Khorne"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4141/4815714676_8019b9786a.jpg",
+      "imageAttribution": "\"Wood Elves Vs Nurgle\" by RedCraig is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which Chaos God represents rage and bloodshed?",
+      "options": [
+        "Khorne",
+        "Nurgle",
+        "Slaanesh",
+        "Tzeentch"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7277/26767578721_cefdbcf3c8_b.jpg",
+      "imageAttribution": "\"Khorne's Eternal Hunt (5)\" by KrautScientist is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the elite heavy infantry transport tank used by Space Marines?",
+      "options": [
+        "Land Raider",
+        "Predator",
+        "Razorback",
+        "Rhino"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7091/7164918940_f8204cb649_b.jpg",
+      "imageAttribution": "\"Red scorpions Land Raider Crusader\" by Relaxdesign Minis is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which faction uses advanced railguns and drone technology in battle?",
+      "options": [
+        "Tau Empire",
+        "Imperial Guard",
+        "Eldar",
+        "Necrons"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2158/2033326104_53c3d501b6_b.jpg",
+      "imageAttribution": "\"Deployment for a tomb king vs Tau empire battle\" by jon_a_ross is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the common name for the Astra Militarum?",
+      "options": [
+        "Imperial Guard",
+        "Adeptus Custodes",
+        "Space Marines",
+        "Sisters of Battle"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4013/4534695180_664724dfd7_b.jpg",
+      "imageAttribution": "\"Imperial Guard Veteran Sergeant\" by Jay Adan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which Eldar faction lives aboard massive space-faring vessels called craftworlds?",
+      "options": [
+        "Drukhari",
+        "Craftworld Eldar",
+        "Harlequins",
+        "Exodites"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4499/23818616758_faac12f9f8_b.jpg",
+      "imageAttribution": "\"Bellatheral, Farseer of the Angvai\" by Ynneadwraith is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of the dark, sadistic Eldar faction that dwells in Commorragh?",
+      "options": [
+        "Ynnari",
+        "Craftworld Eldar",
+        "Exodites",
+        "Drukhari"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://cdn.thingiverse.com/renders/45/f0/93/8f/30/f734975e1e91f7cb71b18581cfeae291_display_large.jpg",
+      "imageAttribution": "\"Dark Space Elf Tearer\" by Seb is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "question": "Which towering walker war machines are piloted by the Adeptus Mechanicus and Imperial Guard?",
+      "options": [
+        "Wraithlords",
+        "Titans",
+        "Knights",
+        "Dreadnoughts"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/50350620677_92b2cc9fd1_b.jpg",
+      "imageAttribution": "\"Titan - Map Projected - July 25 2015\" by Kevin M. Gill is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the iconic close-combat weapon of a Space Marine Chaplain?",
+      "options": [
+        "Power Sword",
+        "Crozius Arcanum",
+        "Thunder Hammer",
+        "Chainsword"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which Primarch is the Chapter Master and namesake-inspiration of the Ultramarines' founder?",
+      "options": [
+        "Vulkan",
+        "Corvus Corax",
+        "Roboute Guilliman",
+        "Leman Russ"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of the fortress world that guards the Cadian Gate against Chaos incursions?",
+      "options": [
+        "Macragge",
+        "Terra",
+        "Cadia",
+        "Baal"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3836/15225476652_a0615ed2fc_b.jpg",
+      "imageAttribution": "\"Cadia Purpurea Tree. Spaendoncea tamarindifolia. Choix des plus belles Find fleurs -et des plus beaux fruits par P.J. Redouté. (1833)\" by Swallowtail Garden Seeds is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "question": "Which Space Marine Chapter is famous for its wolf-themed iconography and Viking culture?",
+      "options": [
+        "Dark Angels",
+        "Imperial Fists",
+        "Space Wolves",
+        "Blood Angels"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/880/39661217300_6dbc4f84d0_b.jpg",
+      "imageAttribution": "\"Space Wolves Hellblaster\" by VirtualWolf is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which Space Marine Chapter struggles with a thirst for blood inherited from its Primarch?",
+      "options": [
+        "Space Wolves",
+        "Blood Angels",
+        "Raven Guard",
+        "Salamanders"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6/9813789_36f7e99ee1_b.jpg",
+      "imageAttribution": "\"Big Blood Angel\" by Peter Kaminski is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What rank denotes the leader of a Space Marine Chapter?",
+      "options": [
+        "Lord Commander",
+        "Inquisitor Lord",
+        "Chapter Master",
+        "Primarch"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3547/3526242733_5b7ec44b21_b.jpg",
+      "imageAttribution": "\"Chapter Master Gabriel\" by luchagnome is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of the Necron god-like entities that rule from tomb worlds?",
+      "options": [
+        "Phaerakhs",
+        "Necron Overlords",
+        "Cryptek Lords",
+        "C'tan Shards"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which faction's army is composed largely of Genestealer-infected human hybrids?",
+      "options": [
+        "Drukhari",
+        "Chaos Cultists",
+        "Tyranids",
+        "Genestealer Cults"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the term for a Space Marine entombed in a life-sustaining war machine after near-fatal injury?",
+      "options": [
+        "Terminator",
+        "Land Raider crew",
+        "Dreadnought",
+        "Servitor"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/HMS_Dreadnought_1906_H61017.jpg",
+      "imageAttribution": "Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which faction worships the Machine God and maintains the Imperium's technology?",
+      "options": [
+        "Ecclesiarchy",
+        "Officio Assassinorum",
+        "Adeptus Mechanicus",
+        "Administratum"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Operation_Sci-Fi_Con_2015.jpg",
+      "imageAttribution": "Airman 1st Class Timothy Kim / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the all-female army of warriors devoted to the Emperor as a religious order?",
+      "options": [
+        "Adeptus Custodes",
+        "Scholastica Psykana",
+        "Officio Assassinorum",
+        "Adepta Sororitas"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/WW_Chicago_2014_Contest_-_Adepta_Sororitas_%2814882102977%29.jpg",
+      "imageAttribution": "GabboT / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Which Chaos Lord leads the Black Legion and seeks to destroy the Imperium?",
+      "options": [
+        "Fabius Bile",
+        "Lucius the Eternal",
+        "Abaddon the Despoiler",
+        "Typhus"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Operation_Sci-Fi_Con_2015.jpg",
+      "imageAttribution": "Airman 1st Class Timothy Kim / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name for the elite bodyguards who protect the Emperor on Terra?",
+      "options": [
+        "Sisters of Silence",
+        "Adeptus Custodes",
+        "Officio Assassinorum",
+        "Grey Knights"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/53017270138_757faa4be6.jpg",
+      "imageAttribution": "\"Adeptus Custodes\" by Barbarbrick is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "question": "Which Chapter of Space Marines are known for their green armor and expertise as artisans and warriors?",
+      "options": [
+        "Imperial Fists",
+        "Iron Hands",
+        "White Scars",
+        "Salamanders"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2906/13432757184_43914558d8_b.jpg",
+      "imageAttribution": "\"Photo of the Week - Cheat Mountain Salamander (WV)\" by U. S. Fish and Wildlife Service - Northeast Region is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+    },
+    {
+      "question": "What galaxy-spanning empire does the player typically command in Warhammer 40,000?",
+      "options": [
+        "Aeldari Empire",
+        "Tau Empire",
+        "Imperium of Man",
+        "Necron Dynasty"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Coat_of_arms_Imperium_of_Man.png",
+      "imageAttribution": "\"Coat of arms Imperium of Man\" by Games Workshop is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+    },
+    {
+      "question": "What is the standard sidearm pistol version of the bolter called?",
+      "options": [
+        "Bolt Pistol",
+        "Las-pistol",
+        "Plasma Pistol",
+        "Needle Pistol"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Cash%27s_captive_bolt_pistol.jpg",
+      "imageAttribution": "\"Cash's captive bolt pistol\" by user:geni is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+    },
+    {
+      "question": "Which alien race communicates telepathically through a network called the Hive Mind?",
+      "options": [
+        "Orks",
+        "Tyranids",
+        "Tau",
+        "Necrons"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Operation_Sci-Fi_Con_2015.jpg",
+      "imageAttribution": "Airman 1st Class Timothy Kim / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of the Eldar's wraith-construct vehicles built from spirit stones?",
+      "options": [
+        "Vypers",
+        "Falcon Grav-tanks",
+        "Wraithlords",
+        "Wave Serpents"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2330/2139972229_8e6d432df1_b.jpg",
+      "imageAttribution": "\"Wraithlord in the Living Room\" by Eric F Savage is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which fortified structure is commonly used as a Space Marine Chapter's home base?",
+      "options": [
+        "Hive City",
+        "Fortress-Monastery",
+        "Forge World",
+        "Craftworld"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/The_face_walls_of_fortress_-monastery.jpg",
+      "imageAttribution": "\"The face walls of fortress -monastery\" by Vitold muratov is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+    },
+    {
+      "question": "What is the term for a world dedicated entirely to manufacturing weapons and vehicles for the Imperium?",
+      "options": [
+        "Agri-World",
+        "Hive World",
+        "Forge World",
+        "Death World"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Simon_Egan-Forge_World_Open_Day-2012.jpg",
+      "imageAttribution": "\"Simon Egan-Forge World Open Day-2012\" by Michael.j.lacey is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+    },
+    {
+      "question": "Which Primarch of the Thousand Sons turned to Chaos and worships Tzeentch?",
+      "options": [
+        "Mortarion",
+        "Magnus the Red",
+        "Fulgrim",
+        "Perturabo"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20
+    },
+    {
+      "question": "What heavy walker, smaller than a Titan but larger than a Dreadnought, is piloted by noble houses?",
+      "options": [
+        "Stormraven",
+        "Imperial Knight",
+        "Baneblade",
+        "Land Raider"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Cap_of_an_Imperial_Knight.svg",
+      "imageAttribution": "\"Cap of an Imperial Knight\" by MostEpic is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+    },
+    {
+      "question": "Which massive Imperial super-heavy tank is famous for its size and firepower?",
+      "options": [
+        "Leman Russ",
+        "Baneblade",
+        "Basilisk",
+        "Chimera"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3440/3366423449_189d9b051b_b.jpg",
+      "imageAttribution": "\"Ork Conversion of Baneblade\" by Digital_Rampage is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of the eternal war fought between Chaos forces and the Imperium around a massive warp rift?",
+      "options": [
+        "The Halo Stars",
+        "The Cicatrix Maledictum",
+        "The Eye of Terror",
+        "The Maelstrom"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2604/4051435866_e68e68c8a2_b.jpg",
+      "imageAttribution": "\"Eye of terror\" by quinn.anya is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which faction's warriors wear distinctive red color schemes and value speed in their war bikes?",
+      "options": [
+        "White Scars",
+        "Raven Guard",
+        "Blood Angels",
+        "Ultramarines"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5457/7096672185_09ef8d6f80_b.jpg",
+      "imageAttribution": "\"White Scar cave\" by Verity Cridland is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the rank of the supreme military commander appointed to lead an Imperial Crusade?",
+      "options": [
+        "Lord Commander",
+        "Inquisitor Lord",
+        "High Lord of Terra",
+        "Chapter Master"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1647/24269574620_11e090025a_b.jpg",
+      "imageAttribution": "\"Lord Commander Trump Decapitates the Establishment Republicans\" by DonkeyHotey is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which weapon fires a beam of intense heat capable of melting through armor?",
+      "options": [
+        "Flamer",
+        "Lascannon",
+        "Bolter",
+        "Autocannon"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8028/7613873210_806e79cfa8_b.jpg",
+      "imageAttribution": "\"Imperial Guard heavy weapons team with lascannon\" by VirtualWolf is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What massive galactic governing body administers the Imperium's bureaucracy from Terra?",
+      "options": [
+        "The Administratum",
+        "The Senatorum Imperialis",
+        "The Ecclesiarchy",
+        "The Inquisition"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which faction of Aeldari wear masks and perform theatrical, deadly combat as living art?",
+      "options": [
+        "Harlequins",
+        "Ynnari",
+        "Drukhari",
+        "Exodites"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2473/5748166880_d9160f68a4_b.jpg",
+      "imageAttribution": "\"Harlequin ladybird - Harmonia axyridis\" by Danny Chapman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of the long-running miniature wargame published by Games Workshop?",
+      "options": [
+        "Necromunda",
+        "Blood Bowl",
+        "Warhammer Fantasy",
+        "Warhammer 40,000"
+      ],
+      "correctIndex": 3,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7038/6980930386_f187ef3451_b.jpg",
+      "imageAttribution": "\"Space Marine of the Salamanders chapter - Warhammer 40,000\" by 5of7 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which Primarch leads the Death Guard and was cursed with an incurable plague?",
+      "options": [
+        "Magnus the Red",
+        "Mortarion",
+        "Konrad Curze",
+        "Angron"
+      ],
+      "correctIndex": 1,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20
+    },
+    {
+      "question": "What term describes ordinary humans recruited as foot soldiers of the Imperial military?",
+      "options": [
+        "Stormtroopers of the Officio",
+        "Space Marines",
+        "Imperial Guardsmen",
+        "Custodians"
+      ],
+      "correctIndex": 2,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8017/7613873738_c9b36cdb5e_b.jpg",
+      "imageAttribution": "\"Imperial Guardsmen with lasguns and voxcaster\" by VirtualWolf is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which alien empire promotes a philosophy called 'the Greater Good'?",
+      "options": [
+        "Tau Empire",
+        "Orks",
+        "Necrons",
+        "Imperium of Man"
+      ],
+      "correctIndex": 0,
+      "category": "Sci-Fi: Warhammer 40,000",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2158/2033326104_53c3d501b6_b.jpg",
+      "imageAttribution": "\"Deployment for a tomb king vs Tau empire battle\" by jon_a_ross is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,666 @@
+{
+  "id": "otq-history-002",
+  "title": "History — Pack 2",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "History",
+  "questions": [
+    {
+      "question": "During his lifetime Montesquieu (1689 -1755) was an outright critic of the French Absolutism. He put this forward in books like Lettres Persanes (Persian Letters - 1721). He also developed his own view on an ideal political system which he described in his Lesprit des Lois (on the Spirit of Laws -1748). What political system was he envisioning?",
+      "options": [
+        "Autocracy",
+        "Constitutional Monarchy",
+        "Liberalism",
+        "Democracy"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Form_of_government_constitutional_monarchy.png",
+      "imageAttribution": "\"Form of government constitutional monarchy\" by The_Tom is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following events happened on March,1692?",
+      "options": [
+        "An earthquake in Mexico killed over 10,000",
+        "The Salem witch trials began in New England",
+        "General Braddock was killed by the French",
+        "The Indians sold Manhattan Island to the Dutch"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2689/4404530078_1a2a99f9f1_b.jpg",
+      "imageAttribution": "\"The Scarlet Letter. A Romance [Title page]\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Great Northern War was the war fought between a coalition of Russia, Denmark-Norway and Saxony-Poland one side and Sweden on the other side. The coalition attacked Sweden in what year?",
+      "options": [
+        "1942",
+        "1700",
+        "1917",
+        "1864"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "What caused the Queen of the Sea train disaster which killed 1700 passengers?",
+      "options": [
+        "Two trains collided on the Tokaido Main Line in Yokohama, Japan.",
+        "After the 2004 Earthquake and subsequent Tsunami this train was washed away from a Srilankan coastal track.",
+        "The brakes on an overfilled troop train returning from the front in 1917could not take the weight of the many wagons.",
+        "A cyclone hit the train in Bihar, India, while it was crossing a bridge. It derailed and plunged into the river below."
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3343/3487798004_29386563f3.jpg",
+      "imageAttribution": "\"James Hepburn, 4th Earl of Bothwell, third husband of Mary, Queen of Scots\" by lisby1 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Who was Empress of Russia from 1741 to 1762?",
+      "options": [
+        "Alexandra",
+        "Sophia",
+        "Elizabeth",
+        "Anne"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1243/1096429080_9a53db4c07_b.jpg",
+      "imageAttribution": "\"Elizabeth Taylor\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What did Benjamin Franklin do in 1752?",
+      "options": [
+        "Fell and broke his hip",
+        "Invented exercise / dance",
+        "Stopped publishing Poor Richards Almanac",
+        "Proved lightning is electricity"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2946/15230309360_edd5f31295_b.jpg",
+      "imageAttribution": "\"Don't Try This...\" by Wes Iversen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 1755 disaster was widely believed to be Gods wrath. After this disaster, the Inquisition came down even harder on the non-believers. In Spain and Portugal non-Catholics were forced to baptize, in England and Sweden official days of fasting were proclaimed. Voltaire mentioned this disaster in his Novel Candide.",
+      "options": [
+        "The Lisbon Earthquake",
+        "The Black Plague",
+        "The fall of Constantinople",
+        "Famine due to poor harvests"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1363/826694533_e5dc52c82e_b.jpg",
+      "imageAttribution": "\"Repair from the Lisbon earthquake\" by Lietmotiv is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "England declared war on France on 15 May 1756 starting the Seven Years War which was also known as the French and Indian War in America.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "In what battle did the Highlanders have their last successful charge?",
+      "options": [
+        "Bonnie Prince Charlie at  Falkirk in 1745-46 campaign",
+        "Heights of Abraham in 1759",
+        "Marquis of Motnrose  Alastair MacColla at Kilsyth in 1644-45 campaign",
+        "Claverhouse at Killiecrankie in 1689"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Plan_of_the_Action_on_the_Heights_of_Abraham_near_Quebec._Septr._13th-_1759._W.B._-_btv1b101063290.jpg",
+      "imageAttribution": "Fletcher, Henry (17..-1803). Auteur présumé du texte\n\nGrande-Bretagne. Army. Regiment of Foot (35th (Sussex)). Éditeur scientifique / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Archaic French is still spoken in the area of this once French colony, lost to the British in 1763.",
+      "options": [
+        "Quebec",
+        "Senegal ( West Africa)",
+        "Haiti",
+        "Cambodia"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7483/16127653535_67330f47b4_b.jpg",
+      "imageAttribution": "\"Rules for forest skiing, Mont Sutton, Quebec, Canada\" by gruntzooki is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The spinning jenny is a multi-spool spinning wheel invented in 1764 in this country.",
+      "options": [
+        "France",
+        "England",
+        "Germany",
+        "The US"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7501/16085205752_7e9b8bfab7_b.jpg",
+      "imageAttribution": "\"London, England\" by rick ligthelm is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the year 1770, the worst ever famine in history struck this region, considered to be one of the most densely populated areas on Earth.",
+      "options": [
+        "Indonesia",
+        "Bengal",
+        "China",
+        "India"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg",
+      "imageAttribution": "Tisha Mukherjee / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "One of the events that led to the American Revolution was the Boston Tea Party. On 16 December 1773 a group of Boston residents (the group was called Sons of Liberty) destroyed the cargo of three British ships. Which one of these men didnt take part in the event?",
+      "options": [
+        "William Molineux",
+        "Samuel Adams",
+        "Samuel Graves",
+        "Leonard Pitt"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/495/31591462400_1163362728.jpg",
+      "imageAttribution": "\"Solomon and Margaret and Samuel grave marker1_opt\" by immrbill3 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which one happened to the U.S. in 1774?",
+      "options": [
+        "Noah Webster publishes his American dictionary",
+        "Rhode Island abolished slavery",
+        "The Boston Massacre",
+        "The Bill of Rights goes into effect"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Slavery_in_Rhode_Island_%28IA_slaveryinrhodeis00john%29.pdf",
+      "imageAttribution": "Johnston, W. D. [from old catalog] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What year did George Washington win his first victory against Hessian Soldiers at Trenton New Jersey?",
+      "options": [
+        "1775",
+        "1777",
+        "1778",
+        "1776"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "When did the Battle of Trenton take place?",
+      "options": [
+        "December 24, 1776",
+        "December 25, 1776",
+        "December 24, 1775",
+        "December 26, 1776"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8445/7770906370_1127197d50_b.jpg",
+      "imageAttribution": "\"Fort Moultrie -- Sullivan's Island (SC) 2012\" by Ron Cogswell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Why is July 4th, 1776 considered the birthday of the United States?",
+      "options": [
+        "because the signing of the Declaration of Independence began on that day",
+        "because on that day the British recognized US independence",
+        "because on that day all thirteen former colonies finally agreed to a constitution for their new government",
+        "because on that day the Americans had their first victory over the British at Boston"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "The commander of the Hessian Garrison during the Battle of Trenton was taken to Philadelphia where he was questioned by the Congress on January 7th, 1777.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Was there a second battle in the town of Trenton on January 17, 1777?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of the following is NOT true about the Battle of Saratoga in 1777?",
+      "options": [
+        "It was the first major victory for the Americans.",
+        "The American victory convinced the French to give the Americans substantial aid.",
+        "British General Burgoyne invading from Canada lost his entire army.",
+        "General George Washington was wounded while directing the American troops."
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "On September 27th, 1779 this politician was appointed by American Congress to start negotiating peace with the British.",
+      "options": [
+        "Ben Franklin",
+        "Thomas Jefferson",
+        "John Jay",
+        "John Adams"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Gilbert_Stuart%2C_John_Adams%2C_c._1800-1815%2C_NGA_42933.jpg",
+      "imageAttribution": "\"<div class='fn'> <i>John Adams </i></div>\" by Gilbert Stuart is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "What battle of 1781 resulted in a decisive victory of the American army against Great Britain and caused the British government to negotiate an end of the American Revolutionary War?",
+      "options": [
+        "Battle of Yorktown",
+        "Battle of Valley Forge",
+        "Battle of Bunker Hill",
+        "Battle of Saratoga"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Revolutionary_War_Army_Battle_Streamer_Yorktown_1781.png",
+      "imageAttribution": "\"Revolutionary War Army Battle Streamer Yorktown 1781\" by Paul.Nema is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "1783 Treaty of Paris was signed on this day.",
+      "options": [
+        "November 5",
+        "December 6",
+        "October 4",
+        "September 3"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4095/4954228868_cd16998065_b.jpg",
+      "imageAttribution": "\"NASA Satellite Captures Hurricane Earl on September 3, 2010\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to some theories, the parachute was invented in 1783 by Sebastien Lenormand in France. Two years later, Jean-Pierre Blanchard demonstrated it as a means of safely getting down on earth from this.",
+      "options": [
+        "Tree",
+        "Cliff",
+        "Building",
+        "Balloon"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3391/3422930676_36bbed5d38_b.jpg",
+      "imageAttribution": "\"Hot Air Balloon\" by Eric Lim Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The first hot air balloon was created in 1783.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "This technique for extracting gold was discovered by chemist Carl Wilhelm Scheele in 1783, and was later developed in 1887 by John Seward MacArthur.",
+      "options": [
+        "Gold cyanidation",
+        "Gold zincanization",
+        "Hydraulic mining",
+        "Gold panning"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8344/8246792551_3e5ede7c6c_b.jpg",
+      "imageAttribution": "\"morning in downtown Delamar\" by thure.johnson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What statement is true about the Treaty of Paris of 1783?",
+      "options": [
+        "It recognized US independence.",
+        "It granted territory to the US from the Atlantic Ocean to the Pacific Ocean.",
+        "All of these",
+        "It formed a permanent alliance between France and the US."
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8512/8347561066_71aeea2d3c.jpg",
+      "imageAttribution": "\"Meet Temilola Fatoyinbo-Agueh\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Australia was officially settled in 1788 as the penal colony of New South Wales. Over the course of the 19th century this many new self-governing Crown Colonies were established on the continent.",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "12"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "On June 21, 1788 the US Constitution became the law of the land when ratified by New Hampshire.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "In what year did the French Revolution begin?",
+      "options": [
+        "1789",
+        "1693",
+        "1724",
+        "1637"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "The French Revolution began in 1789 with the storming of this building and ended in 1799 after succeeding to overthrow the absolute monarchy in France.",
+      "options": [
+        "The Tuileries Palace",
+        "The Conciergerie",
+        "The Bastille prison",
+        "The Sorbonne"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49351770071_5e75c83aed_b.jpg",
+      "imageAttribution": "\"Remains of the Liberty Tower of the Bastille prison\" by -JvL- is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What happened on July 14,1789?",
+      "options": [
+        "Japan opened ports to international shipping",
+        "Argentina gained independence from Spanish rule",
+        "The American Revolution ended",
+        "A mob of French peasants stormed the Bastille and started the French Revolution"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/History_of_the_French_revolution_%28IA_historyoffrenchr0000sybe%29.pdf",
+      "imageAttribution": "Sybel, Heinrich von, 1817-1895 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which one happened to the U.S. in 1791?",
+      "options": [
+        "War started with Canada",
+        "Bill of Rights goes into effect",
+        "1st recorded UFO sighting by an American",
+        "Benedict Arnold found guilty of being a traitor"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/A_bill_entitled_the_%22Patients%27_Bill_of_Rights%22_%28IA_billentitledpati00unit_0%29.pdf",
+      "imageAttribution": "United States. Congress. Senate / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Gustav III of Sweden, a member of a House of Holstein-Gottorp, was assassinated at a midnight masquerade at the Royal Swedish Opera in Stockholm on March 16, 1792. This became the basis of Eugene Scribes libretto for the opera Un Ballo in Maschera (A Masked Ball). Who composed the opera?",
+      "options": [
+        "Gioachino Rossini",
+        "Giuseppe Verdi",
+        "Gaetano Donizetti",
+        "Giacomo Puccinis"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Maria_Carrara_Verdi%2C_Barberina_Strepponi%2C_Giuseppe_Verdi%2C_Giuditta_Ricordi%2C_Teresa_Stolz%2C_Umberto_Campanari%2C_Giulio_Ricordi%2C_Leopoldo_Metlicovitz_%281900%29_-_Archivio_storico_Ricordi_FOTO003107_-_Restoration.jpg",
+      "imageAttribution": "Adam Cuerden / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In 1793 Claude Chappe made the first system of communicating over long distances via flags. What word refers to such a system?",
+      "options": [
+        "Vexiollogy",
+        "Lagoforms",
+        "Vexiophone",
+        "Semaphore"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/HMCS_Protector_Gun_in_Semaphore%2C_South_Australia_%28DSCF4234%29.jpg",
+      "imageAttribution": "Yu Chu Chin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "To what period does the Terror refer to?",
+      "options": [
+        "The rule of the Legislative Assembly - 1791 - 1792",
+        "The rule of the National Constitutional Assembly - 1789 - 1791",
+        "The rule of the Directory - 1795 - 1799",
+        "The rule of the Legislative Assembly - 1793 - 1794"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Catalogue_of_books_in_the_Library_of_the_Legislative_Assembly_of_Canada_%28microform%29_%28IA_cihm_45659%29.pdf",
+      "imageAttribution": "Canada. Legislature. Legislative Assembly. Library / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which one happened to the U.S. in 1796?",
+      "options": [
+        "Nat Turner led slave rebellion in Virginia",
+        "Lewis and Clark begin westward survey",
+        "George Carlin was born",
+        "George Washington gives his farewell address"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Bush_farewell_address_2009-01-15.ogg",
+      "imageAttribution": "George W. Bush / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 1799, Napoleon began his campaign to conquer the Ottoman Empire, but was eventually defeated at this city.",
+      "options": [
+        "Alexandria",
+        "Acco",
+        "Bagdhad",
+        "Istanbul"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Acco_CRW_4332.jpg",
+      "imageAttribution": "No machine-readable author provided. Notafly assumed (based on copyright claims). / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "These wars were fought between 1803 and 1815, and included the famous battles of Austerlitz and Waterloo.",
+      "options": [
+        "French Revolutionary Wars",
+        "Napoleonic Wars",
+        "Huguenot Wars",
+        "Franco-Prussian War"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Napoleonic_Wars_%28revision%29.jpg",
+      "imageAttribution": "Ruedi33a / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In what year was Napoleon Bonaparte crowned emperor of France?",
+      "options": [
+        "1807",
+        "1804",
+        "1810",
+        "1801"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "On July 11, 1804, V.P. Aaron Burr fatally wounded this famous founding father in a duel.",
+      "options": [
+        "Alexander Hamilton",
+        "Thomas Jefferson",
+        "John Hancock",
+        "James Madison"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Alexander_Hamilton_Custom_House_Collector%27s_Room_ceiling_%2840511s%29.jpg",
+      "imageAttribution": "Rhododendrites / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 1807, Robert Fulton used a steam engine to power the first commercially successful one of these.",
+      "options": [
+        "Steam ship",
+        "Steam car",
+        "Steam locomotive",
+        "Steam factory"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3945/14941240804_9d2ba2ca6e_b.jpg",
+      "imageAttribution": "\"Lehigh Valley Railroad Steam(ship) 'Bethlehem', early 1900s\" by miningcamper is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Gustav IV Adolf of Sweden voluntarily abdicated in the winter of 1808 when Russia invaded Sweden and Denmark declared war. By early 1809 Sweden lost almost a third of the Swedish realm and a quarter of its population to the Russians. The territory which the Russians occupied is in this modern country.",
+      "options": [
+        "Finland",
+        "Latvia",
+        "Lithuania",
+        "Poland"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4384/35705270533_6f9c5b255b_b.jpg",
+      "imageAttribution": "\"Lumikki, Rovaniemi, Finland\" by pom'. is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In June 1812, Napoleon Bonaparte and his Grand Armee suddenly invaded Russia at Nemel. After victories at Smolensk and Borodino, Napoleon managed to conquer Moscow without a fight. It was the start of the end of his army. After Russian refusals to come to terms and a big fire in Moscow, Napoleon was forced to retreat. The retreat turned into a complete disaster when crossing the Berezina river in November 1812. At what place did this crossing take place?",
+      "options": [
+        "Borodino",
+        "Studjanka",
+        "Moscow",
+        "Smolensk"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Where was Napoleon finally defeated on June 18, 1815?",
+      "options": [
+        "Aspern-Essling",
+        "Waterloo",
+        "Niemen River",
+        "Moscow"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Bataille_Waterloo_1815_reconstitution_2011_cuirassier.jpg",
+      "imageAttribution": "Myrabella / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which of these events took place on June 18, 1815?",
+      "options": [
+        "The noble gas Neon was discovered",
+        "Russia claimed the territory of Alaska",
+        "Napoleon was beaten at Waterloo",
+        "Andrew Jackson and his troops defeated the British at New Orleans"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2923/14155022335_2c14f0e3d7_b.jpg",
+      "imageAttribution": "\"Belgium-6798 - Napoleon Beaten\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Sinepuxent, a town on the eastern shore of Maryland, was destroyed by a tornado in 1818, and never rebuilt.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "The U.S. acquired Spanish Florida on the 22th day of this month in 1819.",
+      "options": [
+        "June",
+        "October",
+        "February",
+        "April"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Breviarium_Grimani_-_February.jpg",
+      "imageAttribution": "Gerard Horenbout, Alexander &amp; Simon Bening / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The Erie Canal is a canal in New York State, United States, that runs from the Hudson River to Lake Erie, connecting the Great Lakes with the Atlantic Ocean.  The entire canal was opened in which year?",
+      "options": [
+        "1904",
+        "1800",
+        "1825",
+        "1862"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "The first photograph is considered to be an image produced by the French inventor Nicéphore Niépce, in what year?",
+      "options": [
+        "1865",
+        "1546",
+        "1837",
+        "1826"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "History",
+  "theme": "History"
+}

@@ -1,0 +1,660 @@
+{
+  "id": "otq-history-016",
+  "title": "History — Pack 16",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "History",
+  "questions": [
+    {
+      "question": "During World War I Germany built and used one of the biggest guns in military history, Big Bertha. It fired 2,100 lb (820 kg) shells at a range of 15 km (9.3 miles) and was used in the assault of Verdun. Big Bertha was named after this member of the designers family.",
+      "options": [
+        "His mother",
+        "His wife",
+        "His grandmother",
+        "His mother-in-law"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4003/4666911594_d277cc5ccc.jpg",
+      "imageAttribution": "\"A North West Mounted Police scout and his wife, both members of the Blackfoot Nation, Gleichen, Alta., ca. 1890 / Un éclaireur de la Police à cheval du Nord-Ouest, et sa femme, tous deux de la nation pied-noir, Gleichen, Alb., vers 1890\" by BiblioArchives / LibraryArchives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During World War II V-2 Rockets were never aimed at targets outside the UK.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "During World War II, Japan was one of the Axis powers.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "During World War II, apart from concentration and labor camps, there were extermination camps, also known as Death Camps. What was the number of the major death camps, built for the purposes of the Holocaust?",
+      "options": [
+        "7",
+        "10",
+        "8",
+        "5"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "During World War II, resistance was formed in every occupied country. What was the name of the resistance movement that the British were preparing, in case the country was occupied?",
+      "options": [
+        "Auxiliary Units",
+        "Complementary Units",
+        "Subsidiary Movement",
+        "Auxiliary Detachments"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Auxiliary_Units%2C_Operational_Base%2C_emergency_exit%2C_Wivelsfield.png",
+      "imageAttribution": "\"Auxiliary Units, Operational Base, emergency exit, Wivelsfield\" by Gaius Cornelius is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "During World War II, this politician was the powerful leader of the Soviet Union, the country which suffered a record death toll in the war.",
+      "options": [
+        "Joseph Stalin",
+        "Vyacheslav Molotov",
+        "Nikita Khruschev",
+        "Leonid Brezhnev"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Joseph_Stalin%2C_Franklin_D_Roosevelt_and_Winston_Churchill%2C_in_Teheran%2C_1943%2C_edit.jpg",
+      "imageAttribution": "Dennis Charles Oulds / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "During World War Two, General MacArthurs US forces, with help from Australian forces, methodically and skillfully drove the Japanese from the second largest island in the world. What is that island?",
+      "options": [
+        "New Guinea",
+        "Luzon",
+        "Sumatra",
+        "Australia"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Indonesia_Maluku-Western_New_Guinea_location_map.svg",
+      "imageAttribution": "\"Indonesia Maluku-Western New Guinea location map\" by NordNordWest is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/de/deed.en/. (BY-SA)"
+    },
+    {
+      "question": "During takoff on Columbias first mission, did the crew notice debree from the fuel tank flying past their window?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "During the 13th century Japan was invaded twice. The first battles caught samurais unprepared and almost wiped them out, but they improved their tactics and saved Japan by building a defensive stone wall and attacking at night. This was the country that tried to conquer Japan.",
+      "options": [
+        "China",
+        "Mongolian Empire",
+        "Russian Empire",
+        "England"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4051/35669211936_784906259b_b.jpg",
+      "imageAttribution": "\"Mongolian Empire Chingghis Khan Portrait\" by Gary Lee Todd, Ph.D. is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "During the Battle of Trenton, Americans managed to surprise the Hessian Garrison because Hessian soldiers were hungover and tired from the Christmas celebration.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "During the Cambrian little or nothing lived on land.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "During the Cold War, in the first week after discovering the nuclear missiles in Cuba, the US did which of the following?",
+      "options": [
+        "debated with the Soviet Union in the United Nation concerning the legality of the nuclear missiles in Cuba",
+        "demanded immediate withdrawal of the missiles or the US would invade Cuba",
+        "threatened nuclear attack on the Soviet Union if the Soviet nuclear missiles were not removed from Cuba",
+        "made no public mention of the missiles in Cuba"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "During the Cuban Missile Crisis, the US President and his advisors ultimately decided that their best immediate response to the Soviet nuclear missiles in Cuba would be to blockade Cuba. Why did they think this was the best decision?",
+      "options": [
+        "Stronger measures such as bombing the missile sites could later be used if the blockade failed.",
+        "All of these",
+        "The US had superior naval and military power in the Caribbean area.",
+        "A blockade was less likely to risk nuclear war than other options under consideration."
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During the Dark Ages, this magical ingredient was put into creams because it helped people achieve the desired complexion.",
+      "options": [
+        "Sulfur",
+        "Lead",
+        "Carbon",
+        "Copper"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5547/11579219856_f51a9eb5dd_b.jpg",
+      "imageAttribution": "\"Chin / Aspiration - aspire to help others thereby leading to their and your own success - fire above, earth below\" by Wonderlane is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "During the Korean War, after stopping the original communist invasion the anti-communist forces, commanded by General MacArthur, steadily drove the North Koreans back deep into North Korea. Then the war had a new development as Communist Chinese forces attacked in force. What is the most probable reason why the Chinese decided to enter the war?",
+      "options": [
+        "MacArthurs air forces bombed communist supply bases in China.",
+        "The Chinese saw this as a chance to defeat the Americans and invade Japan.",
+        "Anti-communist forces crossed over the North Korean-China border in several places.",
+        "MacArthurs aggressive policies and proclamations made the Chinese fear that they themselves might be attacked by the anti-communist forces."
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2489/4099946137_543444007a_b.jpg",
+      "imageAttribution": "\"Ethiopian Veterans Kagnew Battalion who served alongside U.S. Soldiers during the Korean War share experiences with U.S. Army Africa instructors in Addis Ababa, Ethiopia, 091105\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During the Korean War, why was General MacArthur fired as commander of the anti-communist forces in Korea by the President (who is also commander-in-chief of US armed forces)?",
+      "options": [
+        "MacArthur refused to attack Chinese bases in China.",
+        "MacArthur publicly disagreed with the Presidents policy of limited war in Korea.",
+        "The American public demanded a more effective commander.",
+        "MacArthur refused to cooperate with NATO forces."
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "During the Nuremberg trails, 30% of the defendants claimed the Holocaust never occurred, the remainder claimed they were just following orders.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "During the days spent in orbit, the astronauts of Columbias last mission conducted dozens of experiments dedicated to improving life on Earth.   Exactly how many days did the astronauts spend in orbit?",
+      "options": [
+        "10",
+        "14",
+        "16",
+        "20"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "During the siege of Paris of the Franco-Prussian War, the French forces were victorious.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "During this century Constantine I ruled, and Kama Sutra was created.",
+      "options": [
+        "6th century AD",
+        "1st century BC",
+        "4th century AD",
+        "2nd century BC"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52483488805_d591bbbe8e_b.jpg",
+      "imageAttribution": "\"The Indian Triumph of Dionysus mosaic, early 4th century AD, it once decorated a dining room (triclinium) in Setifis, Archaeological Museum of Setif\" by Following Hadrian is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "During this century the French Revolution began, and the United States Declaration of Independence was signedd.",
+      "options": [
+        "16th century AD",
+        "17th century AD",
+        "19th century AD",
+        "18th century AD"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Indian_paduka%2C_Jaipur%2C_18th_century_AD_-_Bata_Shoe_Museum_-_DSC00046.JPG",
+      "imageAttribution": "\"Indian paduka, Jaipur, 18th century AD - Bata Shoe Museum - DSC00046\" by Daderot is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en. (CC0)"
+    },
+    {
+      "question": "During this century, the condom, the land mine and the sandpaper were invented.",
+      "options": [
+        "17th century AD",
+        "15th century AD",
+        "3rd century AD",
+        "13th century AD"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4583/38451585022_1ed85e3ac9_b.jpg",
+      "imageAttribution": "\"Toiltec eagle at the Met, 10th–13th century AD, northern Vera Cruz state\" by Pete Tillman is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "During this decade Soviet leader Joseph Stalin died, the European Common Market was established and the Korean War broke out and ended.",
+      "options": [
+        "1990s",
+        "1950s",
+        "1980s",
+        "1960s"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Soviet_POWs.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "During this decade World War II ended, India gained independence from Great Britain, and Israel was established.",
+      "options": [
+        "1940s",
+        "1920s",
+        "1950s",
+        "1960s"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3573/3376549739_9a5572bc96_b.jpg",
+      "imageAttribution": "\"Nurses in Africa during World War II\" by gbaku is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "During this decade the RMS Titanic sank on its debut voyage, World War I broke out, and Albert Einstein published his theory of general relativity.",
+      "options": [
+        "1910s",
+        "1900s",
+        "1920s",
+        "1940s"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2931/14308867456_e190834f46_b.jpg",
+      "imageAttribution": "\"RMS Titanic\" by Dannyqu is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "During this decade the first modern railway opened, and Beethovens Ninth Symphony premiered in Vienna.",
+      "options": [
+        "1870s",
+        "1820s",
+        "1790s",
+        "1890s"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49610805258_3be014c3f4_b.jpg",
+      "imageAttribution": "\"Beethoven's Ninth Symphony Street Miami\" by Phillip Pessar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During this decade the submarine was invented, Alfred Nobel invented dynamite, and the American Civil War broke.",
+      "options": [
+        "1890s",
+        "1830s",
+        "1810s",
+        "1860s"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/DAG_Alfred_Nobel_Krzystkowice_-_inside.jpg",
+      "imageAttribution": "Łukasz Ciesielski - kontakt: Facebook / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "During this decade there was an oil crisis, the Apollo 13 space mission was carried out, and the first modern computers were invented.",
+      "options": [
+        "1960s",
+        "1980s",
+        "1970s",
+        "1990s"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48230363551_c3153ffc9a_b.jpg",
+      "imageAttribution": "\"Armstrong and Aldrin during Apollo 11 landing rehearsal\" by Apollo Image Gallery is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "During this decade, MTV was launched, the Chernobyl accident happened, and NBA star Michael Jordan rose to fame.",
+      "options": [
+        "1990s",
+        "1980s",
+        "1970s",
+        "1960s"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/163/415773022_92b4945019.jpg",
+      "imageAttribution": "\"MTV Collections of Cool Asia\" by gniliep is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During what century did Ramesses III, Pharaoh of Egypt, live, rule and die?",
+      "options": [
+        "12th century BC",
+        "7th century BC",
+        "2nd century BC",
+        "5th century BC"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Large_Krater_with_Armored_Men_Departing_for_Battle%2C_Mycenae_acropolis%2C_12th_century_BC_%283402016857%29.jpg",
+      "imageAttribution": "\"Large Krater with Armored Men Departing for Battle, Mycenae acropolis, 12th century BC (3402016857)\" by Sharon Mollerus is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During what century is the King Arthur believed to have lived?",
+      "options": [
+        "10th century AD",
+        "6th century AD",
+        "8th century AD",
+        "4th century AD"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/020210529_Clay_jug_from_Opole-Nowa_Wie%C5%9B_Kr%C3%B3lewska%2C_first_half_6th_century_AD.jpg",
+      "imageAttribution": "Silar / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "During which war did the Battle of Marathon take place?",
+      "options": [
+        "Peloponnesian",
+        "Parthian",
+        "Punic",
+        "Persian"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Astrolabe-Persian-18C.jpg",
+      "imageAttribution": "Andrew Dunn / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Durong the Salem Witch Trials, those accused of witchcraft were burned at the stake.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Early in his administration this US President survived being shot by an assassin and even showed a sense of humor when he told his wife, Honey, I forgot to duck.",
+      "options": [
+        "Nixon",
+        "Carter",
+        "Ford",
+        "Reagan"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5048/5246059627_4b82f3a8d6_b.jpg",
+      "imageAttribution": "\"Mask testing aboard the USS Ronald Reagan [Image 1 of 2]\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Early in the Korean War, communist forces drove deep into South Korea until they were finally stopped at the perimeter surrounding this city near the southern end of Korea.",
+      "options": [
+        "Pusan",
+        "Pyongyang",
+        "Osaka",
+        "Seoul"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Busan_montage.png",
+      "imageAttribution": "ASDFGHJ (talk) / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Elkhorn Tavern is located on which battlefield?",
+      "options": [
+        "Pea Ridge",
+        "Chickamauga",
+        "Franklin",
+        "Wilsons Creek"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Benton_County_Arkansas_Incorporated_and_Unincorporated_areas_Pea_Ridge_Highlighted_0554200.svg",
+      "imageAttribution": "\"Benton County Arkansas Incorporated and Unincorporated areas Pea Ridge Highlighted 0554200\" by DemocraticLuntz is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Even though Bertha was a formidable gun, this one was even bigger. Paris Gun was used to bombard Paris during World War I. What was its main purpose?",
+      "options": [
+        "To demolish large buildings",
+        "To kill as many civilians as possible",
+        "To bombard important bunkers",
+        "To attack the morale of enemy soldiers"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Morale%2C_the_supreme_standard_of_life_and_conduct_%28IA_cu31924014060770%29.pdf",
+      "imageAttribution": "Hall, G. Stanley (Granville Stanley), 1844-1924 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Even though mainland Britain was not actually invaded in World War II, it had prepared a resistance movement, known under what name?",
+      "options": [
+        "Home Guard",
+        "Dukes",
+        "Auxiliary Units",
+        "Partisans"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Auxiliary_Units%2C_Operational_Base%2C_emergency_exit%2C_Wivelsfield.png",
+      "imageAttribution": "\"Auxiliary Units, Operational Base, emergency exit, Wivelsfield\" by Gaius Cornelius is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Every samurai sword had to be tested on the corpse of an animal, before it could be used in battle.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "F. D. Toussaint Louverture, a freed self-educated slave, was one of the leaders of which uprising?",
+      "options": [
+        "Sandanista Uprising",
+        "Rebellion of Martinique",
+        "Haitian Revolt",
+        "Revolution of  Devils Island"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Slave_Revolt_of_Saint_Domingue_1791.jpg",
+      "imageAttribution": "Aaron Martinet (1762-1841), dessinateur.\nAlphonse-Charles Masson (1814-1898), graveur. / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Farmland, owned by the McPherson family, the Cordori family, the Spangler family, the Culp family, and the Rose family is part of which battlefield?",
+      "options": [
+        "Cedar Mountain",
+        "Gettysburg",
+        "Franklin",
+        "Bull Run"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+      "imageAttribution": "Thure de Thulstrup / Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Few people know that this person holds a patent for a type of disposable child’s diaper.",
+      "options": [
+        "Jamie Lee Curtis",
+        "Gary Burghoff",
+        "Elizabeth Taylor",
+        "Betty White"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2905/13985830304_d405b222a2_b.jpg",
+      "imageAttribution": "\"Jamie Lee Curtis Visits VFS\" by vancouverfilmschool is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "First photographed by Richard Avedon, this campaign was one of the most famous and successful ad campaigns of the 70s. The ads features beautiful black and white photos of Judy Garland, Marlene Dietrich, Lauren Bacall and Barbra Streisand. What company asked the question What Becomes a Legend Most?",
+      "options": [
+        "Psychedelic Furs",
+        "Famous Furs LTD",
+        "Blackglama",
+        "Ritz Furs"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Furriers_in_Kastoria_Prefecture%2C_2014-05%2C_Emfasi_Pelle_%286%29.jpg",
+      "imageAttribution": "Kürschner (talk) 09:38, 29 May 2014 (UTC) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "For a few years in the mid-1950s relations between the Soviet Union and the United States became less tense.  What is this period of time called?",
+      "options": [
+        "the thaw",
+        "the age of reason",
+        "detente",
+        "the good years"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Soviet_Union_location_map.svg",
+      "imageAttribution": "\"Soviet Union location map\" by Hellerick is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "For his role as Pvt. Pyle in Full Metal Jacket, Vincent DOnofrio, had to gain 70 pounds. This broke the previous record for weight gained by a featured actor for a role. Who had held this record?",
+      "options": [
+        "Marlon Brando",
+        "John Wayne",
+        "Robert De Niro",
+        "Al Pacino"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Robert_De_Niro_KVIFF_portrait.jpg",
+      "imageAttribution": "che (Please credit as \"Petr Novák, Wikipedia\" in case you use this outside Wikimedia projects.) / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "For medieval people beauty marks had very special meanings. Which of these statements is true?",
+      "options": [
+        "All of these",
+        "Beauty marks above the lip meant coquetry.",
+        "Beauty marks around the eyes meant passion.",
+        "Beauty marks on the forehead meant grandeur."
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Four colossal statues guard the temple Abu Simbel of what Egyptian pharaoh?",
+      "options": [
+        "Nebhepetre Mentuhotep II",
+        "Mentuhotep II",
+        "Tutankhamun",
+        "Ramesses II"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/King_Ramesses_II_and_the_God_Ptah%2C_Ny_Carlsberg_Glyptotek%2C_Copenhagen%2C_20220618_1031_6995.jpg",
+      "imageAttribution": "Jakub Hałun / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Franz Joseph I reigned as King of Hungary, King of Bohemia and Emperor of Austria.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "From what is the English word Friday derived?",
+      "options": [
+        "Free, as Friday used to be the day of rest",
+        "Anglo-Saxon the fifth day",
+        "Friesland, a region in the Netherlands",
+        "Old English day of Frige"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Funky Fries was a brand name of frozen French Fries developed by the Ore-Ida subsidy of Heinz Foods. Which of the following was not a flavor of Funky Fries?",
+      "options": [
+        "Chocolate",
+        "Strawberry",
+        "Cinna-Stiks",
+        "Blue"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3113/2842525085_6bedcbe623_b.jpg",
+      "imageAttribution": "\"Strawberries\" by sanchom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "History",
+  "theme": "History"
+}

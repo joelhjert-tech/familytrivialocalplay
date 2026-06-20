@@ -1,0 +1,646 @@
+{
+  "id": "otq-movies-054",
+  "title": "Movies — Pack 54",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "Oh and remember, next Friday is Hawaiian shirt day. So, you know, if you want to, go ahead and wear a Hawaiian shirt and jeans is a quote from which of these films?",
+      "options": [
+        "The Wedding Singer",
+        "Napoleon Dynamite",
+        "Good Luck Chuck",
+        "Office Space"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3445/3221102322_b6619b8090_b.jpg",
+      "imageAttribution": "\"Office Space\" by steve-and-diane is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "On The Rifleman series, Johnny Crawford’s characters name was Matt.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "On one of the Durham Bulls bus rides, Crash describes life in the Show. How long did Crash say he was in the Show?",
+      "options": [
+        "10 days",
+        "A week",
+        "21 days",
+        "30 days"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3451/3210747865_eb3254ff05.jpg",
+      "imageAttribution": "\"Durham Bull Fertilizer 1887\" by leiris202 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "On the Black Dog soundtrack, who sang the song Drivin My Life Away?",
+      "options": [
+        "Big House",
+        "Gary Allan",
+        "Rhett Atkins",
+        "Marty Stewart"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3681/10617923333_ac52b25757.jpg",
+      "imageAttribution": "\"Thomas Rhett on the Making of 'It Goes Like This'\" by Lunchbox LP is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "On the fictional Star Wars planet Geonosis, Obi-Wan learns that Count Dooku and Nute Gunray have built a new droid army, and that Gunray has ordered the assassination of which one of these?",
+      "options": [
+        "Senator Bail Organa",
+        "Padmé",
+        "Master Yoda",
+        "The Jedi Council"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4079/4914854191_f8042c3b2f_b.jpg",
+      "imageAttribution": "\"Leia Organa vs. Padmé Amidala (233/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "On the film The Break-Up, when do Gary and Brooke’s friends conclude their relationship is over?",
+      "options": [
+        "At the games night",
+        "At the couple bowling night",
+        "At the baseball game",
+        "At an art gallery"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Penutupan_Para_Asian_Games_2018.jpg",
+      "imageAttribution": "RaiyaniM / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "On the hugely popular International Movie Data Base web site (imdb.com), members rated this Number 3 AFI Top Ten movie as Number 1 of the sites Top 250 Movies of All Time.",
+      "options": [
+        "The Godfather",
+        "Plan 9 from Outer Space",
+        "Star Wars (1977)",
+        "The Shawshank Redemption"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1054/1096144644_db522b8ba5_b.jpg",
+      "imageAttribution": "\"The Godfather Movie in Text\" by labnol is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "On the movie The Break-Up, Brooke wanted Gary to bring home 13 lemons.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "On the movie The Break-Up, where do Gary and Brooke first meet?",
+      "options": [
+        "At an art museum",
+        "In Central Park",
+        "At a baseball game",
+        "At a basketball game"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Zack_Greinke_on_July_29%2C_2009.jpg",
+      "imageAttribution": "Keith Allison on Flickr / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "On what planet does Episode V:  The Empire Strikes Back begin?",
+      "options": [
+        "Tatooine",
+        "Hoth",
+        "Endor",
+        "Coruscant"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7202/13442033023_b072b84d81_b.jpg",
+      "imageAttribution": "\"PS-Hoth Set\" by gordontarpley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "On what planet does Star Wars character Ki-Ai-Mundi die?",
+      "options": [
+        "Geonosis",
+        "Mygeeto",
+        "Courusaunt",
+        "Dagobah"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "One Flew Over the Cuckoos Nest beat out what Steven Spielberg movie for Best Picture at the 48th annual Academy Awards?",
+      "options": [
+        "E.T.: The Extra Terrestrial",
+        "Close Encounters of the Third Kind",
+        "Jaws",
+        "Jurassic Park"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7339/14183230803_2e7e881926_b.jpg",
+      "imageAttribution": "\"JAWS\" by Georgie Pauwels is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "One of Stella Adlers brothers was the first Jewish actor to play Adolph Hitler in three movies. Who was he?",
+      "options": [
+        "Charles Adler",
+        "Jacob Adler",
+        "Luther Adler",
+        "Jay Adler"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7362/9036779519_6496429f87.jpg",
+      "imageAttribution": "\"Celia Adler 1923\" by puzzlemaster is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "One of the older nerds in the movie The Benchwarmers was once a bully.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "One of the people who voiced Bambi became a career Marine, served in two theaters of war, but never killed an animal.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "One of the staples of the Rambo franchise is the obligatory sequence of guerrilla warfare carnage. In which movie does the guerrilla carnage take place in an underground cave?",
+      "options": [
+        "Rambo III",
+        "Rambo",
+        "First Blood",
+        "First Blood Part II"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5570/14379358795_3f072164f3.jpg",
+      "imageAttribution": "\"Forget the Katniss quips, this is straight up Rambo III\" by dpstyles™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "One of these James Bond movies was not released during the 80s.",
+      "options": [
+        "A View to a Kill",
+        "Octopussy",
+        "Moonraker",
+        "For Your Eyes Only"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7317/9310651805_87fc1855f7_b.jpg",
+      "imageAttribution": "\"Lytham St Annes. The Moonraker...\" by ronsaunders47 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "One of these actors did not star in Tootsie.",
+      "options": [
+        "Jessica Lange",
+        "Teri Garr",
+        "Dustin Hoffman",
+        "Larry Gelbart"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/LarryGelbart.png",
+      "imageAttribution": "\"LarryGelbart\" by Larry Gelbart is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en. (CC0)"
+    },
+    {
+      "question": "Only one actor was ranked in the 20 Top Cops for two different roles.  What actor played Lt. Vincent Hanna opposite Robert De Niros Neil McCauley and NYPD Officer Frank Serpico?",
+      "options": [
+        "Harrison Ford",
+        "Sean Connery",
+        "Al Pacino",
+        "Robert Duval"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Al_Pacino.jpg",
+      "imageAttribution": "\"Al Pacino\" by Kindly granted by Thomas Schulz from Vienna, Austria is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Originally, Top Dollar was not lead man in the crime ring going on in the dark city in the film The Crow. After some budget cuts, time constraints, and the tragic loss of Brandon Lee, the screenplay was rewritten to feature Top Dollar as top dog. Who was the original boss?",
+      "options": [
+        "Grange",
+        "Lau",
+        "T-Bird",
+        "Tandem"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8050/8122030551_33bdbc2e55_b.jpg",
+      "imageAttribution": "\"Facebook Lauballoon Lau\" by lauballoon hongkong is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Over 10,000 squibs were used in the film The Wild Bunch. What is a squib?",
+      "options": [
+        "An old film technique in which animation is mixed with real people.",
+        "A simulated bullet hit.",
+        "A film technique in which a few  vehicles  look like a long line of  vehicles.",
+        "A  method of over dubbing the audio of a scene to make it appear as if many people are talking."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Owen Wilson makes a cameo in the movie 3:10 to Yuma.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Padme Amidala is the queen of which planet in the Star Wars universe?",
+      "options": [
+        "Coruscant",
+        "Alderaan",
+        "Corellia",
+        "Naboo"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6237/6890946798_a9707b21c6_b.jpg",
+      "imageAttribution": "\"naboo starfighter completed\" by psiaki is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Painted gold by Auric Goldfinger, the eponymous villain of the film Goldfinger, this female character’s death convinces her sister to take sides with 007.",
+      "options": [
+        "Tracy Draco",
+        "Rosie Carver",
+        "Jill Masterson",
+        "Melina Havelock"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Goldfinger_set_3_from_trailer.jpg",
+      "imageAttribution": "EON production / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Part of the idea for the character of Freddy Krueger came from a 1970s song.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Patrick Dempsey plays Melanies fiance Andrew in the movie Sweet Home Alabama. We all know that he went on to star as Dr. Derek McDreamy Shepherd on the hit show Greys Anatomy, but did you know that one of his co-stars in Sweet Home Alabama also co-starred with him back in 1987s Cant Buy Me Love? What is the name of this co-star?",
+      "options": [
+        "Josh Lucas",
+        "Courtney Gains",
+        "Fred Ward",
+        "Jean Smart"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Courtney_Gains_2014.jpg",
+      "imageAttribution": "\"Courtney Gains 2014\" by Sam Howzit is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Patrick Dempsey plays the role of the Mayor of New York in the movie Sweet Home Alabama.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Patty Loveless performed the song On Down Line for the Black Dog soundtrack?",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Paul W.S. Anderson wrote, produced and directed all 3 Resident Evil movies.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "People can be voluntarily euthanised in the world depicted in Soylent Green. How is euthanasia referred to in the movie?",
+      "options": [
+        "Going home",
+        "Going to the sleep",
+        "Going into the field",
+        "Returning"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Snafu-Going_Home.gif",
+      "imageAttribution": "Chuck Jones / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Peter Jackson directed which one of these trilogies?",
+      "options": [
+        "The Lord of the Rings",
+        "The Terminator",
+        "Indiana Jones",
+        "The Godfather"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1718/25249533083_55476a6f83_b.jpg",
+      "imageAttribution": "\"LEGO Nazgul Fell Beast MOC (Lord of the Rings)\" by Adam Purves (S3ISOR) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Peter La Fleurs dodgeball team in the movie Dodgeball celebrated their regional qualifier victory at this restaurant/bar.",
+      "options": [
+        "The Brown Derby",
+        "The Dirty Sanchez",
+        "The Sack O Suds",
+        "The Rusty Trombone"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Dirty_Sanchez_%28sexual_act%29.ogg",
+      "imageAttribution": "Speaker: Falconilla Red Foreman\n\nAuthors of the article / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Peters next-door neighbor Lawrence, played by Deitrich Bader in the movie Office Space, always seemed to know when Peter was at home. How did Lawrence know this?",
+      "options": [
+        "Lawrence had a sixth sense about Peters whereabouts.",
+        "Lawrence had an electronic signal that alerted him when Peter arrived home.",
+        "Lawrence planted a bug listening device in Peters apartment without Peter knowing about it.",
+        "The paper-thin walls of the apartment complex allowed Lawrence to hear everything going on in Peters apartment."
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3720/9355348461_06001a5d1a_b.jpg",
+      "imageAttribution": "\"Jennifer Lawrence\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Phoenix is the evil side of Marvel Comics character Jean Grey.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Plan B.  Lets just kill each other. is a quote from what movie directed by John Woo?",
+      "options": [
+        "Mission Impossible",
+        "Constantine",
+        "The Man in the Iron Mask",
+        "Face/Off"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/R%C3%B8dovreFrederikshavnFaceoff.jpg",
+      "imageAttribution": "HenrikRomby / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Plastics was the one word career advice given to a befuddled Benjamin Braddock played by Dustin Hoffman in this movie.",
+      "options": [
+        "Midnight Cowboy",
+        "The Graduate",
+        "Rain Man",
+        "Tootsie"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/La_Verne_United_Methodist_Church_%28featured_in_last_scene_of_The_Graduate%29.jpg",
+      "imageAttribution": "Christopher Eugene Lee / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Point Breakcharacter Bodhi often spoke of the 50-year storm, a climatic event that happens twice a century when a vicious current comes to the coast of Australia from where?",
+      "options": [
+        "The Hawaiian Islands",
+        "Antarctica",
+        "South America",
+        "Africa"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Antarctica_6400px_from_Blue_Marble.jpg",
+      "imageAttribution": "Dave Pape / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Quentin Tarantino has called this actress his muse. He cast her as Mia in his classic movie Pulp Fiction. When he wrote the part of The Bride in Kill Bill Volume I and Kill Bill Volume II he had one, and only one, actress in mind. What actress is Tarantinos muse?",
+      "options": [
+        "Julie Dreyfus",
+        "Daryl Hannah",
+        "Lucy Liu",
+        "Una Thurman"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5567/15071853040_6fc820bd4a.jpg",
+      "imageAttribution": "\"#266 - nail - la uña\" by vocabninja is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "R2-D2 and C3-P0 were sold to Ben Kenobi Star Wars: Episode 4.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Rachel Green, Jennifer Anistons character in Friends, has two sisters. One of them is played by Christina Allpegate. Who plays the other sister?",
+      "options": [
+        "Scarlett Johansson",
+        "Sarah Michelle Gellar",
+        "Reese Witherspoon",
+        "Lindsay Lohan"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Reese_Witherspoon_at_TIFF_2014.jpg",
+      "imageAttribution": "dtstuff9 / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Rachel McAdams (Claire Cleary) actually took a class on sailing when she was told that her character would in fact be sailing in the movie Wedding Crashers.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Ray Walston, who plays Mr. Hand in Fast Times at Ridgemont High, was a regular cast member on which TV show?",
+      "options": [
+        "My Three Sons",
+        "The Rockford Files",
+        "Lost In Space",
+        "My Favorite Martian"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4039/4591071178_35993266c0_b.jpg",
+      "imageAttribution": "\"My Favorite Martian #1\" by Marxchivist is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Reese Witherspoon played Jill, one of Rachels two sisters on the hit show Friends. We all know Jennifer Aniston played Rachel, but here is the real question: What movie hottie did both Reese and Jennifer get a chance to work with?",
+      "options": [
+        "Josh Lucas",
+        "George Clooney",
+        "Patrick Dempsey",
+        "Mark Ruffalo"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Mark_Ruffalo_%2836201774756%29_%28cropped%29.jpg",
+      "imageAttribution": "Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Remember George: No man is a failure who has friends is the beginning of an inscription in a book given to George in the movie Its a Wonderful Life. What is the rest of the inscription?",
+      "options": [
+        "Its a wonderful life",
+        "Did you hear that bell?",
+        "Thanks for the wings",
+        "Hold your friends close"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8071/8304742117_8f3dbf7fc8.jpg",
+      "imageAttribution": "\"'No man is a failure who has friends. P.S. Thanks for the wings!' ~ Clarence Settling down to watch #George&Mary and their #wonderful #life with my hubby. Still, hands down my favorite #movie. #JimmyStewart was a class-act!\" by joyfulsocks is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Renee Soutendijk played Eve and her creator in the movie Eve of Destruction. In which country was Renee born?",
+      "options": [
+        "Canada",
+        "Turkey",
+        "The Netherlands",
+        "France"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1275/4691433768_dc0cf83f4a_b.jpg",
+      "imageAttribution": "\"Netherlands\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Resurrected, The Bourne Supremacy and United 93 are probably the best known movies by this British-born director.",
+      "options": [
+        "Paul Greengrass",
+        "Sike Jonze",
+        "Don Siegel",
+        "Oscar Micheaux"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5603/15385006297_e0eecddd46_b.jpg",
+      "imageAttribution": "\"26th Tokyo International Film Festival: Paul Greengrass & Tom Hanks from Captain Phillips, Mitani Koki & Yakusho Koji from The Kiyosu Conference, Prime Minister Abe Shinzo\" by Dick Thomas Johnson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Reviews for the movie Eight Below were in general positive.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Richard Chamberlain has portrayed Jason Bourne.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Richard Dreyfuss has an uncredited part in The Graduate.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Richard Gere became known for actively raising awareness of this crucial issue.",
+      "options": [
+        "All of these",
+        "Human rights",
+        "Environmental problems",
+        "AIDS"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

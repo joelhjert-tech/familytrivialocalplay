@@ -1,0 +1,48 @@
+{
+  "id": "template",
+  "title": "My New Trivia Pack",
+  "description": "Replace this description with what this pack is about.",
+  "category": "General",
+  "questions": [
+    {
+      "question": "Write your question here?",
+      "options": [
+        "First answer option",
+        "Second answer option",
+        "Third answer option",
+        "Fourth answer option"
+      ],
+      "correctIndex": 1,
+      "category": "My Category",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": ""
+    },
+    {
+      "question": "Example with only two answers: Is Mars known as the Red Planet?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Space",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": ""
+    },
+    {
+      "question": "Example with an image path: What planet is shown in the image?",
+      "options": [
+        "Earth",
+        "Mars",
+        "Venus",
+        "Jupiter"
+      ],
+      "correctIndex": 1,
+      "category": "Space",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "/assets/questions/mars.png"
+    }
+  ]
+}

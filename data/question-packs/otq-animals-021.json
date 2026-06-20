@@ -1,0 +1,704 @@
+{
+  "id": "otq-animals-021",
+  "title": "Animals — Pack 21",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "What is the name of the communities formed by rabbits living together?",
+      "options": [
+        "Herds",
+        "Schools",
+        "Flocks",
+        "Warrens"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8184/8131579339_09daa10326_b.jpg",
+      "imageAttribution": "\"Warren G. Harding High School, Warren, Ohio - 'Classic Facade'\" by Jack W. Pearce is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the first book by Darwin that directly dealt with evolution?",
+      "options": [
+        "Essay on the Principles of Population",
+        "Totem and Taboo",
+        "On the Origins of the Species",
+        "The Descent of Man and the Selection in Relation to Sex"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5105/5588288285_5f5993e4c9.jpg",
+      "imageAttribution": "\"A NOT SO ORIGINAL OF SOME SPECIES\" by Treforlutions TreVizionz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the smallest bat species on the planet, endemic to the Asian continent?",
+      "options": [
+        "Mouse-tailed Bat",
+        "Sucker-footed Bat",
+        "Bulldog Bat",
+        "Kittis Hog-nosed Bat"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Kitti%27s_Hog-nosed_Bat_area.png",
+      "imageAttribution": "\"Kitti's Hog-nosed Bat area\" by Chermundy is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the smallest wombat species on the planet?",
+      "options": [
+        "Northern Hairy-nosed Wombat",
+        "Southern Hairy-nosed Wombat",
+        "Common Wombat",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Southern_Hairy-nosed_Wombat.jpg",
+      "imageAttribution": "\"Southern Hairy-nosed Wombat\" by Jason Pratt is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name used for young rabbits?",
+      "options": [
+        "Kittens",
+        "Fluffles",
+        "Puppies",
+        "Conies"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5556/14133891888_27d10f96d0_b.jpg",
+      "imageAttribution": "\"Kitten\" by www.metaphoricalplatypus.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the natural habitat of the snows leopard, that was hunted down for its beautiful fur, as a result of which its population went down to 1,000 animals in the 1960s?",
+      "options": [
+        "North America",
+        "Central Asia and North America",
+        "Central Asia",
+        "Europe and North America"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Central_Asia.svg",
+      "imageAttribution": "\"Central Asia\" by Afrogindahood is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the normal body temperature of a healthy platypus?",
+      "options": [
+        "Around 22°C",
+        "Around 28°C",
+        "Between 35°C and 37°C",
+        "About 32°C"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3477/3731193932_359aa90542.jpg",
+      "imageAttribution": "\"My father with Major GK.Lim RAMC, Sierra Leone c 1944. Dr Lim Gim-Kheang 林廣泉 British army detachment.\" by sludgegulper is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the normal life span of a platypus in the wild?",
+      "options": [
+        "Up to 22 years",
+        "Up to 11 years",
+        "Around 2 years",
+        "About 4 years"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3853/14480682307_9df09a4b17_b.jpg",
+      "imageAttribution": "\"Apollo 11 Spacecraft Handle. The only flown external handle from the Apollo program\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the only marsupial in the world that has a backwards pouch?",
+      "options": [
+        "kangaroo",
+        "echidna",
+        "koala",
+        "wombat"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2171/1612443944_3ad93fdb18_b.jpg",
+      "imageAttribution": "\"Baby Wombat\" by feverblue is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the only place in the world you can see platypuses in the wild?",
+      "options": [
+        "South-eastern Asia",
+        "Australia and Tasmania",
+        "Hawaii Island",
+        "South America"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8259/8701938990_759dbb8006_b.jpg",
+      "imageAttribution": "\"Elizabeth Street and the Union Bank of Australia, Hobart, Tasmania - circa 1900\" by Aussie~mobs is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What is the other name of Mola mola, a fish generally considered to be the most massive bony fish in the world?",
+      "options": [
+        "Filefish",
+        "Ocean Sunfish",
+        "Pufferfish",
+        "Triggerfish"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3889/15216921002_523684e1d8_b.jpg",
+      "imageAttribution": "\"An ocean sunfish\" by MarkDoliner is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the place of rabbits in Japanese tradition and mythology?",
+      "options": [
+        "They are despised as being too timid.",
+        "They are believed to inhabit the Moon.",
+        "They are considered omnipotent.",
+        "Rabbits are not a part of Japanese mythology."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Hubble_pinpoints_supernova_blast_ESA22417717.tiff",
+      "imageAttribution": "\"Hubble pinpoints supernova blast ESA22417717\" by European Space Agency is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "What is the predominant color in Amazon Parrots plumage?",
+      "options": [
+        "Yellow",
+        "White",
+        "Green",
+        "Blue"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Malagasy_green_lynx_spider_%28Peucetia_madagascariensis%29_male.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the prevailing color of the fur of the Tasmanian devil?",
+      "options": [
+        "Grey",
+        "White",
+        "Brown",
+        "Black"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2129/2094032782_8f075ed396_b.jpg",
+      "imageAttribution": "\"hand in black\" by beegHead is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the real name of the dog who first played the fictitious dog Benji in the series of Benji films?",
+      "options": [
+        "Benji",
+        "Higgins",
+        "Arnold",
+        "Lassie"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Michael_D._Higgins_2006.jpg",
+      "imageAttribution": "\"Michael D. Higgins 2006\" by The Irish Labour Party is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the reason for Hummingbirds short life-span?",
+      "options": [
+        "Their fast metabolic rate",
+        "They have many predators.",
+        "They often get poisoned when feeding on nectar or insects.",
+        "Their small size"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4120/4873904711_72e4c1780a_b.jpg",
+      "imageAttribution": "\"Better to Burn Out…\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the scientific name for an aardvark?",
+      "options": [
+        "Troglodytes pan",
+        "Orycteropus afer",
+        "Loxodonta aficanus",
+        "Muscous domesticus"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5586/15293691456_af1b225749_b.jpg",
+      "imageAttribution": "\"Aardvark (Orycteropus afer) at the Field Museum, Chicago, IL\" by Dallas Krentzel is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the scientific name of the Common Raccoon?",
+      "options": [
+        "Procyon cancrivorus",
+        "Procyon nelus",
+        "Procyon lotor",
+        "Procyon insularis"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Raccoon_%28Procyon_lotor%29_2.jpg",
+      "imageAttribution": "\"Raccoon (Procyon lotor) 2\" by Darkone is licensed under CC BY-SA 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.5/. (BY-SA)"
+    },
+    {
+      "question": "What is the smallest extant species of crocodilian on the planet?",
+      "options": [
+        "Smooth-fronted Caiman",
+        "Musky Caiman",
+        "Spectacled Caiman",
+        "Yacare Caiman"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cuviers_Gladvoorhoofdkaaiman_eye.jpg",
+      "imageAttribution": "\"File:Cuviers Gladvoorhoofdkaaiman eye.jpg\" by Tim Sträter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the smallest frog?",
+      "options": [
+        "Red-Eyed Tree frog",
+        "Brazilian Gold Frog",
+        "Cane Toad",
+        "Monte Iberia Eleuth"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8690/16799137717_b772660a07_b.jpg",
+      "imageAttribution": "\"Brazilian Golden Frog\" by Lina Trujillo (RedWine Photography) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the smallest species of deer in the world, found only in South America?",
+      "options": [
+        "Northern Pudu",
+        "Marsh Deer",
+        "Southern Pudu",
+        "Antifer"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Figura_Pudu_mephistophiles_A74108720240108.jpg",
+      "imageAttribution": "Rjcastillo / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the term denoting a group of zebras that live together?",
+      "options": [
+        "Harem",
+        "Pack",
+        "Stud",
+        "Herd"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2440/3765413277_10425628f4_b.jpg",
+      "imageAttribution": "\"2009 san diego comic-con: slave leia harem\" by koadmunkee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the term for the state of temporary hibernation that Hummingbirds enter when food is not available?",
+      "options": [
+        "Hush",
+        "Stupor",
+        "Stillness",
+        "Torpor"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tri-colored_bat_in_torpor.JPG",
+      "imageAttribution": "\"Tri-colored bat in torpor\" by Larisa Bishop-Boros is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the the body length of an average mature sloth from head to tail?",
+      "options": [
+        "90-100 centimeters",
+        "70-80 centimeters",
+        "30-40 centimeters",
+        "50-60 centimeters"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7361/16385561269_3b04528c0f_b.jpg",
+      "imageAttribution": "\"Another Blizzard Piles Up the Snow in New England\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the top speed that a Komodo Dragon can reach?",
+      "options": [
+        "13 mph",
+        "6 mph",
+        "10 mph",
+        "27 mph"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5132/5418187901_a981d8cb7c.jpg",
+      "imageAttribution": "\"The Komodo Dragon\" by Adhi Rachdian is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the top speed that the Red Fox can reach?",
+      "options": [
+        "25 mph",
+        "35 mph",
+        "45 mph",
+        "55 mph"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7132/8155961497_9a3f2bdf4f_b.jpg",
+      "imageAttribution": "\"Red Fox\" by AcrylicArtist is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the typical lifespan of the beagle?",
+      "options": [
+        "20 years",
+        "15 years",
+        "7 years",
+        "12 years"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7352/9730560321_9792e2d0b5_b.jpg",
+      "imageAttribution": "\"12 Years a Slave 58\" by GabboT is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the typical lifespan of the cheetah?",
+      "options": [
+        "25-40 years",
+        "15-25 years",
+        "5-10 years",
+        "10-20 years"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2/1363503_3b26149b2e.jpg",
+      "imageAttribution": "\"The next 10-20 years\" by Jon_Aquino is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the usual size range of mature ants?",
+      "options": [
+        "From 1.5 to 12 millimeters",
+        "From 3.5 to 61 millimeters",
+        "From 2 to 33 millimeters",
+        "From 0.75 to 52 millimeters"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Boiling_points_of_aqueous_solutions_of_dextrose_within_the_pressure_range_of_200_to_1%2C500_millimeters_%28IA_jresv45n6p458%29.pdf",
+      "imageAttribution": "Torgesen, J.L.\nBower, V.E.\nSmith, E.R. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the weight range of normal mature platypuses?",
+      "options": [
+        "Between 3.2 and 4.6 kg",
+        "From 2.5 to 5.5 kg",
+        "Between 0.5 to 2.8 kg",
+        "From 0.7 to 2.4 kg"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the white tigers scientific name?",
+      "options": [
+        "Pantha",
+        "Panthera tigis",
+        "Panthera tiger",
+        "Panthera tigris"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5053/5531959391_b40a157f3c_b.jpg",
+      "imageAttribution": "\"Sumatran Tiger (Panthera tigris sumatrae)\" by 5of7 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the word used for someone that is afraid of chickens?",
+      "options": [
+        "Xenophobic",
+        "Chickopobic",
+        "Alektorphobic",
+        "Avianphobic"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Type_of_phobias%2C_Science_Museum%2C_Winchester%2C_London.jpg",
+      "imageAttribution": "Fry72 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is unique about the reptile called tuatara, which is endemic to New Zealand and is sometimes called living fossils?",
+      "options": [
+        "It has a well-developed third eye.",
+        "All of these",
+        "It has two rows of teeth in the upper jaw.",
+        "It is able to hear though it has no ears."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3288/2996136962_cc779aaf4c_b.jpg",
+      "imageAttribution": "\"Tuatara, Karori Wildlife Sanctuary, Wellington, New Zealand, 2 Nov. 2008\" by In Memoriam: PhillipC is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kangaroo species set a record by moving with 64 kilometers per hour (40 mph)?",
+      "options": [
+        "Eastern Grey Kangaroo",
+        "Great Grey Kangaroo",
+        "All of these",
+        "Forester Kangaroo"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of animal is the Spotted wobbegong?",
+      "options": [
+        "Fish",
+        "Reptile",
+        "Amphibian",
+        "Marsupial"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Oweston_sting_fish_for_sale_at_Tsukiji_Fishmarket%2C_Tokyo-30.jpg",
+      "imageAttribution": "MichaelMaggs / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What kind of animal is the smallest known reptile on the planet?",
+      "options": [
+        "Lizard",
+        "Snake",
+        "Turtle",
+        "Gecko"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3744/9768379284_bab0c3c3bd_b.jpg",
+      "imageAttribution": "\"Colorful Gecko\" by tdlucas5000 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What kind of animal is the venomous Gila monster that is indigenous to southwestern United States and northern Mexico?",
+      "options": [
+        "Lizard",
+        "Invertebrate",
+        "Frog",
+        "Mammal"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7570/29249608946_bbdaf049b8_b.jpg",
+      "imageAttribution": "\"Green Crested Lizard\" by _paVan_ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of animals are the Yellow jackets, the scavenging and predatory animals belonging to the genera Vespula and Dolichovespula?",
+      "options": [
+        "Flies",
+        "Wasps",
+        "All of these",
+        "Bees"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5489/11213109565_3baeb446a3_b.jpg",
+      "imageAttribution": "\"Wasp, F, Back, Cecil County, MD_2013-11-04-11.35.10 ZS PMax\" by Sam Droege is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What kind of animals are the colugos, or cobegos, which is found only in Asia?",
+      "options": [
+        "Mammals",
+        "Reptiles",
+        "Birds",
+        "Amphibians"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Grey_squirrel_%28Sciurus_carolinensis%29_02.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What kind of celestial body is the 9949 Brontosaurus?",
+      "options": [
+        "Asteroid",
+        "Planet",
+        "Star",
+        "Black hole"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8589/29682325235_2b01ee4ea3_b.jpg",
+      "imageAttribution": "\"Asteroid Redirect Mission Update\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of herbivorous animals are the granivores?",
+      "options": [
+        "Animals that feed on buds",
+        "All of these",
+        "Animals that feed on seeds",
+        "Animals that feed on fruit"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5322/8845467816_239c887e25.jpg",
+      "imageAttribution": "\"Grass Seed Animal Feed. Cayman Seed. Tropical Seeds.\" by tropseeds is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of interesting noise are cockroaches known to produce when they feel threatened?",
+      "options": [
+        "Hissing",
+        "Crackling",
+        "Whistling",
+        "All of these"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1151/4609603403_65a32de5a4.jpg",
+      "imageAttribution": "\"Hissing cat\" by Consumerist Dot Com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of organism is the Greater Glider, a gliding animal indigenous to Australia?",
+      "options": [
+        "Reptile",
+        "Fish",
+        "Amphibian",
+        "Mammal"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1898/42321116130_163d52e829_b.jpg",
+      "imageAttribution": "\"Forth Marine Mammal Sites v3 (South-orientated)\" by marinemaps is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What kind of respiratory organs do lungfish have?",
+      "options": [
+        "They have both lungs and gills.",
+        "Lungfish do not have any respiratory organs. They absorb oxygen through their skin.",
+        "They breathe only with gills.",
+        "They do not have gills, they use their lungs for respiration."
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "What kind of sounds do baby chinchillas produce in order to show their parents that they are hungry?",
+      "options": [
+        "Hissing",
+        "Chirps",
+        "Barks",
+        "Clucking"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4039/4502358144_2c197dd853_m.jpg",
+      "imageAttribution": "\"Chirp: Newsletter signup interaction\" by Rob Enslin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of substance does the female redeye cicada prefer for laying eggs into?",
+      "options": [
+        "Dead animal matter",
+        "Animal and human hair",
+        "Plant tissue",
+        "Living animal organisms"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5095/5404196265_fcbae3b39e_b.jpg",
+      "imageAttribution": "\"Cloning cauliflower using simple plant tissue culture\" by dullhunk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What kind of unique activity is characteristic of the African Pygmy Mouse, the smallest rodent in the world?",
+      "options": [
+        "It sings at night.",
+        "It disguises its young using leaves.",
+        "It starts dancing when it feels threatened by a predator.",
+        "It piles up pebbles in front of its burrow."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "What king of habitat do Tomato Frogs live in?",
+      "options": [
+        "in the snowy mountain tops",
+        "in marshes, shallow pools, flooded meadows, and wetlands",
+        "in dessert areas that are very arid and dry",
+        "in the salty ocean"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3506/4027518276_f1dabb9a8d_b.jpg",
+      "imageAttribution": "\"Tomato Frog (Dyscophus antongilli), Maroantsetra, Madagascar\" by Frank.Vassen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What large mammal is the national animal of India?",
+      "options": [
+        "Water Buffalo",
+        "Bengal tiger",
+        "Indian Rhinoceros",
+        "Indian Elephant"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3630/3689204996_343aa22279_b.jpg",
+      "imageAttribution": "\"Orange Bengal Tiger 5\" by D Coetzee is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What makes the Scarlet Macaw, a parrot species indigenous to South America, unsuitable for a pet?",
+      "options": [
+        "It is very demanding.",
+        "It is extremely noisy.",
+        "It is a high maintenance pet.",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

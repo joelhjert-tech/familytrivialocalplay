@@ -1,0 +1,692 @@
+{
+  "id": "otq-general-051",
+  "title": "General Knowledge — Pack 51",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "What role does the carburetor have in the engine?",
+      "options": [
+        "Cooling",
+        "Mixing air and fuel",
+        "Igniting the fuel mixture",
+        "Cleaning"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Combustion_behavior_of_solid_fuel_ramjets%2C_vol_II_Effects_of_fuel_properties_and_fuel-air_mixing_on_combustion_efficiency_%28IA_combustionbehavi011meto%29.pdf",
+      "imageAttribution": "Metochianakis, Michael E;Goodwin, William V;Katz, Uri;Netzer, David Willis, 1939- / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What shade of the blue color is also called angel blue?",
+      "options": [
+        "Light blue",
+        "Cerulean",
+        "Cyan",
+        "Ultramarine"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5018/5500338335_95957a3f4e_b.jpg",
+      "imageAttribution": "\"Web Backgrounds Swirly Flowers Light Blue from BackgroundsEtc\" by webtreats is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What should a stranger say when seeing a baby less that an year old according to Russian tradition?",
+      "options": [
+        "They should not speak or smile",
+        "Oh, what an ugly child!",
+        "May you grow tall and healthy!",
+        "May God guide your way!"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4122/4740115156_4963d21e37_b.jpg",
+      "imageAttribution": "\"A Rose from Venice to my eternal beloved Elsbeth Dyckhoff\" by gnuckx is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What should be done according to a Russian superstition when someone has left the house and gone on a long journey?",
+      "options": [
+        "An extra dish is left on the table.",
+        "Their radio or TV should not be turned off until they come back.",
+        "Their room and their possessions should not be cleaned up until they have arrived.",
+        "Their room should be locked up so that nobody would enter."
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6064/6148619952_83d4e49fb8_b.jpg",
+      "imageAttribution": "\"Russian Tourists\" by Ktoine is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What should one do on examination day in order not to chase away good luck according to Russian superstition?",
+      "options": [
+        "One should not cut their nails.",
+        "All of these",
+        "One should not wear anything new.",
+        "One should not make their bed."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What song by Irish band U2 contains the line, Blue-eyed boy meets a brown-eyed girl?",
+      "options": [
+        "The One",
+        "Beautiful Day",
+        "The Sweetest Thing",
+        "Elevation"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3825/14275245466_4ec2c9ba92_b.jpg",
+      "imageAttribution": "\"Pink... Flowers are the sweetest things God ever made and forgot to put a soul into.\" by Orchids love rainwater is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What song by The Beatles, recorded during the Sgt. Pepper sessions, contains the lyrics: Behind the shelter in the middle of a roundabout The pretty nurse is selling poppies from a tray?",
+      "options": [
+        "Strawberry Fields Forever",
+        "Help!",
+        "Penny Lane",
+        "A Hard Days Night"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3761/10893384556_3774742ce3_b.jpg",
+      "imageAttribution": "\"A Walk Down Penny Lane,Liverpool.\" by Radarsmum67 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What sport are the Washington Generals associated with?",
+      "options": [
+        "American Football",
+        "Basketball",
+        "Baseball",
+        "Soccer"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5260/5498180074_9d590465d1_b.jpg",
+      "imageAttribution": "\"Basketball 174\" by CodPod.com is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What statement is true about the precious stone opal?",
+      "options": [
+        "White and green opals are the most common.",
+        "It is a mineraloid gel.",
+        "All of these",
+        "It usually contains about 3-10% water."
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What substance do South American Indians use on the tips of their poison darts?",
+      "options": [
+        "ammonia",
+        "Metrazol",
+        "curare",
+        "snake venom"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/LA2-NSRW-1-0086.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What superhero does Hugh Jackman play in the X-Men series?",
+      "options": [
+        "The Wolverine",
+        "Professor Charles Xavier",
+        "Iceman",
+        "Colossus"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Silver_Samurai_VS_Wolverine.png",
+      "imageAttribution": "The Wolverine / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "What temperature, in degrees Celsius, is Absolute Zero?",
+      "options": [
+        "-32",
+        "-135",
+        "-273",
+        "-356"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7329/11967844505_b55e86bb32_b.jpg",
+      "imageAttribution": "\"thermometer (-27 celsius)\" by Martin Lopatka is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What term derives from a Latin word meaning rods bundled around an axe ?",
+      "options": [
+        "Fascism",
+        "Despot",
+        "Caesar",
+        "Sovereign"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51911310536_e8c10ab931_b.jpg",
+      "imageAttribution": "\"Russia + Fascism = Ruscism\" by alisdare1 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What term means fear of accidents?",
+      "options": [
+        "Dystychiphobia",
+        "Dentophobia",
+        "Dikephobia",
+        "Dendrophobia"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What term means fear of darkness?",
+      "options": [
+        "Achluophobia",
+        "Acarophobia",
+        "Ablutophobia",
+        "Acerophobia"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/LED_nightlight_with_switch.JPG",
+      "imageAttribution": "Tetris L / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What term means fear of fish?",
+      "options": [
+        "Iatrophobia",
+        "Ideophobia",
+        "Ichthyophobia",
+        "Iophobia"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What term means fear of skin diseases?",
+      "options": [
+        "Dextrophobia",
+        "Dermatosiophobia",
+        "Dermatophobia",
+        "Dentophobia"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What term refers to a phobia that involves fear of men?",
+      "options": [
+        "Arrhenphobia",
+        "Botophobia",
+        "Xenophobia",
+        "Nosophobia"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What term refers to the events following the climax in a dramatic play?",
+      "options": [
+        "Denorment",
+        "Delouges",
+        "Delarges",
+        "Denouement"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4019/4581036863_711f9fb17d_b.jpg",
+      "imageAttribution": "\"Recherche du denouement\" by musee de l'horlogerie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What term refers to the fear of imperfection?",
+      "options": [
+        "Atelophobia",
+        "Ailurophobia",
+        "Autophobia",
+        "Arachnophobia"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/ATELOPHOBIA.jpg",
+      "imageAttribution": "\"ATELOPHOBIA\" by Lrwz is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What term refers to the science (or art) of kissing?",
+      "options": [
+        "Philematology",
+        "Palilogy",
+        "Phlebology",
+        "Palynology"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+      "imageAttribution": "Gustav Klimt / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What term refers to the study of fermentation?",
+      "options": [
+        "Zonary",
+        "Zigadenus",
+        "Zymurgy",
+        "Zoolatry"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2625/3927213372_7d8d7e39bb_b.jpg",
+      "imageAttribution": "\"Ashiri Sands, Asterion Coen, Aargle Zymurgy\" by ▓▒░ TORLEY ░▒▓ is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What term stands for the excessive fear of snakes?",
+      "options": [
+        "Arachnophobia",
+        "Agoraphobia",
+        "Ophidiophobia",
+        "Novercaphobia"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/46/120909970_70046cd220.jpg",
+      "imageAttribution": "\"Ophidiophobia\" by Lamerie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What three things do rock stars get to have according to a freecreditreport.com commercial?",
+      "options": [
+        "champagn, credit cards, exotic cards",
+        "cramping, Viagra, little scars",
+        "champagne, caviar, exotic cars",
+        "campaigns, caviar, cattle cars"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What title did Sarah Ferguson assume upon marrying Queen Elizabeth IIs second son, Prince Andrew?",
+      "options": [
+        "Duchess of Edinburgh",
+        "Princess Royal",
+        "Duchess of York",
+        "Princess of York"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7217/13613767415_5febb09256_b.jpg",
+      "imageAttribution": "\"Duke and Duchess of York, 1925\" by Archives New Zealand is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What trio of actors, playing characters involved in a love triangle, is not correctly matched with the movie?",
+      "options": [
+        "The Notebook (2004) - Ryan Gosling, Rachel McAdams, James Marsden",
+        "The Graduate (1967) - Anne Bancroft, Dustin Hoffman, Katharine Ross",
+        "First Knight - Clive Owen, Keira Knightley, Sean Connery",
+        "The V.I.P.s (1963) - Elizabeth Taylor, Richard Burton, Louis Jourdan"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What two colors are mixed together to get orange?",
+      "options": [
+        "Yellow and green",
+        "Blue and red",
+        "White and blue",
+        "Red and yellow"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3815/8776804417_28e59882a5_b.jpg",
+      "imageAttribution": "\"red and yellow and pink and green, purple and orange and blue\" by Gwyrosydd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What two gases comprise the greater part of the Sun?",
+      "options": [
+        "Oxygen and hydrogen",
+        "Hydrogen and helium",
+        "Nitrogen and hydrogen",
+        "Nitrogen and oxygen"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Uranus_hydrogen_and_helium_and_methane.jpg",
+      "imageAttribution": "\"Uranus hydrogen and helium and methane\" by Jupiterv6267 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of body modification is the artificial cranial deformation, in which a part of the body is reshaped by applying force?",
+      "options": [
+        "Deformation of the fingers",
+        "Deformation of the skull",
+        "Deformation of the ribs",
+        "Deformation of the toes"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3385/4612565053_5186f85e0a_b.jpg",
+      "imageAttribution": "\"The two children of Grimaldi\" by austinevan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of books are called novela rosa, or pink novel, in Spain?",
+      "options": [
+        "Crime novels",
+        "Sentimental novels",
+        "Erotic novels",
+        "Books for little children"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7606/16610482898_f81ca1ccbd_b.jpg",
+      "imageAttribution": "\"Ugly Season\" by Me in ME is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of chocolate contains the most  flavonoids and may help lower your cholesterol?",
+      "options": [
+        "Chocolate with almonds",
+        "Milk chocolate",
+        "White chocolate",
+        "Dark chocolate"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/2023_Gorzka_czekolada.jpg",
+      "imageAttribution": "Jacek Halicki / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What type of color is the color named thistle?",
+      "options": [
+        "Green",
+        "Brown",
+        "Purple",
+        "Yellow"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What type of color is the shade called icterine?",
+      "options": [
+        "Yellow",
+        "Green",
+        "Red",
+        "Blue"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/63/178199167_ba4c4be6a8_b.jpg",
+      "imageAttribution": "\"Hills, grain elevator, and little yellow plane (really)\" by walla2chick is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of color is the shade called saffron?",
+      "options": [
+        "Yellow",
+        "Green",
+        "Red",
+        "Blue"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/63/178199167_ba4c4be6a8_b.jpg",
+      "imageAttribution": "\"Hills, grain elevator, and little yellow plane (really)\" by walla2chick is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of diamond is the rarest on the planet?",
+      "options": [
+        "Black",
+        "Purple",
+        "Orange",
+        "Red"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1571/24691508856_f3d86af8e1_b.jpg",
+      "imageAttribution": "\"RED\" by fovallwilliam is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of insect is the Orange Tip?",
+      "options": [
+        "Grasshopper",
+        "Ladybug",
+        "Moth",
+        "Butterfly"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1117/1313486913_e7a02ad07f.jpg",
+      "imageAttribution": "\"butterfly 3\" by Vicky Brock is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of insects are yellowjackets which live in colonies and build globular paper nests?",
+      "options": [
+        "ants",
+        "crickets",
+        "wasps",
+        "butterflies"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5489/11213109565_3baeb446a3_b.jpg",
+      "imageAttribution": "\"Wasp, F, Back, Cecil County, MD_2013-11-04-11.35.10 ZS PMax\" by Sam Droege is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What type of rock is pumice?",
+      "options": [
+        "Igneous",
+        "Sedimentary",
+        "Metamorphic",
+        "Conglomerate"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3195/3006402029_ec70d493f0_b.jpg",
+      "imageAttribution": "\"Igneous rock\" by kotramif is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of rock is the white marble used to build the Taj Mahal?",
+      "options": [
+        "Ore",
+        "Sedimentary",
+        "Metamorphic",
+        "Igneous"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Ergaki%2C_Mountain_lake_Skazka%2C_Rock_formations%2C_Sayan_Mountains%2C_Russia.jpg",
+      "imageAttribution": "Vyacheslav Argenberg / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What type of topaz is the gemstone of Texas?",
+      "options": [
+        "Imperial topaz",
+        "Orange topaz",
+        "Mystic topaz",
+        "Blue topaz"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6012/5968813279_27956cbc05_b.jpg",
+      "imageAttribution": "\"Starlite Jewelry Designs ~ Fashion Jewelry ~ Briolette Necklace ~ Blue Topaz ~ Jewelry Designer\" by Naomi King is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of wood did Noah build the ark out of?",
+      "options": [
+        "Oak",
+        "Ash",
+        "Cedar",
+        "Gopher"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3247/2334913265_de59d2d8d8.jpg",
+      "imageAttribution": "\"Baby Gopher Tortoise\" by Steven Beger Photography (Beger.com Productions) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What useful device was invented by Sylvan Goldman?",
+      "options": [
+        "The TV remote control",
+        "The hair curler",
+        "The shopping cart",
+        "TiVo"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/123/417523617_bc637108ca_b.jpg",
+      "imageAttribution": "\"Kmart Shopping Cart\" by akeg is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was Bachs reason in writing the Etudes?",
+      "options": [
+        "Earn money  - they were sold as study  pieces",
+        "Show that the harpsichord was inferior to the piano",
+        "Show that he could compose easy pieces, thereby promoting a large number of students to his study",
+        "Keep his children occupied"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Map_of_Krak%C3%B3w_Ghetto_walls_-_Oskar_Schindler%27s_Deutsche_Emaillewaren-Fabrik_%28German_Enamelware_Factory%29_%289159016602%29.jpg",
+      "imageAttribution": "\"Map of Kraków Ghetto walls - Oskar Schindler's Deutsche Emaillewaren-Fabrik (German Enamelware Factory) (9159016602)\" by Jorge Láscar from Australia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was Beyonces first hit?",
+      "options": [
+        "Take Me as I Am",
+        "Ring  the Alarm",
+        "Dangerously in Love",
+        "Let Go"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Dangerously_in_Love_logo.png",
+      "imageAttribution": "\"Dangerously in Love logo\" by Danny toons is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What was Christine Jorgensen most famous for?",
+      "options": [
+        "voice-over actor/singer",
+        "transgender surgery",
+        "mystery writer",
+        "photography"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Christine_Jorgensen_1954.jpg",
+      "imageAttribution": "Photo by Maurice Seymour, New York / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was Disneys second full length animated film?",
+      "options": [
+        "Peter Pan",
+        "Pinocchio",
+        "Cinderella",
+        "Snow White and the Seven Dwarfs"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Le_avventure_di_Pinocchio-pag146.jpg",
+      "imageAttribution": "Carlo Chiostri / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was Elvis Presleys second number 1hit?",
+      "options": [
+        "Dont Be Cruel",
+        "Love Me Tender",
+        "Hound Dog",
+        "Heartbreak Hotel"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/171/463917974_1e64a8656c.jpg",
+      "imageAttribution": "\"The power of love\" by zenera is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was Freddie Mercurys real name?",
+      "options": [
+        "Frederick Von Messner",
+        "Farroukh Bulsara",
+        "Fernando Mercurio",
+        "Fredricio de la Massino"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was MKULTRA?",
+      "options": [
+        "The code name for a secret CIA mind control project",
+        "The code name for Germanys invasion of Poland, setting off World War II",
+        "The code name for the secret USA/British coding/decoding device used in Operation Overlord",
+        "The code name for the first American action in Operation Iraqi Freedom"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was Shakespeares last play?",
+      "options": [
+        "A Lovers Complaint",
+        "Romeo and Juliet",
+        "The Winters Tale",
+        "The Tempest"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/George_Romney_-_William_Shakespeare_-_The_Tempest_Act_I%2C_Scene_1.jpg",
+      "imageAttribution": "George Romney / Adam Cuerden / Wikimedia Commons (Public domain)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

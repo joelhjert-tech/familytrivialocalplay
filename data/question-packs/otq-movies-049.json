@@ -1,0 +1,658 @@
+{
+  "id": "otq-movies-049",
+  "title": "Movies — Pack 49",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "In the movie Whats Love Got to Do With It, what was the name of the song that Ann Marie Bullook sang for Ike Turner at the lounge where they first met?",
+      "options": [
+        "Down Home Blues",
+        "(Darlin) You Know I Love You",
+        "Hail Mary",
+        "Crazy Blues"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/You_never_know_your_luck_-_being_the_story_of_a_matrimonial_deserter_%28IA_youneverknowyour00parkiala%29.pdf",
+      "imageAttribution": "Parker, Gilbert, 1862-1932 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the movie Young Frankenstein, how does Frederick lure the monster back to the castle?",
+      "options": [
+        "He chases him back into the castle.",
+        "He entices him with food.",
+        "He plays music",
+        "He has Elizabeth call him."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/119/271992932_ee770aec41_b.jpg",
+      "imageAttribution": "\"n(n+1)\" by Jan Tik is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie by the same name, what part of the African Queen gets severely damaged in the trip down the rapids?",
+      "options": [
+        "The propeller and shaft",
+        "The steam rotor",
+        "The tiller rod",
+        "The boiler"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Propeller_and_Shaft_-_geograph.org.uk_-_5497829.jpg",
+      "imageAttribution": "\"Propeller and Shaft - geograph.org.uk - 5497829\" by Billy McCrorie is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the movie classic, The African Queen, what was Charlies drink of choice, until Rose forced him into sobriety?",
+      "options": [
+        "Scotch and boiler water",
+        "Straight bourbon",
+        "Whiskey and river water",
+        "Gin and river water"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Picturesque_America%3B_or%2C_The_land_we_live_in._A_delineation_by_pen_and_pencil_of_the_mountains%2C_rivers%2C_lakes%2C_forests%2C_water-falls%2C_shores%2C_ca%C3%B1ons%2C_valleys%2C_cities%2C_and_other_picturesque_features_of_%2814576871260%29.jpg",
+      "imageAttribution": "Internet Archive Book Images / Wikimedia Commons (No restrictions)"
+    },
+    {
+      "question": "In the movie the Breakfast Club the following words were said by Andrew: Dear Mr. Vernon, we accept the fact that we had to sacrifice a whole Saturday in detention for whatever it was we did wrong. But we think youre crazy to make us write an essay telling you who we think we are.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the movie version of The Notebook, while Noah fights in World War II in Europe, his father does something that fascinates and deeply moves Noah. What is it?",
+      "options": [
+        "His father contacts Allie and tells her about the letters Noah has been sending.",
+        "His father sells the house so Noah can buy the one he had always wanted.",
+        "His father wins a lot of money gambling and sends them to Allie.",
+        "His father finds a fiancee for Noah."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the movie “Bride of Chucky”, the fourth of the Child’s Play series, Chucky’s girlfriend Tiffany brings Chucky back using what book about voodoo magic?",
+      "options": [
+        "The Power of Voodoo Magic",
+        "Voodoo 4 Dummies",
+        "The Voodoo Guide 2000",
+        "Voodoo Forever"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Catalog_of_Copyright_Entries_3D_Ser_Vol_27_Pts_7-11A_%28IA_catalogofco1973327711libr%29.pdf",
+      "imageAttribution": "U.S. Govt. Print. Off. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the movie “Carrie, Carries mom is killed in a manner that resembles crucifixion. She is crucified by Carrie and looks just like a small statue of a saint that is in their house. What is the name of the saint?",
+      "options": [
+        "Saint Paul",
+        "Saint Sebastian",
+        "Saint Lewis",
+        "Saint Stanislaus"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8109/8542756674_52c89a671d_b.jpg",
+      "imageAttribution": "\"Metropolitan Cathedral of Saint Sebastian, Rio de Janeiro\" by Dimitry B is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie “Police Academy”, Mahoney gets into a fight in the lunch room with two other cadets which gives the lieutenant the green light to finally throw him out of the academy. What is the name of the two cadets for which Mahoney has an altercation with?",
+      "options": [
+        "Hightower and Jones",
+        "Fackler and Reed",
+        "Copeland and Blankes",
+        "Tackleberry and Callahan"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Copeland_UK_ward_map_2010_%28blank%29.svg",
+      "imageAttribution": "Nilfanion, created using Ordnance Survey data / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In the movie, Allies parents take her away in order to separate her from Noah. What else does Allies mother do to keep the young lovers apart?",
+      "options": [
+        "She threatens Noah and forces him to leave the country.",
+        "She hides the letters Noah sends to Allie.",
+        "She tells Allie that Noah was killed in the war.",
+        "She finds a fiance for Ally."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the movie, Blazing Saddles, when the railroad goes through the town, Hedley Lamarr wants to drive the townspeople out of town. The following conversation takes place between Lamarr and his offsider, Taggart. Fill in the blanks: Taggart: Well work up a .................. on em. Hedley Lamarr: ....................... Im afraid Im not familiar with that one.",
+      "options": [
+        "Number 6",
+        "Number 9",
+        "Number 8",
+        "Number 7"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/37/76463757_24a1858d2e_b.jpg",
+      "imageAttribution": "\"Nature's Number 6\" by CarbonNYC [in SF!] is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie, Casablanca, the Bulgarian couple tell Louis that they will be at his office at 6:00 AM to make arrangements for their exit visas. What is Louis reply?",
+      "options": [
+        "Ill be there, waiting on you.",
+        "Ill be there. Just knock.",
+        "Ill be there at 10.",
+        "Take your time. The planes are always late."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Eglise_Saint-Briac%2C_Saint-Briac-sur-mer%2C_Ille-et-Vilaine%2C_verri%C3%A8re_10%2C_0016_IMGP2841-2-3.jpg",
+      "imageAttribution": "\"Eglise Saint-Briac, Saint-Briac-sur-mer, Ille-et-Vilaine, verrière 10, 0016 IMGP2841-2-3\" by Emeltet is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In the movie, Casablanca, who is the maître dhôtel of Ricks Café Americain?",
+      "options": [
+        "Ferrari",
+        "Sascha",
+        "Carl",
+        "Abdul"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4435/35624802683_e920643bb4_b.jpg",
+      "imageAttribution": "\"Iosefa TEKORI - Talalelei GRAY - Piula FAASALELE- Carl AXTENS\" by patdebaz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie, Over Her Dead Body, an ice sculpture of a lady falls and kills Kate.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the movie, The African Queen, Charlie and Rose saw what animals, causing Charlie to warn Rose that they are more dangerous than they look?",
+      "options": [
+        "A flock of flamingos",
+        "A herd of elephants",
+        "A band of chimpanzees",
+        "A group of hippos"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Group_of_hippos_resting_closely_together_i.jpg",
+      "imageAttribution": "Stanislav Stelmakhovich / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "In the movie, The African Queen, Charlie is American by birth.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the movie, The African Queen, how did Charlie and Rose plan to destroy the German war boat on the lake?",
+      "options": [
+        "Make firebombs and torch the boat.",
+        "Build homemade torpedoes and ram the war boat.",
+        "Ram the boat and puncture the hull.",
+        "Sneak aboard and set off an explosive charge."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/The_Enterprise_1906-03-24_%28IA_cssf_000554%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the movie, The African Queen, the safety valve on the Queens boiler was malfunctioning because there was a screwdriver stuck in it.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the movie, The Notebook, Noah is occasionally shown as an old man, who does what to help Allie overcome her medical condition?",
+      "options": [
+        "Take her on a boat ride",
+        "Show her pictures",
+        "Read a story to her",
+        "Take her back to their house"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8179/8012654626_2dacc04b35.jpg",
+      "imageAttribution": "\"Norah is reading bedtime stories to her little sister!\" by dougbutchy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the movie, when the already grown-up Allie is just about to leave Noahs house, he asks her to come the next day because he has something to show her. Where does he take her when she comes back in the morning?",
+      "options": [
+        "To his old house.",
+        "On a boat ride.",
+        "To the movie they watched 7 years ago.",
+        "On a walk along the street they lay on together 7 years ago."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/640/33235562622_143b4ebd5f_b.jpg",
+      "imageAttribution": "\"The start of an extremely uncomfortable marathon boat ride......don't do it!\" by PiktourUK is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the next  to the last scene of the movie High Noon, Miller has caught Amy and demands that Will  come out into the open or he will kill her. How does the scene end?",
+      "options": [
+        "She scratches his eyes, escapes and Will kills him.",
+        "She marries Prince Ranier and lives happily ever after.",
+        "She kicks him in the shins, escapes and Will kills him.",
+        "She stabs him and then Will kills him."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the novel Jaws, Chrissy Watkins is said to have been eaten by the great white shark in mid-June, but in the movie when her death certificate is being typed, the date of her death is different. What is it?",
+      "options": [
+        "July 1st",
+        "May 31st",
+        "August 13th",
+        "September 4th"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5099/5456681379_a10297bdfb_b.jpg",
+      "imageAttribution": "\"Georgia - Harris St. Viaduct Vancouver B.C. July 1st 1915\" by City of Vancouver Archives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the opening credits of The Breakfast Club, the guidance counselors desk is shown with his nameplate. What is the name and what is the significance?",
+      "options": [
+        "R. Hashimoto, executive producer of the film",
+        "P. Gleason, actor in the film",
+        "J. Hughes, director of the film",
+        "R. Reagan, president of the US"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/The_Peace_Game-_a_data-driven_evaluation_of_a_software-based_model_of_the_effects_of_modern_conflict_on_populations_%28IA_thepeacegamedata1094547344%29.pdf",
+      "imageAttribution": "White, Daniel P. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the opening credits of the movie The Breakfast Club, the Man of the Year plaque was shown. Whose picture was on it?",
+      "options": [
+        "Andrew Clark",
+        "Mr. Vernon",
+        "John Bender",
+        "Carl the Janitor"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the opening scene of the movie Forrest Gump, Forrest is sitting on a bench waiting to catch a bus in what southern U.S. city?",
+      "options": [
+        "Birmingham",
+        "Atlanta",
+        "Columbia",
+        "Savannah"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Savannah_-_Thunderbird_Inn_sign.jpg",
+      "imageAttribution": "P. Hughes / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "In the opening scene of the movie Red Dawn, the high school history teacher was giving what lesson?",
+      "options": [
+        "on the Persians",
+        "on the Greeks",
+        "on the Mongols",
+        "on the Huns"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5461/10035895554_869a092e2e_b.jpg",
+      "imageAttribution": "\"Secret History of the Mongol Queens (t15)\" by Gwydion M. Williams is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the original Disney script  Bambi was supposed to be shot by the hunters instead of the mother.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the parody Epic Movie, the spoof of The Da Vinci Code marks what point of the movie?",
+      "options": [
+        "This is where the character Lucy is introduced to us.",
+        "This is the ending of the movie.",
+        "None of these",
+        "This is where the characters meet each other."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the parody Epic Movie, which character comes from the movie Snakes on a Plane?",
+      "options": [
+        "Peter",
+        "Rachel",
+        "Edwardo",
+        "Susan"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1093/1336118603_cc72415af5_b.jpg",
+      "imageAttribution": "\"Susan\" by jakuza is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the popular movie The Shawshank Redemption Andy Dufresne has a poster hanging on his wall in his jail cell. Who is the famous actress on this poster?",
+      "options": [
+        "Greta Garbo",
+        "Jayne Mansfield",
+        "Rita Hayworth",
+        "Bette Davis"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/532/18589249826_82a73f3e34_b.jpg",
+      "imageAttribution": "\"Rita Hayworth\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the romantic comedy Sweet Home Alabama, who is the young talented actress that plays the small part of the young Melanie Smooter?",
+      "options": [
+        "Jamie Spears",
+        "Kristen Stewart",
+        "Sara Paxton",
+        "Dakota Fanning"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3410/3238809530_a3ca26bb6e_b.jpg",
+      "imageAttribution": "\"dakota fanning push premiere\" by Anthony Citrano is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the scene in The African Queen where Charlie was pulling The Queen through the overgrowth, Huston used real leeches in the water without telling Bogart, so his revulsion would be real.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the scene in the Exercise Yard at the Mens Colony at San Luis Obispo, Carl Cody asks what kind of movie theyre gonna be showing that night. The inmate next to him replies that he thinks itll be an action flick, Bruce Willis or something. Yes or no?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the scene of the movie A Cinderella Story where Austin, Shelby, and all their friends come into the diner for a pre-dance meal, Sam is asked to serve them. When she comes back with their order, Austin is the only one left. Even though the gang didnt eat, Austin offers to pay Sam anyway.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the sci-fi movie Aliens, what was the name of the ship that brought Ripley and company back to LV-426?",
+      "options": [
+        "Sulaco",
+        "Goodhope",
+        "Pegasus",
+        "Argo"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Mapa_Sulaco-Manian%C3%AD_1502.jpg",
+      "imageAttribution": "Luis Alfredo Romero / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "In the sci-fi thriller Aliens, Cpl. Hicks believed the mission was going to be a stand up fight.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the science fiction Soylent Green, who starred as Detective Robert Thorn?",
+      "options": [
+        "Michael Diuglas",
+        "Charlton Heston",
+        "Kirk Douglas",
+        "Burt Lancaster"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/105/286476851_84af4a72e1.jpg",
+      "imageAttribution": "\"Public Domain: Charlton Heston at 1963 March on Washington (NARA/USIA)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In the self-titled movie, Forrest Gump appears on the Dick Cavett Show to talk about his visit to China.  Who was the other guest on the Dick Cavett Show sitting next to Forrest, wearing a U.S. Army jacket?",
+      "options": [
+        "Abbie Hoffman",
+        "Jane Fonda",
+        "John Lennon",
+        "John Wayne"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4130/5066291250_49ddf5975e_b.jpg",
+      "imageAttribution": "\"John Lennon\" by KelseyyBarbara is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the ultra-popular Rambo franchise it is not unusual for Rambo to go about his killing with a little help from a friend. In which film would you find Rambo getting help from School Boy?",
+      "options": [
+        "Rambo III",
+        "First Blood Part II",
+        "First Blood",
+        "Rambo"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4067/4626129002_6b80089b31_b.jpg",
+      "imageAttribution": "\"Rocky vs. Rambo (140/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the western High Noon, after several minutes of shooting, Will Kane has killed two of Millers three henchmen. Who kills the last one?",
+      "options": [
+        "Will",
+        "Miller",
+        "Judge Henderson",
+        "Amy"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the western movie For a Few Dollars More, how does Colonel Douglas Mortimer (Lee Van Cleef) get involved with Indios gang?",
+      "options": [
+        "He guns down Clint Eastwoods character.",
+        "He opens a stolen safe for them.",
+        "He helps them rob the bank in El Dorado.",
+        "He helps them rob the bank in El Paso."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In this classic gangster movie Arthur Cody Jarrett scales a gas storage tank and screams Made it Ma, top of the world.",
+      "options": [
+        "The Big Sleep",
+        "White Heat",
+        "Little Caesar",
+        "The Postman Always Rings Twice"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/78/198324061_fb250f483e_b.jpg",
+      "imageAttribution": "\"The Horrors @ White Heat-July\" by Cabaret Voltaire is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In this comedy - horror film, Dr. Everett Von Scott is a scientist who rivals Dr. Frank-N-Furter.",
+      "options": [
+        "The Texas Chain Saw Massacre",
+        "The Exorcist",
+        "The Rocky Horror Picture Show",
+        "Carrie"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In this cult film directed by John Carpenter both Clint Eastwood and Jack Nicholson were considered for the lead role.",
+      "options": [
+        "Big Trouble in Little China",
+        "Raiders of the Lost Ark",
+        "Iron Eagle",
+        "The Fly"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/WonderCon_2015_-_BOOM_Studios_booth_%2817049637165%29.jpg",
+      "imageAttribution": "William Tung from USA / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "In this cult horror flick, directed by Sam Raimy, the dead start to emerge after a tape recording of demonic incantations from The Book of The Dead are played.",
+      "options": [
+        "The Evil Dead",
+        "The Ancient Book",
+        "Necronomicon",
+        "Evil Zombies"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3088/3804614795_54b2c0408f_b.jpg",
+      "imageAttribution": "\"Evil Dead 2, The\" by dockedship is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In this drama film by Bernardo Bertolucci, a couple journey to northern Africa to rekindle their marriage.",
+      "options": [
+        "La Luna",
+        "The Sheltering Sky",
+        "The Conformist",
+        "La commare secca"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4745/25885183588_12f8a93360_b.jpg",
+      "imageAttribution": "\"heaven ―under the sheltering sky ☁️ 🌴 🌊\" by anokarina is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In this film a widowed college professor suspects his neighbors of terrorism.",
+      "options": [
+        "Arlington Road",
+        "Imposter",
+        "Gosford Park",
+        "The Omega Code"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3123/2656822826_aa8680ab88_b.jpg",
+      "imageAttribution": "\"Art Deco block, Arlington Road\" by R/DV/RS is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In this horror film five-year-old Carol communicates with a group of ghosts.",
+      "options": [
+        "A Good Son",
+        "The Ring",
+        "Poltergeist",
+        "Amityville"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4574/37724003875_56d415b40e_b.jpg",
+      "imageAttribution": "\"Ethereum Classic Wallpaper - Poltergeist\" by EthereumClassic is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "In this horror movie Drew Barrymores character must answers horror based trivia questions.",
+      "options": [
+        "Are You Afraid of the Dark",
+        "I Know What You Did Last Summer",
+        "Campside Tails",
+        "Scream"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7456/16490726822_04650f432c_b.jpg",
+      "imageAttribution": "\"Screaming Tree\" by ElleFlorio is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In this horror movie a six-year-old boy, named Michael Myers, is locked in a mental institution after brutally killing his older sister.",
+      "options": [
+        "Wrong Turn",
+        "Jeepers Creepers",
+        "Amityville",
+        "Halloween"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/21/34516998_1346ee7295_b.jpg",
+      "imageAttribution": "\"Halloween Pumpkin Designs, 1987\" by Joe Crawford (artlung) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

@@ -1,0 +1,696 @@
+{
+  "id": "otq-movies-028",
+  "title": "Movies — Pack 28",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "The movie The Pursuit of Happyness was released in 2008.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "This 2008 comedy, produced by Judd Apatow, stars Owen Wilson as a bodyguard, hired by a couple of high-school boys.",
+      "options": [
+        "Year One",
+        "Step Brothers",
+        "Pineapple Express",
+        "Drillbit Taylor"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/LosAngeles06.jpg",
+      "imageAttribution": "Thomas Pintaric / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This 2008 film is a remake of the 2004 Filipino film Sigaw. Sigaw translates to shout or scream.",
+      "options": [
+        "The Haunting",
+        "Planet Terror",
+        "The Echo",
+        "Quarantine"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Amazon_Alexa_Flex_-_Front_View.jpg",
+      "imageAttribution": "Wiki.cullin / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "This 2008 film is a remake of the Spanish horror film REC.",
+      "options": [
+        "When a Stranger Calls",
+        "Dawn of the Dead",
+        "Quarantine",
+        "Friday the 13th"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49728188681_8ce66742d5_b.jpg",
+      "imageAttribution": "\"quarantine day 19\" by Mario A. P. is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This 2008 movie is a shot-for-shot remake of the 1997 Austrian film of the same name.",
+      "options": [
+        "Ambrose, Louisiana",
+        "The Omen",
+        "Funny Games",
+        "The Echo"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Funny_Games_logo.png",
+      "imageAttribution": "Noyz Narcos, Sine, Thaurus, Believe / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This former Saturday Night Live comic is in at least two big 2008 movies, Bedtime Stories and You Dont Mess With the Zohan.",
+      "options": [
+        "Rob Schneider",
+        "Randy Quaid",
+        "Adam Sandler",
+        "Eddie Murphy"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Adam_Sandler_2011_%28Cropped%29.jpg",
+      "imageAttribution": "\"Adam Sandler 2011 (Cropped)\" by Angela George at https://www.flickr.com/photos/sharongraphics/ is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This is part of a conversation held between which two characters in the 2008 movie Tropic Thunder? ______: Thats the theme song for the Jeffersons! ______: Man, just cause its a theme song dont make it not true.",
+      "options": [
+        "Jeff Portnoy and Tyra Banks",
+        "Les Grossman and Cody",
+        "Kirk Lazarus and Tugg Speedman",
+        "Alpa Chino and Kirk Lazarus"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/TropicThunderSetAbove07.jpg",
+      "imageAttribution": "Michael Grimm at https://www.flickr.com/photos/proudgrimm/ / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "What 2008 movie received 13 nominations at the 81st Academy Awards 2009?",
+      "options": [
+        "Slumdog Millionaire",
+        "The Curious Case of Benjamin Button",
+        "Milk",
+        "The Reader"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3350/3273638275_f650b2e49d_b.jpg",
+      "imageAttribution": "\"Day 041 / The Curious Case of Benjamin Button ベンジャミン・バトン 数奇な人生\" by [puamelia] is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What Charlie Chaplin film was ranked the best romantic comedy movie of all time by the American Film Institute in 2008?",
+      "options": [
+        "The Great Dictator",
+        "City Lights",
+        "Modern Times",
+        "The Gold Rush"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2700/4451884837_3dbbcfb260_b.jpg",
+      "imageAttribution": "\"City Lights\" by AlejandraPT is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actor portrayed Batman in the 2008 movie The Dark Knight, one of the highest-grossing movies of all time?",
+      "options": [
+        "Heath Ledger",
+        "George Clooney",
+        "Val Kilmer",
+        "Christian Bale"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2/1758816_11ca6970fc_m.jpg",
+      "imageAttribution": "\"Christian Bale\" by faster panda kill kill is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actor portrayed James Bond in the 2008 spy movie Quantum of Solace, one of the priciest movies in history?",
+      "options": [
+        "Daniel Craig",
+        "None of these",
+        "Timothy Dalton",
+        "Pierce Brosnan"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Daniel_Craig_-_Film_Premiere_%22Spectre%22_007_-_on_the_Red_Carpet_in_Berlin_%2822387409720%29_%28cropped%29.jpg",
+      "imageAttribution": "\"Daniel Craig - Film Premiere 'Spectre' 007 - on the Red Carpet in Berlin (22387409720) (cropped)\" by www.GlynLowe.com from Hamburg, Germany is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actor portrayed U.S. President George W. Bush in Oliver Stones 2008 movie W.?",
+      "options": [
+        "Richard Dreyfuss",
+        "Bruce Willis",
+        "Christian Bale",
+        "Josh Brolin"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Josh_Brolin_SDCC_2014.jpg",
+      "imageAttribution": "Gage Skidmore / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What actor voiced Makunga the Lion in the 2008 animated comedy movie Madagascar: Escape 2 Africa?",
+      "options": [
+        "Bernie Mac",
+        "Andy Richter",
+        "Alec Baldwin",
+        "David Schwimmer"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Alec_Baldwin_by_Gage_Skidmore.jpg",
+      "imageAttribution": "\"Alec Baldwin by Gage Skidmore\" by Gage Skidmore is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What actor was interested in the role of The Joker in the 2008 movie The Dark Knight before it was given to Heath Ledger?",
+      "options": [
+        "Steve Carell",
+        "All of these",
+        "Adrien Brody",
+        "Robin Williams"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What animals pilot the airplane to Africa in the 2008 animated comedy movie Madagascar: Escape 2 Africa?",
+      "options": [
+        "A lemur and an Aye-aye",
+        "A hippopotamus and a giraffe",
+        "A zebra and a lion",
+        "Penguins"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Sander-pinguins.jpg",
+      "imageAttribution": "Sander Spek / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What character did actor Liam Neeson voice in the 2008 movie The Chronicles of Narnia: Prince Caspian?",
+      "options": [
+        "The lion Aslan",
+        "Trumpkin the dwarf",
+        "Asterius the Minotaur",
+        "Bulgy Bear"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Lion_%28Panthera_leo%29_male_6y.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What does King Julien the Lemur wish he could do in the 2008 animated movie Madagascar: Escape 2 Africa?",
+      "options": [
+        "Whistle",
+        "Dance",
+        "Sing",
+        "Fly"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1507/24009265240_f8ec11d393_b.jpg",
+      "imageAttribution": "\"Whistling Duck in Water\" by Charles Patrick Ewing is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the zebra voiced by Chris Rock in the 2008 animated comedy movie Madagascar: Escape 2 Africa?",
+      "options": [
+        "Alex",
+        "Marty",
+        "Melman",
+        "Maurice"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Martin_Milner_1975.JPG",
+      "imageAttribution": "ABC Television / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the special talent of Alex the Lion from the 2008 animated comedy movie Madagascar: Escape 2 Africa?",
+      "options": [
+        "He can run really fast.",
+        "He can dance.",
+        "He can sing.",
+        "He can paint."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/A_Bukharan_dance_performed_by_members_of_the_Rina_Nikova_ballet_in_the_citadel_of_Jerusalem_-_Restoration.jpg",
+      "imageAttribution": "Zoltan Kluger / Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What kind of animal character did Jada Pinkett Smith voice in the 2008 comedy movie Madagascar: Escape 2 Africa?",
+      "options": [
+        "Aye-aye",
+        "Giraffe",
+        "Hippopotamus",
+        "Penguin"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Hippo_pod_edit.jpg",
+      "imageAttribution": "Paul Maritz / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What kind of animal is Marley from the 2008 drama-comedy movie Marley  Me, starring Jennifer Aniston and Owen Wilson?",
+      "options": [
+        "Dog",
+        "Chinchilla",
+        "Horse",
+        "Monkey"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Human%E2%80%93canine_friendship_-_girl_hugging_her_dog_tightly_at_golden_hour_in_Laos.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What member of the cast of the 2008 movie Vicky Cristina Barcelona won their first Academy Award for their performance in the movie?",
+      "options": [
+        "Rebecca Hall",
+        "Javier Bardem",
+        "Scarlett Johansson",
+        "Penelope Cruz"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4106/4988655409_2ab586fc27_m.jpg",
+      "imageAttribution": "\"penelope-cruz-with-chanel-handbag\" by AshleyCooper is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What place did the 2008 movie Iron Man have on the list of all time best opening weekends when it first came out?",
+      "options": [
+        "11th",
+        "10th",
+        "9th",
+        "8th"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8532/8595887663_8e85b6d424_b.jpg",
+      "imageAttribution": "\"Custom Lego Deep Space Suit Iron Man\" by AntMan3001 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What rapper and singer voices Moto Moto the Hippopotamus in the 2008 animated comedy Madagascar: Escape 2 Africa?",
+      "options": [
+        "Pharrell Williams",
+        "will.i.am",
+        "Wyclef Jean",
+        "Kanye West"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3089/3252319670_be67f75be6_b.jpg",
+      "imageAttribution": "\"Madagascar 2: Moto Moto\" by bfishadow is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of animal character, named Master Shifu, did Dustin Hoffman voice in the 2008 animated movie Kung Fu Panda?",
+      "options": [
+        "Tiger",
+        "Snow Leopard",
+        "Red Panda",
+        "Javan Rhinoceros"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Red_Panda_%2824986761703%29.jpg",
+      "imageAttribution": "Mathias Appel / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What unforgettable character did actor Heath Ledger portray in the 2008 Batman movie The Dark Knight?",
+      "options": [
+        "Batman",
+        "Two-Face",
+        "The Joker",
+        "Robin"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8508/8455500301_9a7c1fe18f_b.jpg",
+      "imageAttribution": "\"The Joker\" by Annoying Noises is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the villain in the 2008 film The Incredible Hulk?",
+      "options": [
+        "The Human Torch",
+        "Cybor",
+        "The Abomination",
+        "Dark-Crawler"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1154/946918403_dd846e08f9.jpg",
+      "imageAttribution": "\"abominable (iPhone)\" by foggydave is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What year was the musical romantic comedy Another Cinderella Story released?",
+      "options": [
+        "2008",
+        "2005",
+        "2009",
+        "2000"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "When does Dr. Bruce Banner transform into Hulk in one of the most expensive films in history, The Incredible Hulk (2008)?",
+      "options": [
+        "When he is angry",
+        "All of these",
+        "When he is exited",
+        "When he is stressed"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When was Over Her Dead Body released on DVD in the United States of America?",
+      "options": [
+        "May 6th 2008",
+        "April 30th 2008",
+        "January 29th 2008",
+        "February 3rd 2008"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2225/2469905693_db34c99d9d_b.jpg",
+      "imageAttribution": "\"May 6th, 2008\" by barockschloss is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the Terminator movies was voted the eighth greatest science fiction movie in history by the American Film Institute in 2008?",
+      "options": [
+        "Terminator Salvation",
+        "The Terminator",
+        "Terminator 2: Judgment Day",
+        "Terminator 3: Rise of the Machines"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2757/4323725731_b92bf652bd_b.jpg",
+      "imageAttribution": "\"Terminator 2: Judgment Day\" by On Location in Los Angeles is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of the following Spanish cities is prominently mentioned in Woody Allens 2008 film Vicky Cristina Barcelona, starring Penélope Cruz and Javier Bardem?",
+      "options": [
+        "Valencia",
+        "Oviedo",
+        "Seville",
+        "Malaga"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7536/15760018655_be977ea296_b.jpg",
+      "imageAttribution": "\"4045-Panteon de Reyes en La Catedral de Oviedo.\" by jl.cernadas is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is Melman the Giraffe in love with in the 2008 animated comedy movie Madagascar: Escape 2 Africa?",
+      "options": [
+        "Alex",
+        "Himself",
+        "Gloria",
+        "A female veterinarian"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2270/2305134214_8221a016f1_b.jpg",
+      "imageAttribution": "\"¡Oh gloria inmarcesible! ¡Oh júbilo inmortal!\" by Luz Adriana Villa A. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who plays Alfred in the record breaking 2008 movie, The Dark Knight?",
+      "options": [
+        "Aaron Eckhart",
+        "Morgan Freeman",
+        "Heath Ledger",
+        "Michael Caine"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4073/4784602694_1ecfd69a5f_b.jpg",
+      "imageAttribution": "\"The Establishing Shot: INCEPTION WORLD PREMIERE - JOSH BERGER INTRODUCES THE CAST OF INCEPTION TOM HARDY, CILLIAN MURPHY, MARION COTILLARD, JOSEPH GORDON-LEVITT, ELLEN PAGE, KEN WATANABE, SIR MICHAEL CAINE & LEONARDO DICAPRIO\" by Craig Grobler is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who plays the main character Ben Campbell in the 2008 movie 21?",
+      "options": [
+        "Mike Osmosis",
+        "P.J. Lons",
+        "Jim Sturgess",
+        "Walter Cooper"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3557/3425564601_11c18e84a8.jpg",
+      "imageAttribution": "\"Jim Sturgess (Small)\" by University of Salford is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who was the director of the 2008 movie Indiana Jones and the Kingdom of the Crystal Skull?",
+      "options": [
+        "Steven Spielberg",
+        "James Cameron",
+        "Tim Burton",
+        "Mel Gibson"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Steven_Spielberg_Masterclass_Cin%C3%A9math%C3%A8que_Fran%C3%A7aise_2_cropped.jpg",
+      "imageAttribution": "\"Steven Spielberg Masterclass Cinémathèque Française 2 cropped\" by Romain DUBOIS is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who wrote the book on which the 2008 western Appaloosa is based?",
+      "options": [
+        "Larry McMurtry",
+        "Robert B. Parker",
+        "Edward Buscombe",
+        "John Wayne"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Robert_B._Parker_at_Manchester_Library.jpg",
+      "imageAttribution": "\"Robert B. Parker at Manchester Library\" by Manchester (N.H.) Library is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "A song by what famous rapper was featured in the soundtrack of the G-Force 2009 movie?",
+      "options": [
+        "Eminem",
+        "Lloyd Banks",
+        "Flo Rida",
+        "The Game"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3410/3429494459_726c19fb62.jpg",
+      "imageAttribution": "\"Flo Rida\" by Beyond The Barricade Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Actor Christian Bale stars in the 2009 crime movie Public Enemies. What type of character does he play?",
+      "options": [
+        "FBI agent",
+        "Police officer",
+        "Wealthy businessman",
+        "Criminal"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1139/4604386886_9c95cfb77a_b.jpg",
+      "imageAttribution": "\"FBI agent entering\" by Tim Pierce is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "At the 81st Academy Awards 2009, this celebrity said the following about Meryl Streep: Fifteen career Oscar nominations. Thats a record. I hate to say it but when someone puts up numbers like that, its just hard not to think steroids?",
+      "options": [
+        "Hugh Jackman",
+        "Jack Black",
+        "Ben Stiller",
+        "Jerry Lewis"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6108/6217384844_083e7df944_m.jpg",
+      "imageAttribution": "\"Hugh Jackman\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In early 2009, Scarlett Johansson was announced as the face of the new make-up collection by which of the following?",
+      "options": [
+        "Dolce  Gabbana",
+        "Louis Vuitton",
+        "Calvin Klein",
+        "L’Oreal"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2431/3666477791_73d840d336_b.jpg",
+      "imageAttribution": "\"Dolce & Gabbana cover of 2013 catalog - Taormina-Sicilia-Italy - Creative Commons by gnuckx\" by gnuckx is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "It is common for adults to have to care for their children and  their parents. Parker Posey and Demi Moore star in this 2009 movie about one such situation.",
+      "options": [
+        "From Zero to Sixty",
+        "Face Value",
+        "Happy Tears",
+        "In Deep"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3553/3431060358_2d4c63e876_b.jpg",
+      "imageAttribution": "\"make me cry happy tears\" by bschmove is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Pablo Escobar was a very important cocaine dealer. The 2009 movie Killing Pablo tells a version of Escobars murder. It stars this Oscar Wining actor from  Europe.",
+      "options": [
+        "Daniel Day-Lewis",
+        "Javier Bardem",
+        "Jean Reno",
+        "John Malkovich"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Javier_Bardem_2011_AA.jpg",
+      "imageAttribution": "\"Javier Bardem 2011 AA\" by David Torcivia at https://www.flickr.com/photos/viatorci/ is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The 2009 movie Drag Me to Hell stars Alison Lohman and Justin Long.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Disney Channel movie Princess Protection Program premiered in the US on July 27, 2009.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The story of Salvador Dali and his wife is the subject of this 2009 movie.",
+      "options": [
+        "Dali  I: The Surreal Story",
+        "Little Ashes",
+        "Salvador and Gala:The Surreal Life",
+        "Just Dali and Me"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Little_Ashes.jpg",
+      "imageAttribution": "\"Little Ashes\" by Archer is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This 2009 comedy could be described as employment for SNL grads. Hollywood and Wine stars David Spade, Chris Parnell, Chris Kattan, Horation Sanz, and Norm MacDonald. It was directed by the brother of a famous SNL comic who died tragicly. Who is the director ?",
+      "options": [
+        "John Farley",
+        "Conrad Wright",
+        "Jim Belushi",
+        "Peter LaMar"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Garnet_Terry_-_%22Mr_John_Farley%22_Cook_at_the_London_Tavern_-_B1977.14.15332_-_Yale_Center_for_British_Art.jpg",
+      "imageAttribution": "\"<div class='fn'> <div style='font-weight:bold;display:inline-block;'><div style='display:inline-block' dir='ltr' lang='en'><i>'Mr. John Farley' Cook at the London Tavern <span class='mw-valign-text-top' typeof='mw:File/Frameless'><a href='https://www.wikidata.org/wiki/Q110070198#P1476' title='Edit this at Wikidata'><img alt='Edit this at Wikidata' src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/10px-OOjs_UI_icon_edit-ltr-progressive.svg.png' decoding='async' width='10' height='10' class='mw-file-element' srcset='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/15px-OOjs_UI_icon_edit-ltr-progressive.svg.png 1.5x, https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png 2x' data-file-width='20' data-file-height='20'></a></span></i></div></div><div style='display: none;'>title QS:P1476,en:''Mr. John Farley' Cook at the London Tavern <span class='mw-valign-text-top' typeof='mw:File/Frameless'><a href='https://www.wikidata.org/wiki/Q110070198#P1476' title='Edit this at Wikidata'><img alt='Edit this at Wikidata' src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/10px-OOjs_UI_icon_edit-ltr-progressive.svg.png' decoding='async' width='10' height='10' class='mw-file-element' srcset='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/15px-OOjs_UI_icon_edit-ltr-progressive.svg.png 1.5x, https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png 2x' data-file-width='20' data-file-height='20'></a></span>'</div> <div style='display: none;'>label QS:Len,''Mr. John Farley' Cook at the London Tavern <span class='mw-valign-text-top' typeof='mw:File/Frameless'><a href='https://www.wikidata.org/wiki/Q110070198#P1476' title='Edit this at Wikidata'><img alt='Edit this at Wikidata' src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/10px-OOjs_UI_icon_edit-ltr-progressive.svg.png' decoding='async' width='10' height='10' class='mw-file-element' srcset='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/15px-OOjs_UI_icon_edit-ltr-progressive.svg.png 1.5x, https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png 2x' data-file-width='20' data-file-height='20'></a></span>'</div></div>\" by Garnet Terry is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en. (CC0)"
+    },
+    {
+      "question": "This 2009 movie is about a couple, their luekemia stricken daughter and the lengths at which they go to save her.",
+      "options": [
+        "The Stepmom",
+        "Marly  Me",
+        "My Sisters Keeper",
+        "The Notebook"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4334/36866497981_88796f7af8_b.jpg",
+      "imageAttribution": "\"“The human capacity for burden is like bamboo- far more flexible than you'd ever believe at first glance.” ―Jodi Picoult, My Sister's Keeper 🎸\" by anokarina is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This film is a 2009 remake of the 2003 South Korean movie A Tale of Two Sisters.",
+      "options": [
+        "Pulse",
+        "The Uninvited",
+        "The Last House on the Left",
+        "Mirrors"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Uninvited_Guest_%281924%2C_lobby_card%29.jpg",
+      "imageAttribution": "Submarine Film Corporation / Metro Pictures / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What 2009 song was featured in the trailer and TV spots of the comedy movie The Ugly Truth?",
+      "options": [
+        "So Fine by Sean Paul",
+        "Right Round by Flo Rida",
+        "Warning/Tornado by Rihanna",
+        "Work by Ciara ft. Missy Elliott"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8301/7980126895_4efd3eca42.jpg",
+      "imageAttribution": "\"Flo Rida Wild Ones Tour T-Mobile ROCK4G and Walmart Soundcheck\" by Lunchbox LP is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

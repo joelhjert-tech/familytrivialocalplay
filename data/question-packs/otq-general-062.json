@@ -1,0 +1,698 @@
+{
+  "id": "otq-general-062",
+  "title": "General Knowledge — Pack 62",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Which statement is untrue about the Human Papiloma Virus(HPV)?",
+      "options": [
+        "The HPV is an STD.",
+        "The HPV can cause cancer of the penis.",
+        "There is no complete cure for disease caused by the HPV.",
+        "About 75% of the strains of the HPV cause cervical cancer."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/CERVICAL_CANCER_AND_HUMAN_PAPILLOMAVIRUS_%28IA_gov.gpo.fdsys.CHRG-108hhrg96225%29.pdf",
+      "imageAttribution": "Committee on Government Reform / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which statement, concerning the vision of owls is true?",
+      "options": [
+        "Owls must turn their entire head to change views.",
+        "All of these",
+        "Owls are far-sighted and unable to clearly see within a few inches of their eyes.",
+        "Owls have binocular vision."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which statement, regarding James VI of Scotland and James I of England, is true?",
+      "options": [
+        "They are one and the same person.",
+        "They are father and son.",
+        "They are brothers.",
+        "They lived two centuries apart and are not related."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2411/2462648977_46d260998f_b.jpg",
+      "imageAttribution": "\"A Focused Meditation\" by The Wandering Angel is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which super computer lost a match to Garry Kasparov?",
+      "options": [
+        "Cycletrone-Check",
+        "Cray-1",
+        "Deep Blue",
+        "Super Check"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7219/7391465114_d106245d12.jpg",
+      "imageAttribution": "\"Free Retro Squares Stock BackgroundsEtc Wallpaper - Deep Blue Pink\" by webtreats is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which team won the second Super Bowl?",
+      "options": [
+        "The New York Jets",
+        "The Washington Redskins",
+        "The Kansas City Chiefs",
+        "The Green Bay Packers"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2749/4244880463_675bcb51d9_b.jpg",
+      "imageAttribution": "\"Green Bay Packers Cheerleaders\" by Mike Morbeck is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which team won the second World Series between the National League and the American League?",
+      "options": [
+        "Pittsburgh Pirates",
+        "New York Giants",
+        "Providence Grays",
+        "New York Metropolitans"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2036/2350703110_5668b34f42.jpg",
+      "imageAttribution": "\"John McGraw and Christy Mathewson, New York Giants, 1911 World Series\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which term is defined as fear of crowds, public places or open areas?",
+      "options": [
+        "Aviophobia",
+        "None of these",
+        "Claustrophobia",
+        "Agoraphobia"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4396/37410187905_356fa9a836_b.jpg",
+      "imageAttribution": "\"Agoraphobia\" by (Imagine) 2.0 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which term means fear of being touched?",
+      "options": [
+        "Apotemnophobia",
+        "Aphenphosmphobia",
+        "Anuptaphobia",
+        "Antlophobia"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Archives_of_pediatrics_%28IA_archivesofpediat14newyuoft%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which term means fear of gravity?",
+      "options": [
+        "Barophobia",
+        "Basophobia",
+        "Bolshephobia",
+        "Bacillophobia"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which term means fear of spiders?",
+      "options": [
+        "Xanthophobia",
+        "Vitricophobia",
+        "Zelophobia",
+        "Arachnophobia"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8371/8560490083_f09cc539b0_b.jpg",
+      "imageAttribution": "\"Can Arachnophobia Be Selective?\" by GollyGforce - Living My Worst Nightmare is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which term refers to the morbid fear of thunderstorms?",
+      "options": [
+        "Triskadekaphobia",
+        "Xylophobia",
+        "Chionophobia",
+        "Brontophobia"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which term would best describe all the people on this list: Lincoln Steffens, Ida Tarbell, Jack Anderson, Jack Newfield, Ray Stannard Baker, Wayne Barret, Richard Behar?",
+      "options": [
+        "Spoonerists",
+        "Positivists",
+        "Playwrights",
+        "Muckrakers"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2683/4394582161_ddcc5325d7_b.jpg",
+      "imageAttribution": "\"Josh Marshall, Muckraker\" by DonkeyHotey is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which terms means an irrational fear of the sea or the ocean?",
+      "options": [
+        "Somniphobia",
+        "Selachophobia",
+        "None of these",
+        "Thalassophobia"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which three left-handed US Presidents served in succession?",
+      "options": [
+        "Herbert Hoover, Franklin Delano Roosevelt, Harry Truman",
+        "George H. W. Bush, Bill Clinton, George W. Bush",
+        "James Garfield, Herbert Hoover, Gerald Ford",
+        "Bill Clinton, George H. W. Bush, Ronald Reagan"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which two American cities boast statues of Popeye the Sailor?",
+      "options": [
+        "Crystal City, Texas and Chester, Illinois",
+        "Petaluma, California and Palm City, Florida",
+        "Wiley, Texas and East St. Louis, Illinois",
+        "Eureka, California and Kingsville, Texas"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Illinois_state_gazetteer_and_business_directory_for_1858_and_1859_%28IA_illinoisstategaz00hawe%29.pdf",
+      "imageAttribution": "Hawes, George W / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which two cats are the main characters in the Lillian Jackson Braun series?",
+      "options": [
+        "Koko and Yumyum",
+        "Yin and Yang",
+        "Kitty Jones and Kat  Smith",
+        "Rin and Tintin"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6048/6371040379_9c35cff645_b.jpg",
+      "imageAttribution": "\"YumYum!\" by usagede is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which two countries are connected  by the Simplon Pass?",
+      "options": [
+        "Switzerland and Italy",
+        "Northern Ireland and Ireland",
+        "Canada and The USA",
+        "Bulgaria and Romania"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3927/15421160602_34c537eb4e_b.jpg",
+      "imageAttribution": "\"Switzerland, Austria & Italy border crossing\" by Justin LaBerge is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which two famous ghosts supposedly haunt the Hollywood Roosevelt Hotel?",
+      "options": [
+        "Douglas Fairbanks and Mary Pickford.",
+        "Marilyn Monroe and Montgomery Clift.",
+        "Frank Sinatra and Ava Gardner.",
+        "Laurel and Hardy."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8732/16975673545_eeb2a99205_b.jpg",
+      "imageAttribution": "\"The Hollywood Roosevelt Hotel\" by chrisinphilly5448 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which two kinds of vehicles does the singer want to buy in the new car freecreditreport.com commercial?",
+      "options": [
+        "a Hummer and a scooter",
+        "a Tesla and a Versa",
+        "a convertible and an SUV",
+        "a Lexus and a Harley"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/124/376986006_b31d576864.jpg",
+      "imageAttribution": "\"GTO\" by simonov is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which two landlocked countries are surrounded by other landlocked countries?",
+      "options": [
+        "Liechtenstein and Uzbekistan",
+        "Austria and Switzerland",
+        "Tajikistan and Liechtenstein",
+        "Switzerland and Tajikistan"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which two of these musicians were born in Lafayette, Indiana?",
+      "options": [
+        "Axl Rose and Shannon Hoon",
+        "Michael Stipe and Curt Cobain",
+        "Kurt Cobain and Shannon Hoon",
+        "Axl Rose and Michael Stipe"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which use of  the term Wild West is incorrect?",
+      "options": [
+        "Wild West is the title of several Western movies",
+        "Wild West is a Nintendo game",
+        "Wild West was a common name for territories west of the Rio Grande river",
+        "Wild West is an album of Dottie West"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Rivers_to_enjoy_-_a_plan_for_enjoyment_of_wild_river_segments_of_the_Rio_Grande_and_the_Red_River_in_New_Mexico_..._%28IA_riverstoenjoypla18unit%29.pdf",
+      "imageAttribution": "United States. Bureau of Land Management / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which verb is defined as “to put forward a suitable person to incur the mudgobbling and deadcatting of the opposition” in Ambrose Bierce’s satirical book The Devils Dictionary",
+      "options": [
+        "Nominate",
+        "Fire",
+        "Promote",
+        "Recommend"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Countries_by_GDP_%28nominal%29_per_capita_in_2019.svg",
+      "imageAttribution": "\"Countries by GDP (nominal) per capita in 2019\" by Asus2004 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which was the first Disney production to show the death of a main character?",
+      "options": [
+        "Bambi",
+        "Lion King",
+        "Pocahontas",
+        "Peter Pan"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5471/11823492013_9e3f07417c_b.jpg",
+      "imageAttribution": "\"Lion King\" by the_jetboy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which was the first TV series regularly broadcast in color?",
+      "options": [
+        "Bonanza",
+        "Gunsmoke",
+        "The Flintstones",
+        "Hawaii 5-0"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Pollen_cone_on_a_Ponderosa_pine_in_Tuntorp%2C_Brastad%2C_Sweden.jpg",
+      "imageAttribution": "W.carter / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which was the first TV sitcom?",
+      "options": [
+        "The Goldbergs",
+        "Mary Kay and Johnny",
+        "I Love Lucy",
+        "The Dobkins"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48776607016_b3fe6d39fc_b.jpg",
+      "imageAttribution": "\"Elfers Elementary School\" by ghs1922 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which was the first car model to sell one million cars in one year?",
+      "options": [
+        "Corvette",
+        "Chevy Impala",
+        "Volkswagon Beetle",
+        "Toyota Corolla"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3384/3554902210_22bf0825bc_b.jpg",
+      "imageAttribution": "\"Albany County Sheriff Chevy Impala 9C1\" by JLaw45 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which was the first country in the world to constitutionally abolish its army?",
+      "options": [
+        "Costa Rica",
+        "Gabon",
+        "Togo",
+        "Estonia"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/46/133056124_8748a11582.jpg",
+      "imageAttribution": "\"DSC02103, Limon, Costa Rica\" by lyng883 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which was the first jazz single to sell one million copies?",
+      "options": [
+        "Laura",
+        "Take the A Train",
+        "In the Mood",
+        "Chattanooga Choo-Choo"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/64/155943100_634b1812ee_b.jpg",
+      "imageAttribution": "\"Chattanooga Choo-Choo\" by SeeMidTN.com (aka Brent) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which was the first music album to sell at least 20 million units?",
+      "options": [
+        "Led Zeppelin - Led Zeppelin IV",
+        "Pink Floyd - The Wall",
+        "Billy Joel - Greatest HitsVolumes I and II",
+        "AC/DC - Back in Black"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Led_Zeppelin_%28untitled%29.jpg",
+      "imageAttribution": "Led Zeppelin / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which was the first nation to become Christian?",
+      "options": [
+        "Antioch",
+        "Romania",
+        "Armenia",
+        "Rome"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7563/26771094634_9d91e9fa9a_b.jpg",
+      "imageAttribution": "\"Haghpat, Armenia\" by Lex Kravetski is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which was the first racehorse to run the Kentucky Derby in less than 2 minutes?",
+      "options": [
+        "Secretariat",
+        "Cigar",
+        "Man OWar",
+        "Seabiscuit"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Secretaria_da_Justi%C3%A7a_e_da_Defesa_da_Cidadania%2C_S%C3%A3o_Paulo%2C_Brasil.jpg",
+      "imageAttribution": "Wilfredor / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which was the first song that radio personality and voice actor Casey Kasem played on his radio show Americas Top Forty?",
+      "options": [
+        "Forget Him",
+        "Mama Told Me Not to Come",
+        "Mandy",
+        "Love Me Tender"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6201/6022890364_7edb1b06f2.jpg",
+      "imageAttribution": "\"Mama-told-me-not-to-come\" by raymaclean is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which was the first sub-Saharan African nation to gain its freedom?",
+      "options": [
+        "Ghana",
+        "Somalia",
+        "Malawi",
+        "Gabon"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8034/8047454419_c740f0f31a_b.jpg",
+      "imageAttribution": "\"Ghana Teaching Project\" by Frontierofficial is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which was the first womens college in the USA?",
+      "options": [
+        "Radcliffe",
+        "Mt. Holyoke",
+        "Douglas",
+        "Bryn Mawr"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4692/39106507652_192332bd15_b.jpg",
+      "imageAttribution": "\"Mt. Holyoke Summit House and the Moon\" by Tristan Chambers is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which was the second motion picture  to win the Oscar for Best Movie?",
+      "options": [
+        "The Broadway Melody",
+        "Wings",
+        "All Quiet on the Western Front",
+        "Cimarron"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3516/3727034481_ed4e8b5f9b_b.jpg",
+      "imageAttribution": "\"Rhapsody of the Seas Broadway Melodies Theater\" by Rennett Stowe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which wedding anniversary is celebrated as Silver Wedding Day by old tradition?",
+      "options": [
+        "35th anniversary",
+        "25th anniversary",
+        "20th anniversary",
+        "30th anniversary"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://mm.dimu.org/image/0234ASe5YeA4?dimension=1200x1200",
+      "imageAttribution": "\"Group image with Victor Egnell and his wife Anna Hård af Segerstad. Victor is dressed in his mayor’s uniform. They celebrate their silver wedding day.\" is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which wedding anniversary is celebrated internationally as the Diamond Wedding Anniversary, or Diamond Wedding Day?",
+      "options": [
+        "60th anniversary",
+        "80th anniversary",
+        "50th anniversary",
+        "40th anniversary"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5101/5591551592_0f951af513_b.jpg",
+      "imageAttribution": "\"Mike & June's Diamond Wedding Anniversary: Quorn: 03-April 2011\" by amodelofcontrol is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which wedding anniversary is known as the Golden Wedding Anniversary, or Golden Wedding Day?",
+      "options": [
+        "60th anniversary",
+        "50th anniversary",
+        "40th anniversary",
+        "25th anniversary"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7431/9372533154_7680c492e9_b.jpg",
+      "imageAttribution": "\"PPL00088--McMurry Golden Wedding Anniversary\" by puyalluplibrary is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which woodwind instrument is not made of wood and has no reeds?",
+      "options": [
+        "Flute",
+        "Clarinet",
+        "Oboe",
+        "Accordion"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Fl%C3%BBte_nasale_MHNT_ETH_AC_FI_47_Gaston_de_Roquemaurel.jpg",
+      "imageAttribution": "Didier Descouens / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which word goes with the Oriental symbol Yang?",
+      "options": [
+        "Tao",
+        "Yin",
+        "Sutra",
+        "Ying"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3157/2589453299_008ca806cb_b.jpg",
+      "imageAttribution": "\"Yin-Yang Gold and Blue mosaic, computer generated image - To see the real effect magnify it - Only the maximum size is in Png.\" by MAMJODH is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which word in this sentence is incorrectly used:  The new trivia mix was answered by Joe and me.",
+      "options": [
+        "me",
+        "answered",
+        "trivia",
+        "mix"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Karakteristieke_boerderij%2C_Aldlansdyk_in_Cornjum_02.jpg",
+      "imageAttribution": "Dominicus Johannes Bergsma / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which word is defined as “the spiritual attitude of a man to a god and a dog to a man” in Ambrose Bierces satirical book The Devils Dictionary?",
+      "options": [
+        "Love",
+        "Worship",
+        "Reverence",
+        "Respect"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2451/3970722137_a70afe41ef_b.jpg",
+      "imageAttribution": "\"Revere EIGHT - 8mm projector. circa 1941\" by Kevitivity is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which word means a practitioner of the martial art of Okinawan origin, karate?",
+      "options": [
+        "Konyico",
+        "Karateka",
+        "Sojin",
+        "Samurai"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8357/8405954250_b389c295c1_b.jpg",
+      "imageAttribution": "\"Barefoot Karateka Boy Marc in his karate suit shows his soles\" by footboymarc is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which word refers to a person who stuffs and mounts animals for display or study?",
+      "options": [
+        "Hunter",
+        "Taxidermist",
+        "None of these",
+        "Poacher"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3173/2871192449_e8072bf422_b.jpg",
+      "imageAttribution": "\"Taxidermist's window at night, Get Stuffed, Essex Road, Islington, London, UK.2\" by gruntzooki is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which word refers to a specialized type of building in a garden that is used for the growing of citrus trees?",
+      "options": [
+        "Orange garden",
+        "Orangeton",
+        "Orangery",
+        "Orange-greenhouse"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/67/214866282_d909a6dc87.jpg",
+      "imageAttribution": "\"The Orangery, Belton House, Belton, Lincolnshire\" by Lincolnian (Brian) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which word refers to self-discipline and refraining from worldly pleasures?",
+      "options": [
+        "Asceticism",
+        "Aneurysm",
+        "Ableism",
+        "Atavism"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Iyagatani-ryujuin-waterfall_of_the_mountaineering_asceticism%2C%E4%BC%8A%E5%B1%8B%E3%83%B6%E8%B0%B7%E3%80%81%E9%BE%8D%E6%A8%B9%E9%99%A2%E4%BF%AE%E9%A8%93%E6%BB%9D5059688.JPG",
+      "imageAttribution": "\"Iyagatani-ryujuin-waterfall of the mountaineering asceticism,伊屋ヶ谷、龍樹院修験滝5059688\" by 松岡明芳 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which word refers to the fear of long words?",
+      "options": [
+        "Ornithophobia",
+        "Hippopotomonstrosesquippedaliophobia",
+        "Radiophobia",
+        "Hexakosioihexekontahexaphobia"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Scream_by_Edvard_Munch%2C_1893_-_Nasjonalgalleriet.png",
+      "imageAttribution": "Edvard Munch / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which world denotes a phobia of a small rodent?",
+      "options": [
+        "Technophobia",
+        "Entomophobia",
+        "Ophidiophobia",
+        "Musophobia"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/1901-10-19%2C_Blanco_y_Negro%2C_Terrores_femeniles%2C_Cecilio_Pla_%28cropped%29.jpg",
+      "imageAttribution": "Cecilio Pla / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which youthful musician(s) is/are associated with the 1980s albums Killing Joke and Whats THIS for...!?",
+      "options": [
+        "Paul Young",
+        "Martin Youth Glover",
+        "Musical Youth",
+        "Neil Young"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/The_Fireman.JPG",
+      "imageAttribution": "\"The Fireman\" by Paul-mccartney-1350317931 (cropped).jpg: Eddie Janssens Martin Glover - Ilosaarirock 2009 (cropped).jpg: Tuomas Vitikainen derivative work: FotoPhest (talk) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

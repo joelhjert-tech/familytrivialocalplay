@@ -1,0 +1,618 @@
+{
+  "id": "otq-brain-teasers-001",
+  "title": "Brain Teasers — Pack 1",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "One camera could take 350 pictures and Bob bought 3 cameras of the same type. How many pictures could he take?",
+      "options": [
+        "700",
+        "none",
+        "1050",
+        "350"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "What number comes next: 1, 11, 21, 1211, 111221, 312211, 13112221?",
+      "options": [
+        "131122211211",
+        "11221311",
+        "31221113112221",
+        "1113213211"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "This dessert was created for and named after a famous ballet dancer in 1926.",
+      "options": [
+        "Pavlova",
+        "Sara Lee Gateaux",
+        "Tiramisu",
+        "Rocky Road"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2780/4212723686_2281c41033.jpg",
+      "imageAttribution": "\"Pavlova\" by Martin Hipp is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "10% of all the people living in a certain town in Georgia have unlisted phone numbers. If you selected 100 names at random from the towns phone book, on average, how many of these people would have unlisted phone numbers?",
+      "options": [
+        "0%",
+        "15%",
+        "35%",
+        "10%"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8345/8187912420_4cd9a514e8_b.jpg",
+      "imageAttribution": "\"Georgia May Jagger\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "12 candles were alight. The wind blew out 5 of them. How many candles were left?",
+      "options": [
+        "0",
+        "7",
+        "12",
+        "5"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "4, 7, 12, 19, 28, 39, ??",
+      "options": [
+        "11",
+        "67",
+        "78",
+        "52"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A CHORTLE is an tool used to cut pastry dough.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 15
+    },
+    {
+      "question": "A QUAGMIRE is a difficult or precarious situation.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 15
+    },
+    {
+      "question": "A bar of soap is placed on one of the sides of a pair of scales. On the other side there is 3/4 of a bar of the same soap and а 3/4 kg metal weight. The scales are in balance. How much does a bar of soap weigh?",
+      "options": [
+        "2 kg",
+        "1 kg",
+        "4 kg",
+        "3 kg"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/122_-_Toronto_-_Septembre_2009.jpg",
+      "imageAttribution": "Martin St-Amant (S23678) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "A boy and a pig weigh as much as 5 crates. The pig weighs as much as 4 cats. 2 cats and the pig weigh as much as 3 crates. How many cats weigh as much as the boy?",
+      "options": [
+        "5 cats",
+        "6 cats",
+        "8 cats",
+        "9 cats"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Karakteristieke_boerderij%2C_Aldlansdyk_in_Cornjum_02.jpg",
+      "imageAttribution": "Dominicus Johannes Bergsma / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "A butcher had to stick a total number of 50 sheep in a week. Every day he sticked an equal number of sheep and managed to fulfill the task. How many sheep did he kill per day?",
+      "options": [
+        "10",
+        "4",
+        "8",
+        "7"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A contestant on a TV show had to answer 26 questions. For each correct answer he received 8 points, while a wrong answer penalized him 5 points. How many answers did the man answer correctly, bearing in mind that he eventually had 0 points?",
+      "options": [
+        "12",
+        "8",
+        "16",
+        "10"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A cowboy was looking after 100 animals (oxen, cows and calves). For his job he was paid $100 (for every ox he received $10, for every cow $5 and for every calf $0.5). How many were the oxen, the cows and the calves?",
+      "options": [
+        "9 oxen, 1 cow, 10 calves",
+        "10 oxen, 10 cows, 10 calves",
+        "1 ox, 9 cows, 90 calves",
+        "3 oxen, 50 cows, 47 calves"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Sidney_Hall_-_Urania%27s_Mirror_-_Psalterium_Georgii%2C_Fluvius_Eridanus%2C_Cetus%2C_Officina_Sculptoris%2C_Fornax_Chemica%2C_and_Machina_Electrica.jpg",
+      "imageAttribution": "Sidney Hall / Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "A driver noticed that the dashboard showed he had driven a total number of 15951 miles. He thought that this was a strange number because no matter in what direction it was read (from left to right or from right to left) it was the same. However, in two hours, the dashboard showed a number that had that same characteristic. What was the speed of the car?",
+      "options": [
+        "110",
+        "55",
+        "65",
+        "450"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A famous playboy explained to a beautiful woman his system for playing roulette: In each round, I always bet half of the money I have at the time on red. Yesterday, I counted and I had won as many rounds as I had lost. Over the course of the night, did the gambler win, lose or break even?",
+      "options": [
+        "lose",
+        "break even",
+        "win",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Inch_tape.jpg",
+      "imageAttribution": "MJCdetroit at English Wikipedia / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "A famous story begins like that, It was a clear summer day and my family was preparing dinner for the New Years Eve. Can this story be true?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A famous, well respected archaeologist went on a dig in Jerusalem. He found a coin dated 56 B.C. He was so excited, he rushed to the museum so it could be put on display. But the museum wouldnt accept the coin because they said it could not possibly be authentic. They said that the coin had to be a fake.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 15
+    },
+    {
+      "question": "A farmer had 12 sheep and 3 cows. All of the animals except 9 sheep died. How many animals did he have left in his farm?",
+      "options": [
+        "5 cows and 1 sheep",
+        "9 sheep",
+        "2 cows",
+        "none"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "A farmer had 20 sheep. All but 8 died. How many are still alive?",
+      "options": [
+        "0",
+        "12",
+        "15",
+        "8"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A farmer had 9 cows. The first one produced 1 gallon of milk, the second one 2 gallons and so on. The ninth cow produced 9 gallons of milk. The farmer had three sons and he wanted to divide the cows in such a way that each of his sons received an equal number of cows and the cows of each produced an equal amount of milk. Is that possible?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A farmer had a yard, whose shape was a square, and in the four corners of this square there were apple trees. Some years later the farmer decided to make his yard twice as big and preserve the square shape. However, after the enlargement the four apple trees were still by the fence.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 15
+    },
+    {
+      "question": "A father has seven sons, and each son has one sister. How many children does the father have?",
+      "options": [
+        "15",
+        "9",
+        "14",
+        "8"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A firefighter stood on the middle rung of a ladder, spraying water on a burning house. He then climbed up 6 rungs before the heat of the flames caused him to come down 10 rungs. After some minutes he was able to climb 18 rungs to the very top of the ladder. How many rungs did the ladder have?",
+      "options": [
+        "28",
+        "14",
+        "30",
+        "29"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A fish costs a dollar and half a fish. How much do 5 fish cost?",
+      "options": [
+        "$20",
+        "$10",
+        "$15",
+        "$5"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/How_I_Met_Your_Mother_cast.jpg",
+      "imageAttribution": "Francis Orante / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "A horse is tied to a five meter rope in front of an old saloon. Six meters directly behind the horse is a bale of hay. Without breaking his rope, the horse is able to eat the hay whenever he chooses. Assuming the horse is perfectly normal, is this possible?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A horse travels a certain distance each day. Strangely enough, two of its legs travel 30 miles each day and the other two legs travel nearly 31 miles. Can this be true?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A kid found two old coins. The first coin said it was minted in 43 BC, while the other said it was minted during the reign of Emperor Nicholas I. Which of the coins was fake?",
+      "options": [
+        "Neither one",
+        "Both",
+        "The one minted during the reign of Emperor Nicholas I",
+        "The one minted in 43 BC"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7452/15738415444_27419bc325_b.jpg",
+      "imageAttribution": "\"Stringing Lights Both Near And Far\" by Ian Sane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "A lion can eat a sheep in 2 hours, a wolf - in 3 hours, and a dog - in 6 hours. How long will it take the three animals to eat a sheep if they eat together?",
+      "options": [
+        "2 hours",
+        "8 hours",
+        "1/2 hour",
+        "1 hour"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/How_I_Met_Your_Mother_cast.jpg",
+      "imageAttribution": "Francis Orante / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "A magician had a water glass filled to the top. Holding the glass above his head he let it drop to the floor without spilling a single drop of water. Is this possible?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A man burst into a police station soaking wet and started screaming My wife has been murdered, my wife has been murdered! A police officer asked what had happened and the man explained that when they were walking along the cliffs of the shore, he heard a big roll of thunder come out of nowhere. No further thunder washeard after the first one. He turned around startled to see what happened and then a huge bolt of lightning struck and he heard his wife scream. He turned around and saw his wife lying mangled on the sharp rocks at the bottom of the cliff, and he saw a man running away. Can the mans story be true?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A man buys a horse for $60. After a while he sells it for 70$. Some time passes and the man regrets his decision and goes to buy the horse again. But now he has to pay $80 for it and he does. After a while he regrets to have bought the horse back and sells it for $90. Now in total, how much loss/profit did the man make from the three transactions?",
+      "options": [
+        "$10",
+        "- $20",
+        "$20",
+        "0"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/39/79453209_9da8ce49c6_b.jpg",
+      "imageAttribution": "\"morning after\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "A man is carrying three croquet balls across a bridge. The bridge has a sign that says bridge can only hold 200 pounds. The man weighs 195 pounds and the croquet balls weigh 2 pounds each. The man ends up crossing the bridge in one trip and no one else helps him. This is possible.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 15
+    },
+    {
+      "question": "A man walked by an old fisherman and asked him how many fish he had caught. The fisherman replied: The half of the eight, the nine without its tail, and the six without its head. How many fish did the fisherman caught?",
+      "options": [
+        "9",
+        "19",
+        "6",
+        "0"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A monster had double the amount of eyes he had ears, triple the amount of ears he had legs, and had six legs. How many eyes did he have?",
+      "options": [
+        "34",
+        "26",
+        "36",
+        "41"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A mother has 6 daughters and each of them has a brother. How many children are there?",
+      "options": [
+        "6",
+        "7",
+        "12",
+        "10"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A peasant buys a pregnant sheep, which gave birth to a lamb. At the age of 3, the lamb gives birth to another lamb. After that it starts bearing a lamb per year. How many sheep will the peasant have 9 years after the birth of the first lamb if all the lambs are female and none of them ever dies?",
+      "options": [
+        "54",
+        "78",
+        "60",
+        "97"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A pole is 20 m high. An ant is climbing it as follows - every day she ascends 5 m and every night she descends 4 m. In how many days will the ant be on the top of the post?",
+      "options": [
+        "16",
+        "19",
+        "15",
+        "20"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A row consists of 10 letters. The first six are - Z, O, T, T, F, F.  Which is the tenth letter?",
+      "options": [
+        "T",
+        "E",
+        "S",
+        "N"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A shepherd from a village tended the sheep of those of his fellow villagers who did not tend their own. However, he did not tend the sheep of those villagers who tended their own sheep. In that village, there was only one shepherd and he also had several sheep. Can all this be true?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A squirrel finds a hollow log with 9 ears of corn in it.  If he can carry out 3 ears every day, how many days will it take him to empty the log?",
+      "options": [
+        "6",
+        "3",
+        "9",
+        "None of these"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A team of two horses ran for 3 miles. How many miles did each of the horses run?",
+      "options": [
+        "1.5",
+        "0",
+        "3",
+        "6"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A total of 15 delegates from Africa, Asia, America, and Europe meet at an international conference. Each continent sends a different number of delegates, and each is represented by at least 1 delegate. America and Asia send a total of 6 delegates. Asia and Europe send a total of 7 delegates. Which continent has sent 4 delegates?",
+      "options": [
+        "Europe",
+        "Asia",
+        "America",
+        "Africa"
+      ],
+      "correctIndex": 1,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3861/14426976189_c38ec3da6b_b.jpg",
+      "imageAttribution": "\"Sony #A7s High ISO 6400 Test #HK #HongKong #Asia #Cityscape #City #VictoriaHarbour #Harbour #prosperity #skyline\" by Studio Incendo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "A tree is 20 meters tall. An ant is climbing it. Every day the ant climbs 5 meters, and each night it descends 4 meters. In how many days will the ant reach the top of the tree?",
+      "options": [
+        "10",
+        "13",
+        "20",
+        "16"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A woman has 7 children, half of them are boys. Can this statement be true?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "A woman once said about a man, I am not his wife but this mans mother is the mother-in-law of my mother. What were the man and the woman?",
+      "options": [
+        "A daughter and a grandfather",
+        "A brother and a sister",
+        "A daughter and a father",
+        "A mother and a son"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/US_Navy_070317-N-8327R-077_Cmdr._Duncan_Smith_dances_with_his_daughter_during_the_first_Father-Daughter_Dance_at_Naval_Air_Station_North_Island.jpg",
+      "imageAttribution": "U.S. Navy photo by Mass Communication Specialist Seaman Rhonehouse / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "A worm can gnaw through 1 mm of paper for a single day. On a bookshelf there are two volumes, each 4 cm thick. Each of the covers is 2 mm thick. How long will it take the warm to gnaw from the first page of the first volume to the last page of the second volume?",
+      "options": [
+        "60 days",
+        "80 days",
+        "14 days",
+        "4 days"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/122_-_Toronto_-_Septembre_2009.jpg",
+      "imageAttribution": "Martin St-Amant (S23678) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "After a long walk, two sons and two fathers find three apples. Each of them has an apple and they all go their way. How is that possible?",
+      "options": [
+        "they were a boy, his father and his grandfather",
+        "the sons were cousins",
+        "one of them had a hidden apple",
+        "the sons were twins"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51844439161_482c81ee4d_b.jpg",
+      "imageAttribution": "\"Iceland ~ Landmannalaugar Route ~ Ultramarathon is held on the route each July ~ Hiking to New Camp Site\" by Onasill - Bill Badzo - 149 Million Views - Thank Y is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "An old man was looking at a photograph of a young man. Somebody asked him who it was. The mans answer was the following: Brothers and sisters, I have none. But that mans father is my fathers son. Who was in the photograph?",
+      "options": [
+        "His cousin",
+        "His grandfather",
+        "His son",
+        "His nephew"
+      ],
+      "correctIndex": 2,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5167/5378817239_627561a3aa_b.jpg",
+      "imageAttribution": "\"Italy-3108 - Laocoön and His Sons\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "An old potter was selling pots. Once, a woman came and bought a pot for its sticker price.  She had to pay $1 plus half its price.  What was the price?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "correctIndex": 0,
+      "category": "Brain Teasers",
+      "timeLimit": 20
+    },
+    {
+      "question": "Annas brother took his AVUNCULAR duties very seriously. He taught her children how to read, write and speak German. What does avuncular mean?",
+      "options": [
+        "Adjective of a mentor",
+        "Qualities of a Germanic monk",
+        "Adjective of a father",
+        "Adjective of an uncle"
+      ],
+      "correctIndex": 3,
+      "category": "Brain Teasers",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Uncle_Sams_forest_rangers_%28IA_CAT11087275145%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    }
+  ],
+  "subcategory": "Brain Teasers",
+  "theme": "Brain Teasers"
+}

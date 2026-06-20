@@ -1,0 +1,690 @@
+{
+  "id": "otq-general-038",
+  "title": "General Knowledge — Pack 38",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "There is no water found on any other planet besides Earth.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "There is no word in the English language that rhymes with orange.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "There is something specific about Anne Boleyns ghost. What is it?",
+      "options": [
+        "She does not have a ghost.",
+        "Her ghost is male.",
+        "Her ghost is without hands.",
+        "Her ghost is without a head."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52806977448_ce360f82f6_b.jpg",
+      "imageAttribution": "\"Tolbooth Wynd, Leith, circa 1900 – from a postcard by Valentine & Sons\" by kevin.nosferatu is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "There is usually some bleeding during the process of tattooing.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "There was a fire in South Dakota that destroyed over 90,000 acres.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "These US Presidents - William Henry Harrison, Zachary Taylor, Franklin D. Roosevelt, and Warren G. Harding, all have this in common.",
+      "options": [
+        "They have been elected without a plurality of popular votes.",
+        "They were all democrats.",
+        "They died in office of natural causes.",
+        "They resigned from office."
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Creation-or-natural-causes_Haeckel-Plate_XV_BHL31796.webp",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "These are the least painful parts of the body to put a tattoo on.",
+      "options": [
+        "The shoulders",
+        "The ankles",
+        "Fleshy parts of the arms and legs",
+        "The belly and the calf"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/862/43889507961_4a44257b44_b.jpg",
+      "imageAttribution": "\"Nocturn\" by Voxumo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "These omnivorous mammals are native to North America. They carry their young for 65 days and give birth to up to five babies. They live up to 16 years, but their average life expectancy is 2 years due to hunting and traffic deaths.",
+      "options": [
+        "raccoons",
+        "squirrels",
+        "deer",
+        "coyote"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/BK_North_America_%28orthographic_projection%29.png",
+      "imageAttribution": "\"BK North America (orthographic projection)\" by North_America_(orthographic_projection).svg: Heraldry derivative work: Jeremy (blah blah • I did it!) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "These two states have Miami Universities.",
+      "options": [
+        "Florida and Georgia",
+        "Florida and Ohio",
+        "Florida and Alabama",
+        "Florida and North Carolina"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/High_east_of_Henry_in_Florida.jpg",
+      "imageAttribution": "Nyttend / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "They can be hinge, movable, immovable, semi-movable, or ball-and-socket. What are they?",
+      "options": [
+        "Joints",
+        "Bolts",
+        "Hardware for carpentry",
+        "Joists"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Universal_joint.gif",
+      "imageAttribution": "Van helsing / Wikimedia Commons (CC BY 2.5)"
+    },
+    {
+      "question": "They were a group of landed nobility in Prussia  and Eastern Germany. Their name comes from the German for young lord. They formed several aristocratic political groups in Germany.",
+      "options": [
+        "Jurrsia",
+        "Jongres",
+        "Junkers",
+        "Junists"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Bundesarchiv_Bild_183-R14718%2C_Dessau%2C_Junkers-Werke.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (CC BY-SA 3.0 de)"
+    },
+    {
+      "question": "Thieves, rapists, gang members and psychopaths lie in wait under their victims cars and slash their victims Achilles tendon so they cant escape. When did this urban legend begin circulating?",
+      "options": [
+        "The 1970s",
+        "The 1920s",
+        "The 1990s",
+        "The 1950s"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5144/5665716801_00aeb68335_b.jpg",
+      "imageAttribution": "\"1950 Your New Home\" by SportSuburban is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This  very successful rock group appeared in an episode of Will and Grace.",
+      "options": [
+        "Genesis",
+        "Bon Jovi",
+        "Hall and Oates",
+        "The Bangles"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4085/5208110054_e5efbeaf96_b.jpg",
+      "imageAttribution": "\"Daryl Hall & John Oates - Adult Education 12inch Remixed Maxi Single, Bob Clearmountain & Nile Rodgers\" by Piano Piano! is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 7-year-old pilot trainee died in her attempt to become the youngest person to fly a plane across the United States.",
+      "options": [
+        "Lisa Blair Hathaway",
+        "Lisa Dubroff",
+        "Jessica Dubroff",
+        "Jane Hathaway"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "This ABC TV series showed the events in an American History class at the fictional Walt Whitman High School in Los Angeles.",
+      "options": [
+        "704 Hauser",
+        "Room 222",
+        "Gloria",
+        "Maude"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Michael_Constantine_Room_222_1969.JPG",
+      "imageAttribution": "ABC Television / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This American actor appeared in the first X-Rated movie to be nominated for an Academy Award. His  brother wrote the songs Wild Thing and Angel of the Morning. Two of his children are actors. Who is he?",
+      "options": [
+        "Robert Duval",
+        "John Ford Coley",
+        "Dustin Hoffman",
+        "Jon Voight"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "This American actress and stand-up comedian, host of a syndicated talk show, wrote an autobiography, entitled My Point...And I Do Have One.",
+      "options": [
+        "Ellen DeGeneres",
+        "Phyillis Diller",
+        "Wanda Sykes",
+        "Joan Rovers"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/93/210976075_5801959d90_b.jpg",
+      "imageAttribution": "\"Ellen DeGeneres\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This American beauty was born Marion Levy in New York. She acted in such great movies as The Great Dictator, Modern Times, So Proudly We Hailed, and A Stranger Came Home. Who was this actress whose husbands included Charlie Chaplin, Burgess Meredith and Erich Maria Remarque?",
+      "options": [
+        "Paulette Goddard",
+        "Earth Kitt",
+        "Ava Gardner",
+        "Myrna Loy"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2098/1547797520_0661eb327f_b.jpg",
+      "imageAttribution": "\"Paulette Goddard\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This American city was the site of the first musicians union in the USA. Its zoo housed the lion that roared before every MGM movie. It is called Bluff City. Although it is the largest city in the state it has never been the state capital. What is this city?",
+      "options": [
+        "Burbank",
+        "Newark",
+        "Memphis",
+        "New York City"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2298/1957546735_7cf1cf5274_b.jpg",
+      "imageAttribution": "\"Memphis Business Journal Building (88 Union Center)\" by Exothermic is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This American professional basketball player, nicknamed The Pearl, was known for his flamboyant dribbling and play-making.",
+      "options": [
+        "Tiny Archibald",
+        "Earl Monroe",
+        "Sam Jones",
+        "Paul Silas"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Josh_Smith_and_Earl_Monroe_%2810355705346%29.jpg",
+      "imageAttribution": "\"File:Josh Smith and Earl Monroe (10355705346).jpg\" by Erik Drost from United States is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This American writer and teacher became the first woman US Senator, although she occupied the position for only one day.",
+      "options": [
+        "Jeanne  Rankin",
+        "Hatie Caraway",
+        "Rebecca Latimer Felton",
+        "Nellie  Taylor Rose"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Rebecca_Latimer_Felton_House_ruins%2C_Cartersville%2C_GA_Dec_2017.jpg",
+      "imageAttribution": "\"Rebecca Latimer Felton House ruins, Cartersville, GA Dec 2017\" by Thomson200 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "This British philologist and student of ancient India is famous for his theory of the existence of a relationship among Indo-European languages.",
+      "options": [
+        "Sir Mark Waverley Park",
+        "Sir Malcom Edwards",
+        "Jonathan Parker-Knolls",
+        "Sir William Jones"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Tomb_of_Sir_William_Jones_in_South_Park_Street_Cemetery_Kolkata_%2826551431679%29.jpg",
+      "imageAttribution": "\"Tomb of Sir William Jones in South Park Street Cemetery Kolkata (26551431679)\" by Ankur P from Pune, India is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Chinese city, the capital of Hubei province, lies at the confluence of the Yangtze River and Han River.",
+      "options": [
+        "Xia Jong",
+        "Fujian",
+        "Wuhan",
+        "Shanghai"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5032/8411333111_31903bb5bd_b.jpg",
+      "imageAttribution": "\"Wuhan / 武汉 | Great Residence With Good Surroundings\" by toehk is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This Czech writer wrote a play called  R.U.R.: Rossums Universal Robots.",
+      "options": [
+        "Carl Kuchik",
+        "Peter Kipchak",
+        "Karel Capek",
+        "Wilhem Capok"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Karel_Capek_House_in_Kana_Garden%2C_Hiratsuka%2C_Japan.jpg",
+      "imageAttribution": "\"Karel Capek House in Kana Garden, Hiratsuka, Japan\" by Yoshi Canopus is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This English author, whose works include An Essay on Criticism and The Rape of the Lock, directly addressed the major religious, political and intellectual problems of the 18th century.",
+      "options": [
+        "Ben Johnson",
+        "Alexander Pope",
+        "Jonathan Swift",
+        "Samuel Johnson"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8454/7975717718_705834afaa_b.jpg",
+      "imageAttribution": "\"“How happy is the blameless vestal's lot! The world forgetting, by the world forgot. Eternal sunshine of the spotless mind!” ―Alexander Pope, 1717 🎨 📖 👶\" by anokarina is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This English city is home to a top European soccer team, which contains the word United in its name and is nicknamed The Red Devils.",
+      "options": [
+        "Glasgow",
+        "Liverpool",
+        "Manchester",
+        "London"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Victoria_Station%2C_Manchester%2C_Lancashire_%5E_Yorkshire_Railway_map_-_geograph.org.uk_-_2184004.jpg",
+      "imageAttribution": "Christopher Hilton / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "This English rock musician changed his name to avoid confusion with a singer from the Monkees, who had the same family name.",
+      "options": [
+        "Elvis Costello",
+        "David Crosby",
+        "Earl The Monkey  Hinson",
+        "David Bowie"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6074/6081697001_d427d264ab_b.jpg",
+      "imageAttribution": "\"David Bowie\" by qthomasbower is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This European country is divided into three districts, 12 cantons, and 116 communes.",
+      "options": [
+        "Belgium",
+        "Andorra",
+        "Luxembourg",
+        "Switzerland"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Luxembourg_Pfaffenthal_Alzette_B%C3%A9inchen_01.jpg",
+      "imageAttribution": "Cayambe / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This French car make was the first outside of the USA to produce automobiles for mass usage.",
+      "options": [
+        "Renault",
+        "Citroen",
+        "None of these",
+        "Peugeot"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7632/16885328295_98353e52c7_b.jpg",
+      "imageAttribution": "\"Citroen 2CV6 Special\" by altotemi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This French mathematician, physicist, and religious philosopher, author of the Lettres provinciales, stated the following: There are truths on this side of the Pyranees, which are falsehoods on the other.",
+      "options": [
+        "Blaise Pascal",
+        "Democritus",
+        "Francis Mayron",
+        "Rene Descartes"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Clermont-Ferrand_-_Square_Blaise_Pascal_-_Statue_de_Blaise_Pascal_%28Eug%C3%A8ne_Guillaume%29.jpg",
+      "imageAttribution": "Romainbehar / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "This Greek goddess, daughter of Zeus and Metis, is the virgin patron of Athens. The Parthenon was built as her temple.",
+      "options": [
+        "Aphrodite",
+        "Hera",
+        "Athena",
+        "Venus"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6002/5990755379_3cee5d694d_b.jpg",
+      "imageAttribution": "\"Athena -- The Parthenon Nashville (TN) July 2011\" by Ron Cogswell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Greek philosopher is known for writing about the fabled land of Atlantis.",
+      "options": [
+        "Plato",
+        "Socrates",
+        "Homer",
+        "Aristotle"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3278/2769553173_538470d894_b.jpg",
+      "imageAttribution": "\"Plato and Aristotle\" by Image Editor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Greek word, used in Homers works, means virtue or being the best you can be.",
+      "options": [
+        "Terre firma",
+        "Cantus firmus",
+        "Hamartia",
+        "Arete"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Arete_-_Aret%C3%A9-_%C3%89feso.jpg",
+      "imageAttribution": "\"Arete - Areté- Éfeso\" by Carlos Delgado is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This Hebrew word refers to a non-human, speechless, animated being from Jewish folklore.",
+      "options": [
+        "Lemech",
+        "Golem",
+        "Robot",
+        "Emes"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5474/12092643933_b6cc2dcc2e_b.jpg",
+      "imageAttribution": "\"Stone Golem\" by pasukaru76 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "This Hungarian-Austrian physician demonstrated that puerperal fever (also known as childbed fever) was contagious and that its incidence could be considerably reduced by enforcing appropriate hand washing behavior.",
+      "options": [
+        "Dr. J. Lister",
+        "Dr. L. Pastuer",
+        "Dr. J. Kirchner",
+        "Dr. I. Semmelweis"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Semmelweis_K%C3%B3rh%C3%A1z%2C_Dr._Batthy%C3%A1nyi-Strattmann_L%C3%A1szl%C3%B3_k%C3%A1polna%2C_2019_Kiskunhalas.jpg",
+      "imageAttribution": "Globetrotter19 / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This Hungarian-born American nuclear physicist, called the father of the hydrogen bomb, was a member of the Manhattan Project .",
+      "options": [
+        "Edward Teller",
+        "Robert Oppenheim",
+        "Stanislaw Ulam",
+        "Albert Einstein"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Edward_Teller_After_Dark_3rd_July_1987.JPG",
+      "imageAttribution": "The original uploader was AnOpenMedium at English Wikipedia. / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This Irish hero,spurred on by the French Revolution, is widely regarded as the father of Irish republicans.",
+      "options": [
+        "Patrick McCormack",
+        "Brian Clohessy",
+        "Kevin  ODoul",
+        "Wolfe Tone"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7223/7177933106_2005edd636_b.jpg",
+      "imageAttribution": "\"DublinBike Station - Wolfe Tone Square: First Day Using The New Sony SEL50F18 Lens With A NEX-7 Body\" by infomatique is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This Irish playwright, novelist and poet wrote the following line in his famous play Waiting for Godot: We are all born mad. Some remain so.",
+      "options": [
+        "Samuel Beckett",
+        "Thomas Hardy",
+        "Marcel Proust",
+        "Bernard Shaw"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7389/16193381408_003eb2fdc9_b.jpg",
+      "imageAttribution": "\"Samuel Beckett bridge at sunset, Dublin, ireland\" by Giuseppe Milo (www.pixael.com) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Italian singer, who  won the San Remo Music Festival twice, became popular in the United States in the 1950s with his song Volare.",
+      "options": [
+        "Domenico Modugno",
+        "Rossano Brazzi",
+        "Luigi Tenco",
+        "Peppino Gagliardi"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Domenico_Modugno_%281958%29%2C_Bestanddeelnr_909-4001_%28cropped%29.jpg",
+      "imageAttribution": "\"Domenico Modugno (1958), Bestanddeelnr 909-4001 (cropped)\" by Harry Pot / Anefo is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "This Massachusetts born musical composer wrote Sleigh Ride, Holiday for Strings, The Typewriter and Plink, Plank, Plunk.",
+      "options": [
+        "John Cage",
+        "John Fiedler",
+        "Leroy Anderson",
+        "Walter Piston"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/LEROY_ANDERSON_HOUSE%2C_WOODBURY%2C_LITCHFIELD_COUNTY%2C_CT.jpg",
+      "imageAttribution": "\"LEROY ANDERSON HOUSE, WOODBURY, LITCHFIELD COUNTY, CT\" by JERRYE AND ROY KLOTZ, M.D. is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This President was accused of fathering a child in a cloak room of the White House.",
+      "options": [
+        "Harding",
+        "Grant",
+        "Jefferson",
+        "Van Buren"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/12/88414872_177c919fd9_b.jpg",
+      "imageAttribution": "\"man hard at work\" by tearbear is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This President, often called by his opponents His Accidency,  was the first politician to assume the office of US President following the death of his predecessor.",
+      "options": [
+        "John Tyler",
+        "Andrew Johnson",
+        "Richard Nixon",
+        "James Buchanan"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3011/2847524764_82f066da1b_b.jpg",
+      "imageAttribution": "\"John Tyler, 10th Union President, Confederate Congressman\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This Saint is supposed to have seen the Loch Ness Monster and even to have tamed it.",
+      "options": [
+        "St Columba",
+        "St George",
+        "St John",
+        "St Peter"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Columba_at_Bridei%27s_fort.jpg",
+      "imageAttribution": "J. R. Skelton (Joseph Ratcliffe Skelton; 1865–1927) (illustrator), erroneously credited as John R. Skelton / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This Scottish engineer was the first person to demonstrate a working television.",
+      "options": [
+        "Burr Tilstrom",
+        "John Logie Baird",
+        "Robert Sarnoff",
+        "Vladimir Zworykin"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/John_Logie_Baird%2C_Bust.jpg",
+      "imageAttribution": "\"John Logie Baird, Bust\" by Bill Jarvie is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This Shakespearean play is referred to as The Scottish Play or The Scottish King by most actors and theater people since it is considered bad luck to mention the name of the play.",
+      "options": [
+        "King Lear",
+        "Othello",
+        "Macbeth",
+        "Hamlet"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Thomas_Keene_in_Macbeth_1884_Wikipedia_crop.png",
+      "imageAttribution": "W.J. Morgan &amp; Co. Lith. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This Spanish playwright and poet, author of The Dog in the Manger and The Widow from Valencia,  maintained that a writers business is to write so as to make himself understood.",
+      "options": [
+        "Oscar Nareda",
+        "Lope de Vega",
+        "Jose Ortega y Gassett",
+        "Humberto Robinson"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5468/9327947610_c9f7f2fe2b_b.jpg",
+      "imageAttribution": "\"3291-Muncyt (Coruña) Jumbo de Iberia Lope de Vega.\" by jl.cernadas is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This U.S. general, born in Little Rock Arkansas, fought in 3 major wars (World War I, World War II, Korean War) and was one of the few men ever to rise to the rank of General of the Army.",
+      "options": [
+        "Omar Bradley",
+        "Dwight Eisenhower",
+        "Colin Powell",
+        "Douglas MacArthur"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2215/2036188841_5fc3694988.jpg",
+      "imageAttribution": "\"Public Domain: General Douglas MacArthur Speaks to 50,000 in Chicago, April 1951 (NARA)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This U.S. state is home to the Boggy Bayou Mullet Festival, the Winter Strawberry Capital of the World, and The Shark Tooth Capital of the world.",
+      "options": [
+        "Mississippi",
+        "Louisiana",
+        "Hawaii",
+        "Florida"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8586/15851643105_39bb6bb780_b.jpg",
+      "imageAttribution": "\"NASA Kennedy Space Center, Cape Canaveral (Florida)\" by Traveller-Reini is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This US National Park, famous for its mineral waters, is located in southeastern Oklahoma, near the city of Sulphur.",
+      "options": [
+        "Hot Springs",
+        "Yellowstone",
+        "Platt",
+        "Mesa Verde"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3405/3178331120_98b738a1a1.jpg",
+      "imageAttribution": "\"Polly Platt\" by Kathleen Tyler Conklin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This US President granted a posthumous pardon to Robert Edward Lee, a general of the Confederate forces during the American Civil War.",
+      "options": [
+        "Richard Nixon",
+        "John Kennedy",
+        "Gerald Ford",
+        "Lyndon Johnson"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Gerald_Ford_hearing2.jpg",
+      "imageAttribution": "Thomas J. O'Halloran, photographer / Wikimedia Commons (Public domain)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

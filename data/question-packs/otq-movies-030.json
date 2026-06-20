@@ -1,0 +1,634 @@
+{
+  "id": "otq-movies-030",
+  "title": "Movies — Pack 30",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "According to U.S. intelligence, the Red October, a Soviet ballistic missile submarine, featured in the movie The Hunt for Red October, is a member of what submarine classification?",
+      "options": [
+        "Los Angeles Class",
+        "Typhoon Class",
+        "Cyclone Class",
+        "Dallas Class"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Typhoon_class_SSBN.svg",
+      "imageAttribution": "\"Typhoon class SSBN\" by Mike1979 Russia is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "According to Wizard magazine, where did Freddy Krueger rate on the list of all time greatest movie villains?",
+      "options": [
+        "9th",
+        "14th",
+        "3rd",
+        "1st"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/933/42798427614_9792576b88_b.jpg",
+      "imageAttribution": "\"Wandering Wizard\" by Brick.Ninja is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to a popular horror movie, this creature lives underwater and feeds on the people who dare to go in. It is extremely big for its species and is very good at sinking boats. Multiple sequels were made of this movie, but part 1 remains the best to many. Name the horror movie.",
+      "options": [
+        "Jaws",
+        "Piranha",
+        "Anaconda",
+        "Sphere"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7339/14183230803_2e7e881926_b.jpg",
+      "imageAttribution": "\"JAWS\" by Georgie Pauwels is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to an interview, George Lucas confided that the name Darth Vader means what?",
+      "options": [
+        "Dark Lord",
+        "Evil One",
+        "Dark Leader",
+        "Dark Father"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4043/4284101498_15a58af0d2.jpg",
+      "imageAttribution": "\"A Light in the Darkness ~ for Haiti\" by EraPhernalia Vintage . . . [''playin' hook-y''] ;o is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to her autobiography, who did John Huston tell Hepburn to model her portrayal of Rose after, in the movie, The African Queen?",
+      "options": [
+        "Aimee Semple MacPherson",
+        "Amelia Earhardt",
+        "Mary Pickford",
+        "Eleanor Roosevelt"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3011/2864328510_0cdc2ac3a4_b.jpg",
+      "imageAttribution": "\"Eleanor Roosevelt, First Amongst the First Ladies\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to the Smallville series, Superman has the strength of how many men?",
+      "options": [
+        "1,000 men",
+        "10 men",
+        "100,000,000",
+        "100 men"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2760/4273312612_e166223b75.jpg",
+      "imageAttribution": "\"Smallville iPhone wallpaper\" by xploitme is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to the film The Lost Boys, Santa Carla is also known by what other name?",
+      "options": [
+        "the vampire capital of the world",
+        "the murder capital of the world",
+        "The town didnt have another name in the film.",
+        "the carnival capital of the world"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2883/11344936363_6710b803cf_b.jpg",
+      "imageAttribution": "\"Lost boy\" by *Passenger* is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "According to the genre rules, what is the only sure way to kill a zombie?",
+      "options": [
+        "Cut its head off",
+        "Shoot it with a silver bullet",
+        "Stab it in the chest",
+        "Cut its limbs off"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3739/11215741555_cebfb17859_b.jpg",
+      "imageAttribution": "\"Fairy Falls\" by Jocey K is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to the movie Lean on Me, Eastside High was built on a cemetery.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "According to the movie Smokey and the Bandit, in CB radio speak, a 10-100 means you have to use the bathroom.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "According to the movie The Princes Diaries, what country does Queen Clarisse rule?",
+      "options": [
+        "France",
+        "Sudan",
+        "Genovia",
+        "Spain"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3248/2680792804_ffcf5ea983.jpg",
+      "imageAttribution": "\"Genovia from the Princess Diaries\" by photoverulam is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to the story Mikey told in the attic in The Goonies, Willys ship was called the Armada.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Actor Dan Aykroyd of Saturday Night Live fame has a cameo in the movie Indiana Jones and the Temple of Doom.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Actor Dax Shepard appeared in the TV series Robot Chicken.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Actor Ernest Borgnine is a mason.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Actor Joaquin Phoenix, who portrays singer Johnny Cash, does all his own singing in the film.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Actor Lee Marvin was originally offered the role of shark bounty hunter Quint in the movie Jaws.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Actor Lorenzo Lamas appeared in the movie Grease, as the character who dated Sandy for a while.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Actor Paul Reubens appears in the movies Up In Smoke, Cheech and Chongs Next Movie  and Nice Dreams.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Actor Tobin Bell, who portrayed the serial killer Jigsaw, used a dummy for his bathroom scenes in the original Saw movie.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Actress Butterfly McQueen never got her high school diploma.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Admiral Painter, played by Fred Dalton Thompson in The Hunt for Red October, tells Captain Davenport that maybe he shouldnt be so hard on Ryan. He goes on to explain that Ryan served his fourth year of duty in the hospital because of a helicopter crash in what body of water?",
+      "options": [
+        "Red Sea",
+        "The Pacific Ocean",
+        "Mediterranean Sea",
+        "The Atlantic Ocean"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Relief_Map_of_Mediterranean_Sea.png",
+      "imageAttribution": "\"Relief Map of Mediterranean Sea\" by Nzeemin is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "After Crash is released from his contract in the movie Bull Durham, he starts weighing his options. Skipper tells him that he thinks Crash would make a fine manager and tells him that there might be an opening at what other minor league team?",
+      "options": [
+        "Hickory",
+        "Modesto",
+        "Columbus",
+        "Visalia"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Visalia_Acequia_Ave..JPG",
+      "imageAttribution": "\"Visalia Acequia Ave.\" by Capricorn90 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "After Indiana Jones steals the Ark from the Germans, which two modes of transportation are used to get the Ark to the secret base in the Greek Islands?",
+      "options": [
+        "Train and submarine",
+        "Steamer ship and railroad",
+        "Submarine and transport aircraft",
+        "Steamer ship and submarine"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7324/8974126313_ccd101d242_b.jpg",
+      "imageAttribution": "\"BIRKENHEAD MERSEYSIDE\" by Terry Kearney is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "After Michael finds out what kind of guy Stephanie wants in the movie Grease 2, he saves up money to buy something to impress her by doing which of the following?",
+      "options": [
+        "selling drugs",
+        "writing papers for members of the boys group",
+        "working at the local malt shop",
+        "tutoring people in English"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Michael_Dahl_%281656-1659-1743%29_%28after%29_-_Lady_Margaret_Cavendish-Harley_%281715%E2%80%931785%29%2C_Duchess_of_Portland_-_1129208_-_National_Trust.jpg",
+      "imageAttribution": "anonymous / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "After Ron hits rock bottom in the comedy hit Anchorman, he is seen walking the streets on a hot day with a full beard and carrying a beverage he regrets choosing.  What is he drinking?",
+      "options": [
+        "Soda",
+        "Milk",
+        "Beer",
+        "Coffee"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6201/6113708633_7eb70522f2_b.jpg",
+      "imageAttribution": "\"Milk\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "After directing many music videos, this director made the wonderful movie Being John Malkovich and  2002s Adaptation.",
+      "options": [
+        "Michael Gondry",
+        "Gore Verbinski",
+        "Spike Jonze",
+        "Tim Burton"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/53/143693216_d17b8f8b2c_b.jpg",
+      "imageAttribution": "\"Spike Jonze donated $12 to become our Producer!\" by the1secondfilm is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "After ending up in traction and being arrested for the theft of the money, Capt. Culpepper says that he will never laugh again. However, something happens in the hospital room to make him finally laugh. What happens in the hospital room at the end of Its a Mad, Mad, Mad, Mad World?",
+      "options": [
+        "Mrs. Marcus, the loud-mouthed, pestering mother-in-law to J. Russell Finch, slips on a banana and hurts her bottom.",
+        "Culpepper realizes he knows where there is more money hidden by Smiler Grogan.",
+        "The police do not charge Culpepper for taking the money.",
+        "Culpeppers wife leaves him."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2480/4054569981_b7d02044e0_b.jpg",
+      "imageAttribution": "\"Ribbon Cutting Ceremony - Kitgum High School dedicated in honor of Capt. Benjamin Sklaver - United States Army Africa - 091023\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "After getting Ron fired in the movie Anchorman, Veronica calls to check on him but cant bring herself to say anything.  Ron thinks it may be his lost dog, Baxter, and asks him to bark twice if he is in this U.S. city.",
+      "options": [
+        "Minneapolis",
+        "Memphis",
+        "Milwaukee",
+        "Miami"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52471702141_5bda9ff27a_b.jpg",
+      "imageAttribution": "\"Jaeger Oldsmobile, Milwaukee WI, 1957\" by aldenjewell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "After his fight with Apollo Creed in Rocky IV, what was Ivan Drago re-nicknamed?",
+      "options": [
+        "Death From Below",
+        "Death From Communism",
+        "Death From Above",
+        "Death From Russia"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7384/8726276026_c66ae75615.jpg",
+      "imageAttribution": "\"Drones Death From Above\" by AK Rockefeller is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "After killing Sargent Judson, Montgomery Clift staggers back to Lorene’s apartment with a serious knife wound. She screams as he stumbles through the door. What is the title of this acclaimed drama about love, honor, and friendship?",
+      "options": [
+        "You Can’t Take It With You",
+        "Peyton Place",
+        "How Green Was My Valley",
+        "From Here to Eternity"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3041/2948939929_b9e0fda876.jpg",
+      "imageAttribution": "\"From Here to Eternity (1953)\" by Susanlenox is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "After losing his hands in WW2, Homer, one of the main characters in this Oscar-winning movie, tries to push his girlfriend away by demonstrating how difficult life with him would be.",
+      "options": [
+        "The Best Years of Our Lives",
+        "Marty",
+        "The Apartment",
+        "It happened One Night"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7058/7020288347_4b4e1d86e4.jpg",
+      "imageAttribution": "\"The Best Years of Our Lives (1946)\" by Susanlenox is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "After meeting to discuss heading back to port busted, Capt. Billy Tyne informs the crew they are heading to what location in search of more and bigger fish?",
+      "options": [
+        "The Atlantic Canyon",
+        "The Atlantic Reef",
+        "The Flemish Cap",
+        "The Grand Banks"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Flemish_Cap.gif",
+      "imageAttribution": "\"Flemish Cap\" by A. García is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "After returning from a weekend in Vegas in the movie 21, Ben messes up a part of a competition he and his friends are in. His friends are angry and tell him theyll do it themselves. What is the name of the science competition?",
+      "options": [
+        "The MIT Annual Science Competition",
+        "Brilliant Challenges for Brilliant Minds",
+        "2.0.9 Competition",
+        "The Test"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/2010_mavericks_competition_edit1.jpg",
+      "imageAttribution": "2010_mavericks_competition.jpg: Shalom Jacobovitz\nderivative work: Brocken Inaglory ([[User talk:Brocken Inaglory|talk]]) / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "After the car accident in the film Fight Club, the car is on its roof and Tyler Durden climbs out of which car door?",
+      "options": [
+        "passenger side",
+        "rear passenger side",
+        "rear driver side",
+        "driver side"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/PL_Podziemny_krag_okladka.jpg",
+      "imageAttribution": "Author: Paweł Jońca. The publlisher (Niebieska Studia) is copyright owner / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "After the interview, Dr. Marvin from the movie What About Bob? tries to get rid of Bob by calling a fellow psychiatrist and convincing her to have Bob committed. When she calls Dr. Marvin back to the institution to pick up Bob, after just a few minutes of being there, what is Bob doing with the doctors?",
+      "options": [
+        "wrestling",
+        "telling jokes",
+        "watching TV and laughing",
+        "discussing certain medicines and their effects"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/23/24362424_2b56b47e55_b.jpg",
+      "imageAttribution": "\"Dr. Brinkley Estate, Del Rio, Tx\" by Charles & Clint is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "After their success with “Titanic ,“ Leonardo DiCaprio and Kate Winslet co-star for a second time in Revolutionary Road along with this very fine actor/actress from Misery, P.S. I Love You, and Little Black Book.",
+      "options": [
+        "James Caan",
+        "Kathy Bates",
+        "Holly Hunter",
+        "Gina Gershon"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/SDCC_2015_-_Kathy_Bates_%2819551149449%29_%28cropped%29.jpg",
+      "imageAttribution": "Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "After they saved their lives The Goonies are seen walking on what beach?",
+      "options": [
+        "Goat Rock State Beach, CA.",
+        "Rock State Beach, CA.",
+        "Ecola State Park, OR.",
+        "Cannon Beach, OR."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49263489461_0204f6f69e_b.jpg",
+      "imageAttribution": "\"Goat Rock State Beach, Sonoma County, California\" by Bob Dass is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Aladdins father is the king of thieves.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Alan Arkin, who portrays Grandpa in Little Miss Sunshine, was a founding member of this famous comedy group.",
+      "options": [
+        "Alphabet City",
+        "Second City",
+        "The Improv Players",
+        "The Daisy Players"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1584/24336192402_c82bbefe2c_b.jpg",
+      "imageAttribution": "\"Second City\" by dolbinator1000 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Alan Rickman was not the first choice for the role of Severus Snape.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Alec Newbary was a democrat in the beginning of the film St. Elmos Fire, but later went to work for a Republican senator.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Alfred Hitchcock was known as the master of suspense and for his use of cool elegant blonds actresses. One blonde actress he hired after spotting her on a commercial for Sega diet drink. Although he made her the star of his movies The Birds and Marnie he became very controlling. What actress bought back her contract rather than star in any other Hitchcock films?",
+      "options": [
+        "Grace Kelly",
+        "Tippi Hedren",
+        "Kim Novak",
+        "Janet Leigh"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/62/210257727_d815402d24_b.jpg",
+      "imageAttribution": "\"Tippi Hedren & Don Johnson\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "All of the dinosaurs in the blockbuster film Jurassic Park were created by computer animation.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "All of the following actors starred in all the three Blade movies: Stephen Dorf, Traci Lords, Ron Perlman, Parker Posey, Kris Kristofferson.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "All of the magnificent 7 are killed in the movie Guns of the Magnificent Seven.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "All of these movies but one, star Wallace Reid, considered to be one of the most attractive actors of the silent era.",
+      "options": [
+        "The Dictator",
+        "Racing Hearts",
+        "Thirty Days",
+        "Whats Your Hurry?"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Racing_Hearts_%281923%29_-_3.jpg",
+      "imageAttribution": "Famous Players-Lasky Corporation / Paramount Pictures / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "All the actors who portrayed Vito Corleone won an Oscar.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "All work and no play makes Jack a dull boy. All work and no play makes Jack a dull boy. All work and no play makes Jack a dull boy. All work and no play makes Jack a dull boy. All work and no play makes Jack a dull boy. All work and no play makes Jack a dull boy. All work and no play makes Jack a dull boy. All work and no play makes Jack a dull boy. All work and no play makes Jack a dull boy. What actor wrote these words?",
+      "options": [
+        "Jack Nicholson",
+        "Gene Hackman",
+        "Robin Williams",
+        "Richard Gere"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Jack_Nicholson_cropped_2010.jpg",
+      "imageAttribution": "Angela George at https://www.flickr.com/photos/sharongraphics/ (cropped by user:LeeGer) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Alongside what American actor did Leonardo DiCaprio star in the movie Whats Eating Gilbert Grape?",
+      "options": [
+        "Johnny Depp",
+        "John Travolta",
+        "Tom Cruise",
+        "Keanu Reeves"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/136/399153893_75c1fb45c8.jpg",
+      "imageAttribution": "\"Johnny Depp with 'Edward' and 'Kim' from 'Edward Scissorhands'\" by Edward Scissorhands Tour is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

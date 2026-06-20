@@ -1,0 +1,682 @@
+{
+  "id": "otq-general-003",
+  "title": "General Knowledge — Pack 3",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "The name of this chemical compound, coined by German-Swiss chemist Christian Friedrich Schönbein in 1840, comes from the Greek word for smell.",
+      "options": [
+        "Silicone",
+        "Ozone",
+        "Osmium",
+        "Aroclor"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8295/8006648994_924d52a5b1_b.jpg",
+      "imageAttribution": "\"First Space-Based View of the Ozone Hole\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "During this year, the USA had three different Presidents.",
+      "options": [
+        "1841",
+        "1864",
+        "1844",
+        "1973"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Name the creator of The Prelude, who was the Poet Laureate in England from 1843 to 1850 and comprised a group known as the Lake Poets with Samuel Taylor Coleridge and Robert Southey.",
+      "options": [
+        "John Donne",
+        "Lord Byron",
+        "William Wordsworth",
+        "Robert Browning"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/William_Wordsworth_-_Project_Gutenberg_eText_12933.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "He invented the vulcanized rubber double-tube tire in 1845 and the glass fountain pen in 1849. He also came up with the technique of firing explosive charges using electricity.",
+      "options": [
+        "Robert William Thomson",
+        "Edouard Michelin",
+        "B. F. Goodrich",
+        "Edouard Goodyear"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/The_grave_of_Robert_William_Thomson%2C_Dean_Cemetery.JPG",
+      "imageAttribution": "\"The grave of Robert William Thomson, Dean Cemetery\" by Stephencdickson is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Let me in!  Im so cold, pleads the ghost of Catherine Earnshaw. In what 1847 novel will you find the story of the doomed lovers Catherine Earnshaw and the wild gypsy Heathcliff?",
+      "options": [
+        "Lorna Doone",
+        "Wuthering Heights",
+        "Jane Eyre",
+        "Agnes Gray"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3452/3223739943_8590962a24_b.jpg",
+      "imageAttribution": "\"Wuthering Heights\" by F. C. Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which engineer founded the Institution of Mechanical Engineers in 1847?",
+      "options": [
+        "Robert Stephenson",
+        "Igor Sikorski",
+        "George Stephenson",
+        "Joseph Strauss"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2723/4075536777_2e4117810d_b.jpg",
+      "imageAttribution": "\"002815:George Stephenson's Birthplace Wylam C.1890\" by Newcastle Libraries is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "He was arrested and imprisoned in 1849 for engaging in revolutionary activity against the ruler, but became one of his countrys greatest writers.",
+      "options": [
+        "Dostoevsky",
+        "Hugo",
+        "Engels",
+        "Cervantes"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3204/3068156361_1877116eae_b.jpg",
+      "imageAttribution": "\"Saint-Petersburg of Dostoevsky.\" by Peer.Gynt is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the Crimean war, which lasted from 28 March 1854 until 1856, an alliance of the United Kingdom, France, the Ottoman Empire and Piedmont-Sardinia fought against which country?",
+      "options": [
+        "Germany",
+        "Russia",
+        "Italy",
+        "Austria"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7498/29580038603_815e0c7f87_b.jpg",
+      "imageAttribution": "\"Autumn, Moscow, Russia\" by Lex Kravetski is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1856 the US Army formed the U.S. Army Camel Corps.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "A great step forward in the world of pencils was made in 1858. What was it?",
+      "options": [
+        "Sears-Roebuck began selling pencils in their catalog.",
+        "Hyman Lipman began putting an eraser on the end of pencils.",
+        "Sarah Teasdale Wallace patented the first indelible pencil.",
+        "Irving Kellogg Watson patented the first drawing pencils in different colors."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "This very popular opera singer from Australia lived 1861-1931. She had two foods named after her.",
+      "options": [
+        "Grace Toff",
+        "Nellie Melba",
+        "Brigit Nielsen",
+        "Jenny Lind"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4016/4578040016_7582d58137_b.jpg",
+      "imageAttribution": "\"Dame Nellie Melba Statue, Docklands, Melbourne Australia\" by Rexness is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "He was ridiculed for preparing in 1863 the first periodic table of the elements arranged in order of relative atomic masses, and pointing out in 1865 the law of octaves, where every eighth element has similar properties.",
+      "options": [
+        "John Dalton",
+        "Pyotr Mendel",
+        "Dmitri Mendeleev",
+        "John Newlands"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/St._John%2C_Newland_-_geograph.org.uk_-_414293.jpg",
+      "imageAttribution": "\"St. John, Newland - geograph.org.uk - 414293\" by Stephen Horncastle is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Opel company was founded in 1863 and began making cars in 1899. What was the first name of its founder Opel?",
+      "options": [
+        "Heinrich",
+        "Friedrich",
+        "Ludwig",
+        "Adam"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Jan_Brueghel_de_Oude_en_Peter_Paul_Rubens_-_Het_aards_paradijs_met_de_zondeval_van_Adam_en_Eva.jpg",
+      "imageAttribution": "Peter Paul Rubens / Jan Brueghel the Elder / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In 1864, the US government issued a two-cent coin. What was so special about this coin ?",
+      "options": [
+        "It was golden",
+        "It was the first to say In God We Trust",
+        "It was shunned by the South",
+        "It was the first to have a picture of a President on it"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/In_God_we_trust_%281303402061%29.jpg",
+      "imageAttribution": "Kevin Dooley from Chandler, AZ, USA / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "This composer, who lived 1865-1957, was born to a Swedish speaking family in a Russian-owned part of Finland. His compositions include: Valse Triste,  The Swan of Tuonela, and seven fine symphonies. What is the last name of this composer?",
+      "options": [
+        "Prokofiev",
+        "Bull",
+        "Grieg",
+        "Sibelius"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2669/4040528698_3838c46265_b.jpg",
+      "imageAttribution": "\"Finland_1208 - Sibelius Monument\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1867, Alfred Nobel introduced the first Pyrotechnic Fuse blasting cap, using what primary explosive to detonate dynamite?",
+      "options": [
+        "Lead azide",
+        "Mercury fulminate",
+        "Hydrogen peroxide",
+        "Black powder"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Mercuryfulminate_puryfied.jpg",
+      "imageAttribution": "\"Mercuryfulminate puryfied\" by Paramilitary at German Wikipedia (Original text: Tobias Maximilian Mittrach) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The US bought Alaska in this year.",
+      "options": [
+        "1942",
+        "1882",
+        "1854",
+        "1867"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of the popular song written by American composer Joseph Winner in 1869?",
+      "options": [
+        "Little Brown Jug",
+        "Little Brown Bug",
+        "Little Brown Child",
+        "Little Brown Chair"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/The_Little_Brown_Jug_-_geograph.org.uk_-_5223285.jpg",
+      "imageAttribution": "N Chadwick / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "In 1871 what major Midwest city burned down in a fire that was deemed one of the largest disasters in the United States?",
+      "options": [
+        "Cleveland",
+        "Chicago",
+        "Detroit",
+        "St. Louis"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3177/3013235262_8f75c04656_b.jpg",
+      "imageAttribution": "\"Chicago Skyline\" by Nimesh M is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what year did the first brown supermarket grocery bag appear?",
+      "options": [
+        "1903",
+        "1915",
+        "1911",
+        "1871"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "When did Americas military actions in Korea first begin?",
+      "options": [
+        "1951",
+        "1871",
+        "1950",
+        "1958"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "This invention that forever altered the development of the American West was patented in 1874 by American farmer Joseph Glidden.",
+      "options": [
+        "The scanning disk for future TV sets",
+        "The toothbrush",
+        "Barbed wire",
+        "Reinforced concrete"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8632/16076962249_e7c21f8917_b.jpg",
+      "imageAttribution": "\"Barb Wire\" by rocker_jkb is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "On May 28, 1875, 50 students from the Vicksburg High School heard a lady in distress screaming; Help me in the name of God, the men are hurting me. Since then, hundreds of people have reported hearing the same voice. With which event is this ghostly voice associated?",
+      "options": [
+        "Indian retaliation for the desagration of an Ancient burial ground",
+        "The fall of Vicksburgh during the Civil War",
+        "The vanishing of  a riverboat",
+        "A student prank"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Marion_sternwheeler_1873_Ocklawaha_River_Florida.jpg",
+      "imageAttribution": "James Wells Champney / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This psychiatrist, born in Switzerland in 1875, was one of the founders of analytic psychology.",
+      "options": [
+        "Johannes Jorenstem",
+        "Erik Jung",
+        "Yokaim Junster",
+        "Carl Gustav Jung"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4143/4932619646_7947990367.jpg",
+      "imageAttribution": "\"Carl Gustav Jung painted portrait P1050156\" by Abode of Chaos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1877 American astronomer Asaph Hall discovered the two moons of Mars. Who was the first writer to mention these moons?",
+      "options": [
+        "Issac Asimov",
+        "Mark Twain",
+        "Jonathan Swift",
+        "Benjamin Franklin"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51910188733_5d87f32fe1_b.jpg",
+      "imageAttribution": "\"9H-LNV - Boeing 787-9 - Norwegian (Jonathan Swift)\" by dylan3300 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "In 1879, the Procter  Gamble company created a new brand of soap as a result of what mistake?",
+      "options": [
+        "A soap maker tried to make shampoo.",
+        "A soap maker put the wrong chemicals in the new dish soap, making it corrosive.",
+        "A soap maker tried to make the companys new toothpaste yellow.",
+        "A soap maker forgot to turn off the soap mixer before going to lunch."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "This historical event occured in 1881 in the United States. It has been the  story line for at least 4 major motion pictures. What was this event?",
+      "options": [
+        "The Little Big Horn",
+        "The Gunfight at the O.K. Corral",
+        "The  Rise of the KKK",
+        "The  Attack of the 600"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5711/23300667905_cf8906063b_b.jpg",
+      "imageAttribution": "\"Gunfight at the O.K. Corral\" by Philippe Vieux-Jeanton is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Elliott Coues, William Brewster and Joel Asaph Allen founded this union in September 1883.",
+      "options": [
+        "American Botanists Union",
+        "American Naturalists Union",
+        "American Ornithologists Union",
+        "American Zoologists Union"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/38th_annual_meeting%2C_American_Ornithologists%27_Union%2C_Washington%2C_D.C.%2C_Nov._9-11%2C_1920_LCCN2007661851.tif",
+      "imageAttribution": "Photo forms part of Ruthven Deane Collection / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "When was the first fountain pen invented?",
+      "options": [
+        "1902",
+        "1906",
+        "1883",
+        "1887"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "When was the first ostrich farm built in the USA?",
+      "options": [
+        "1906",
+        "1956",
+        "1926",
+        "1886"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "When was the first stick antiperspirant patented?",
+      "options": [
+        "1942",
+        "1919",
+        "1951",
+        "1888"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1889, this French car brand produced its first automobile, a three-wheeled car powered by steam and designed by Leon Serpollet.",
+      "options": [
+        "Renault",
+        "Bugatti",
+        "Peugeot",
+        "Citroen"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/112/271329032_cc11fddb25_b.jpg",
+      "imageAttribution": "\"Peugeot 306 s16\" by johnblackmore is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The 23rd US President was in office during this period.",
+      "options": [
+        "1909 - 1913",
+        "1889 - 1893",
+        "1837 - 1841",
+        "1877 - 1881"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3055/2844221350_8dcb069b85_b.jpg",
+      "imageAttribution": "\"James Monroe, 5th US President, 1817-1825\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The name of this company, founded by Fusajiro Yamauchi in 1889, roughly translates as leave luck to heaven.",
+      "options": [
+        "Toshiba",
+        "Subaru",
+        "Nokia",
+        "Nintendo"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3324/3192127024_d2784760ab.jpg",
+      "imageAttribution": "\"Nintendo Super Mario Bros Cupcakes\" by clevercupcakes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1891, this successful Ohio City businessman made Americas first gasoline-powered automobile.",
+      "options": [
+        "Durant",
+        "Duryea",
+        "Lambert",
+        "Ford"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5621/30784931345_e0ec83d3bc_b.jpg",
+      "imageAttribution": "\"The Wild Now and Wiretree at Lamberts\" by MarkScottAustinTX is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What did the US government buy for the Native Alaskans in 1891?",
+      "options": [
+        "Motorized sleds",
+        "The basis of their caribou herd",
+        "A fire truck",
+        "Ice boxes"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What sport was invented by James Naismith in 1891?",
+      "options": [
+        "soccer",
+        "basketball",
+        "ice hockey",
+        "curling"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/James_Naismith.jpg",
+      "imageAttribution": "\"James Naismith\" by randomduck is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Ellis Island was the location of the entry facility used by many immigrants to enter the USA. When did the facility operate?",
+      "options": [
+        "1890-1923",
+        "1889-1936",
+        "1892-1954",
+        "1884-1939"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Ellis_Island_hospital_window_mural_%2801897%29.jpg",
+      "imageAttribution": "Rhododendrites / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In what year did Freud and his collaborator, Josef Breuer publish Studies on Hysteria, a book which contained a number of Breuer and Freuds case studies of hysterics, including their most famous case - Anna O.?",
+      "options": [
+        "1848",
+        "1901",
+        "1912",
+        "1895"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "On November 3, 1896, a British company did this for the first time.",
+      "options": [
+        "Build an underground, electrically heated home",
+        "Issue an auto insurance policy",
+        "Develop vulcanized rubber",
+        "Set up the millionth telephone in Britain"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/The_Masses%2C_Volume_4%2C_Issue_12.pdf",
+      "imageAttribution": "Various / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Otto Lilienthal, the first person to make repeated successful gliding flights, died after an airplane accident on 10 August 1896. What were the last words he uttered moments before he passed away?",
+      "options": [
+        "Sacrifices must be made",
+        "I am not dying in vain, I am dying in the name of progress",
+        "It was all worth it",
+        "I gave all I had"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3045/2942860196_8864081536_b.jpg",
+      "imageAttribution": "\"Sacrifices Must Be Made\" by włodi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The first screen kiss was seen in the short movie The Kiss, shown in what year?",
+      "options": [
+        "1919",
+        "1882",
+        "1912",
+        "1896"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1897, American scientist John Jacob Abel was able to isolate which of the following?",
+      "options": [
+        "cocaine",
+        "adrenaline",
+        "ACTH",
+        "human growth hormone"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/American_bison_k5680-1.jpg",
+      "imageAttribution": "Jack Dykinga / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What cruel punishment did Vlad III, Prince of Wallachia, who inspired Bram Stokers 1897 novel Dracula, like to impose?",
+      "options": [
+        "Skinning alive",
+        "Impalement",
+        "Burning alive",
+        "Blood draining"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Empalement.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This American-born soprano, nicknamed the Tennessee Nightingale, lived 1898-1947. She was nominated for an Oscar for One Night of Love.",
+      "options": [
+        "Grace Toff",
+        "Nellie Melba",
+        "Melba Moore",
+        "Grace Moore"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Grace_Moore_%26_Andre_Pernet_in_Louise.jpg",
+      "imageAttribution": "\"Grace Moore & Andre Pernet in Louise\" by Unknown authorUnknown author is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "Also the name of a famous vodka, Finlandia was a symphonic poem first written in 1899 by what Finnish composer?",
+      "options": [
+        "Frederic Chopin",
+        "Edvard Grieg",
+        "Jean Sibelius",
+        "Magnus Lindberg"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Jean_Sibelius_1939.jpg",
+      "imageAttribution": "The original uploader was -Majestic- at English Wikipedia. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Norwegian inventor, Johan Vaaler was granted a patent in Germany, in 1899, for the invention of what?",
+      "options": [
+        "The paperclip",
+        "The dry cell battery",
+        "The stapler",
+        "Carbon paper"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/29/36663220_72e04f6695.jpg",
+      "imageAttribution": "\"paperclip\" by kylemac is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This French car manufacturer also produces vans, buses, tractors, and trucks. The brand was established in 1899.",
+      "options": [
+        "None of these",
+        "Peugeot",
+        "Citroen",
+        "Bugatti"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Piazza_Cavour%2C_urban_square_in_None%2C_Italy.jpg",
+      "imageAttribution": "K.Weise / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What Italian car make was established on July 11, 1899 in Turin, Italy by Giovanni Agnelli?",
+      "options": [
+        "Lancia",
+        "Alfa Romeo",
+        "Fiat",
+        "Maserati"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52572429757_49626482bf_b.jpg",
+      "imageAttribution": "\"1999 Fiat Panda 900 Young & Ford Fiesta ST\" by Rutger van der Maar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What did Opel manufacture before it began making cars in 1899?",
+      "options": [
+        "boats and steam engines",
+        "sewing machines and bicycles",
+        "televisions and motorcycles",
+        "radio receivers and airplanes"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Opel_Olympia_1954.jpg",
+      "imageAttribution": "Palauenc05 / Wikimedia Commons (CC BY-SA 4.0)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

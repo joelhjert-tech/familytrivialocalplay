@@ -1,0 +1,290 @@
+{
+  "id": "pokemon-tcg",
+  "title": "Pokémon TCG",
+  "description": "Gotta know 'em all! Questions spanning the Pokémon Trading Card Game — rules, cards, Pokédex facts, and more. 20 questions across Easy, Medium, and Hard. Images via Wikimedia Commons (CC-licensed photographs of Pokémon merchandise and card game events).",
+  "category": "Science, Tech & Gaming",
+  "questions": [
+    {
+      "question": "In the Pokémon anime, which Pokémon did Ash catch first after receiving Pikachu from Professor Oak?",
+      "options": [
+        "Pidgeotto",
+        "Bulbasaur",
+        "Caterpie",
+        "Squirtle"
+      ],
+      "correctIndex": 2,
+      "category": "Anime",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Pokemon_collection.jpg"
+    },
+    {
+      "question": "How many cards are in a standard Pokémon TCG deck?",
+      "options": [
+        "40",
+        "50",
+        "60",
+        "80"
+      ],
+      "correctIndex": 2,
+      "category": "TCG Rules",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Pokemon_collection.jpg"
+    },
+    {
+      "question": "How many Prize Cards does each player set aside face-down at the start of a standard Pokémon TCG game?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 3,
+      "category": "TCG Rules",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/POKEMON_card_battle.jpg"
+    },
+    {
+      "question": "How many cards does each player draw into their opening hand at the very start of a Pokémon TCG game?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 2,
+      "category": "TCG Rules",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Pyrkon_2022_Pokemon_Trading_Card_Game.jpg"
+    },
+    {
+      "question": "Aggron is the final evolution of Aron. What is the middle evolution that Aron evolves into first?",
+      "options": [
+        "Larvitar",
+        "Lairon",
+        "Pupitar",
+        "Onix"
+      ],
+      "correctIndex": 1,
+      "category": "Pokédex",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Pokemon_collection.jpg"
+    },
+    {
+      "question": "What is Pokémon number 149 in the National Pokédex?",
+      "options": [
+        "Gyarados",
+        "Lapras",
+        "Dragonite",
+        "Snorlax"
+      ],
+      "correctIndex": 2,
+      "category": "Pokédex",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Pok%C3%A9mon_sealed_collection.jpg"
+    },
+    {
+      "question": "How many HP does the basic Pikachu card have in the original Base Set?",
+      "options": [
+        "30",
+        "40",
+        "50",
+        "60"
+      ],
+      "correctIndex": 1,
+      "category": "Cards",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Pok%C3%A9mon_Trading_Card_Game_logo.svg"
+    },
+    {
+      "question": "What is the penalty when a Pokémon-ex card is knocked out in battle?",
+      "options": [
+        "You lose 1 Prize Card",
+        "Your opponent draws 2 Prize Cards",
+        "You skip your next turn",
+        "Your opponent draws 3 Prize Cards"
+      ],
+      "correctIndex": 1,
+      "category": "TCG Rules",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/POKEMON_card_battle.jpg"
+    },
+    {
+      "question": "What does the Supporter card Professor Juniper instruct you to do when played?",
+      "options": [
+        "Draw 3 cards",
+        "Search your deck for any 2 cards",
+        "Discard your hand, then draw 7 cards",
+        "Heal 30 damage from each of your Pokémon"
+      ],
+      "correctIndex": 2,
+      "category": "Cards",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Pok%C3%A9mon_Trading_Card_Game_logo.svg"
+    },
+    {
+      "question": "In the original Pokémon TCG, what type is Jigglypuff weak against?",
+      "options": [
+        "Psychic",
+        "Electric",
+        "Fire",
+        "Fighting"
+      ],
+      "correctIndex": 3,
+      "category": "Cards",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Pokemon_collection.jpg"
+    },
+    {
+      "question": "How many HP does the Zapdos card have in the original Base Set?",
+      "options": [
+        "70",
+        "80",
+        "90",
+        "100"
+      ],
+      "correctIndex": 2,
+      "category": "Cards",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Pok%C3%A9mon_sealed_collection.jpg"
+    },
+    {
+      "question": "What Pokémon does Pineco evolve into?",
+      "options": [
+        "Shuckle",
+        "Heracross",
+        "Forretress",
+        "Scizor"
+      ],
+      "correctIndex": 2,
+      "category": "Pokédex",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Pyrkon_2022_Pokemon_Trading_Card_Game.jpg"
+    },
+    {
+      "question": "Which Pokémon-EX card features a move called 'X Ball', whose damage scales with the total Energy attached to both Active Pokémon?",
+      "options": [
+        "Rayquaza EX",
+        "Darkrai EX",
+        "Mewtwo EX",
+        "Lugia EX"
+      ],
+      "correctIndex": 2,
+      "category": "Cards",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Pyrkon_2022_Pokemon_Trading_Card_Game.jpg"
+    },
+    {
+      "question": "Which first-generation Dragon-type Pokémon is known in Japanese as 'Miniryu'?",
+      "options": [
+        "Dragonair",
+        "Dratini",
+        "Dragonite",
+        "Gyarados"
+      ],
+      "correctIndex": 1,
+      "category": "Pokédex",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Pok%C3%A9mon_sealed_collection.jpg"
+    },
+    {
+      "question": "What is the retreat cost of the Snorlax card from the Jungle expansion set?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "category": "Cards",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Pok%C3%A9mon_TCG_First_Edition_symbol.png"
+    },
+    {
+      "question": "Muk appears in which of the original Pokémon TCG two-player starter decks?",
+      "options": [
+        "Zap!",
+        "Water Blast",
+        "Bodyguard",
+        "Power Reserve"
+      ],
+      "correctIndex": 2,
+      "category": "TCG Sets",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Pok%C3%A9mon_sealed_collection.jpg"
+    },
+    {
+      "question": "What is Mr. Mime's number in the original National Pokédex?",
+      "options": [
+        "113",
+        "122",
+        "131",
+        "143"
+      ],
+      "correctIndex": 1,
+      "category": "Pokédex",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Pokemon_collection.jpg"
+    },
+    {
+      "question": "How many HP does the Shaymin EX card have?",
+      "options": [
+        "90",
+        "100",
+        "110",
+        "120"
+      ],
+      "correctIndex": 2,
+      "category": "Cards",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Pok%C3%A9mon_Trading_Card_Game_logo.svg"
+    },
+    {
+      "question": "In the Black & White era and onwards, which card shares the same effect as the earlier card 'Lost Remover', discarding a Special Energy attached to the opponent's Pokémon?",
+      "options": [
+        "Crushing Hammer",
+        "Enhanced Hammer",
+        "Tool Scrapper",
+        "Pokémon Catcher"
+      ],
+      "correctIndex": 1,
+      "category": "Cards",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Pokemon_collection.jpg"
+    },
+    {
+      "question": "What is the lowest number of HP on any Pokémon card in the original Base Set 1?",
+      "options": [
+        "20",
+        "30",
+        "40",
+        "50"
+      ],
+      "correctIndex": 1,
+      "category": "TCG Sets",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Pok%C3%A9mon_TCG_First_Edition_symbol.png"
+    }
+  ],
+  "subcategory": "Gaming",
+  "theme": "Pokémon"
+}

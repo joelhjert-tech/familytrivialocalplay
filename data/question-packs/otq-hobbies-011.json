@@ -1,0 +1,674 @@
+{
+  "id": "otq-hobbies-011",
+  "title": "Hobbies — Pack 11",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Hobbies & Lifestyle",
+  "questions": [
+    {
+      "question": "The French fries are believed to have been invented in what country?",
+      "options": [
+        "Norway",
+        "Finland",
+        "Belgium",
+        "Denmark"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Durbuy_-_L%27Ourthe_et_le_ch%C3%A2teau.jpg",
+      "imageAttribution": "JackyM59 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The Italian bread called Focaccia resembles this other traditional Italian dish.",
+      "options": [
+        "Ravioli",
+        "Lasagna",
+        "Biscotti",
+        "Pizza"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Vegetarian_Pizza.jpg",
+      "imageAttribution": "Petar Milošević / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The Juustoleipa cheese, traditionally made from reindeer milk, is typical of which region in Europe?",
+      "options": [
+        "France and Switzerland",
+        "Finland and Lapland",
+        "Bulgaria and Macedonia",
+        "Italy and Switzerland"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/871/41072577352_f9508f2e3a.jpg",
+      "imageAttribution": "\"YlläsSki weekend #winter #finland #ski #lapland #visitfinland ❄️ ☀️\" by Sami Keinänen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Larb meat salad belongs to the cuisine of what Asian country?",
+      "options": [
+        "Laos",
+        "Cambodia",
+        "India",
+        "China"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2337/2263226180_4303144199.jpg",
+      "imageAttribution": "\"Living at a different Pace (Luang Prabang, Laos)\" by jmhullot is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Latin word for apple is malus, which is considered to be derived from the word malum. What does malum mean?",
+      "options": [
+        "Green",
+        "Sweet",
+        "Evil",
+        "Pain"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/48/132750728_8f0342f1ac_b.jpg",
+      "imageAttribution": "\"Evil monkey from the movie about the evil monkey that smiles awkwardly\" by scragz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Prunus genus, to which peaches belong, does not includes which one of these trees?",
+      "options": [
+        "Almond",
+        "Cherry",
+        "Plum",
+        "Apple"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2833/12956313933_6058b1315e_b.jpg",
+      "imageAttribution": "\"Apples\" by JeepersMedia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Rose Valley is located near the town of Kazanlak, in what major world producer of rose oil?",
+      "options": [
+        "Greece",
+        "France",
+        "Italy",
+        "Bulgaria"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2814/11046168224_86a92eac05_b.jpg",
+      "imageAttribution": "\"Bulgaria-02895 - Ivan Vazov National Theatre\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Shish Kabob is very popular in this country. It is often served with the traditional greens and tomato salad, tahini sauce and pita bread.",
+      "options": [
+        "Egypt",
+        "Russia",
+        "Germany",
+        "France"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4098/5396682516_4c2c538def_b.jpg",
+      "imageAttribution": "\"Photo Diary of #Egypt Revolution on 28 Jan 2011 by @SultanAlQassemi #Jan25\" by kentbye is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The Teddy Bear was named in honor of President Theodore Roosevelt, who refused to shoot a bear while on a hunting trip in this state.",
+      "options": [
+        "Florida",
+        "Alaska",
+        "Mississippi",
+        "California"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3429/3931816326_a9e96384af_b.jpg",
+      "imageAttribution": "\"Natchez, Mississippi (27)\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Thai dish Khanom bueang is known under this name in the English-speaking world.",
+      "options": [
+        "Spring rolls",
+        "Crispy pancakes",
+        "Yellow curry",
+        "Curry puff"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Thai_Crispy_Pancake.jpg",
+      "imageAttribution": "Boonlert / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "The acids which the Coca-Cola beverage contains make it harmful to drink.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The active ingredient of absinthe is thujone. It is chemically similar to this psychoactive substance. Scientists also believe that thujone and this substance affect the same brain receptors.",
+      "options": [
+        "Tetrahydrocannabinol",
+        "Beta-phenylethylamine",
+        "Opium",
+        "Codeine Phosphate"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Delta-9-tetrahydrocannabinol.png",
+      "imageAttribution": "\"Delta-9-tetrahydrocannabinol\" by No machine-readable author provided. Cacycle assumed (based on copyright claims). is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The alcohol content is very high in absinthe. It can be as high as this %.",
+      "options": [
+        "85 %",
+        "75 %",
+        "65 %",
+        "95 %"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The best gin rummy players remember every card played.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The board game Monopoly was initially created not only for entertaining purposes but also to demonstrate this aspect of the market.",
+      "options": [
+        "The number of opportunities private-owned properties gave people",
+        "The negatives of concentrating land in private-owned properties",
+        "The advantages of the transition from state-owned to private-owned property",
+        "The rapid shift of property in developing markets"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The bread called Marraqueta was invented in this South American country.",
+      "options": [
+        "Chile",
+        "Bolivia",
+        "Brazil",
+        "Argentina"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Mina_de_Chuquicamata%2C_Calama%2C_Chile%2C_2016-02-01%2C_DD_121.JPG",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The bread-slicing machine was first commercially used by the Chillicothe Baking Company of Chillicothe, Missouri.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The breast milk of a meat-eating mother can be this much more contaminated with pesticides, compared to the milk of a vegetarian mother.",
+      "options": [
+        "25 times",
+        "35 times",
+        "5 times",
+        "2 times"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Times_Sq-42nd_St_td_13_-_35_Times.jpg",
+      "imageAttribution": "Tdorante10 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The campaign for real ale, CAMRA, was founded in Ireland to revitalize British beer.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The carbonated beverage Fanta is a product of which company?",
+      "options": [
+        "Royal Crown (RC)",
+        "Independently owned and operated",
+        "Pepsi",
+        "Coca-Cola Bottling Co."
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48010367462_3db98716c2_b.jpg",
+      "imageAttribution": "\"Coca-Cola Bottling Co.\" by Gerry Dincher is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The carrot is thought to have originated from this country.",
+      "options": [
+        "India",
+        "Afghanistan",
+        "China",
+        "Brazil"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1146/576769292_11f6f4bcdd_b.jpg",
+      "imageAttribution": "\"Afghanistan 24\" by david_axe is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The carrot was outlawed in Holland in the 16th century.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The cashew nutshell liquid, a by-product of cashew processing, contains anacardic acids, which are beneficial for the treatment of this medical problem.",
+      "options": [
+        "Tooth abscesses",
+        "Rashes",
+        "Hair loss",
+        "Varicose veins"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvZmlsZXMvd2Vic2l0ZS8yMDIyLTExL3Nta2thczE4MzctaW1hZ2UuanBn.jpg",
+      "imageAttribution": "\"The tooth abscess\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "The city of Stoke-on-Trent, Staffordshire, England is known as the home of what popular craft and hobby?",
+      "options": [
+        "Stamp collecting",
+        "Pottery",
+        "Hiking",
+        "Kite flying"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5456/17224083573_b8f4e3ec1b_b.jpg",
+      "imageAttribution": "\"'Lithgow Pottery and Brickworks'\" by Blue Mountains Library, Local Studies is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The combination of which perfume notes comprises the so-called main theme of a perfume?",
+      "options": [
+        "Top, middle and base notes",
+        "Middle and base notes",
+        "Top and base notes",
+        "Top and middle notes"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/City_Lights_of_Asia_and_Middle_East_2016.png",
+      "imageAttribution": "NASA Earth Observatory / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The common name of the flower, Lilium lancifolium, is the name of a character in which childrens classic?",
+      "options": [
+        "The Adventures of Huckleberry Finn",
+        "Winnie the Pooh",
+        "The Adventures of Peter Pan",
+        "Anne of Green Gables"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7510/15773164327_2efae428d1_b.jpg",
+      "imageAttribution": "\"The Court of Disney Captains\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The composition-dependant strategy works best in this kind of Blackjack game.",
+      "options": [
+        "None of these",
+        "Single-deck",
+        "Eight-deck",
+        "Two-deck"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8062/8160670980_ca1c60405d.jpg",
+      "imageAttribution": "\"East London RN 100 (F100 AKB) - 1988 Renault PR100 / Northern Counties single deck\" by martin 65 is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "The consumption of blood oranges prevents this medical problem.",
+      "options": [
+        "High blood sugar levels",
+        "Cataract",
+        "High blood pressure",
+        "Insomnia"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Cataract_in_human_eye.png",
+      "imageAttribution": "Rakesh Ahuja, MD / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "The consumption of coffee is forbidden by which one of the following religions?",
+      "options": [
+        "Islam",
+        "Ethiopian Orthodox Christianity",
+        "The Sufi Branch of Islam",
+        "The Church of Jesus Christ of Latter-day Saints"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/64/198885042_1b87629571.jpg",
+      "imageAttribution": "\"the church of jesus christ of latter-day saints\" by paparutzi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The consumption of ginger is contraindicated in cases of this medical condition.",
+      "options": [
+        "Diarrhea",
+        "Pregnancy",
+        "Gallstones",
+        "Kidney stones"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Human_gallstones_2015_G1.jpg",
+      "imageAttribution": "George Chernilevsky / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The consumption of raw pineapple is contraindicated for people who suffer from this disease.",
+      "options": [
+        "Liver disease",
+        "Heart disease",
+        "Diabetes",
+        "AIDS"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3011/2632109950_9b3e5abd3f_b.jpg",
+      "imageAttribution": "\"Mallory's Hyalin in Alcoholic Liver Disease\" by euthman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The consumption of what type of birds is forbidden by Jewish dietary laws?",
+      "options": [
+        "Mute birds",
+        "Birds of prey",
+        "Black birds",
+        "Flightless birds"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4828/46206007901_fe40ce658f_b.jpg",
+      "imageAttribution": "\"Bird of prey\" by jerseytom55 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The consumption of what type of bread is forbidden on the holiday of Passover according to Jewish laws?",
+      "options": [
+        "Toasted bread",
+        "Leavened bread",
+        "All of these",
+        "Flat bread"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5026/5630826766_a2723b0f25_b.jpg",
+      "imageAttribution": "\"Exodus 13:7 - The Burning of the Leavened Bread\" by zeevveez is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The consumption of what type of insects is allowed by Jewish dietary laws?",
+      "options": [
+        "Locust",
+        "Beetle",
+        "Cricket",
+        "All of these"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8105/8635952378_53c8931115_b.jpg",
+      "imageAttribution": "\"Black Locust\" by pasukaru76 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "The consumption of which of these mammals is forbidden by Jewish laws?",
+      "options": [
+        "Hare",
+        "Camel",
+        "All of these",
+        "Pig"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The cycle FIRE - EARTH - METAL - WATER - WOOD - FIRE is known as this.",
+      "options": [
+        "Cycle of production",
+        "Cycle of reduction",
+        "Cycle of neutralization",
+        "Cycle of destruction"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4353/35889940184_4f89a01acc_b.jpg",
+      "imageAttribution": "\"Life Cycle : Seed Production(before Rice Harvesting)\" by JIRCAS is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The dewberry is closely related to this other berry fruit.",
+      "options": [
+        "Grape",
+        "Strawberry",
+        "Blackberry",
+        "Wolfberry"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4010/4329363938_26522735d1_b.jpg",
+      "imageAttribution": "\"BlackBerry email on the BB 8330\" by IN 30 MINUTES Guides is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The dish called American fried rice is not in fact American. Where was it created?",
+      "options": [
+        "China",
+        "Thailand",
+        "Italy",
+        "France"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3119/2902405290_79dbe814af_b.jpg",
+      "imageAttribution": "\"Floating Market, Thailand\" by RussBowling is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The domino effect, a term named after the domino game, denotes what peculiar sequence of events?",
+      "options": [
+        "Simultaneous events caused by a small event",
+        "Consecutive events triggering one another",
+        "A series of unexpected events",
+        "One big event causing a series of simultaneous small events"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The effects of red and white wine on your body are comparable.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The final order of the night is for a Bow - wow, Pittsburgh on the bun, frog sticks, and a 55 with Hail.  What has been ordered?",
+      "options": [
+        "Bratwurst, no bun, mashed potatoes, cherry coke with Ice.",
+        "Bacon wrapped steak with fries and black coffee.",
+        "Kielbasa, extra mustard, frog legs and a chocolate shake.",
+        "Hot dog, burn or toast the bun, side of french fries and a root beer with ice."
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The first Sign of the Chinese Zodiac.  It is a Yang Sign commonly associated with the Water Element.",
+      "options": [
+        "Rat",
+        "Dog",
+        "Horse",
+        "Pig"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Brown_Rat_%28Rattus_norvegicus%29_also_called_Norway_Rat_or_Common_Rat_-with_food_container_-_Mathias_Baldwin_Park%2C_Philadelphia%2C_Pennsylvania%2C_USA.jpg",
+      "imageAttribution": "Chuck Homler d/b/a Focus On Wildlife / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The first ever Calvin Klein collection featured what kind of clothes?",
+      "options": [
+        "Hats",
+        "Underwear",
+        "Coats",
+        "T-shirts"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/230/519702388_7afe3f731b_b.jpg",
+      "imageAttribution": "\"new coat stand\" by Super Rabbit One is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The first written reference of Blackjack can be found in a short story by this world-famous author.",
+      "options": [
+        "Hans Christian Anderson",
+        "Mark Twain",
+        "Victor Hugo",
+        "Miguel de Cervantes"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Monumento_a_Miguel_de_Cervantes_-_01.jpg",
+      "imageAttribution": "Carlos Delgado / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "The fish taco is generally cooked by what method?",
+      "options": [
+        "Broiling",
+        "Baking",
+        "Poaching",
+        "Frying"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3304/3286623422_4519aa8cfe_b.jpg",
+      "imageAttribution": "\"Fry Communications\" by Ted Van Pelt is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The fruit of most olive species contain phenolic compounds and oleuropein which make the fruit too bitter. However, the fruit of this olive cultivar can be eaten fresh.",
+      "options": [
+        "Manzanilla",
+        "Bosana",
+        "Arbequina",
+        "Thassos Olive"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/137/363317516_83924c8d31_b.jpg",
+      "imageAttribution": "\"TWO OLIVE TREES FOR THE PRICE OF ONE.\" by ronsaunders47 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The genus to which yarrow belongs is named after this mythological Greek hero, who allegedly used yarrow to treat soldiers wounds.",
+      "options": [
+        "Hercules",
+        "Paris",
+        "Odysseus",
+        "Achilles"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1258/532289013_655d240ec3_b.jpg",
+      "imageAttribution": "\"achilles the pug\" by stanrandom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The idea about Barbie came to her creator Ruth Handler, when she saw an adult looking doll called this.",
+      "options": [
+        "Lilli",
+        "Henrieta",
+        "Margaretta",
+        "Gretta"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Lilli_S_Hamburg_19-07-2024.jpg",
+      "imageAttribution": "Wolfgang Fricke / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "The juice of what fruit is used for the preparation of the Cosmopolitan cocktail?",
+      "options": [
+        "Strawberry",
+        "Peach",
+        "Raspberry",
+        "Cranberry"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/115/305095614_dd169d1ab0_b.jpg",
+      "imageAttribution": "\"Cranberry\" by Half Chinese is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The largest commonly available domino set is the Double Twelve consisting of 91 tiles.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "Hobbies",
+  "theme": "Hobbies"
+}

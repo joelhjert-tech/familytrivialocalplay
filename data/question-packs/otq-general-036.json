@@ -1,0 +1,652 @@
+{
+  "id": "otq-general-036",
+  "title": "General Knowledge — Pack 36",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "The largest burger weighed this much.",
+      "options": [
+        "6,878 pounds (3,120 kg)",
+        "1,111 pounds (504 kg)",
+        "6,040 pounds (2,740 kg)",
+        "18,388 pounds (8,341kg)"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "The largest consumption of cigarettes belongs to this country.",
+      "options": [
+        "Brazil",
+        "India",
+        "China",
+        "The US"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3275/2930064710_9b521bc06d.jpg",
+      "imageAttribution": "\"China - Great Wall\" by iNathan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The largest gay and lesbian rights march took place in the capital of this country.",
+      "options": [
+        "The UK",
+        "Canada",
+        "France",
+        "The US"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8389/8637208806_9fa00bd06f_b.jpg",
+      "imageAttribution": "\"Injustice: Gods Among Us Bodypainting\" by humanstatuebodyart is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The last dance at wedding receptions in Poland is Pani Mloda, also know as this dance.",
+      "options": [
+        "Jolly",
+        "Groom",
+        "Money",
+        "Funny"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Home_made_sour_dough_bread.jpg",
+      "imageAttribution": "Tomascastelazo / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The letter J is the last letter added to the Latin alphabet.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The line There is no Y in Egypt comes from which movie?",
+      "options": [
+        "Five Graves to Cairo",
+        "The Desert Fox",
+        "Casablanca",
+        "The Battle of El Alamein"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3834/11065604266_95195dab81.jpg",
+      "imageAttribution": "\"5 tumbas a El Cairo\" by Kirby York is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "The members of this band included Sgt. Floyd   Pepers, Janice, Zoot, Animal, and Lips.",
+      "options": [
+        "The  Zoot Sims Big Band",
+        "Dr. Teeth and Electric Mayhem",
+        "The Fabulous Baker brothers",
+        "Nylon"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4089/5135073906_c881d54b75_b.jpg",
+      "imageAttribution": "\"Electric Mayhem\" by Loozrboy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The members of what subculture have adopted a preference for the black color?",
+      "options": [
+        "Hippie",
+        "All of these",
+        "Hip hop",
+        "Goth"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1265/536896342_e2828a3a07.jpg",
+      "imageAttribution": "\"Goth\" by alanejohnson006 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The most garbage collecting volunteers gathered in this US state.",
+      "options": [
+        "Ohio",
+        "Texas",
+        "California",
+        "New York"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2796/4051232045_9220e349e6_b.jpg",
+      "imageAttribution": "\"Ventura, California (13)\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The motto of which US state is The Welfare of the People Shall Be The Supreme Law.?",
+      "options": [
+        "Washington",
+        "Connecticut",
+        "Texas",
+        "Missouri"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8004/7695414056_b616328254_b.jpg",
+      "imageAttribution": "\"Downtown Kansas City Missouri\" by StuSeeger is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The moves in this sport include Barani, Triffus, Miller, and Randy.",
+      "options": [
+        "Figure Skating",
+        "Ballroom Dancing",
+        "Trampoline",
+        "BMX"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/23/31637509_47c78f3fd2_b.jpg",
+      "imageAttribution": "\"Trampoline 02\" by Mike Burns is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The movie Stand and Deliver is centered around Jaime A. Escalante, who gave up a steady well-paid job to become a dedicated teacher in a school where rebellion runs. What subject did Mr. Escalante teach?",
+      "options": [
+        "chemistry",
+        "physics",
+        "biology",
+        "mathematics"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/230/519702388_7afe3f731b_b.jpg",
+      "imageAttribution": "\"new coat stand\" by Super Rabbit One is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The movie Trois couleurs: Rouge (Three Colors: Red) is about a girl who discovers her neighbour is keen on invading peoples privacy. This is her profession.",
+      "options": [
+        "Photographer",
+        "Teacher",
+        "Model",
+        "Actress"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5668/20738561188_8a9e597edb_b.jpg",
+      "imageAttribution": "\"Model\" by be creator is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The movie “To Sir, with Love” stars Sidney Poitier as a teacher confronted with a class of arrogant and provocative students. In what city is the movie set?",
+      "options": [
+        "Liverpool",
+        "San Francisco",
+        "London",
+        "New York City"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8402/8708492522_8335056d28_b.jpg",
+      "imageAttribution": "\"Ice Cream Van, Royal Victoria Docks, London\" by EEPaul is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The name of the color sangria comes from the Spanish word sangre. What does it mean?",
+      "options": [
+        "Wine",
+        "Sorrow",
+        "Blood",
+        "Tear"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7295/16342762789_06856ef16b_b.jpg",
+      "imageAttribution": "\"The Blood Stone\" by Mitah Val Karem is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The name of the ruby comes from the Latin word ruber, which means what?",
+      "options": [
+        "Murder",
+        "Bright",
+        "Red",
+        "Blood"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1571/24691508856_f3d86af8e1_b.jpg",
+      "imageAttribution": "\"RED\" by fovallwilliam is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The names Robert, Robbie, Rob, Robin, Robyn, Roberto, Bert, refer to what?",
+      "options": [
+        "Long way",
+        "Honorable master",
+        "Mighty warrior",
+        "Bright fame"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/A_Struggle_for_Fame_1.pdf",
+      "imageAttribution": "Charlotte Riddell / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The names of Popeyes four nephews are Pipeye, Peepeye, Pupeye, and Poopeye.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The national flag of what country consists of a light blue field with a single white star in the center?",
+      "options": [
+        "Greece",
+        "Somalia",
+        "Sudan",
+        "Singapore"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4031/4325507496_58908375b1_b.jpg",
+      "imageAttribution": "\"Burundi peacekeepers prepare for next rotation to Somalia, Bjumbura, Burundi 012210\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The newton (N), named after Sir Isaac Newton in recognition of his work on classical mechanics, is a unit measuring what?",
+      "options": [
+        "Mass",
+        "Speed",
+        "Force",
+        "Weight"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5502/10219285256_9142a147e5_b.jpg",
+      "imageAttribution": "\"平成22年度観閲式(H22 Parade of Self-Defense Force)\" by JGSDF is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The nickname of this U.S. state is The Equality State. Its motto is Equal Right.",
+      "options": [
+        "Colorado",
+        "Wyoming",
+        "Maryland",
+        "Vermont"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7467/15962371816_fb7372843c_b.jpg",
+      "imageAttribution": "\"The Oregon National Historic Trail in Wyoming - Poster\" by mypubliclands is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The normal body temperature is 37.5 ºC.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The number Pi is larger than the number 4.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The official currency of Israel is the New Israeli sheqel (NIS).",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The original 747  was fitted with what kind of jet engines?",
+      "options": [
+        "General Electric CF6-80C2B1F",
+        "Pratt  Whitney JT9D-3",
+        "Rolls Royce RB211-524G",
+        "Kuznetsov NK-82 turbofans"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/JT9D_turbofans_on_AF_747-100.jpg",
+      "imageAttribution": "\"File:JT9D turbofans on AF 747-100.jpg\" by Olivier Cleynen is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The original name of the Beatles song, Eleanor Rigby, was Miss Daisy Hawkins.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The original name of which city is translated as The Great City of Angels”?",
+      "options": [
+        "Vadodara",
+        "Los Angeles",
+        "Bangkok",
+        "Bogotá"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3641/3477804663_dd32ebe2d8.jpg",
+      "imageAttribution": "\"Bangkok - Chulalongkorn University\" by roger4336 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The outbreak of what deadly disease is often referred to as Black Death?",
+      "options": [
+        "Tuberculosis",
+        "Plague",
+        "Malaria",
+        "Cholera"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3473/3950562714_35a5265d33_b.jpg",
+      "imageAttribution": "\"Manchurian Plague [c1910] Unknown photographer\" by ralphrepo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The person who developed the popular game Sudoku was from which country?",
+      "options": [
+        "Switzerland",
+        "South Korea",
+        "Malaysia",
+        "Japan"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4119/4882931163_838fc79992_b.jpg",
+      "imageAttribution": "\"Switzerland\" by Grzegorz Jereczek is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The pink ball is worth 6 points in the game of snooker.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The pink ribbon is associated with raising awareness for what disease?",
+      "options": [
+        "Skin cancer",
+        "Breast cancer",
+        "AIDS",
+        "Autism"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Breast_cancer_spheroids_with_aptamers.png",
+      "imageAttribution": "Frank H. T. Nelissen, Wenny J. M. Peeters, Timo P. Roelofs, Anika Nagelkerke, Paul N. Span, and Hans A. Heus / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "The pitch of the guitar string becomes lower when it is tightened.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The plot of the famous Brodway musical West Side Story is based on which source?",
+      "options": [
+        "The musical is a classical western",
+        "The Bible",
+        "A true story of two Los Angeles teenage gangs",
+        "Shakespears Romeo and Juliet"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4141/4812086197_6d9cb87456_b.jpg",
+      "imageAttribution": "\"Juliet's House, Via Cappello, Verona - Quote from Shakespeare's Romeo and Juliet - Act II Scene II\" by ell brown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The poor man! He was diagnosed a bilateeral perobital hematoma. What does he have?",
+      "options": [
+        "Halitosis",
+        "Two hernias",
+        "Two black eye",
+        "A tumor in the center of the brain"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5058/5539758550_a50f410633_b.jpg",
+      "imageAttribution": "\"two black eyes\" by various brennemans is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The popular female names Alice, Alicia and Alisha, all mean what?",
+      "options": [
+        "Spite",
+        "Whole",
+        "Incarnation",
+        "Nobility"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/RGIA_1343_23_7471_Kosobrukhov_Nobility.jpg",
+      "imageAttribution": "Kalinik555 / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "The proteins in dead organisms as well as in body wastes are converted into ammonia by bacteria and fungi. Into what useful product do other bacteria convert this ammonia?",
+      "options": [
+        "Phosphoric acid",
+        "Amino acids",
+        "Nitrates",
+        "Polypeptides"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/36/86096022_1cf9aab468.jpg",
+      "imageAttribution": "\"DIY Planter/Nitrate Filter\" by J Wynia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The purpose of the striped fur of most tigers species is camouflage.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The real McCoy refers to the man who invented this.",
+      "options": [
+        "The train throttle",
+        "The sewing machine",
+        "The train coupling",
+        "The locomotive self-lubricator"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/D%C3%A9tail_de_locomotive_%C3%A0_vapeur_E_3-3_8523_18-08-2012.JPG",
+      "imageAttribution": "Clément Bucco-Lechat / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "The sewing machine was invented in a dream.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The song Moonriver is featured in the musical Grease, starring John Travolta.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The square root of a number is always smaller than that number.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The standing long jump and the standing high jump were once Olympic sports.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The states of Arizona, Utah, New Mexico and Colorado form an exception to what important mathematical theorem?",
+      "options": [
+        "Continuum Theorem",
+        "Fermats Last  Theorem",
+        "Goldbachs Theorem",
+        "Four Color Theorem"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Four_color_theorem_cell_tower_circles.png",
+      "imageAttribution": "Tomwsulcer / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "The story of Atlantis dates all the way back to ancient Egypt. The story was first written down by the traveller Solon. But who wrote the only remaining story of the lost continent Atlantis?",
+      "options": [
+        "Aristotle",
+        "Plato",
+        "Christopher Columbus",
+        "Socrates"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3278/2769553173_538470d894_b.jpg",
+      "imageAttribution": "\"Plato and Aristotle\" by Image Editor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The student Rosencrantz is coupled with what fellow student?",
+      "options": [
+        "Hamlet",
+        "Waskowitcz",
+        "Rabinowski",
+        "Guildenstern"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Tom_Stoppard_ROSENKRANTZ_I_GUILDENSTERN_SU_MRTVI_%28Hamlet%29%2C_2006..jpg",
+      "imageAttribution": "\"Tom Stoppard ROSENKRANTZ I GUILDENSTERN SU MRTVI (Hamlet), 2006.\" by HNK Split / Foto: Matko Biljak is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "The study of unknown animals is known as Cryptozoology.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The sweet potato is commonly mistaken for this other plant, although the two are not related.",
+      "options": [
+        "Carrot",
+        "Turnip",
+        "Yam",
+        "Potato"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Roast_yam.jpg",
+      "imageAttribution": "Ibn Dagara / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The symbol for the chemical element iron is this.",
+      "options": [
+        "I",
+        "Fe",
+        "Zn",
+        "Br"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Santa_Fe_Consolidated_High_School_-_Santa_Fe%2C_Texas.jpg",
+      "imageAttribution": "Jim Evans / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The symbols of this month are the sapphire and the forget-me-not.",
+      "options": [
+        "September",
+        "July",
+        "February",
+        "December"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3517/3804493549_6b204c88bc.jpg",
+      "imageAttribution": "\"Inviting you and yours September 11th-13th for my 40th Birthday C&O Canal & Potomac River Adventure\" by dionhinchcliffe is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The tail assembly of 747 stands the height of a building of approximately how many stories?",
+      "options": [
+        "approx. 8 stories",
+        "approx. 6 stories",
+        "approx. 4 stories",
+        "approx. 2 stories"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3185/3102267142_6f53c77491_m.jpg",
+      "imageAttribution": "\"Punjab Properties - Real Estate India - Skynet Towers\" by nancyarora2020 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

@@ -1,0 +1,640 @@
+{
+  "id": "otq-general-017",
+  "title": "General Knowledge — Pack 17",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "At what New York nightclub did American socialite Little Edie have a cabaret act for about two weeks?",
+      "options": [
+        "Irma Le Deuce",
+        "Reno Sweeny",
+        "The Gay Parie",
+        "Les Follies"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "At what angle is the Earth tilted?",
+      "options": [
+        "23.5 degrees",
+        "90 radians",
+        "45 radians",
+        "45 degrees"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2935/32995070824_07e34ccddf_b.jpg",
+      "imageAttribution": "\"Earth\" by kristian fagerström is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "At what approximate speed does the Earth orbit around the Sun?",
+      "options": [
+        "18 000 km/h (11 184.7 mph)",
+        "10 000 km/h (6 213.7 mph)",
+        "108 000 km/h (67 108.1 mph)",
+        "1000 km/h (621.4 mph)"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2935/32995070824_07e34ccddf_b.jpg",
+      "imageAttribution": "\"Earth\" by kristian fagerström is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "At what event was the opera Aida premiered?",
+      "options": [
+        "The opening of the Suez Canal",
+        "The opening of La Scala in Milan",
+        "The opening of  the Panama Canal",
+        "The  opening of the National Opera House in Rome"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Nasser_at_the_Opening_of_the_Suez_Canal_%281%29.tif",
+      "imageAttribution": "Zdravko Pečar / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "At what temperature does water begin to boil on top of Mount Everest?",
+      "options": [
+        "150 degrees Fahrenheit",
+        "212 degrees Fahrenheit",
+        "150 degrees Centigrade",
+        "0 degrees Kelvin"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5564/15121907701_a3511b72d6_b.jpg",
+      "imageAttribution": "\"Juniper Dunes Wilderness\" by mypubliclands is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "At what temperature is the Fahrenheit temperature equal the Celsius temperature?",
+      "options": [
+        "0 degrees",
+        "-40 degrees",
+        "4 degrees",
+        "-4 degrees"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Fahrenheit_Roller_Coaster.jpg",
+      "imageAttribution": "Michael Gray / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "At what time does Big Ben, in London, have both clock hands together?",
+      "options": [
+        "At 12 noon and 12 midnight",
+        "Only at midnight",
+        "Only at noon",
+        "Never"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51855237421_a6db7ca1a1_m.jpg",
+      "imageAttribution": "\"We are never alone\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Ataxiophobia means fear of riding a taxi.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Ataxophobia means fear of paying taxes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Atticus Finch was a great, moral man and a fine lawyer who defended Tom Robinson. In which novel and  movie was he a central character?",
+      "options": [
+        "To Kill a Mockingbird",
+        "The Trial",
+        "Witness for the Prosecution",
+        "Anatomy of a Murder"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6099/6320407696_c23c605e65_b.jpg",
+      "imageAttribution": "\"To Kill a Mockingbird 1\" by Sew Technicolor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Audrey Hepburn, Jean-Claude Van Damme, Django Reinhardt, Toots Thielemans, and Adolphe Sax were all born in this country.",
+      "options": [
+        "Luxembourg",
+        "Belgium",
+        "France",
+        "The Netherlands"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7534/15530866609_fe4bff4a29_b.jpg",
+      "imageAttribution": "\"Gent, Belgium\" by Lex Kravetski is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Aurora was the ancient Roman equivalent of Eos.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Austin, Texas is called The Live Music Capital of the World.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Author Marianna Mayer describes this mythical creature as the only fabulous beast that does not seem to have been conceived out of human fears. In even the earliest references he is fierce yet good, selfless yet solitary, but always mysteriously beautiful. He could be captured only by unfair means. What creature is this?",
+      "options": [
+        "Satyr",
+        "Griffin",
+        "Unicorn",
+        "Phoenix"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg",
+      "imageAttribution": "Hieronymus Bosch / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Autophobia means fear of cars.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Ava and Mia were two of the wives of which famous persons?",
+      "options": [
+        "Henry VIII",
+        "Artie Shaw",
+        "Frank Sinatra",
+        "Louis XIV"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/95/211213392_9290a30f69_b.jpg",
+      "imageAttribution": "\"Frank Sinatra\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Bamboo plants can grow up to 52 inches a day.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Barack Obama is a righty.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Baseball player Alexander Rodriguez, who became the youngest player ever to hit 500 home runs, started his professional career with this team.",
+      "options": [
+        "Seattle Mariners",
+        "New York Yankees",
+        "Detroit Tigers",
+        "Texas Rangers"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5512/12229839496_9f2554bec5_b.jpg",
+      "imageAttribution": "\"Seattle Mariners Starter jacket from the '90s\" by m01229 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Basketball has always been a physical sport. This player is a record breaker for the most personal fouls in one NBA season.",
+      "options": [
+        "Darryl Dawkins",
+        "Moses Malone",
+        "Joe Dumars",
+        "Wilt  Chamberlin"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/NBA_Nation_%40_CityWalk_037_%28cropped%29.JPG",
+      "imageAttribution": "Dickieboy818 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Bathophobia means fear of taking a bath.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Because of his notable achievements as a poet, writer, and independence movement leader, Jose Marti is considered the greatest hero of which country?",
+      "options": [
+        "Spain",
+        "Mexico",
+        "Cuba",
+        "Argentina"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3730/32451193790_d807e943b1_b.jpg",
+      "imageAttribution": "\"Cuba\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Beethovens Fifth Symphony is divided into four movements. What is the name of the opening one?",
+      "options": [
+        "Allegro con brio",
+        "Scherzo: Allegro",
+        "Andante con moto",
+        "Allegro"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5183/5568804946_88938f2547_b.jpg",
+      "imageAttribution": "\"allegro con brio\" by g_u is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Before he started making movies in Hollywood, Dudley Moore was part of a comedy duo in Great Britain in the late 60 and early 70s. What was his partners name?",
+      "options": [
+        "Peter Baker",
+        "Peter Cook",
+        "Less Parks",
+        "Jim Jackson"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3085/2797621986_2f0c277375_b.jpg",
+      "imageAttribution": "\"Kunsthaus Graz (Friendly Alien) - Peter Cook\" by Fatlum is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Before his death, host of the Tonight Show, Johnny Carson, used to meet Steve Martin, Chevy Chase and Carl Reiner in which club?",
+      "options": [
+        "The Friars Club",
+        "The Hollywood Gourmet Poker Club",
+        "The Santa Monica Marina Club",
+        "The Bel Air Golf and Country Club"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Before making the change to a decimal based monetary system, one English guinea was comprised of this many shillings.  Coincidentally, it is also the number of letters in the Italian alphabet.",
+      "options": [
+        "4",
+        "18",
+        "29",
+        "21"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Before the F/A18 this was the main U.S. Marine Corps fighter/bomber.",
+      "options": [
+        "Cobra",
+        "Thunderbolt",
+        "Harrier",
+        "Tiger"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Female_Pied_Harrier_in_Flight_%28retouched%29.jpg",
+      "imageAttribution": "Original:  Kirkamon Cabello\nDerivative work:  Aristeas / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Beginning in the 1970s, author Stephen King re-popularized the horror novel. Which of the following novels was NOT written by King?",
+      "options": [
+        "Carrie",
+        "Hideaway",
+        "Salems Lot",
+        "The Dead Zone"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8333/8359733463_4c838ab4d1_b.jpg",
+      "imageAttribution": "\"Hideaway, Runyon Canyon Park\" by Ryan Vaarsi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Belonephobia is the irrational fear of needles.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Benito Mussolini, Napoleon Bonaparte, Alexander the Great, and Julius Caesar were all afraid of these animals.",
+      "options": [
+        "Dogs",
+        "Horses",
+        "Cats",
+        "Mice"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3415/4615217885_0bf565318f_b.jpg",
+      "imageAttribution": "\"cat\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Benny Goodman, a great clarinetist, was always compared to this great jazz clarinetist, composer, bandleader, and writer.",
+      "options": [
+        "Cootie Williams",
+        "Art Farmer",
+        "Bunny Berrigan",
+        "Artie Shaw"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Artie_Shaw_Playing.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Berkeley Universitys, Search For Extraterrestrial Intelligences project , SETI@Home, is an experiment open for everyone to join. What is SETI@Homes aim?",
+      "options": [
+        "To bring an alien to each volunteers home",
+        "To place radio telescopes at volunteers homes",
+        "To use free processing time in volunteers computers to analyze radio data",
+        "To train volunteers for space missions"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Federal_Information_Processing_Standards_Publication-_guideline_for_standard_occupational_classificaiton_%28SOC%29_codes_%28IA_federalinformati92nati%29.pdf",
+      "imageAttribution": "National Bureau of Standards / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Bernard Webb was a pseudonym used by which famous musician and songwriter?",
+      "options": [
+        "Paul McCartney",
+        "John  Lennon",
+        "Peter Asher",
+        "none of these  three answers is  correct"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3699/13926651956_31f31ea096_b.jpg",
+      "imageAttribution": "\"Great Britain and Uruguayan Flags! Paul McCartney - Out There Concert | 140420-5646-jikatu\" by jikatu is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Between the 1920s and 1940s, the pink color was considered appropriate for this group of people, but later it became popular with others too.",
+      "options": [
+        "Boys",
+        "Babies",
+        "Young women",
+        "High-class people"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8098/8455295724_d694e79298_b.jpg",
+      "imageAttribution": "\"boy\" by Hà ron is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Bibliophobia means fear of reading the bible.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Biggin Hill in London, that is said to be haunted by ghosts, was what kind of war location in the past?",
+      "options": [
+        "World War I airbase",
+        "Revolutionary War strategy base",
+        "World War II airbase",
+        "D-Day commandment center"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8135/29980890856_e16fa1bf4c_b.jpg",
+      "imageAttribution": "\"Toulouse Nuts\" by Me in ME is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Blonde hair was important to Hitler, according to him it symbolized this.",
+      "options": [
+        "Valor",
+        "German nationality",
+        "Innocence",
+        "The purity of the Aryan race"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/The_Mythology_Of_The_Aryan_Nations_-_Vol.I_%28IA_TheMythologyOfTheAryanNationsVolI%29.pdf",
+      "imageAttribution": "George W. Cox, M.A. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Bloomsday is a secular holiday, which commemorates the life of Irish writer James Joyce and the fictitious events in his novel Ulysses. Bloomsday is celebrated annually, on what date?",
+      "options": [
+        "October 19",
+        "December 24",
+        "June 16",
+        "July 3"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Dutch_army_Pzh-2000_firing_on_Taliban_in_Chura._June_16%2C_2007._Photo_by_David_Axe.jpg",
+      "imageAttribution": "\"Dutch army Pzh-2000 firing on Taliban in Chura. June 16, 2007. Photo by David Axe\" by David Axe is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Blue is a British boy band consisting of four members. The song Signed, Sealed, Delivered, Im Yours is performed by them and this musician.",
+      "options": [
+        "Jim Morrison",
+        "Stevie Wonder",
+        "Elton John",
+        "Steve Lawrence"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5596/22837624128_45d1021ee1.jpg",
+      "imageAttribution": "\"Peter Levin, under the watchful eye of Les Paul, playing Hammond organ and a custom 'Vibranet' (which he says Stevie Wonder also has) in a fun show at the Iridium.\" by Ethan Prater is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Blue litmus paper turns red when it comes in contact with alkalines.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Blue pages are a telephone directory of these.",
+      "options": [
+        "Business offices",
+        "Celebrities home numbers",
+        "Brothels numbers",
+        "Government offices"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Government_Office_Complex_2_of_Japan_2009.jpg",
+      "imageAttribution": "\"Government Office Complex 2 of Japan 2009\" by Wiiii is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Bob Barker was the original host of the very first version of the TV hit game show The Price is Right.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Bobby Leach, a circus stuntman from Cornwell, England, famous for surviving a barrel ride over the Niagara Falls, died in what way?",
+      "options": [
+        "He was one of the first casualties of WWI.",
+        "He slipped on a orange peel and died.",
+        "He died during an attempt to swim the English Channel.",
+        "In 1912 he was aboard the Titanic and drowned."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Flower_o%27_the_orange_-_and_other_tales_of_bygone_days_%28IA_floweroorangeoth00castiala%29.pdf",
+      "imageAttribution": "Castle, Agnes, d. 1922\nCastle, Egerton, 1858-1920 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Body Heat, written and directed by Lawrence Kasdan of Star Wars, has everything; scheming lovers, murder, blackmail and betrayal.  Can you name the actor who played Matty Walkers doomed husband, Edmund?",
+      "options": [
+        "Richard Crenna",
+        "E. G. Marshall",
+        "Peter Boyle",
+        "Harvey Keitel"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Richard_Crenna_1998.jpg",
+      "imageAttribution": "John Mathew Smith &amp; www.celebrity-photos.com from Laurel  Maryland, USA / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Both male and female mammals have the ability to produce milk.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Botophobia is the term used for the fear of crowds.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Brad Pitt starred in all these movies, except one. Can you spot it?",
+      "options": [
+        "Meet Joe Black",
+        "Mr.  Mrs. Smith",
+        "Oceans Eleven",
+        "The Beach"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7525/15877208642_07751e0b10_b.jpg",
+      "imageAttribution": "\"Beach\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Brian Hayes coined the term umop-episdn.  What does it mean?",
+      "options": [
+        "A computer glitch",
+        "Alien language",
+        "Topsy-turvy",
+        "A mishmash of languages"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5212/5456403177_b14d82c15c_b.jpg",
+      "imageAttribution": "\"curvy topsy turvy\" by siaronj is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "British musician, singer, and songwriter Elvis Costello was born Declan Patrick Aloysius MacManus.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Brontophobia is the fear of thunders.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

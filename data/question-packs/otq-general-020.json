@@ -1,0 +1,668 @@
+{
+  "id": "otq-general-020",
+  "title": "General Knowledge — Pack 20",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Every summer, a special basketball tournament is held in Harlem, NY.  What is the original name of the tournament?",
+      "options": [
+        "The Harlem Five on Five",
+        "The Rucker Tournament",
+        "The Entertainers Basketball Classic",
+        "The Holcombe Tournament"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/20260215_3rd_Al-Beruniy_Tashkent_2026_Ruck_Robert.jpg",
+      "imageAttribution": "TheBoburshokh / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Every year in Yatesville, Georgia there is a celebration of chitlins, called the Chitlin Hoedown.  What exactly are chitlins?",
+      "options": [
+        "Bull testicles",
+        "Sheep eyes",
+        "Cow brains",
+        "Pigs intestines"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7004/6453799423_c48bc6295c_b.jpg",
+      "imageAttribution": "\"Ju Xiang Yuan, Ottawa - Duck Tongues and Pig Intestine\" by C John Thompson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Exactly half of the US states have an even number of letters in their name.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Exactly one of these statements is true. Which one is true ?",
+      "options": [
+        "Acids have a pH greater than 6.",
+        "The garter snake lays eggs.",
+        "Chickens do not have to be impregnated to lay eggs.",
+        "Pure water has a pH of exactly 1"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/The_O%C3%B6logist-_for_the_student_of_birds%2C_their_nests_and_eggs_%28IA_ologistforstud38albi%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Excessive salt consumption can lead to high blood pressure.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Excluding Englands cities, which city built the first subway in Europe?",
+      "options": [
+        "Rome",
+        "Paris",
+        "Budapest",
+        "Barcelona"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/20190502_View_from_Buda_Castle_1059_2025_DxO.jpg",
+      "imageAttribution": "Jakub Hałun / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Excluding map supplements and special editions, how many issues of The National Geographic Magazine are published each year?",
+      "options": [
+        "12",
+        "52",
+        "36",
+        "24"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Extraterrestrial life may be closer than we think. Which of these natural satellites of Saturn is believed to have suitable conditions for existence of life?",
+      "options": [
+        "Phoebe",
+        "Titan",
+        "Dione",
+        "Atlas"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52536469908_04d79f33f4_b.jpg",
+      "imageAttribution": "\"Titan (NIRCam)\" by James Webb Space Telescope is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Famous for his work, The Exploration of Cosmic Space by Means of Reaction Devices, he is considered the father of human space flight and the first man to conceive the space elevator -- a hypothetical structure designed to transport material from a planets surface into space.",
+      "options": [
+        "Pierre Louis De la Mer",
+        "Jules Verne",
+        "R.H. Goddard",
+        "Konstantin Tsiolkovsky"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8012/7569105808_d95716c552_b.jpg",
+      "imageAttribution": "\"Konstantin Tsiolkovsky\" by Kanijoman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Fashion designer Alexander McQueen, known as the hooligan of English fashion, succeeded John Galliano as head designer at this French fashion house.",
+      "options": [
+        "Chanel",
+        "Christian Lacroix",
+        "Dolce  Gabbana",
+        "Givenchy"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7622/16572384184_5def2559bc_b.jpg",
+      "imageAttribution": "\"1982 Lincoln Givenchy Designer Continental\" by aldenjewell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Fashion house Hermes named their famous Birkin bag after Jane Birkin. Who is she?",
+      "options": [
+        "an English actress and singer",
+        "a French painter and sculptor",
+        "an Italian model",
+        "an American tennis player"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7314/10081990633_e1b86e91cb_b.jpg",
+      "imageAttribution": "\"IMG_0529PON\" by U.S. Embassy Jerusalem is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Fear of riding a taxi is referred as epistaxiophobia.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Fed up with your tattoo? There is a way to get rid of it. This is the most popular way of tattoo removal.",
+      "options": [
+        "Laser treatment",
+        "Dermabrasion",
+        "Surgery",
+        "Putting natural-colored ink over the tattoo"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3949/34078126936_774ac59f98_b.jpg",
+      "imageAttribution": "\"OMG Your Face Must Have The Laser Treatment\" by tcees is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Female drivers have more traffic accidents on Friday the 13th.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Fictional character Barbara Morse graduated from the Georgia Institute of Technology with a Ph.D. in biology and helped rediscover the Super-Soldier formula that created Captain America. She eventually became this super heroine.",
+      "options": [
+        "Batwoman",
+        "Mockingbird",
+        "Poison Ivy",
+        "Wonder Woman"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Northern_mockingbird_in_Green-Wood_Cemetery_%2855669%29.jpg",
+      "imageAttribution": "Rhododendrites / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Find the correct statement about the monsoons.",
+      "options": [
+        "They blow East from the Arabian Peninsula in  February and West from the South China Sea in August.",
+        "They blow West from Pakistan in February and East  from the Pacific in September.",
+        "They blow North from Australia in July and South from Asia in January.",
+        "They blow North from The Indian Ocean in January and South from Asia in  August."
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Explorations_in_North-Western_Australia_%28IA_jstor-3698093%29.pdf",
+      "imageAttribution": "Martin, James / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Find the correct statement.",
+      "options": [
+        "Irrupt means to break up.",
+        "Irrupt is not a real English word.",
+        "Irrupt means  to break in or rush in.",
+        "Irrupt means to come before."
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Find the incorrect statement about Glenn H. Curtiss.",
+      "options": [
+        "He was Alexander Graham Bells partner in the aircraft business.",
+        "He was the pilot who shot down The Red Baron during World War I.",
+        "He founded the Curtis Aeroplane and Motor Corporation.",
+        "He was the first person to have a pilots license."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/797/26739402207_1d5bd4e172_b.jpg",
+      "imageAttribution": "\"Manfred von Richthofen 'The Red Baron' in Schweidnitz, 1918\" by Cassowary Colorizations is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Find the next number in this sequence: 8, 5, 4, 9, 1, 7, ...",
+      "options": [
+        "0",
+        "3",
+        "6",
+        "2"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Find the odd one.",
+      "options": [
+        "Taurus",
+        "Libra",
+        "Capricorn",
+        "Leo"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Libra_symbol_%28planetary_color%29.svg",
+      "imageAttribution": "\"Libra symbol (planetary color)\" by Kwamikagami is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Find the quote by Federico Fellini.",
+      "options": [
+        "An idea does not pass from one language to another without change.",
+        "All language is like a wonderfully long script.",
+        "A different language is a different vision of life.",
+        "Drawing on my fine command of language, I said nothing."
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2050/1947573470_ae9233c3a5_b.jpg",
+      "imageAttribution": "\"Dr. Charles Richard Drew\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Finish the nursery rhyme: Peter Piper picked a peck of .........",
+      "options": [
+        "pickled pickles",
+        "pickles",
+        "pickled peppers",
+        "Peppers"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2860/33672290666_274a243d91.jpg",
+      "imageAttribution": "\"Peter Piper - Tongue Twisters\" by attanatta is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Finish the proverb: Poets are born, ________.",
+      "options": [
+        "...not made.",
+        "...but thats not for sure.",
+        "..., long live the poets!",
+        "...but can also be made."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8172/29178763330_6cd77a2f4a_b.jpg",
+      "imageAttribution": "\"Gustaf Lundberg (1695–1786): The Poet Gustaf Fredrik Gyllenborg (1731−1808) / Runoilija Gustaf Fredrik Gyllenborg (1731−1808) / Skalden Gustaf Fredrik Gyllenborg (1731−1808)\" by Finnish National Gallery is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Finish the title of a song from the Hit TV Series, The Drew Carey Show. Moon Over ____",
+      "options": [
+        "Parma",
+        "Miamisburg",
+        "Shaker Heights",
+        "Pittsburgh"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Parma_dal_Duomo%2C_settembre_2014-1_%2815481932581%29.jpg",
+      "imageAttribution": "Città di Parma / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Finish the title of the Johnny Cash song, which tells the story of a man who wants to take revenge on his father for giving him a girls name: A Boy Named.....",
+      "options": [
+        "Amy",
+        "Sue",
+        "Liz",
+        "May"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3252/3051393601_9f6de40dea_b.jpg",
+      "imageAttribution": "\"Sue Outside My Apartment\" by Joe Shlabotnik is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Finish this line from the pirate freecreditreport.com commercial: They say a man should always. . .",
+      "options": [
+        "bless corn on the cob he wants",
+        "make a mess in the mob he haunts",
+        "dress for the job he wins",
+        "dress for the job he wants"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Finnish, the language spoken by over 94 % of the people of Finland is most closely related to this language.",
+      "options": [
+        "Danish",
+        "Estonian",
+        "Russian",
+        "Swedish"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/M%C3%A4nnikj%C3%A4rve_raba_tornist.jpg",
+      "imageAttribution": "Abrget47j / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Fleas can jump 130 times their own height.",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "For what is Scottish Sir James Dewar famous?",
+      "options": [
+        "Writng the screenplay to The 39 Steps.",
+        "Standardizing the method to produce Scotch whiskey.",
+        "Exporting the first Scotch whiskey to the USA.",
+        "Inventing the vacuum flask."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Sir_James_Dewar%27s_ashes.jpg",
+      "imageAttribution": "\"Sir James Dewar's ashes\" by Lane from Seattle, Washington is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "For what medical condition is non-metallic gold beneficial, according to some studies?",
+      "options": [
+        "Tuberculosis",
+        "Rheumatoid arthritis",
+        "Inflammation",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "For what part of his anatomy was Jimmy Durante famous?",
+      "options": [
+        "His large nose",
+        "His large chin",
+        "His large ears",
+        "His large girth"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5322/9300964655_c88d9e0ac8_b.jpg",
+      "imageAttribution": "\"York Minster - June 2013 - Grotesque Carvings - The 7 Deadly Sins\" by Gareth1953 All Right Now is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "For which hobby would you need frames, hoops and canvas?",
+      "options": [
+        "Needlepoint",
+        "Nudism",
+        "Newsletter printing",
+        "Netball"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3077/2453055104_cb807db986_b.jpg",
+      "imageAttribution": "\"St Pauls Lee's Summit, MO Needlepoint Kneelers\" by carlylehold is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "For whom was US pilot, Francis Gary Powers traded?",
+      "options": [
+        "Paul Konerko",
+        "David Ortiz",
+        "Rudolph Abel",
+        "Jackie Robinson"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/20241102_145029_Rufdolf_Ivanovich_Abel.jpg",
+      "imageAttribution": "\"20241102 145029 Rufdolf Ivanovich Abel\" by Pedro Rinco is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Former Emperor of Japan, Hirohito, was considered an expert in which of these subjects?",
+      "options": [
+        "Poetry",
+        "Marine biology",
+        "Astronomy",
+        "Linguistics"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Pacific_Dabbling_Plaza%2C_National_Museum_of_Marine_Biology_and_Aquarium_20110607.jpg",
+      "imageAttribution": "\"Pacific Dabbling Plaza, National Museum of Marine Biology and Aquarium 20110607\" by Bernard Gagnon is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Former NBA coach Frank Layton once fined small forward Adrian Dantley thirty pieces of silver.  What did Layton say the fine was for?",
+      "options": [
+        "Being late to three  practices in a row",
+        "Betrayal",
+        "Asking to be traded",
+        "Missing three foul shots in a row"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52202245159_08e2da4368_b.jpg",
+      "imageAttribution": "\"The Betrayal\" by suRANTo dwi saputra is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Four can be half of five.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "Francis Galton, half-cousin of Charles Darwin is credited with doing what, to tremendously help law enforcement agencies?",
+      "options": [
+        "Using his knowledge of insects to tell times of death",
+        "Aiding in the capture of top British criminals",
+        "Being the first to use fingerprint  identification",
+        "Developing the earliest form of DNA testing"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Automated_fingerprint_identification._%28IA_automatedfingerp538wegs%29.pdf",
+      "imageAttribution": "Wegstein, J. H. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Frankenstein is the name of a doctor from a famous novel by Mary Shelley.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "From which book is this quote: When Gregor Samsa awoke he was transformed into an incredibly large, disgusting vermin.?",
+      "options": [
+        "Kerouacs On the Road",
+        "Kafkas The Metamorphosis",
+        "Dostoevsky s Crime and Punishment",
+        "Goethes Faustus"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4431/36614104162_dd1f6fd2a4_b.jpg",
+      "imageAttribution": "\"From sinks to telephone. New sculpture? Kafka-like metamorphosis?\" by bjornmeansbear is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "From which language do we get the word tattoo?",
+      "options": [
+        "Tahitian",
+        "Tongan",
+        "Maori",
+        "Marshallese"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Book_of_Mormon_-_Tahitian.jpg",
+      "imageAttribution": "none; publisher is The Church of Jesus Christ of Latter-day Saints / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "From which law school did fictional character Elle Woods graduate?",
+      "options": [
+        "Stanford",
+        "Alabama",
+        "Cambridge",
+        "Harvard"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/A_Knight_of_the_Order_of_the_Holy_Spirit%2C_by_Rene-Michel_Slodtz%2C_c._1750%2C_marble_-_Fogg_Art_Museum%2C_Harvard_University_-_DSC01291.jpg",
+      "imageAttribution": "Daderot / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "From which radio station was the first national US broadcast made?",
+      "options": [
+        "KPHI in Philadelphia",
+        "WWRL in Chicago",
+        "WINS  in New York",
+        "KDKA  in Pittsburgh"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/KDKA_-_Early_studio_-_circa_1921.jpg",
+      "imageAttribution": "Austin C. Lescarboura / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Fyodor Tyutchev, Nikolai Alekseevich Nekrasov and Evgeny Baratynsky were Russian poets and are usually related to this period of Russian literature.",
+      "options": [
+        "Silver Age",
+        "Post-Soviet era",
+        "19th century",
+        "Soviet era"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/GRW249_Tyutchev_signature.png",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Gangster Al Capone, popular as Scarface, was known by what other nickname?",
+      "options": [
+        "Snorky",
+        "Loverboy",
+        "The senator",
+        "The fox"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Banana_Splits_%286462528681%29.jpg",
+      "imageAttribution": "Jay Phagan from Taft, Texas / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Gemologists use eleven grades to define clarity. This grade means there are no inclusions or surface blemishes under 10x magnification.",
+      "options": [
+        "IF (Internally Flawless)",
+        "FL (Flawless)",
+        "I1 (Imperfect � Level 1)",
+        "VS1 / VS2 (Very Slightly Included)"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "General Electric, one of the worlds biggest corporations, is active in many market segments. In which of these areas do they NOT operate?",
+      "options": [
+        "finance",
+        "oil drilling",
+        "electricity",
+        "jet engines"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3864/14593931944_709680aae9_b.jpg",
+      "imageAttribution": "\"1956 General Electric Alarm Clock Advertisement Readers Digest October 1956\" by SenseiAlan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "General Santa Anna , loser at San Juancinto and victor at the Alamo, went on to help promote what?",
+      "options": [
+        "Chewing gum",
+        "The Gatling Gun",
+        "Tacos",
+        "Movies"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Chewing_gum_stick.jpg",
+      "imageAttribution": "\"Chewing gum stick\" by Lusheeta is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Geologically, we are in the Quaternary Period of the Cenozoic Era. In which geological epoch are we?",
+      "options": [
+        "Miocene",
+        "Eocene",
+        "Pliocene",
+        "Holocene"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4059/4452880260_defc11fc78_b.jpg",
+      "imageAttribution": "\"Nurses Holocene 2.16.10\" by lesliebutler is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "George Taliaferro was the second black player ever to be drafted in the NFL.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "George Washington, Thomas Jefferson, and John Adams were all avid players of this game.",
+      "options": [
+        "Hide and seek",
+        "Scrabble",
+        "Monopoly",
+        "Marbles"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Civil_War_clay_marbles_with_star.jpg",
+      "imageAttribution": "PumpkinSky / Wikimedia Commons (CC BY-SA 3.0)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

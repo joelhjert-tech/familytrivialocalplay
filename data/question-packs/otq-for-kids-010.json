@@ -1,0 +1,686 @@
+{
+  "id": "otq-for-kids-010",
+  "title": "For Kids — Pack 10",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Kids",
+  "questions": [
+    {
+      "question": "Was Grindelwald defeated by Dumbledore in the Harry Potter series?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Was Hermione able to see the Thresals in Harry Potter and the Order of the Phoenix?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Was Ron poisoned in the book Harry Potter and the Half-blood Prince?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What  Zoey 101 character has a lisp?",
+      "options": [
+        "Sally",
+        "Sam",
+        "Stacey",
+        "Sidney"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Stacey_Abrams_2019.png",
+      "imageAttribution": "Sister Circle TV / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What Disney film is this dialogue from: Uh-oh. Dont tell me. Were about to go over a huge waterfall. Yep. Sharp rocks at the bottom? Most likely. Bring it on?",
+      "options": [
+        "The Emperors New Groove",
+        "The Brave Little Toaster",
+        "Mulan",
+        "A Goofy Movie"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/70/156848275_2f8cb257dc_b.jpg",
+      "imageAttribution": "\"The Emperor's New Groove\" by mikegoren is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What English actor portrays Harry Potters best friend, Ron Weasley?",
+      "options": [
+        "Rupert Grint",
+        "Rupert Grant",
+        "Hugh Mitchell",
+        "Richard Harris"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4110/5191754665_5029d5d695.jpg",
+      "imageAttribution": "\"rupert grint\" by 金妮·丫丫 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What Gryffindor House ghost does John Cleese play in the Harry Potter film series?",
+      "options": [
+        "The Fat Friar",
+        "Nearly Headless Nick",
+        "Peeves The Poltergeist",
+        "The Bloody Baron"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7135/6973102606_6e35581909_b.jpg",
+      "imageAttribution": "\"Nearly Headless Nick - John Cleese\" by Rob Young is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actor is not correctly paired with the character they played in the Harry Potter films?",
+      "options": [
+        "Emma Thompson - Sybill Trelawney",
+        "Helena Bonham Carter - Bellatrix Lestrange",
+        "Alan Rickman - Severus Snape",
+        "Jason Isaacs - Lord Voldemort"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What adjective best describes the character of Mrs. Rachel Lynde from the book Anne of Green Gables?",
+      "options": [
+        "All of these",
+        "Bossy",
+        "Prying",
+        "Opinionated"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What animals mock the little duck in Hans Christian Andersens fairy tale The Ugly Duckling?",
+      "options": [
+        "Cat and dog",
+        "Cat and hen",
+        "Hen and dog",
+        "Geese"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7195/6854857506_78923fa2db_b.jpg",
+      "imageAttribution": "\"Cat stalk Hen 1\" by brian395 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What are Libbys and Cindys last names on the animated show The Adventures of Jimmy Neutron: Boy Genius?",
+      "options": [
+        "Johnson and Vortex",
+        "Folfax and Vortex",
+        "Weed and Anderson",
+        "Williams and Washington"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What are Voldemorts followers called in the Harry Potter series?",
+      "options": [
+        "Death Munchers",
+        "Death Eaters",
+        "Death Masters",
+        "Death Bugs"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/170/376221775_ee66e47f65_b.jpg",
+      "imageAttribution": "\"Death Eaters\" by Randy Son Of Robert is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What are the names of the famous Weasley twins in the Harry Potter series?",
+      "options": [
+        "Mary and Maria",
+        "Al and Ron",
+        "Fred and George",
+        "Arthur and Artlene"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Wreck_of_the_ship_George_Roper%2C_Point_Lonsdale_%281883%29_by_Fred_Kruger.jpg",
+      "imageAttribution": "Fred Kruger / Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What are the names of the four children in the story The Lion, the Witch and the Wardrobe?",
+      "options": [
+        "Peter, Annie, Alan, Lucy",
+        "Peter, Susan, Edmund, Sydney",
+        "Peter, Susan, Edmund, Lucy",
+        "Peter, Sally, Edward, Lucinda"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/47841360252_c239077643_b.jpg",
+      "imageAttribution": "\"THE WARDROBE AT THE C.S. LEWIS SQUARE [CONNSWATER AND COMBER GREENWAYS BELFAST]-152770\" by infomatique is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What best-selling novel tells the story of an orphan girl adopted by middle-aged siblings, Marilla and Matthew Cuthbert?",
+      "options": [
+        "Little House in the Big Woods",
+        "Anne of Green Gables",
+        "Little Women",
+        "Heidi"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3281/3118520709_ffbc090f5e_b.jpg",
+      "imageAttribution": "\"Anne Of Green Gables\" by Joe Shlabotnik is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What can Bungy the budgie do?",
+      "options": [
+        "water ski",
+        "bungy jump",
+        "walk a tightrope",
+        "snow ski"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Bungie-Jumping.jpg",
+      "imageAttribution": "\"Bungie-Jumping\" is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What character first discovered that the name Voldemort was cursed?",
+      "options": [
+        "Ron",
+        "Harry",
+        "Hermione",
+        "Ginny"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/386/31390794134_c384efe93b_b.jpg",
+      "imageAttribution": "\"Harry Potter and the Deathly Hallows 10 – Ron Returns\" by Umm, Who? is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What character from Antoine de Saint-Exupérys novella, The Little Prince, utters these famous lines that sum up the essence of the book: One cannot see well except with the heart, the essential is invisible to the eyes.?",
+      "options": [
+        "the Fox",
+        "the Snake",
+        "the Lamplighter",
+        "the Rose"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4101/4896172484_865abc87f3_b.jpg",
+      "imageAttribution": "\"Fox, Pembrey dunes 1b\" by Dluogs is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What character from The Wind in the Willows becomes easily obsessed with items, only to forget about them soon after acquiring them?",
+      "options": [
+        "Mole",
+        "Mr. Toad",
+        "Weasel",
+        "Pan"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/155/386785246_1f07cb3af2_b.jpg",
+      "imageAttribution": "\"Faith healing sign, Mr Toad's Wild Ride, Disneyland\" by gruntzooki is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What character from The Wind in the Willows gets lost in Wild Wood while looking for Badgers house?",
+      "options": [
+        "Otter",
+        "Mr. Toad",
+        "Mole",
+        "Weasel"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3355/3473812283_e24269c96c_b.jpg",
+      "imageAttribution": "\"Baby star-nosed moles\" by Hillbraith is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What characters screams at the end of Harry Potter and the Deadly Hallows on learning of Harrys apparent death.",
+      "options": [
+        "Hermione",
+        "McGonagall",
+        "Ginny",
+        "Ron"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Cosplay_Minerva_McGonagall.jpg",
+      "imageAttribution": "Racillian Photos / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What childrens book author named one of his central characters after his son?",
+      "options": [
+        "C. S. Lewis",
+        "Lemony Snicket",
+        "A. A. Milne",
+        "Lewis Carroll"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3948/33372764822_1a00fe8302_b.jpg",
+      "imageAttribution": "\"“Nobody can be uncheered with a balloon.” ― A.A. Milne, Winnie-the-Pooh\" by katerha is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What childrens novel features Neverland, the magical island where people cease to age?",
+      "options": [
+        "Alices Adventures in Wonderland",
+        "Peter and Wendy",
+        "Pinocchio",
+        "Pippi Longstocking"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1064/5147818018_42a880d2ec_b.jpg",
+      "imageAttribution": "\"Peter Pan, Wendy and the Lost Boys in Halloween Parade\" by JeffChristiansen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What city do Jimmy and his friends live in on the show The Adventures of Jimmy Neutron: Boy Genius?",
+      "options": [
+        "Oak Town",
+        "Retro Park",
+        "Retroland",
+        "Retroville"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/%D0%A0%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D0%BB%D0%BB%D1%8C.jpg",
+      "imageAttribution": "SerAlek2 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What classic fictional character is a long-nosed wooden puppet?",
+      "options": [
+        "Both of these",
+        "Pinocchio",
+        "None of these",
+        "Buratino"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7452/15738415444_27419bc325_b.jpg",
+      "imageAttribution": "\"Stringing Lights Both Near And Far\" by Ian Sane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What color is a major league baseball?",
+      "options": [
+        "Green",
+        "White",
+        "Black",
+        "Blue"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4017/4497035077_9448e2843a_b.jpg",
+      "imageAttribution": "\"White lions\" by monkeywing is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What color was Quirrels turban in the Harry Potter books?",
+      "options": [
+        "blue",
+        "purple",
+        "red",
+        "black"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6139/5988628303_993ecdffa0_b.jpg",
+      "imageAttribution": "\"Quirrell and Voldemort\" by sermoa is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What did Dudley want Harry to pass him at breakfast in chapter 1 of Harry Potter and the Chamber of Secrets?",
+      "options": [
+        "bacon",
+        "waffles",
+        "pancakes",
+        "eggs"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5130/5328543468_83695e5eb8_b.jpg",
+      "imageAttribution": "\"Town Hall, Priory Street, Dudley\" by ell brown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What did Harry Potter say that his name was when he, Ron, and Hermione got caught by a gang of Snatchers in Harry Potter and the Deadly Hallows?",
+      "options": [
+        "Dudley Dursley",
+        "Vernon Dursley",
+        "Dudley Vernon",
+        "Vernon Dudley"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/William_Henry_Vernon_%281820-1909%29_-_Old_Russell%27s_Hall%2C_Dudley_-_1948-7_-_Dudley_Museums_Service.jpg",
+      "imageAttribution": "William Henry Vernon / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What did Hermione Granger, a character from the Harry Potter series, think about the Firebolt?",
+      "options": [
+        "that it was jinxed and was given to Harry by Sirius Black",
+        "that it was given to Harry by Dumbledore because he felt bad after Harrys broom was demolished by the Whomping Willow",
+        "that it was amazing and wanted to be the first to ride it after Harry",
+        "that it was jinxed and was given to Harry by Lucius Malfoy who was still angry about the loss of his House Elf"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What did Mr. Crouch from the Ministry of Magic call Percy in book 4 of the Harry Potter series?",
+      "options": [
+        "Rainlet",
+        "Cloudy boy",
+        "Weatherboy",
+        "Weatherby"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Platte_County_Missouri_Incorporated_and_Unincorporated_areas_Weatherby_Lake_Highlighted.svg",
+      "imageAttribution": "\"Platte County Missouri Incorporated and Unincorporated areas Weatherby Lake Highlighted\" by Arkyan is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What did Ron and Hermione use to destroy Hufflepuffs cup?",
+      "options": [
+        "Gryffindors sword",
+        "Their Wands",
+        "Nothing, Harry destroyed it.",
+        "Basilisk Fangs"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7267/6865951430_b93f41105a_b.jpg",
+      "imageAttribution": "\"Harry Potter studio tour: Tom Riddles diary and Basilisk fang\" by Rev Stan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What did the Defence Against the Dark Arts professor teach Harry after the quidditch match in the book Harry Potter and the Prisoner of Azkaban?",
+      "options": [
+        "A way to become invisible",
+        "How to get rid of a boggart",
+        "How to sleep without any dreams",
+        "The Patronus Charm"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Patronus_Charm.jpg",
+      "imageAttribution": "Rohitalexander / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What did the Dursleys send Harry for Christmas?",
+      "options": [
+        "Nothing",
+        "An owl",
+        "A fifty pence piece",
+        "A sneak-o-scope"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What diminutive fairy tale character encounters a toad, a beetle, a mouse, a mole and a swallow?",
+      "options": [
+        "Tom Thumb",
+        "The Steadfast Tin Soldier",
+        "Hop o My Thumb",
+        "Thumbelina"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3115/2685285619_1e499780af_b.jpg",
+      "imageAttribution": "\"Home for Thumbelina - Dom dla Calineczki\" by Jarosław Pocztarski is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What do the fairies rename Aurora in the Disney movie Sleeping Beauty?",
+      "options": [
+        "Dahlia",
+        "Topaz",
+        "Briar Rose",
+        "Jasmine"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Briar_Rose_title_in_Grimm%27s_Household_Tales_%28Edwardes%2C_Bell%29.png",
+      "imageAttribution": "Robert Anning Bell / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What do the rings on a tree tell us?",
+      "options": [
+        "how tall the tree is",
+        "how old the tree is",
+        "whether or not it is a fruit bearing tree",
+        "what type of tree it is"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5309/5616368756_4e4f1c2e56_b.jpg",
+      "imageAttribution": "\"see how old this tree was when it was cut and made a table. people.\" by tet_javier is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What do you call the fictional language of snakes, according to J. K. Rowlings second book in the Harry Potter series?",
+      "options": [
+        "Parsel Language",
+        "Basilisks",
+        "Snakish",
+        "Parseltongue"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2837/32342037703_c10a9693b5.jpg",
+      "imageAttribution": "\"Parseltongue in the Library\" by meadowsaffron is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What do you call the grassy area on which an American football game is played?",
+      "options": [
+        "Court",
+        "Rink",
+        "Diamond",
+        "Field"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5199/13994397991_b3b5df83ce_b.jpg",
+      "imageAttribution": "\"Field\" by grungepunk2010 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What do you call the man or woman who runs a football team and tells the players what to do?",
+      "options": [
+        "Wide Receiver",
+        "Quarterback",
+        "Tight End",
+        "Coach"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Bus_de_transport_commun_priv%C3%A9e_en_Guin%C3%A9e.jpg",
+      "imageAttribution": "Aboubacarkhoraa / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What do you get when you divide 123 by 10?",
+      "options": [
+        "32.1",
+        "3.21",
+        "1.23",
+        "12.3"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What do you wear on your hand when playing the field in baseball?",
+      "options": [
+        "Baseball Helmet",
+        "Baseball Glove",
+        "Baseball Mittens",
+        "Baseball Shoes"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1331/861124921_bb593599fe_b.jpg",
+      "imageAttribution": "\"baseball glove\" by theseanster93 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What does Hans from Oscar Wildes fairy tale The Devoted Friend do for a living?",
+      "options": [
+        "He is a musician",
+        "He is a miller",
+        "Hes a gardener",
+        "Hes a doctor"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Wooden_gate_with_open_double_door_leading_to_the_garden_of_Isshinin_Buddhist_temple_in_the_compounds_of_Chion-in_Kyoto_Japan.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What does Harry Potter do to be able to breathe underwater for the second task of the Triwizard Tournament?",
+      "options": [
+        "eats gillyweed",
+        "uses breathing equipment",
+        "uses bubblehead charm",
+        "transforms into a shark"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/140/330598503_6d2efab149_m.jpg",
+      "imageAttribution": "\"harry-potter-book7\" by Colin ZHU is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What does Merope supposedly use to make Tom Riddle Sr. fall in love with her in Harry Potter and the Half-Blood Prince?",
+      "options": [
+        "A love potion",
+        "A love spell",
+        "An imperious curse",
+        "A potion and spell"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Love_potion_-_The_Noun_Project.svg",
+      "imageAttribution": "Matt Brooks / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What does Ron hate the most about himself?",
+      "options": [
+        "Being poor",
+        "Being the youngest boy in his family",
+        "Being unpopular",
+        "Not being in Slytherin"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52105259158_4896d2fd91_b.jpg",
+      "imageAttribution": "\"If I hadn't seen such riches I could live with being poor\" by dullhunk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does the Sea Witch want from the Little Mermaid in exchange for the magic potion in Andersens fairy tale The Little Mermaid?",
+      "options": [
+        "Her soul",
+        "Her heart",
+        "Her tongue/voice",
+        "Her necklace"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/The_theatre_of_ideas%2C_a_burlesque_allegory%2C_and_three_one-act_plays-_The_goal%2C_Her_tongue%2C_Grace_Mary_%28IA_cu31924013489640%29.pdf",
+      "imageAttribution": "Jones, Henry Arthur, 1851-1929\nGrace Mary / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What does the Soul want from the fisherman in Oscar Wildes fairy tale The Fisherman and his Soul?",
+      "options": [
+        "His only child",
+        "His hope",
+        "His most valuable possession",
+        "His heart"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7200/7030420783_59657c07f9_b.jpg",
+      "imageAttribution": "\"Chief Dan George, 'His Heart Soared Like the Eagle'\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does x equal in this equation? 4x+4=12",
+      "options": [
+        "4",
+        "2",
+        "8",
+        "6"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "What group did Nearly-headless Nick never become a part of in Harry Potter and the Chamber of Secrets?",
+      "options": [
+        "The Order of the Phoenix",
+        "The Headless Hunt",
+        "The Triwizard Cup",
+        "The DA"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/109/278517611_d7286804d5_b.jpg",
+      "imageAttribution": "\"Unlucky thirteen lost his head - colour version\" by Ruth and Dave is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "For Kids",
+  "theme": "For Kids"
+}

@@ -1,0 +1,696 @@
+{
+  "id": "otq-general-053",
+  "title": "General Knowledge — Pack 53",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "What was the name of the friend and neighbor featured in the documentary Grey Gardens who was an accomplished artist and known as the palmist of East Hampton?",
+      "options": [
+        "Eloise Gardner",
+        "Lois Wright",
+        "Louise Fletcher",
+        "Madam Louise"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Wright_-_French_Verse_of_the_XVI_century%2C_1916.djvu",
+      "imageAttribution": "Charles Henry Conrad Wright / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What was the name of the nurse, portrayed by Julianna Margulies, who attempted suicide in the first season of ER?",
+      "options": [
+        "Malik McGrath",
+        "Wendy Goldman",
+        "Lily Jarvik",
+        "Carol Hathaway"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Anne_Hathaway-68408.jpg",
+      "imageAttribution": "Harald Krichel / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What was the name of the rabbit in Disneys animated movie Bambi?",
+      "options": [
+        "Flower",
+        "Faline",
+        "Ronno",
+        "Thumper"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2927/14149760578_d2d60e06fd_b.jpg",
+      "imageAttribution": "\"Until The Ribbon Breaks and Thumpers at Latitude 30\" by MarkScottAustinTX is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the sleazy lawyer in the musical and movie Chicago?",
+      "options": [
+        "Rudy Baylor",
+        "Billy Flynn",
+        "Pete Drucker",
+        "Ted Buckland"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3721/10086206993_4d53a356f8_b.jpg",
+      "imageAttribution": "\"Mayor Raymond L. Flynn, New England Patriots Owner Billy Sullivan, Governor Michael S. Dukakis\" by Boston City Archives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the name of the street on which the Grey Gardens estate was located?",
+      "options": [
+        "Mallard Way",
+        "Lily Pond Lane",
+        "Pebblestone Drive",
+        "Ocean View Avenue"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1200/1325331989_a6bba29805_b.jpg",
+      "imageAttribution": "\"Lily Pond Lane in East Hampton\" by pvsbond is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the nationality of William III of England who was often called William of Orange?",
+      "options": [
+        "French",
+        "Spanish",
+        "English",
+        "Dutch"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/32097121368_688815f38a_b.jpg",
+      "imageAttribution": "\"Dutch KLM flight attendants in Amsterdam airport before check-in\" by Kristoffer Trolle is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the occupation of The Greatest American Hero, according to the TV show?",
+      "options": [
+        "Police officer",
+        "Taxi driver",
+        "Deep diver",
+        "High school teacher"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3818/10806768043_c00d58433a.jpg",
+      "imageAttribution": "\"Unhelpful High School Teacher memetoaudio\" by エルエルLL is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the only Top 40 hit of musician, bandleader, and television impresario Lawrence Welk?",
+      "options": [
+        "Theme from Exodus",
+        "Telstar",
+        "Old Cape Cod",
+        "Calcutta"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2376/2145120315_d9ebce8a1a_b.jpg",
+      "imageAttribution": "\"Calcutta High Court\" by Octobit is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the original logo of Opel?",
+      "options": [
+        "a truck",
+        "a zeppelin",
+        "none of these",
+        "a lightening bolt"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Opel_Olympia_1954.jpg",
+      "imageAttribution": "Palauenc05 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What was the original name of the British rock band Sweet before they adopted their final name?",
+      "options": [
+        "Sugar and Spice",
+        "The Sweetshop",
+        "Candy",
+        "The Sugarcane"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Strucla_sweet_bread02.jpg",
+      "imageAttribution": "This file is published under the following Creative Commons license:Attribution NonCommercial Unported 3.0 / Wikimedia Commons (GFDL 1.2)"
+    },
+    {
+      "question": "What was the original name of the melodramatic musical, West Side Story?",
+      "options": [
+        "War and Love",
+        "East Side Story",
+        "The Gangs of New York",
+        "Jets and Sharks"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5477/10598694086_b2e7f9640d_b.jpg",
+      "imageAttribution": "\"East Side Story\" by Justin Ornellas is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the original source of the Hearst fortune?",
+      "options": [
+        "Farming",
+        "Mining",
+        "Newspapers",
+        "Oil"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/26/65266705_a9f3f1ffe1_b.jpg",
+      "imageAttribution": "\"@ mines\" by cyph3r is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the previous name of the Los Angeles Dodgers?",
+      "options": [
+        "The Kansas City Dodgers",
+        "The Brooklyn Dodgers",
+        "The Bronx Dodgers",
+        "The Baltimore Dodgers"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2240/2528141999_b5d3ef0f3a_b.jpg",
+      "imageAttribution": "\"Jackie Robinson, Brooklyn Dodger, and the Peace Hat\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the real name of renowned folk artist, Grandma Moses?",
+      "options": [
+        "Anna Louise Mason",
+        "Mary Elizabeth McCoy",
+        "Anna Mary Robertson",
+        "Carmen Vital"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/NPG_81.8_Grandma_Moses_Clara_Sipprell_%28cropped%29.jpg",
+      "imageAttribution": "Clara Sipprell, 31 Oct 1885 - 27 Dec 1975 / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What was the second  song played on MTV?",
+      "options": [
+        "You Better Run",
+        "Hit Me With Your Best Shot",
+        "Video Killed the Rock Star",
+        "Radio Killed the Video Technician"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2453/3674751035_926353e918_b.jpg",
+      "imageAttribution": "\"The horses are coming, so you better run\" by AMELIA SPEED is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was the value of the smallest valued coin ever issued by the US Treasury?",
+      "options": [
+        "one half of a cent",
+        "one cent",
+        "one eighth of a cent",
+        "one quarter of a cent"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3602/3372381896_77ec50d6bd_b.jpg",
+      "imageAttribution": "\"$10 and the US Treasury\" by zieak is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What was unique about The Green Berets, a film starring John Wayne?",
+      "options": [
+        "None of these",
+        "It was John Waynes first movie without a female co-star",
+        "It was the only non-western John Wayne movie in color",
+        "It was the only Vietnam War film that was produced during the war itself"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What was used to help people hear before the hearing aid was invented?",
+      "options": [
+        "Ear Headpiece",
+        "Ear Trumpet",
+        "Ear Windtrophy",
+        "Ear Microphone"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/F_Rein_Pair_Miniature_Ear_Trumpets.jpg",
+      "imageAttribution": "\"F Rein Pair Miniature Ear Trumpets\" is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "What was written on the girls bathroom mirror according to the popular urban legend about the The Licked Hand?",
+      "options": [
+        "One down, two to go",
+        "Humans can lick too",
+        "Dont look under the bed",
+        "Come here doggie"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2486/3996081219_ffcc03c8ae_b.jpg",
+      "imageAttribution": "\"HELP ME TO THE LITTERBOX\" by rikkis_refuge is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What were the first names of the brothers who directed the documentary about Grey Gardens?",
+      "options": [
+        "Alfred and David",
+        "Albert and John",
+        "David and John",
+        "Albert and David"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/David_Albert.jpg",
+      "imageAttribution": "Markus Pössel Mapos / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What were the first names of the comedy team of Abbot and Costello?",
+      "options": [
+        "Abbot and Bob",
+        "Dean and Jerry",
+        "Bob and Ray",
+        "Bud and Lou"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Bud_Abbott%2C_Lou_Costello_and_Lila_Dean_selling_war_bonds.jpg",
+      "imageAttribution": "\"Bud Abbott, Lou Costello and Lila Dean selling war bonds\" by Los Angeles Daily News is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "What were the names of the twin sons of Jesse and Becky from the Full House TV show?",
+      "options": [
+        "Anthony and Darren",
+        "Tony and T. J.",
+        "Alex and Nicky",
+        "Dave and Otis"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8530/8595160278_3ee225e2aa_b.jpg",
+      "imageAttribution": "\"Camilla Franks\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What were the names of the two eccentric women who lived at the estate known as Grey Gardens?",
+      "options": [
+        "Edith and Edie Beale",
+        "Elizabeth and Victoria Vanderbilt",
+        "Natalia and Anna Carlisle",
+        "Beatrice and Josephine Rockerfeller"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What will happen if a fork or a spoon falls on the ground according to Russian superstition?",
+      "options": [
+        "A female guest will come.",
+        "A male child will be born in the house.",
+        "The person who dropped it will have to work very hard.",
+        "The crops will be abundant."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Female_students_with_Swedish_guests_on_6th_WFYS.jpg",
+      "imageAttribution": "Фото Е. Ясенова. / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What will happen very soon if the cat is washing its face according to Russian beliefs?",
+      "options": [
+        "Guests will come.",
+        "It is going to rain.",
+        "Somebody will die.",
+        "Someone will get pregnant."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Kids_waiting_for_new_guests_to_come_for_the_funeral.jpg",
+      "imageAttribution": "Sergey / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What word denotes the government of a nation or state?",
+      "options": [
+        "municipality",
+        "civility",
+        "policity",
+        "polity"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Jatihurip_Sumedang_Utara.jpg",
+      "imageAttribution": "Jatihurip72 / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What word means a baked dish made mainly of eggs and milk?",
+      "options": [
+        "Quivive",
+        "Quoin",
+        "Quiche",
+        "Quiddich"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3207/3001807496_dfe4df61d1_b.jpg",
+      "imageAttribution": "\"Quiche\" by mastermaq is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What word means fear of animals?",
+      "options": [
+        "Pyrophobia",
+        "Xenophobia",
+        "Zoophobia",
+        "Tachophobia"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What word means fear of heights?",
+      "options": [
+        "Batophobia",
+        "Bibliophobia",
+        "Botanophobia",
+        "Bathophobia"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://dam.momus.gr/files/original/ae84138f70f4e43ff52f2dea06cfb69065824070.jpg",
+      "imageAttribution": "\"Batophobia\" by http://semantics.gr/authorities/searchculture-persons/1224512704, Vassos, John (1898-1985), Vassos, John (1898-1985) is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What word means fear of killers?",
+      "options": [
+        "Feretrophobia",
+        "Foniasophobia",
+        "Febriphobia",
+        "Frigophobia"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What word means fear of newness or novelty?",
+      "options": [
+        "Cainophobia",
+        "Carcinophobia",
+        "Caligynephobia",
+        "Cancerophobia"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What word means fear of prostitutes or venereal disease?",
+      "options": [
+        "Cynophobia",
+        "Cyclophobia",
+        "Cypridophobia",
+        "Cymophobia"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "What word refers to the art or science of making timepieces and measuring time?",
+      "options": [
+        "horology",
+        "timeology",
+        "numerology",
+        "periodology"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Clocks%3B_a_watch-maker_seated_at_his_workbench_with_a_long-ca_Wellcome_V0023855.jpg",
+      "imageAttribution": "Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "What would you be eating if you were served Angels on Horseback?",
+      "options": [
+        "Prunes wrapped in bacon",
+        "Clams wrapped in ham",
+        "Oysters wrapped in bacon",
+        "Shrimp wrapped in chicken"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Angels_on_horseback.jpg",
+      "imageAttribution": "\"Angels on horseback\" by Lana is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When Lincoln delivered his Gettysburg Address he was not  the main speaker. Who was the main speaker?",
+      "options": [
+        "General Grant",
+        "Edward Everett",
+        "Mrs. Lincoln",
+        "General Meade"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Edward_Everett.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "When US President James Garfield was assassinated, this famous inventor tried to use his new metal detector to help the surgeons find the bullet.",
+      "options": [
+        "Nikolai Tesla",
+        "Samuel F. B. Morse",
+        "Alexander G. Bell",
+        "Thomas Alva Edison"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Alexander_Graham_Bell_1895_NPG_77_363.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "When a contestant selects the Daily Double on the game show Jeopardy! what is the least amount the player can wager?",
+      "options": [
+        "$5",
+        "$100",
+        "$50",
+        "$250"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/692/21584492101_97d71d14df_b.jpg",
+      "imageAttribution": "\"Iveco Daily double cab chassis. Comtrans-2015\" by trolleway is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When did Russia declare war against Japan during World  War II?",
+      "options": [
+        "Two days after the bombing of Hiroshima",
+        "The day after the Battle of Kursk",
+        "The day after the Battle of Stalingrad",
+        "Two days after Germany surrendered."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2868/9447363540_859377d8bd_b.jpg",
+      "imageAttribution": "\"Atomic Bombing of Wellington City\" by Archives New Zealand is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When did the famous American crooner Nat King Cole and his daughter Natalie Cole record their hit song, Unforgettable”?",
+      "options": [
+        "in 1989",
+        "Never",
+        "in 1990",
+        "The date was never officially revealed"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51855237421_a6db7ca1a1_m.jpg",
+      "imageAttribution": "\"We are never alone\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When does the vernal equinox occur in the Northern Hemisphere?",
+      "options": [
+        "September 20, 21, or 22",
+        "December 20, 2, or 22",
+        "March 20, 21, or 22",
+        "June 20, 21, or 22"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/110/272804879_3142f28321.jpg",
+      "imageAttribution": "\"Public Domain: Vietnam War Protest in Washington, D.C. by Frank Wolfe, October 21, 1967 (NARA)\" by pingnews.com is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "When expressed by a medical term, containing the word phobia, which one of these has the most letters?",
+      "options": [
+        "the fear of long words",
+        "the fear of kidney disease",
+        "the fear of the number 666",
+        "the fear of foreign languages"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/The_Valley_of_Fear.pdf",
+      "imageAttribution": "Arthur Conan Doyle / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "When is the expression seeing pink elephants most often used?",
+      "options": [
+        "when you are dizzy",
+        "when you see a ghost",
+        "when people are drunk",
+        "when going to sleep"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/What_do_pink_elephants_see_when_drunk.jpg",
+      "imageAttribution": "Valerie Everett / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "When should corn (maize) be planted?",
+      "options": [
+        "Spring",
+        "Winter",
+        "Fall",
+        "Summer"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8101/8561945042_b3d8fa7e4f_b.jpg",
+      "imageAttribution": "\"Cats in the Spring\" by zaimoku_woodpile is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When something is especially cleaned one is said to have applied polish and ..........  to it.",
+      "options": [
+        "Ajax",
+        "Spit",
+        "Elbow grease",
+        "Cleanser"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7440/16420756111_306319841b_b.jpg",
+      "imageAttribution": "\"Spitting frog - Explored\" by Thad Zajdowicz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When the first Apollo astronauts landed on the moon they left a memento behind. What was it?",
+      "options": [
+        "A U.N. flag",
+        "A hologram of the map of the world",
+        "A U.S. silver dollar",
+        "A 33-rpm record"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Disco_de_Vinilo.jpg",
+      "imageAttribution": "Banfield / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "When were the 107 episodes of the American sitcom My Favorite Martian first aired?",
+      "options": [
+        "In the 1960s",
+        "In the 1980s",
+        "In the 1990s",
+        "In the 1950s"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/1960s_montage.png",
+      "imageAttribution": "Bruce_Crandall's_UH-1D.jpg: US Army\nThe_Beatles_in_America.JPG: United Press International, photographer unknown\nKennedyb.jpg: Victor Hugo King\nMartin_Luther_King_-_March_on_Washington.jpg: Unknown?\nWoodstock_redmond_stage.JPG: Derek Redmond and Paul Campbell\nMao Zedong in 1959 (cropped).jpg: неизвестный (unknown)\nStonewall_Inn_1969.jpg: Diana Davies, copyright owned by New York Public Library\nNASA_AS-11-40-5875.jpg: Neil A. Armstrong\nderivative work: CatJar at en.wikipedia / Wikimedia Commons (GFDL)"
+    },
+    {
+      "question": "When you give a diamond to someone, it represents this.",
+      "options": [
+        "Affection",
+        "Everlasting friendship",
+        "Appreciation",
+        "Everlasting love"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/47994319273_46d6c1b64d_b.jpg",
+      "imageAttribution": "\"A bunch of rusty padlocks. Symbol for everlasting love\" by Ivan Radic is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where  would  you  find The Book of Kells?",
+      "options": [
+        "Glasgow, Scotland",
+        "Edinburgh, Scotland",
+        "Next to the Book of Durrow",
+        "Next to the Blarney Stone"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Where can the Orange River be found ?",
+      "options": [
+        "Turkey",
+        "South Africa",
+        "Canada",
+        "South Asia"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7326/10346101216_f55a3fbd70_b.jpg",
+      "imageAttribution": "\"Great White Shark in South Africa\" by travelbagltd is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where can you find a city named Orange?",
+      "options": [
+        "California",
+        "All of these",
+        "Texas",
+        "Florida"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

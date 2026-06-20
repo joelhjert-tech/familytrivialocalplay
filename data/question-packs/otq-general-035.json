@@ -1,0 +1,652 @@
+{
+  "id": "otq-general-035",
+  "title": "General Knowledge — Pack 35",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "The famous Leporello Catalogue Aria is from which Mozart opera?",
+      "options": [
+        "Don Giovanni",
+        "La Boheme",
+        "Cosi Fan Tutti",
+        "La Traviata"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4058/4373330774_fbaeb0c5d5_b.jpg",
+      "imageAttribution": "\"Composer's score for Don Giovanni\" by liza31337 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The famous Statue of Liberty lies between New York and New Jersey.  Another, much smaller Statue of Liberty of the same shape is located where?",
+      "options": [
+        "England",
+        "Paris",
+        "Canada",
+        "Union of South Africa"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2834/8969633553_ce8d4cc4a7.jpg",
+      "imageAttribution": "\"Reef offices, Paris, June 2000\" by simonov is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The famous fictional modern detective Philip Marlowe was played by many actors over the years, from Humphrey Bogart to Elliot Gould.  Can you name the author who created him.",
+      "options": [
+        "Dashiell Hammett",
+        "Raymond Chandler",
+        "Mickey Spilane",
+        "Cornell Woolrich"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Raymond_Chandler_%28Lady_in_the_Lake_portrait%2C_1943%29.jpg",
+      "imageAttribution": "Photographer uncredited. Published by Alfred A. Knopf. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The fastest growing nail is on this finger.",
+      "options": [
+        "Thumb",
+        "Index finger",
+        "All nails grow at the same speed",
+        "Middle finger"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/60/189426446_adaadd87d9_b.jpg",
+      "imageAttribution": "\"Middle Fingers Kill People NOT guns\" by greggoconnell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The fastest time to eat this number of mince pies is 1 min : 52.67 seconds.",
+      "options": [
+        "3",
+        "13",
+        "21",
+        "5"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "The fat is hot enough to fry in when green smoke rises from the pan.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The fear of high objects, drafts, and air-swallowing is known as rhodophobia.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The fear of stars and celestial space is known as astrophobia.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The fear of the fatal date is called this.",
+      "options": [
+        "Paraskevidekatriaphobia",
+        "Aphenphosmphobia",
+        "Chronomentrophobia",
+        "Coitophobia"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Friday_wikiworld_comic.jpg",
+      "imageAttribution": "Greg Williams / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "The fear of women is called hierophobia.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The fictional USS Echo was commanded by Lieutenant Rip Crandall. Who was the first mate?",
+      "options": [
+        "Wilbur F. Vandewater",
+        "Tommy J. Hanson",
+        "Warren Berlington",
+        "Josh Davidson"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Tommy_Hanson.jpg",
+      "imageAttribution": "\"Tommy Hanson\" by User Chrisjnelson on en.wikipedia is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "The fictional USS Sea Tiger was captained by Lt. Cmdr. Matt T. Sherman. Who was the first mate?",
+      "options": [
+        "Lt. (j.g.) Nicholas Holden",
+        "Chief Molumphry",
+        "Ens. Stovall",
+        "Lt. Dolores Crandall"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Interim_report_of_European_relief_council_%28IA_interimreportofe00euro%29.pdf",
+      "imageAttribution": "European Relief Council / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The film Grey Gardens premiered at what New York theater?",
+      "options": [
+        "The Bijou",
+        "The Imperial",
+        "The Paris",
+        "The Berlin"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2834/8969633553_ce8d4cc4a7.jpg",
+      "imageAttribution": "\"Reef offices, Paris, June 2000\" by simonov is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The film The Legend of Boggy Creek was the tale of this creature.",
+      "options": [
+        "Abominable Swampman",
+        "The Fouke Monster",
+        "The Creek Thing",
+        "Arkansas Beast"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1869/43796495645_82baa39c5f_b.jpg",
+      "imageAttribution": "\"the most legitimately nerdy thing i've ever done\" by romana klee is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The first Bulgarian state was formed in this year.",
+      "options": [
+        "429 AD",
+        "681 AD",
+        "712 AD",
+        "651 AD"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3021/3073466282_6d92cab5d4_b.jpg",
+      "imageAttribution": "\"Vintage Ad #681: Which Oil is the Oiliest?\" by jbcurio is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The first European child, born in the Western Hemisphere, was born in what would become this country/state.",
+      "options": [
+        "Canada",
+        "Cuba",
+        "Virginia",
+        "Barbados"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2110/13156906733_27e2f04f8b_b.jpg",
+      "imageAttribution": "\"Canada\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The first Soviet nuclear ballistic submarine was called K-(this number).",
+      "options": [
+        "18",
+        "17",
+        "19",
+        "21"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "The first US police force to buy a police car was also the first to have a police motorcycle squad.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The first bridge in what would become the USA was built in this state.",
+      "options": [
+        "New Jersey",
+        "Massachusetts",
+        "Pennsylvania",
+        "Virginia"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3602/5805753622_72183e9a07_b.jpg",
+      "imageAttribution": "\"Tornado Track near Sturbridge, Massachusetts\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The first couple to be shown in bed together on prime time television was this.",
+      "options": [
+        "Johnny and Mary Kay Stearns",
+        "The Simpsons",
+        "The Jetsons",
+        "The Adams"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Sandspur%2C_Vol._23%2C_No._01%2C_October_14%2C_1921._%28IA_dp0004733%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The first known use, in English, of the word orange in reference to a color was by this man.",
+      "options": [
+        "Warren Alfred VI",
+        "King JamesII",
+        "Devin Knight",
+        "King Henry Vlll"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2259/4514722429_44bfbf3e15_b.jpg",
+      "imageAttribution": "\"King Henry Vlll's Great Hall, Hampton Court Palace\" by Mike Cattell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The first motion picture that was longer than one hour was made in this country.",
+      "options": [
+        "Australia",
+        "England",
+        "France",
+        "The USA"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7209/6972467028_4aafefc903_b.jpg",
+      "imageAttribution": "\"Bodypainting Sydney Australia\" by humanstatuebodyart is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The first novel of this Nobel Prize-winning author was called Lord of the Flies. The title is a literal English translation of one of the alternate names of the Devil -- Beelzebub.",
+      "options": [
+        "William Golding",
+        "J. R. R. Tolkien",
+        "Peter Sinfield",
+        "Steven Brust"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/William_Golding_1983.jpg",
+      "imageAttribution": "\"William Golding 1983\" by Unknown authorUnknown author is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en/. (BY-SA)"
+    },
+    {
+      "question": "The first painting to sell for more than $100,000,00 was painted by this artist.",
+      "options": [
+        "Degas",
+        "Picasso",
+        "Velasquez",
+        "Van Gough"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/29/101164507_a2a3349df6_b.jpg",
+      "imageAttribution": "\"Picasso - Cubism 1937\" by oddsock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The first product to have a bar code was this.",
+      "options": [
+        "Gum",
+        "Oil",
+        "Flour",
+        "Wine"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/COVID-19_vaccination_sign_in_GUM_department_store_%28Moscow%2C_Russia%29_on_2021_March_15_%280024%29.jpg",
+      "imageAttribution": "Alexey V. Kurochkin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The first professional sports organization in the USA was formed in this city.",
+      "options": [
+        "Boston",
+        "Baltimore",
+        "Charleston",
+        "Cleveland"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7489/15495287433_2417d0e892_b.jpg",
+      "imageAttribution": "\"Baltimore City Right After Sunset\" by Patrick Gillespie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The first recorded use of the word purple in the English language dates back to what year?",
+      "options": [
+        "AD 1400",
+        "AD 975",
+        "AD 251",
+        "AD 1023"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4043/4187740379_323d341caf.jpg",
+      "imageAttribution": "\"Vintage Ad #975: The TTC Test\" by jbcurio is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The first shoes made on separate lasts for left and right shoes were made in this city.",
+      "options": [
+        "Milan",
+        "Rochester",
+        "Southhampton",
+        "Boston"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7165/6632249217_dfdab9a8d1_b.jpg",
+      "imageAttribution": "\"Boston\" by allenran 917 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The flag of what country consists of a simple green field with no other features?",
+      "options": [
+        "Libya",
+        "Lebanon",
+        "Laos",
+        "Lithuania"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3353/4621394806_80e6e26623_b.jpg",
+      "imageAttribution": "\"LIBYA TRIP - Tripoli talks advance U.S. Army relationship with Libya land forces - MAY 2010\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The flag of which of the countries listed below is not red and white?",
+      "options": [
+        "Poland",
+        "Jamaica",
+        "Turkey",
+        "Japan"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5284/5264505458_788f51a99c_b.jpg",
+      "imageAttribution": "\"Jamaica airport immigration, 1971\" by rickpilot_2000 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The following citation is taken from this novel of F. Scott Fitzgerald. He wanted not association with glittering things and glittering people — he wanted the glittering things themselves.",
+      "options": [
+        "Tender Is the Night",
+        "The Great Gatsby",
+        "The Beautiful and Damned",
+        "This Side of Paradise"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6119/6314078319_41d86448be.jpg",
+      "imageAttribution": "\"The Great Gatsby\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The following words originated from what language: canoe, hurricane, and hammock?",
+      "options": [
+        "Tagalog",
+        "Taino",
+        "Techetulan",
+        "Tanzanian"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Reconstruction_of_Taino_village%2C_Cuba.JPG",
+      "imageAttribution": "\"Reconstruction of Taino village, Cuba\" by Michal Zalewski is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The former prison island of Alcatraz, situated off the coast of San Francisco, is said to be the home to a number of ghosts of prisoners who died there.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The founder of this German car brand produced the first petrol-powered motorcycle in the world, as well as the first gasoline-powered automobile.",
+      "options": [
+        "BMW",
+        "Porsche",
+        "Mercedes-Benz",
+        "Opel"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8086/28945673550_25666cef0a_b.jpg",
+      "imageAttribution": "\"Render - Mercedes-Benz Arocs By Alang7™\" by Alang7™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The fruit of this deciduous shrub or small tree is a berry 5 - 12 cm (2 – 4.7 inches) in diameter, with thick red skin and about 600 seeds.",
+      "options": [
+        "Pear",
+        "Pomegranate",
+        "Persimmon",
+        "Pawpaw"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Pomegranate_fruit_-_whole_and_piece_with_arils.jpg",
+      "imageAttribution": "Ivar Leidus / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The ghost of Archbishop of Canterbury Thomas Becket appeared during the construction of the Twin Towers in the 1920s.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The ghost of Lady Jane Grey is known as The Nine Days Queen because of the violent ending of her life.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The ghost of the 16th President of the United States Abraham Lincoln is reported to be one of the ghosts that haunt the White House.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The ghost of the Roman Emperor Caligula was said to haunt this place.",
+      "options": [
+        "Basilica di San Giovanni in Laterano",
+        "Amphitheatrum Castrense",
+        "The Lamian Gardens of Rome",
+        "Great Synagogue of Rome"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Horti_Lamiani_map.jpg",
+      "imageAttribution": "Rjdeadly / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "The ghost of this mobster is said to haunt two locations. One of them is a hotel in Las Vegas, the other - a private residence in Beverly Hills.",
+      "options": [
+        "John Gotti",
+        "Al Capone",
+        "Frank Costello",
+        "Bugsy Siegel"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Bugsy_Siegel_Crypt.jpg",
+      "imageAttribution": "\"Bugsy Siegel Crypt\" by Gedstrom is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "The great medieval artist, Albrect Durer wrote a textbook in this subject.",
+      "options": [
+        "Architecture",
+        "Civil Engineering",
+        "Cooking",
+        "Geometry"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/703/21941133124_da599b6dd8_b.jpg",
+      "imageAttribution": "\"Human in geometry\" by Georgie Pauwels is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The green color is considered to be the traditional and most sacred color of this religion.",
+      "options": [
+        "Roman Catholicism",
+        "Buddhism",
+        "Hinduism",
+        "Islam"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7007/6845259489_2e246e4526_b.jpg",
+      "imageAttribution": "\"Islamic sliver coin 'Derham'\" by alazaat is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The hairs of a natural blonde can be described as this.",
+      "options": [
+        "More than those of a brunette",
+        "Thinner than those of a brunette",
+        "The same number as those of a brunette",
+        "Fewer than those of a brunette"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3081/3173981195_b6e0ee2ff0.jpg",
+      "imageAttribution": "\"Only anesthetic that makes me feel anything kills inside\" by Elven*Nicky is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The hands and feet have the most bones in the human body.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The horror explosion of the 1970s resulted in the infiltration of horror themes in popular music. Which band released the albums Paranoid, Master of Reality, Heaven  Hell, We Sold Our Souls for Rock  Roll, Live Evil, and Sabotage?",
+      "options": [
+        "Black Sabbath",
+        "KISS",
+        "Iron Maiden",
+        "Alice Cooper"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Black_Sabbath_%281970%29.png",
+      "imageAttribution": "Warner Bros. Records / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The husband of Catherine the Great was Peter I.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The iPhone is the only 3G phone.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "The idea of a helicopter was first documented by this man.",
+      "options": [
+        "Sikorsky",
+        "Einstein",
+        "Aristotle",
+        "Leonardo Da Vinci"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5268/5618022487_7bd0508940_b.jpg",
+      "imageAttribution": "\"Leonardo da Vinci - Das letzte Abendmal - Kuchlbauer\" by Marcus Meissner is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The incredibles was a term used during the production of 747 referring to what?",
+      "options": [
+        "The airlines which put downpayments and helped jumpstart the project",
+        "The significant others of the workers",
+        "The 20 000 contractors helping Boeing",
+        "The rugged team of workers"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "The kiss at the end of the wedding ceremony expresses a Christian belief and symbolizes the swapping of souls between the bride and the groom.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

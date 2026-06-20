@@ -1,0 +1,132 @@
+{
+  "id": "otq-movies-086",
+  "title": "Movies — Pack 86",
+  "description": "9 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "You Only Live Twice, Ian Flemings twelfth novel, was adapted as the fifth entry in the James Bond movie series by what screenplay writer, famous for his childrens books?",
+      "options": [
+        "Lee Cronin",
+        "D.C. Fontana",
+        "Samuel A. Pepys",
+        "Roald Dahl"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7320/15805785173_cc5143d1f7_b.jpg",
+      "imageAttribution": "\"Roald Dahl's favourite chocolate (nibbled)\" by Martin Cooper Ipswich is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "You have another Question. Sure, I got one question for you. Its can you deal with that is taken from what film?",
+      "options": [
+        "Meet the Fockers",
+        "Bad Boys",
+        "Napoleon Dynamite",
+        "Meet the Parents"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Grand_Parents_Meet_at_VKV_Golaghat.jpg",
+      "imageAttribution": "Vivekananda Kendra / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "You know, theres like a butt-load of gangs at this school. This one kept wanting me to join because Im pretty good with a bo staff.  In which movie can this line be heard?",
+      "options": [
+        "Napoleon Dynamite",
+        "Office Space",
+        "The Simpsons Movie",
+        "Hair Spray"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Napoleon_Dynamite_cast_by_Gage_Skidmore.jpg",
+      "imageAttribution": "Gage Skidmore / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "You may remember this fictional actor from such films within films as Eenie Meeni Miney, Die, The Revenge of Abe Lincoln or perhaps Good-Time Slim, Uncle Doobie, and the Great Frisco Freak-Out.",
+      "options": [
+        "Ed Wood",
+        "Roger Corman",
+        "Russ Meyer",
+        "Troy McClure"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/150/385690726_ce806d032c.jpg",
+      "imageAttribution": "\"The Simpsons : Troy McClure\" by Frenkieb is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Young Mr. Lincoln was a hit John Ford-directed movie about the fictional early life of Abraham Lincoln. Who starred as Lincoln?",
+      "options": [
+        "James Stewart",
+        "Humphrey Bogart",
+        "Henry Fonda",
+        "Jame Cagney"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2188/1556669355_3865d140d7_b.jpg",
+      "imageAttribution": "\"Henry Fonda\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Young Noah Calhoun, a character from the movie The Notebook, is instantly smitten with seventeen-year-old Allie Hamilton, when he spots her at a carnival. What is the first thing Noah says to Allie?",
+      "options": [
+        "Would you like to go out with me?",
+        "Would you like to ride with me on the Ferris Wheel?",
+        "Would you like to dance?",
+        "Would you like to go for a walk?"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Would_You_Like_to_Dance%3F_%28muted%29.webm",
+      "imageAttribution": "Kabillion Channel / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "Youre one sad strange little man is a line from this movie.",
+      "options": [
+        "Ratatoiullie",
+        "A Bugs Life",
+        "Toy Story",
+        "The Incredibles"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7003/6680960387_c747d9712d_b.jpg",
+      "imageAttribution": "\"Toy Story : The End\" by Dita *is Catching Up* Actor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Zac Efron made his acting debut in High School Musical.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "“The Exorcist”, rated as the scariest movie of all time, is burlesqued in which part of  “Scary Movie”?",
+      "options": [
+        "Scary Movie 4",
+        "Scary Movie 2",
+        "Scary Movie 3",
+        "Scary Movie"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3260/3118266193_27fb52a418_b.jpg",
+      "imageAttribution": "\"Scary Movie 2\" by BdwayDiva1 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

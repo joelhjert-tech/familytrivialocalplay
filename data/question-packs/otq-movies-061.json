@@ -1,0 +1,674 @@
+{
+  "id": "otq-movies-061",
+  "title": "Movies — Pack 61",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "This model turned actress died a horrible death in the movie Malone. Malone, played by Reynolds, got even and made sure that her murderer died the same way.",
+      "options": [
+        "Lauren Hutton",
+        "Cindy Crawford",
+        "Cynthia Gibbs",
+        "Lauren Bacall"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Lauren_Hutton_2011_Shankbone.JPG",
+      "imageAttribution": "\"Lauren Hutton 2011 Shankbone\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "This movie about an alien visiting our planet starred Jeff Bridges, Karen Allen and Robert Phalen.",
+      "options": [
+        "K-Pax",
+        "Close Encounters of the 3rd Kind",
+        "Starman",
+        "E.T."
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/636/32539923405_8fc76317e3_b.jpg",
+      "imageAttribution": "\"Starman (Explore)\" by sjpowermac is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "This movie features a character with a face painted white and with nails all over his head.",
+      "options": [
+        "Cabin Fever",
+        "Spookies",
+        "Hellraiser",
+        "Rawhead Rex"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Hellraiser_Puzzle_Box.jpg",
+      "imageAttribution": "Formanavt / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This movie is a bout Patrick Bateman, a wealthy investment banker who is trying desperately to hide his psychopathic alter ego from everyone.",
+      "options": [
+        "Wallstreet",
+        "Henry: Portrait of a Serial Killer",
+        "American History X",
+        "American Psycho"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/American_Psycho_Logo.png",
+      "imageAttribution": "Lionsgate / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This movie is about a widower who strives to put his now far-flung family back together. It stars Robert DeNiro, Kate Beckinstale, Drew Barrymore, Sam Rockwell, Ben Schwartz  and  Lucian Maisel.",
+      "options": [
+        "Evrybodys Fine",
+        "Baby on Board",
+        "Face Value",
+        "In Deep"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "This movie starred Leonardo DiCaprio, Billy Zane and Kathy Bates.",
+      "options": [
+        "Titanic",
+        "Whats Eating Gilbert Grape?",
+        "Misery",
+        "Pet Semetary"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52536469908_04d79f33f4_b.jpg",
+      "imageAttribution": "\"Titan (NIRCam)\" by James Webb Space Telescope is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This movie was directed by Martin Scorsese. It was nominated for several Academy Awards but received two thumbs down from Siskel and Ebert.",
+      "options": [
+        "The Last Temptation of Christ",
+        "New York Stories",
+        "The Color of Money",
+        "Wallstreet"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/%22A_sure_horse_for_the_first_money%22_LCCN2002695764-restored.jpg",
+      "imageAttribution": "Popular Graphic Arts / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This movie won Oscars for Best Picture, Best Original Screenplay and Best Editing at the 78th Academy Awards.",
+      "options": [
+        "Traffic",
+        "The Aviator",
+        "Crash",
+        "Saving Private Ryan"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/2003_Thunderbirds_Mountain_Home_airshow_crash_ejection.jpg",
+      "imageAttribution": "U.S. Air Force photo by Staff Sgt. Bennie J. Davis III / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This movie, produced by Judd Apatow, was written by two of its actors - Seth Rogen and Evan Goldberg when they were 13 years old.",
+      "options": [
+        "Kicking and Screaming",
+        "Fun with Dick and Jane",
+        "Superbad",
+        "Knocked Up"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Superbad_Logo.png",
+      "imageAttribution": "Schreibwerkzeug / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This movie, shot in Ontario, is about 4 high schoolers and their attempts to see KISS in concert.",
+      "options": [
+        "Not Another Teen Movie",
+        "Better Than Chocolate",
+        "Ghost World",
+        "Detroit Rock City"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5475/11577902854_a099fcfb8c_b.jpg",
+      "imageAttribution": "\"KISS ~ Detroit, Rock City!\" by Dusty J is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This multi-talented family has churned out several projects over the years, most notably the movie Im Gonna Git You Sucka.",
+      "options": [
+        "The Jacksons",
+        "The Smiths",
+        "The Wayans",
+        "The Winans"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Damon_Wayans.JPG",
+      "imageAttribution": "\"Damon Wayans\" by Brian Solis is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This piece of advice: Dont ever let someone tell you, you cant do something. Not even me. is offered in what movie?",
+      "options": [
+        "Big Daddy",
+        "The Pursuit of Happyness",
+        "Cheaper by the Dozen",
+        "Akeelah and the Bee"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1429/1136824072_21d7efddef_b.jpg",
+      "imageAttribution": "\"Chris Gardner, the inspiration for the film 'The Pursuit of Happyness' with Will Smith\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This rapper turned actor starred in 2 films with his children, 2006s The Pursuit of Happyness and 2008s I Am Legend.",
+      "options": [
+        "Ice Cube",
+        "LL Cool J",
+        "Will Smith",
+        "Ice T"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52291377925_a218e97d64_b.jpg",
+      "imageAttribution": "\"Mark Finchem, Joseph Chaplik & Austin Smith with attendees\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This sci-fi movie was directed by James Cameron and filmed at a decommissioned power plant in England.",
+      "options": [
+        "Aliens",
+        "Dawn of the Dead",
+        "The Terminator",
+        "The Witches of Eastwick"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3111/3121064673_7457e5e1a7_b.jpg",
+      "imageAttribution": "\"Birthday Aliens!\" by Tama Leaver is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This sequel earned more at the box office than the original film. Its song Glory of Love was a #1 hit in the US and was nominated for an Oscar.",
+      "options": [
+        "Eye of the Tiger",
+        "Beverly Hills Cop II",
+        "Star Trek IV: The Voyage Home",
+        "Karate Kid II"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/PR-MYG_Airbus_A320_TAM_%288147242754%29.jpg",
+      "imageAttribution": "Aeroprints.com / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This ship, featured in Pirates of the Caribbean, is the next fastest in the Caribbean after the mystic Black Pear.",
+      "options": [
+        "England",
+        "Dauntless",
+        "Interceptor",
+        "Black Mermaid"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1785/43239818731_29fed88325_b.jpg",
+      "imageAttribution": "\"Akron Metro Transit Police Ford Police Interceptor Sedan\" by Seluryar is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This short in stature actor played one of the Bollard brothers, who was killed by the protagonist, Richard Malone, in the barbershop.",
+      "options": [
+        "Tracy Walter",
+        "Brookes Gardner",
+        "Dennis Burkley",
+        "Duncan Fraser"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7377/8854690665_767fdcaf3c_b.jpg",
+      "imageAttribution": "\"Walter Koenig\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This song on the Sleepless in Seattle soundtrack is performed by Nat King Cole and contains the following lyrics: And now the purple  dusk of  twilight time Steals across the meadow  of my heart High up in the sky the little stars climb Always reminding me that were apart.",
+      "options": [
+        "An Affair  to Remember",
+        "April Love",
+        "Stardust",
+        "Unforgettable"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7372/16500091501_471165731d_b.jpg",
+      "imageAttribution": "\"A big ball of stardust\" by Kevin Rheese is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This stern lady from the movie The Wizard of Oz is Dorothys neighbour, who threatens to have her dog Toto put to sleep.",
+      "options": [
+        "Miss Almira Gulch",
+        "Miss Fanny Green",
+        "Miss Daisy Green",
+        "Miss Alvina Gray"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/WIZARD_OF_OZ_ORIGINAL_POSTER_1939.jpg",
+      "imageAttribution": "MGM / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This tall beauty plays Bren MacGuff in Juno but she may be more famous as C.J. Cregg on The West Wing.",
+      "options": [
+        "Allison Janney",
+        "Olivia Thirlby",
+        "Ellen Page",
+        "Jennifer Garner"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Allison_Janney_Deauville_2011.jpg",
+      "imageAttribution": "\"Allison Janney Deauville 2011\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This war film won several Academy Awards and was written and directed by Oliver Stone.",
+      "options": [
+        "Full Metal Jacket",
+        "Born on the Fourth of July",
+        "Good Morning, Vietnam",
+        "Platoon"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8161/7693505778_34118d3927_b.jpg",
+      "imageAttribution": "\"Australian soldiers train Afghan Heavy Weapons Platoon on mortar course [Image 9 of 25]\" by DVIDSHUB is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This war movie was the first movie to win the  Academy Award for Best Picture.",
+      "options": [
+        "Wings",
+        "Ben-Hur",
+        "Gone With The Wind",
+        "Patton"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6027/6013667334_7b592dc10a_b.jpg",
+      "imageAttribution": "\"Wings\" by frannie60 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This was the car of the gang leader Clarence Boddicker in the movie RoboCop.",
+      "options": [
+        "6000 SUX",
+        "1987 VW",
+        "Project X",
+        "Bertha"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "This weekly series was about a benevolent uncle and his niece Penny. He zoomed around in a small plane rounding up the rustlers and all the bad men.",
+      "options": [
+        "King for a Day",
+        "Mile High Ranch",
+        "Sky King",
+        "King of the Sky"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4133/5068540482_7aa616c16d_b.jpg",
+      "imageAttribution": "\"Sky King\" by Hugo-90 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This word is used  to signify a style of animation developed and advanced by Japanese animators.",
+      "options": [
+        "nimthal",
+        "phoeme",
+        "mangal",
+        "anime"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2156/2310076764_2b19495418_b.jpg",
+      "imageAttribution": "\"Seafood and Tofu Don - Uchiwa Japanese Cuisine\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Thomas Lennon dropped out of high school.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Thomas Lennon has stated that his favorite movie of all time is which one of these?",
+      "options": [
+        "Brazil",
+        "Out Cold",
+        "Tommy Boy",
+        "The Pacifier"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7324/14081736074_4345c03ece_b.jpg",
+      "imageAttribution": "\"Brazil-Guyana Border\" by D-Stanley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Thomas Lennon married this actress who is seven years his senior.",
+      "options": [
+        "Brittany Murphy",
+        "Kerri Kenny",
+        "Kate Winslet",
+        "Jenny Robertson"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3667/19435406223_e1c8f978da_b.jpg",
+      "imageAttribution": "\"August 2015 Jenny with Foal #1508\" by COLORED PENCIL magazine is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Thomas Lennon met actress and singer Kerri Kenney at a theater camp.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Thomas OMalley from the movie The Aristocats has more than one name. Which of these is one of his names?",
+      "options": [
+        "DeCasey",
+        "DeLaSoul",
+        "DeLacey",
+        "DeVilliers"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Delacey.png",
+      "imageAttribution": "\"Delacey\" by Huawei Mobile Srbija is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Though this action movie takes place in Egypt, it couldnt be shot in Egypt due to the countrys unstable political conditions.",
+      "options": [
+        "Walking Across Egypt",
+        "Three Kings",
+        "The Mummy",
+        "The 13th Warrior"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3437/3199663901_b854a0480f_b.jpg",
+      "imageAttribution": "\"British Museum: mummies\" by bram_souffreau is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Three murders are committed in the Academy Award-winning film, There Will Be Blood.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Throughout the movie Fear and Loathing in Las Vegas,  the main characters Duke and Gonzo use a variety of mind-altering substances. What is the name of the drug they take, that doesnt really excist?",
+      "options": [
+        "Devils Adrenalin",
+        "Adrenochrome",
+        "Extasy",
+        "Devil Ether"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Adrenochrome_IV.jpg",
+      "imageAttribution": "Eduardo Hidalgo Downing / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Throughout this movie, Alonzo Mosely is constantly taking something from the other bounty hunter. What does he take from him all throughout the movie?",
+      "options": [
+        "cigarettes",
+        "advice",
+        "his car keys away",
+        "money"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/2026-05-17_ALBA_Berlin_gegen_SC_Rasta_Vechta_%28Basketball-Bundesliga_2025-26%29_by_Sandro_Halank%E2%80%93103.jpg",
+      "imageAttribution": "\"2026-05-17 ALBA Berlin gegen SC Rasta Vechta (Basketball-Bundesliga 2025-26) by Sandro Halank–103\" by Sandro Halank, Wikimedia Commons is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Tina Fey, who adapted the script for Mean Girls from the book Queen Bees and Wannabees, used to be head writer for which TV show?",
+      "options": [
+        "Mad TV",
+        "Spin City",
+        "Saturday Night Live",
+        "That 70s Show"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Saturday_Night_Live_2024.svg",
+      "imageAttribution": "TheOffShoot / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Titanic, written and directed by James Cameron, was nominated for 11 Academy Awards.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "To celebrate the 50th anniversary of the movie The Wizard of Oz, a real pair of ruby slippers were made. What is the cost of the slippers?",
+      "options": [
+        "1 million dollars",
+        "10 million dollars",
+        "5 million dollars",
+        "3 million dollars"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/WIZARD_OF_OZ_ORIGINAL_POSTER_1939.jpg",
+      "imageAttribution": "MGM / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "To whom did the butler confess that he had kidnapped the cats in The Aristocats?",
+      "options": [
+        "Abigail the goose",
+        "Frou Frou the horse",
+        "Georges the lawyer",
+        "Madame Bonfamille the retired opera singer"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Tom Hanks character in Forrest Gump was selected to run back kickoffs for the University of Alabama but on his first try, he ran the wrong way for safety.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Tom Hanks, who starred in The DaVinci Code,” stars in another movie based on a Dan Brown novel. In Angels and Demons, he plays the same character as in “The Da Vinci Code. What is this character?",
+      "options": [
+        "Robert Langdon",
+        "Harry Regan",
+        "Regan Landsford",
+        "Richard Lawrence"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Tom_Hanks_as_Robert_Langdon.JPG",
+      "imageAttribution": "\"Tom Hanks as Robert Langdon\" by Thesocialistesq is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Tony Manero, the main character in the movie Saturday Night Fever, had posters of which actor?",
+      "options": [
+        "Robert DeNiro",
+        "Al Pacino",
+        "Dustin Hoffman",
+        "Harvey Keitel"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Al_Pacino.jpg",
+      "imageAttribution": "\"Al Pacino\" by Kindly granted by Thomas Schulz from Vienna, Austria is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Tony Shalhoub provided the voice of which of these characters from the animated film Cars?",
+      "options": [
+        "Ramone",
+        "Lightning McQueen",
+        "Guido",
+        "Luigi"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Luigi_-_mural_w_Toruniu.jpg",
+      "imageAttribution": "Tomasz Molina / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Toward the end of this movie, the sheriff and a gang of train robbers are shooting at each other on a moving train.  Stuntman Bob Morgan was playing one of the robbers, when suddenly the chains holding some logs together snapped and he was crushed. Morgan was badly injured and almost died.",
+      "options": [
+        "How the West Was Won",
+        "Devils Canyon",
+        "Gun Fury",
+        "The Alamo"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Poster_-_How_the_West_Was_Won.jpg",
+      "imageAttribution": "Reynold Brown / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Troy gives Gabriella a necklace in High School Musical 2.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Two of the main characters in The Lost Boys were played by these iconic eighties actors who starred together in several other films, including Dream A Little Dream.",
+      "options": [
+        "Jami Gertz and Barnard Hughes",
+        "Corey Haim and Corey Feldman",
+        "Jason Patric and Kiefer Sutherland",
+        "Dianne Wiest and Edward Herrmann"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Two of the stuntmen in the movie The Wild Bunch were Tap and Joe Canutt. What was the first name of their father who was also a stuntman?",
+      "options": [
+        "Yellow Cloud",
+        "Yakima",
+        "George",
+        "Terence"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4116/4943347151_c962894b36_b.jpg",
+      "imageAttribution": "\"Ford Model T, Yakima, Washington, 1923\" by crackdog is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "U.S. hockey star Buzz Schneider was played by his own son in the movie Miracle.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Under Empire Magazines category Cinemas Most Truly Terrifying Moments, # 180 angles in on a girl walking to place flowers on a grave located by a house that has a FOR SELL sign. Its months after the prom night from hell and Susan bends to place the flowers on the grave and suddenly..... In what movie does the bloody hand rise from the grave to terrorize Susan?",
+      "options": [
+        "Dead Zone",
+        "Prom Night",
+        "Halloween",
+        "Carrie"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8157/7119322585_a7d3f4e8f9.jpg",
+      "imageAttribution": "\"Carrie Underwood\" by http://dirtywhorelebrity.com/ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Under Empire Magazines category Freakouts and Meltdowns, anchorman Howard Beale, on finding he is in danger of being fired, loses all self control, flings open the windows and screams Im mad as hell and Im not going to take this anymore. What actor played Howard Beale?",
+      "options": [
+        "Robert Duvall",
+        "Peter Finch",
+        "William Holden",
+        "Peter OToole"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Peter_Finch_in_I_Thank_a_Fool_trailer_cropped.jpg",
+      "imageAttribution": "\"Peter Finch in I Thank a Fool trailer cropped\" by Igel B TyMaHe is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Ursula Andress portrayed what character in the motion picture Dr. No?",
+      "options": [
+        "Natalya Simonova",
+        "Honey Ryder",
+        "Tracy Draco",
+        "Solitaire"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Lindsay_O%27Mahony_of_Honey_Ryder_in_2024.jpg",
+      "imageAttribution": "Paul Hudson / Wikimedia Commons (CC BY 2.0)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

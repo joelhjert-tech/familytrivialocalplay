@@ -1,0 +1,700 @@
+{
+  "id": "otq-hobbies-017",
+  "title": "Hobbies — Pack 17",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Hobbies & Lifestyle",
+  "questions": [
+    {
+      "question": "Used to measure the concentration of sugar in wine, this scale was developed by a French pharmacist.",
+      "options": [
+        "beaufort scale",
+        "baume scale",
+        "brix scale",
+        "scoville scale"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6014/5896775761_006361cd9b_b.jpg",
+      "imageAttribution": "\"French bulldog\" by br1dotcom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Vegetarian diet is rich in these agents, found mostly in fruits and vegetables. They are known to fight free radicals,  thus slowing down the process of aging.",
+      "options": [
+        "Essential oils",
+        "Antioxidants",
+        "Vitamins",
+        "Cholesterol"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3043/2990842130_36e2910be2_b.jpg",
+      "imageAttribution": "\"Vaalia Yoghurt Berry Splash plus antioxidants - Goji berry Acai, grapeseen green tea extract\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Vodka is traditional for this country. People there like to flavor vodka with lemon peel, pepper or herbs.",
+      "options": [
+        "Ukraine",
+        "Russia",
+        "Macedonia",
+        "Romania"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7498/29580038603_815e0c7f87_b.jpg",
+      "imageAttribution": "\"Autumn, Moscow, Russia\" by Lex Kravetski is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Walnuts are proven to lower the bad cholesterol due to this chemical compound found in them.",
+      "options": [
+        "Capsaicin",
+        "Omega-6 fatty acids",
+        "All of these",
+        "Omega-3 fatty acids"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What  vitamin is found in high amounts in the bitter root of the turnip plant?",
+      "options": [
+        "Vitamin C",
+        "Vitamin E",
+        "Vitamin B12",
+        "Vitamin A"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3676/9600649333_5507f8d6b6_b.jpg",
+      "imageAttribution": "\"Vitamin C Forever\" by John Loo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What American president was known for having an orchard garden with peach trees at his Moticello estate?",
+      "options": [
+        "Thomas Jefferson",
+        "George Washington",
+        "Abraham Lincoln",
+        "John Adams"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3059/2812130342_cfd27067ec_b.jpg",
+      "imageAttribution": "\"Biography of Thomas Jefferson (Third President 1801-1809)\" by Tony Fischer Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Belgian artist dedicated his life to painting roses and other flowers and plants?",
+      "options": [
+        "Claude Monet",
+        "Paul Cezanne",
+        "Pierre-Auguste Renoir",
+        "Pierre-Joseph Redoute"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Rue_Pierre_Joseph_Redoute_-_Meudon_%28FR92%29_-_2023-08-12_-_1.jpg",
+      "imageAttribution": "\"Rue Pierre Joseph Redoute - Meudon (FR92) - 2023-08-12 - 1\" by Chabe01 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What EU country first discovered the therapeutic powers of yogurt?",
+      "options": [
+        "Spain",
+        "England",
+        "France",
+        "Germany"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4855/45813049321_c56f3c6661_b.jpg",
+      "imageAttribution": "\"President Trump and First Lady Melania Trump's Visit to France\" by The White House is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What Greek cheese is made of 70% ewes and 30% goats milk?",
+      "options": [
+        "Kasseri",
+        "Metsovone",
+        "Myzithra",
+        "Feta"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Feta_Greece_2.jpg",
+      "imageAttribution": "Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What US President was a peanut farmer from the south?",
+      "options": [
+        "Jimmy Carter",
+        "John Quincy Adams",
+        "Abe Lincoln",
+        "George W Bush"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Jimmy_Carter_with_King_Hussein_of_Jordan_the_Shah_of_Iran_and_Shahbanou_of_Iran_-_NARA_-_177332_04.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What Warner Bros. cartoon character uses the name of the Native American meal succotash as a catchphrase?",
+      "options": [
+        "Bugs Bunny",
+        "Sylvester",
+        "Daffy Duck",
+        "Tweety"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4105/4840620570_6e35cc69a0_b.jpg",
+      "imageAttribution": "\"Sylvester Stallone\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What alcoholic beverage is produced from herbs including the bitter herb commonly known as wormwood?",
+      "options": [
+        "Whiskey",
+        "Rum",
+        "Gin",
+        "Absinthe"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3054/2741820586_329dc07d0f_b.jpg",
+      "imageAttribution": "\"Cocktails at Absinthe\" by SanFranAnnie is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What animal is the most common natural pollinator of the pineapple plant?",
+      "options": [
+        "Gall wasp",
+        "Bumblebee",
+        "All of these",
+        "Hummingbird"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4069/4700774401_f166536687.jpg",
+      "imageAttribution": "\"Hummingbird\" by AnnCam is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What animal is used for the preparation of the French delicacy Escargot?",
+      "options": [
+        "Oyster",
+        "Shrimp",
+        "Rabbit",
+        "Snail"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51341291219_2e1b096685_b.jpg",
+      "imageAttribution": "\"Close-up of snails grouped up on a plastic tray\" by Ivan Radic is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What animal part is used for the preparation of the traditional South African dish called Mala Mogodu?",
+      "options": [
+        "Tripe",
+        "Liver",
+        "Tongue",
+        "Kidney"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3164/2952383851_3b361dd191_b.jpg",
+      "imageAttribution": "\"千辰肚 Tripe with Dipping Sauce - Tooraking\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What animal produces the aromatic ambergris that is used for the preparation of flavors and perfumes?",
+      "options": [
+        "Moose",
+        "Sperm whale",
+        "Asian deer",
+        "Water buffalo"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Mother_and_baby_sperm_whale.jpg",
+      "imageAttribution": "Gabriel Barathieu / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What are apples associated with in the Scandinavian mythology and Germanic paganism?",
+      "options": [
+        "Fertility",
+        "All of these",
+        "Dead people",
+        "Eternal youthfulness"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What are the ingredients of  the cold Spanish soup Gazpacho?",
+      "options": [
+        "Beans, onions, tomatoes, spearmint and carrots",
+        "Stale bread, garlic, olive oil, salt, tomato and vinegar",
+        "Beef, onions, red peppers, and paprika powder",
+        "Puréed leeks, onions, potatoes, cream and chicken stock"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/How_to_grow_the_tomato_-and_115_ways_to_prepare_it_for_the_table_%28IA_CAT31355722%29.pdf",
+      "imageAttribution": "Carver, George Washington, 1864?-1943\nTuskegee Normal and Industrial Institute. Experiment Station / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What are the only insects that are allowed to be consumed according to Jewish dietary laws?",
+      "options": [
+        "Crickets",
+        "Cockroaches",
+        "Locusts",
+        "Ants"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Garden_locust_%28Acanthacris_ruficornis%29.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What are the three suits of Mahjong?",
+      "options": [
+        "bamboos, winds, characters",
+        "dragons, winds, characters",
+        "stones, bamboos, characters",
+        "dragons, stones, bamboos"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Mahjong_%E8%B5%A4%E7%89%8C1.jpg",
+      "imageAttribution": "Wenlongtian / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "What card combination is called “Soft 17” in Blackjack?",
+      "options": [
+        "Two aces",
+        "An ace plus a jack",
+        "An ace valued 11 plus 6 more points from other cards",
+        "An ace valued 1 plus 16 more points from other cards"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/The_mystic_test_book%3B_or%2C_The_magic_of_the_cards_%28Richmond%2C_1919%29_%28IA_mystictestbookor00rich%29.pdf",
+      "imageAttribution": "Olney H. Richmond / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What characters from an animated series, did the cereal Fruity Pebbles feature as its mascot?",
+      "options": [
+        "None of these",
+        "Daffy Duck and Bugs Bunny",
+        "Tom and Jerry",
+        "Mickey Mouse and Donald Duck"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/FR_Coats-of-arms-of-None.svg",
+      "imageAttribution": "\"FR Coats-of-arms-of-None\" by Allocer is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What chemical is used to trigger the ripening of tomatoes that have been picked unripe?",
+      "options": [
+        "Vitamin A",
+        "Lycopene",
+        "Glucose",
+        "Ethylene"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Ethylene-carbonate-syn.png",
+      "imageAttribution": "\"Ethylene-carbonate-syn\" by Secalinum is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "What chemical present in the grapefruit gives it its unique taste and flavor?",
+      "options": [
+        "Nitrogen",
+        "Vanadium",
+        "Sulfur",
+        "Formaldehyde"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Sulfur_-_El_Desierto_mine%2C_San_Pablo_de_Napa%2C_Daniel_Campos_Province%2C_Potos%C3%AD%2C_Bolivia.jpg",
+      "imageAttribution": "\"Sulfur - El Desierto mine, San Pablo de Napa, Daniel Campos Province, Potosí, Bolivia\" by Ivar Leidus is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What city in the state of Oregon is known as The City of Roses?",
+      "options": [
+        "Portland",
+        "Astoria",
+        "Corvallis",
+        "Salem"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Portland_from_Pittock_Mansion_October_2019_panorama_2.jpg",
+      "imageAttribution": "King of Hearts / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What color does the traditional Ukrainian soup called Borscht have?",
+      "options": [
+        "Bright yellow",
+        "Deep green",
+        "Intense blue",
+        "Deep red"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5508/11891267275_6a58b83737_b.jpg",
+      "imageAttribution": "\"Deep red\" by linspiration01 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What common expression is used to refer to beer to point out its excellent nutritional properties?",
+      "options": [
+        "Food in a mug",
+        "Golden elixir",
+        "Fizzy tea",
+        "Liquid bread"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8522/8557069905_116aeda645_b.jpg",
+      "imageAttribution": "\"David Nicholson's Liquid Bread (front)\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What company is the manufacturer of Mr. Goodbar?",
+      "options": [
+        "Mars",
+        "Nestle",
+        "none of these",
+        "Hershey"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Hershey%2C_Pennsylvania.JPG",
+      "imageAttribution": "Bronayur at English Wikipedia / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What continent did tomatoes originate from?",
+      "options": [
+        "South America",
+        "Asia",
+        "North America",
+        "Europe"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1248/1047113050_4a6ae19def_b.jpg",
+      "imageAttribution": "\"Mapa de América del Sur; mapa da América do Sul; South America map.\" by thejourney1972 (South America addicted) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What country did the Goulash soup originally come from?",
+      "options": [
+        "Hungary",
+        "Germany",
+        "India",
+        "Russia"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Esztergom_by_night_01_-_Simor_J%C3%A1nos_utca.jpg",
+      "imageAttribution": "Pudelek / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What country is the largest producer of strawberries in the world?",
+      "options": [
+        "Spain",
+        "South Korea",
+        "France",
+        "United States"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3509/3928496281_f906248523_b.jpg",
+      "imageAttribution": "\"Financial Responsibility in the United States\" by Bart Claeys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What development revolutionized the extraction of espresso?",
+      "options": [
+        "The pump",
+        "The conical burr coffee grinder",
+        "The aluminum coffee tamp",
+        "Reverse osmosis water filtration"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3505/3233305445_583d9ce0ea_b.jpg",
+      "imageAttribution": "\"concrete pump\" by osde8info is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What did American model and singer Mark Wahlberg advertise for Calvin Klein?",
+      "options": [
+        "The Eternity Moment fragrance",
+        "Coats",
+        "Jeans",
+        "Underwear"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/40/85298731_025adacd49.jpg",
+      "imageAttribution": "\"Mysterious Underwear\" by admiralzing is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What dish is traditionally served for breakfast in Cambodia, Thailand and Vietnam?",
+      "options": [
+        "Fish",
+        "Pork chops",
+        "Fried potatoes",
+        "Soup"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/106/313561882_5830e604fe_b.jpg",
+      "imageAttribution": "\"Keng Bouad Mak Fak Kham (coconut pumpkin soup)\" by stu_spivack is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What do the nests of cave swifts consist of, which makes them edible and ranks them as a delicacy in Chinese cuisine?",
+      "options": [
+        "Tender bamboo shoots",
+        "Bones",
+        "Saliva",
+        "Dried insects"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Gram_stain_saliva.jpg",
+      "imageAttribution": "Microrao / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What do you call an Austrian dessert that is a sweet almond paste dipped in chocolate?",
+      "options": [
+        "Apfelstrudel",
+        "Heiße Schokolade",
+        "Sachertorte",
+        "Marzipan"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1691/24559068746_38c91d8111_b.jpg",
+      "imageAttribution": "\"marzipan mouse\" by Muffet is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does short-waisted mean?",
+      "options": [
+        "It means your waist is shorter than your head.",
+        "It means your shorts need replacing.",
+        "It means your waist is not very high above the ground.",
+        "It means your torso is short."
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What does the chess term zugzwang mean?",
+      "options": [
+        "Moving very quickly",
+        "Running out of time",
+        "Being almost out of time on your clock",
+        "Being unable to move without making your position worse than it already is"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What does the name of the Chinese salad Yusheng mean?",
+      "options": [
+        "Sweet salad",
+        "Slimy shrimp",
+        "Raw fish",
+        "Sour salad"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2845/13578730313_46b35a222e_b.jpg",
+      "imageAttribution": "\"Raw Fish\" by .::RMT::. is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What does the name of the Maitake mushroom mean?",
+      "options": [
+        "Born from the rain",
+        "Mother of earth",
+        "Lover of he dawn",
+        "Dancing mushroom"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/30/63866142_9d118ef839_b.jpg",
+      "imageAttribution": "\"Dancing mushrooms\" by zenera is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What does the name of the Mozzarella cheese mean?",
+      "options": [
+        "To suck",
+        "To kiss",
+        "To milk",
+        "To cut"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4055/4314966402_c2430b380d.jpg",
+      "imageAttribution": "\"embroidered vaginas to discuss Female Genital Cutting\" by craftivist collective is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does the name of the herb Chamomile literally mean in Greek?",
+      "options": [
+        "Small wonder",
+        "Cure for everything",
+        "Earth apple",
+        "Angels face"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Sunroot_top.jpg",
+      "imageAttribution": "Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What does the name of the herb dandelion mean in French?",
+      "options": [
+        "Lions head",
+        "Lions mane",
+        "Lions tooth",
+        "Lions heart"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5/9780591_eb1bad9e57.jpg",
+      "imageAttribution": "\"Løvetann - Taraxacum ruderalia - Dandelion - mniszek lekarski - paardenbloem - Dente di leone/ lion's tooth or Soffione - Pissenlit\" by color line is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does the name of the popular Indonesian dish Mie goreng mean?",
+      "options": [
+        "Crawling snakes",
+        "Hair tuft",
+        "Fried noodles",
+        "Green mixture"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3332/3517178007_2fe2f9590f_b.jpg",
+      "imageAttribution": "\"Tomyum Vegetarian Fried Noodles - Mint Thai AUD9\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What does the name of the popular Mexican soup Pozole mean?",
+      "options": [
+        "Sour",
+        "Orange",
+        "Foamy",
+        "Fatty"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What does the name of the traditional South African meal Boerewors mean in Afrikaans?",
+      "options": [
+        "Farmers sausage",
+        "Bulls horns",
+        "Fish scales",
+        "Sows intestines"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Jrballe_20080511_sausage_booths_at_farmers_market.JPG",
+      "imageAttribution": "Jesper Rautell Balle / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What does the term crop milk refer to?",
+      "options": [
+        "The secretion of white liquid by some plants such as fig trees.",
+        "The secretion that some birds use to feed their young.",
+        "The first milk that the mammary glands produce after labor.",
+        "Milk produced from seeds and nuts such as almond, soy, rice, etc."
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/The_Little_Cormorant_%28Phalacrocorax_niger%29_is_a_member_of_the_cormorant_family_of_seabirds.jpg",
+      "imageAttribution": "\"The Little Cormorant (Phalacrocorax niger) is a member of the cormorant family of seabirds\" by Shiv's fotografia is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What does the term dutching mean when referring to chocolate?",
+      "options": [
+        "Hardening the chocolate",
+        "Pulverizing the chocolate",
+        "Alkalizing the chocolate",
+        "None of these"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What does the traditional Chinese delicacy shark fin soup contain in high quantities which may cause sterility in men?",
+      "options": [
+        "Mercury",
+        "Tin",
+        "Sulfur",
+        "Lead"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5140/5574390581_d43f3c16e5_b.jpg",
+      "imageAttribution": "\"NASA Captures First Color Image of Mercury from Orbit\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does the very unusual dish Balut, popular in Vietnam, consist of?",
+      "options": [
+        "Rat meat",
+        "Pigs brain",
+        "Fish heads",
+        "Fertilized egg"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5197/5853747208_cb2f25a9a1_b.jpg",
+      "imageAttribution": "\"24 hours: one fertilized egg\" by dullhunk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Hobbies",
+  "theme": "Hobbies"
+}

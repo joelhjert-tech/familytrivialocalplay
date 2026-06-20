@@ -1,0 +1,676 @@
+{
+  "id": "otq-movies-022",
+  "title": "Movies — Pack 22",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "What is Princess Fiona transformed into every night as a result of a curse in the 2001 movie Shrek?",
+      "options": [
+        "A frog",
+        "A werewolf",
+        "A monster",
+        "A firefly"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7447/13100352404_066da3fc83_b.jpg",
+      "imageAttribution": "\"Monster Energy\" by JeepersMedia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is Princess Fionas only way to break the curse and turn back to her original form in the 2001 animated comedy Shrek?",
+      "options": [
+        "Help somebody that she really hates",
+        "Drink a magic potion",
+        "Being kissed by her true love",
+        "Perform a belly dance in front of the three blind mice"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the Big Bad Wolf wearing all the time in the 2001 animated comedy movie Shrek?",
+      "options": [
+        "A white bridal gown",
+        "A tuxedo",
+        "A pink nightgown",
+        "A sheep skin"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2669/3824432711_5a627b4fa1_b.jpg",
+      "imageAttribution": "\"Pink nightgowns, pajamas, and caps for Baby Girl Cotton\" by IngaMun is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the donkey, voiced by Eddie Murphy, in the 2001 animated movie Shrek?",
+      "options": [
+        "Edward",
+        "Russel",
+        "Thorn",
+        "Donkey"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/81/218390185_5db6f899fc_b.jpg",
+      "imageAttribution": "\"funny donkey\" by gidibao is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is written on a sign near Sheks home in the 2001 animated comedy movie Shrek?",
+      "options": [
+        "Home, Smelly Home",
+        "Welcome To My Dirty Estate!",
+        "Dont Wipe Your Feet",
+        "Beware the Ogre!"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What music is playing when the Captain stands for the first time in the movie WALL-E?",
+      "options": [
+        "The Ascent of Man",
+        "2001 A Space Odyssey",
+        "Rocky movie theme",
+        "Gonna Fly Now"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3287/3131177464_3a7d82f212.jpg",
+      "imageAttribution": "\"I watched '2001: A Space Odyssey' for the first time last night and was surprised to see just how much of George Lucas' design in Star Wars was just lifted from '2001...\" by dpstyles™ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What part of his own body does Hannibal Lecter cut off in the 2001 thriller movie Hannibal?",
+      "options": [
+        "Ear",
+        "Hand",
+        "Finger",
+        "Toe"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3084/2678008142_f03f838313.jpg",
+      "imageAttribution": "\"Poker Hand Rankings\" by Blaine Rumsey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What pet name were Warner and Elle using for each other in the 2001 American comedy Legally Blonde?",
+      "options": [
+        "Pooh Bear",
+        "Bunny",
+        "Kitty",
+        "Cakes"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3940/15537013015_8c6ba164f3_m.jpg",
+      "imageAttribution": "\"Happy birthday, Pooh-bear!\" by Manchester Library is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What popular movie director initially negotiated the offer to direct the 2001 movie Harry Potter and the Philosophers Stone, but eventually turned it down?",
+      "options": [
+        "George Lucas",
+        "Robert Zemeckis",
+        "Luc Besson",
+        "Steven Spielberg"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Steven_Spielberg_Masterclass_Cin%C3%A9math%C3%A8que_Fran%C3%A7aise_2_cropped.jpg",
+      "imageAttribution": "\"Steven Spielberg Masterclass Cinémathèque Française 2 cropped\" by Romain DUBOIS is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What princess does the Magic Mirror present to Lord Farquaad as a perfect bride choice in the 2001 animated movie Shrek?",
+      "options": [
+        "All of these",
+        "Cinderella",
+        "Snow White",
+        "Princess Fiona"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What rapper starred alongside Whoopi Goldberg in the 2001 dramedy movie Kingdom Come?",
+      "options": [
+        "Busta Rhymes",
+        "LL Cool J",
+        "Will Smith",
+        "All of these"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8174/8000978920_e6a7c29468.jpg",
+      "imageAttribution": "\"LL Cool J and Chris O'Donnell\" by http://dirtywhorelebrity.com/ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What type of character does Beyonce play in the 2001 movie Carmen: A Hip Hopera?",
+      "options": [
+        "Aspiring singer",
+        "Model",
+        "Aspiring actress",
+        "Waitress"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7011/6477800815_8cec1657f6_b.jpg",
+      "imageAttribution": "\"Bella Thorne _0125\" by RedCarpetReport is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which 2001 movie is this audio clip from?",
+      "options": [
+        "First Knight",
+        "A Knights Tale",
+        "Robin Hood: Prince of Thieves",
+        "Black Knight"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/London_Film_Museum_-_A_Knights_Tale_%285754886331%29.jpg",
+      "imageAttribution": "cezzie901 / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Who is Mias best friend in the 2001 Disney movie The Princess Diaries?",
+      "options": [
+        "Lana",
+        "Lilly Moscovitz",
+        "Joe",
+        "Michael Moscovitz"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Heather_Matarazzo_%2855268200558%29_%28cropped%29.jpg",
+      "imageAttribution": "\"Heather Matarazzo (55268200558) (cropped)\" by Miguel Discart & Kiri Karma is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Who is the director of the 2001 science fiction movie Planet of the Apes?",
+      "options": [
+        "James Cameron",
+        "Tim Burton",
+        "Steven Spielberg",
+        "Martin Scorsese"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1096/853457144_9e996a66cc.jpg",
+      "imageAttribution": "\"Poesias e ilustrações de Tim Burton\" by Sabrina Eras is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who plays the role of the narrator in the 2001 movie Carmen: A Hip Hopera?",
+      "options": [
+        "Da Brat",
+        "Joy Bryant",
+        "Queen Latifah",
+        "Wyclef Jean"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Da_Brat_Aug_2018.png",
+      "imageAttribution": "\"Da Brat Aug 2018\" by Sister Circle TV is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "How many Academy Awards did Martin Scorseses 2002 movie Gangs of New York win out of ten nominations?",
+      "options": [
+        "None",
+        "One",
+        "Ten",
+        "Two"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 2002, this actor was nominated by The Academy for the 12th time, thus becoming the male actor with the most Oscar nominations.",
+      "options": [
+        "Tom Hanks",
+        "Sir Laurence Olivier",
+        "Jack Nicholson",
+        "Matt Damon"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Jack_Nicholson_cropped_2010.jpg",
+      "imageAttribution": "Angela George at https://www.flickr.com/photos/sharongraphics/ (cropped by user:LeeGer) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In August 2002 actor Jon Voight claimed this about his daughter Angelina Jolie on Access Hollywood.",
+      "options": [
+        "He said she was having serious mental problems.",
+        "He swore he didnt want to see her children ever.",
+        "He confessed she was everything to him and wishes to have her by his side all the time.",
+        "He said no man will ever be good enough for his little girl."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In this 2002 horror movie viewers who watch a cursed video tape receive a phone call in which a voice condemns them to death.",
+      "options": [
+        "The Ring",
+        "Boogyman",
+        "The Sixth Sense",
+        "The Grudge"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8097/8476801743_393abb9f2d_b.jpg",
+      "imageAttribution": "\"Diamond Ring\" by Jeffrey Beall is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what year was the romantic comedy movie Sweet Home Alabama released in theaters?",
+      "options": [
+        "1999",
+        "2004",
+        "2002",
+        "2000"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The 2002 movie 28 Days Later was filmed entirley in Scotland.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The 2002 movie The Ring is not a remake.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The following can be heard in what 2002 movie: Major Henry West: This is what Ive seen in the four weeks since infection. People killing people. Which is much what I saw in the four weeks before infection, and the four weeks before that, and before that, and as far back as I care to remember. People killing people. Which to my mind, puts us in a state of normality right now.",
+      "options": [
+        "28 Days Later",
+        "Infected",
+        "Dawn of the Dead",
+        "28 Weeks Later"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/28-Days-Later-Logo.svg",
+      "imageAttribution": "DNA Films/British Film Council / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The movie Jeepers Creepers was released in 2002.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "This 2002 film is based on the Capcom video game.",
+      "options": [
+        "Meat Market",
+        "Resident Evil",
+        "House of the Dead",
+        "Area 51"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5139/5570285664_8a92652aa0_b.jpg",
+      "imageAttribution": "\"Resident Evil\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 2002 film was adapted from the third novel of The Vampire Chronicles series.",
+      "options": [
+        "Interview with the Vampire",
+        "Queen of the Damned",
+        "The Vampire Lestat",
+        "Underworld"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/23/41267355_d39989c9a3.jpg",
+      "imageAttribution": "\"Queen of the Damned\" by Mark McLaughlin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This 2002 movie revolves around the lives of 3 women who reach critical turning points in their lives.  The 3 women are played by Parker Posey, Kyra Sedgwick and Fairuza Balk.",
+      "options": [
+        "If These Walls Could Talk",
+        "Personal Velocity",
+        "Singles",
+        "Best In Show"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "This 2002 movie was a remake of the 1998 Japanese film of the same name. Its success opened the door for several other Japanese film remakes.",
+      "options": [
+        "The Grudge",
+        "The Ring",
+        "Shutter",
+        "Dark Water"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8097/8476801743_393abb9f2d_b.jpg",
+      "imageAttribution": "\"Diamond Ring\" by Jeffrey Beall is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This actress and singer was initially offered to direct and play the role of Ingrid in the 2002 movie White Oleander, but she turned it down.",
+      "options": [
+        "Barbra Streisand",
+        "Vanessa Williams",
+        "Cher",
+        "Whitney Houston"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/74/210266217_594d727360.jpg",
+      "imageAttribution": "\"Barbra Streisand\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This duo had a critical success in 2002’s Unfaithful. In 2008 they sparkle in “Nights in Rodanthe.",
+      "options": [
+        "Diane Lane and Richard Gere",
+        "Julia Roberts and Richard Gere",
+        "Angelina Jolie and Brad Pitt",
+        "Angelina Jolie and Clive Owens"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "This movie made in 2002 and directed by Denzel Washington tugged at our heartstrings while we watched a young man deal with his abusive past.",
+      "options": [
+        "The Great Debaters",
+        "Pride",
+        "Antwone Fisher",
+        "Training Day"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/AntwoneFisherMay2010.jpg",
+      "imageAttribution": "\"File:AntwoneFisherMay2010.jpg\" by Justin Hoch photographing for Hudson Union Society is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This star won a 2002 Day Time Emmy for “Beyond Tara: The Extraordinary Life of Hattie McDaniels. She won a 1985 Grammy for a comedy album. Her 2002 Tony was for Thoroughly Modern Milly.  Probably most famous, though, is her role as a “medium“ in a 1990 Patrick Swayze movie that won her an Oscar. Who is she?",
+      "options": [
+        "Roseanna Arquette",
+        "Susan Arquette",
+        "Demi  Moore",
+        "Whoopie Goldberg"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Whoopi_Goldberg_at_a_NYC_No_on_Proposition_8_Rally.jpg",
+      "imageAttribution": "\"Whoopi Goldberg at a NYC No on Proposition 8 Rally\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "What 2002 horror movie contains the quote, You start to play it and its like somebodys nightmare. And then this woman comes on, smiling at you, right? Seeing you...?",
+      "options": [
+        "The Ring",
+        "Saw",
+        "Wrong Turn",
+        "Darkness Falls"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8097/8476801743_393abb9f2d_b.jpg",
+      "imageAttribution": "\"Diamond Ring\" by Jeffrey Beall is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What 2002 horror movie is this quote from: Man has only been around for a few blinks of an eye. So if the infection wipes us all out, that is a return to normality.?",
+      "options": [
+        "28 Days Later",
+        "Zombie Holocaust",
+        "Dawn of the Dead",
+        "FeardotCom"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/28-Days-Later-Logo.svg",
+      "imageAttribution": "DNA Films/British Film Council / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What 2002 movie was Kim Wayans in?",
+      "options": [
+        "Snow Dogs",
+        "Juwanna Man",
+        "Spiderman",
+        "Titanic"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What Academy Award did the 2002 movie The Lord of the Rings: The Two Towers win?",
+      "options": [
+        "Best Picture",
+        "Best Director",
+        "Best Editing",
+        "Best Visual Effects"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7296/11453973836_6304a07231.jpg",
+      "imageAttribution": "\"Best Visual Effects: Rolling Pen\" by FontShop is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What year did the movie My Big Fat Greek Wedding come out?",
+      "options": [
+        "2003",
+        "2001",
+        "2000",
+        "2002"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which 2002 movie is this audio clip from?",
+      "options": [
+        "My Big Fat Greek Wedding",
+        "Eat Drink Man Woman",
+        "The Wedding Banquet",
+        "Betsys Wedding"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Il_mio_grosso_grasso_matrimonio_greco_2.png",
+      "imageAttribution": "Ted Baker 2 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which 2002 movie was based on the life of real life musician Wladyslaw Szpilman (played by Adrian Brody)?",
+      "options": [
+        "The Italian Job",
+        "In America",
+        "The Pianist",
+        "Gosford Park"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7354/9300956173_10651dd6e7_b.jpg",
+      "imageAttribution": "\"York City Centre - June 2013 - Candid Pianist - Serial Standard Killer\" by Gareth1953 All Right Now is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who directed the 2002 science fiction film Signs?",
+      "options": [
+        "Tim Burton",
+        "The Wachowski Brothers",
+        "Stephen Spielberg",
+        "M. Night Shyamalan"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/M._Night_Shyamalan_%2828769148857%29_%28cropped_2%29.jpg",
+      "imageAttribution": "Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Who is the director of the 2002 science fiction movie Minority Report that starred Tom Cruise and Colin Farrell?",
+      "options": [
+        "Martin Scorsese",
+        "Steven Spielberg",
+        "Robert Zemeckis",
+        "Oliver Stone"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Steven_Spielberg_Masterclass_Cin%C3%A9math%C3%A8que_Fran%C3%A7aise_2_cropped.jpg",
+      "imageAttribution": "\"Steven Spielberg Masterclass Cinémathèque Française 2 cropped\" by Romain DUBOIS is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Who portrays the villain, Alexander Conklin in the 2002 movie The Bourne Identity?",
+      "options": [
+        "Brian Cox",
+        "Gabriel Mann",
+        "Clive Owen",
+        "Chris Cooper"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Chris_Cooper_at_the_2009_Tribeca_Film_Festival.jpg",
+      "imageAttribution": "\"Chris Cooper at the 2009 Tribeca Film Festival\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Britney Spears won the 2003 Worst Actress Award for this movie.",
+      "options": [
+        "Fahrenheit  9/11",
+        "Hooves of Fire",
+        "Crossroads",
+        "Legends of  a Lost heart"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2609/3900235390_509208a9d1_b.jpg",
+      "imageAttribution": "\"Crossroads\" by matsuyuki is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Did the movie Pirates of the Caribbean: The Curse of the Black Pearl come out in 2003?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "How does Nemo disappear in the 2003 animated movie Finding Nemo?",
+      "options": [
+        "A scuba diver catches him.",
+        "A whale swallows him.",
+        "A seagull takes him away.",
+        "A shark kidnaps him."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/U.S._Navy_Medicine_Vol._70%2C_No._3_March_1979_%28IA_NavyMedicine197903%29.pdf",
+      "imageAttribution": "U.S. Navy. Bureau of Medicine and Surgery / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How does Paulinas grandson describe Paulinas house to Darrin in the 2003 comedy The Fighting Temptations?",
+      "options": [
+        "As the-paradise-on-earth house",
+        "As a nice place which can use some grandma cleaning",
+        "As the house of the Devil herself",
+        "As a no-point-of-living-at-all house"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8549/8699912719_02de0b85f3_b.jpg",
+      "imageAttribution": "\"Castle built in 1924 and no one ever lived in it. - NY\" by Forsaken Fotos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How many Academy Awards did the 2003 movie The Lord of the Rings: The Return of the King win out of eleven nominations?",
+      "options": [
+        "Nine",
+        "None",
+        "Five",
+        "Eleven"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3028/2298693122_df84006fca_b.jpg",
+      "imageAttribution": "\"eleven\" by Wolfgang Staudt is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "If it wasnt for the star getting her revenge at the end of this 2003 movie it would have been completely depressing.",
+      "options": [
+        "Kill Bill Vol 2",
+        "Jumanji",
+        "Charlies Angels",
+        "Kill Bill Vol 1"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/179/371967202_ff8d670be7.jpg",
+      "imageAttribution": "\"Kill Bill vol. 1\" by Cirofono is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 2003, Dax Shepard was nominated for which of these awards?",
+      "options": [
+        "American Comedy Award",
+        "Emmy",
+        "Oscar",
+        "Teen Choice Award"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/TEEN_CHOICE_AWARDS_LOGO.png",
+      "imageAttribution": "\"TEEN CHOICE AWARDS LOGO\" by MrJEKIN85 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

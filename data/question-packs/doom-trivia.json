@@ -1,0 +1,308 @@
+{
+  "id": "doom-trivia",
+  "title": "Doom",
+  "description": "20 questions about demons, marines, and hellish corridors. Images: CC-licensed photos via Wikimedia Commons/Openverse where available.",
+  "category": "Science, Tech & Gaming",
+  "subcategory": "Gaming",
+  "theme": "Doom",
+  "questions": [
+    {
+      "question": "Which weapon is famously associated with close-range demon destruction in the Doom series?",
+      "options": [
+        "Super Shotgun",
+        "Plasma Rifle",
+        "Chaingun",
+        "BFG 9000"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Doom",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Benelli_M3_Super_90.jpg",
+      "imageAttribution": "\"Benelli M3 Super 90\" by Unknown authorUnknown author is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+    },
+    {
+      "question": "What is the name of the hellish dimension that serves as the primary setting for much of the original Doom?",
+      "options": [
+        "The Underworld",
+        "Hell",
+        "The Void",
+        "Phobos Anomaly"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Doom",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/5222/5658851818_de8fb741be_b.jpg",
+      "imageAttribution": "\"Cliffs at Hell's Mouth\" by Tim Green aka atoach is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the iconic, demonic flying skull-like enemy with a fiery attack commonly encountered in early Doom levels?",
+      "options": [
+        "Pinky Demon",
+        "Imp",
+        "Cacodemon",
+        "Lost Soul"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Doom",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5712/30155503663_44568e08c8_b.jpg",
+      "imageAttribution": "\"Lost Souls [Explored November 06th 2016]\" by serbosca is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "In the 2016 Doom reboot, what gameplay mechanic rewards players with health for performing brutal melee finishers on weakened enemies?",
+      "options": [
+        "Rage Mode",
+        "Glory Kill",
+        "Execution Combo",
+        "Berserk Mode"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Doom",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Thou_shalt_not_kill%3B_a_peace_play_%28IA_thoushaltnotkill00camp%29.pdf",
+      "imageAttribution": "Campbell, Maurice / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which Doom II enemy is a massive cybernetic demon that serves as one of the game's most infamous mini-bosses, wielding a rocket launcher arm?",
+      "options": [
+        "Cyberdemon",
+        "Mancubus",
+        "Spider Mastermind",
+        "Arch-vile"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Doom",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Doom_%E2%80%93_Game%E2%80%99s_logo.svg",
+      "imageAttribution": "id Software; Bethesda Softworks, LLC / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the informal nickname commonly used for the unnamed protagonist of the classic Doom games?",
+      "options": [
+        "Commander Keen",
+        "Spartan",
+        "The Marauder",
+        "Doomguy"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Doom",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Montreal_Comiccon_2016_-_Doomguy_2016_version_%2828177119162%29.jpg",
+      "imageAttribution": "Pikawil from Laval, Canada / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Which pickup item restores a player's health beyond 100%, up to a maximum of 200%?",
+      "options": [
+        "Megasphere",
+        "Berserk Pack",
+        "Soul Sphere",
+        "Medikit"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Doom",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Natural_science-_a_monthly_review_of_scientific_progress_%28IA_naturalsciencemo31893lond%29.pdf",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the original Doom, which colored armor provides the strongest protection at 200%?",
+      "options": [
+        "Red Armor",
+        "Green Armor",
+        "Gold Armor",
+        "Blue Armor"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Doom",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Military_Symbol_Armor_White_Border_Pure_Blue_Field.png",
+      "imageAttribution": "Hungrydog55 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the common nickname for the tough, charging pink demon enemy found throughout the Doom series?",
+      "options": [
+        "Pinky",
+        "Hell Knight",
+        "Imp",
+        "Revenant"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Doom",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/4083/4956038396_e1c958e657_b.jpg",
+      "imageAttribution": "\"Patrick Star vs. Pinky (246/365)\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which Doom weapon fires continuous bolts of plasma energy and is typically found later in a level?",
+      "options": [
+        "Plasma Rifle",
+        "Rocket Launcher",
+        "Shotgun",
+        "Chaingun"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Doom",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1434/907567381_e4889e0d0d.jpg",
+      "imageAttribution": "\"Jasman Plasma Rifle\" by gamerscoreblog is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is the name of the most powerful weapon in the original Doom, capable of massive area-of-effect damage?",
+      "options": [
+        "Rocket Launcher",
+        "Unmaker",
+        "Plasma Rifle",
+        "BFG 9000"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Doom",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/748/23844075576_d7fdc2d16f_b.jpg",
+      "imageAttribution": "\"Steampunk BFG 9000\" by dvanzuijlekom is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "In Doom (2016) and Doom Eternal, what does using the Chainsaw on an enemy primarily provide?",
+      "options": [
+        "Ammo for other weapons",
+        "A speed boost",
+        "Extra health",
+        "Temporary invincibility"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Doom",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5223/5657098363_74b0b56e21_b.jpg",
+      "imageAttribution": "\"Atlas Drop 11, Soroti, Uganda, April 2011\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "In Doom Eternal, what is the name of the celestial faction that the Doom Slayer ultimately confronts?",
+      "options": [
+        "The Covenant",
+        "The Combine",
+        "The Strogg",
+        "The Maykrs"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Doom",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    },
+    {
+      "question": "Which Doom Eternal weapon mod sets enemies on fire, causing them to drop armor pickups?",
+      "options": [
+        "Frag Grenade",
+        "Ice Bomb",
+        "Siphon Grenade",
+        "Flame Belch"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Doom",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/3353/3304880000_0f949fc39b_b.jpg",
+      "imageAttribution": "\"Ungoliant\" by Max F. Williams is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the title of the original Doom's first episode?",
+      "options": [
+        "The Shores of Hell",
+        "Inferno",
+        "Knee-Deep in the Dead",
+        "Thy Flesh Consumed"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Doom",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/2703/4540816644_6f111d4153_b.jpg",
+      "imageAttribution": "\"Warthog - Giraffe Centre\" by Jorge Lascar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which studio developed the original Doom, released in 1993?",
+      "options": [
+        "id Software",
+        "Apogee Software",
+        "3D Realms",
+        "Raven Software"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Doom",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/228/487195918_3823b6a3ca.jpg",
+      "imageAttribution": "\"ID Software FTP server runs on MacOSX?\" by schoschie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of the fictional corporation whose Martian facility serves as the setting of the original Doom?",
+      "options": [
+        "Black Mesa",
+        "Union Aerospace Corporation",
+        "OmniCorp",
+        "Aperture Science"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Doom",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3454/5766212262_9f381e4a84_b.jpg",
+      "imageAttribution": "\"[267/365] UAC Marine\" by pasukaru76 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/."
+    },
+    {
+      "question": "Which large, floating, brain-exposed enemy serves as a boss known for its rapid-fire chaingun arms?",
+      "options": [
+        "Arachnotron",
+        "Spider Mastermind",
+        "Revenant",
+        "Mancubus"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Doom",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Spider_Mastermind_model.jpg",
+      "imageAttribution": "\"Spider Mastermind model\" by User Fredrik on en.wikipedia is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+    },
+    {
+      "question": "What term describes hidden areas within Doom levels that often contain useful items or power-ups?",
+      "options": [
+        "Bonus rooms",
+        "Vaults",
+        "Caches",
+        "Secrets"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Doom",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/28/49684002_3890beba97.jpg",
+      "imageAttribution": "\"Harry Potter and the Chamber of Secrets\" by Colin ZHU is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "In Doom Eternal, what is the name of the Doom Slayer's mobile base of operations?",
+      "options": [
+        "Sentinel Prime",
+        "The Fortress of Doom",
+        "The Watchtower",
+        "The ARC Complex"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Doom",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/2363/2044572575_9f1fc1eefe_b.jpg",
+      "imageAttribution": "\"Fortress of doom\" by nuklr.dave is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,686 @@
+{
+  "id": "otq-movies-015",
+  "title": "Movies — Pack 15",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "What is the occupation of Tom Cruises character Cole Trickle in the 1990 movie Days of Thunder?",
+      "options": [
+        "American football player",
+        "Auto racer",
+        "Sports journalist",
+        "Automobile mechanic"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/1964-05-31_G%C3%BCnter_Klass_-_Porsche.jpg",
+      "imageAttribution": "Lothar Spurzem / Wikimedia Commons (CC BY-SA 2.0 de)"
+    },
+    {
+      "question": "What title did director Martin Scorsese originally intend to give to his 1990 movie Goodfellas?",
+      "options": [
+        "Naughty Boy",
+        "Bad or Dead",
+        "Baddest",
+        "Wise Guy"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5124/5262762500_f0ab9d611d_b.jpg",
+      "imageAttribution": "\"12.13.2010 <wise guys> 332/365\" by Phil Roeder is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What year did the classic movie Home Alone first hit the theatres in the United States?",
+      "options": [
+        "1990",
+        "1991",
+        "1992",
+        "1993"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What year did the movie Ghost premiere?",
+      "options": [
+        "1991",
+        "1989",
+        "1992",
+        "1990"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "When did the first episode of the unforgettable Mr. Bean premiere on ITV channel (changed to Channel 3 soon after)?",
+      "options": [
+        "January 1, 1990",
+        "May 1, 1990",
+        "September 1, 1992",
+        "February 13, 1989"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Klin_magazine_no._1%2C_front_page_%28January_1_1990%29.jpg",
+      "imageAttribution": "\"Klin magazine no. 1, front page (January 1 1990)\" by Milorad Pavlović and others is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en. (CC0)"
+    },
+    {
+      "question": "Which 1990 film does this strange sounding quote come from? If things have gone wrong, Im talking to myself, and youve got a wet towel wrapped around your head.",
+      "options": [
+        "The Fifth Element",
+        "The Hitch-Hikers Guide to the Galaxy",
+        "Judge Dredd",
+        "Total Recall"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Owner_Total_Recall_Racing_Club.svg",
+      "imageAttribution": "\"Owner Total Recall Racing Club\" by JockeyColours is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "At the 63rd Academy Awards ceremony in 1991, this 1990 movie received the Academy Award for Best Picture.",
+      "options": [
+        "Dances with Wolves",
+        "The Godfather Part III",
+        "Ghost",
+        "Awakenings"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4110/5034514669_465bc6433d_b.jpg",
+      "imageAttribution": "\"Dances with Wolves\" by Phil Roeder is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Dr. Hannibal Lecter aids Clarice Starling in finding serial killer Buffalo Bill in which 1991 movie?",
+      "options": [
+        "The Fugitive",
+        "Basic Instinct",
+        "The Silence of the Lambs",
+        "The Usual Suspects"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1092/1120961779_035df9092b.jpg",
+      "imageAttribution": "\"Anthony Hopkins in Silence of the Lambs\" by scriptingnews is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Its better to be dead and cool than alive and uncool. is a quote from what 1991 action film?",
+      "options": [
+        "Desperado",
+        "Harley Davidson and the Marlboro Man",
+        "Easy Rider",
+        "Broken Arrow"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Hospital_for_consumption_and_diseases_of_the_chest._Near_the_Royal_Hospital._Chelsea_%28IA_b28037558%29.pdf",
+      "imageAttribution": "Royal College of Physicians of London. n 80046799 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Name the 1991 movie with this tagline:  In every neighborhood there is a house that adults whisper about and children cross the street to avoid.",
+      "options": [
+        "Nightmare on Elmstreet",
+        "The People Under the Stairs",
+        "The Haunted House of Horror",
+        "The Last House on the Left"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/People_Under_The_Stairs.jpg",
+      "imageAttribution": "\"People Under The Stairs\" by Piecelock70 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "The director and the lead actor of this 2nd top grossing movie of 1991 share the same first name, Kevin.",
+      "options": [
+        "Robin Hood: Prince of Thieves",
+        "The Untouchables",
+        "The Bodyguard",
+        "For Love of the Game"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The movie Dont Tell Mom the Babysitters Dead was released on June 7, 1991.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "This 1991 horror movie contains the quote, Mommy and Daddy looked a long time to find the perfect boy child, but each one they found turned out bad. Some saw things they werent supposed to, others heard too much, others talked back. Daddy cut out the bad parts, and put the boys in the cellar, one by one.",
+      "options": [
+        "The Serpant and the Rainbow",
+        "In the Mouth of Madness",
+        "The People Under the Stairs",
+        "Candyman"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/People_Under_The_Stairs.jpg",
+      "imageAttribution": "\"People Under The Stairs\" by Piecelock70 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This 300 lb character actor is part of the Burt Reynolds inner circle of actors and had a brief role on Reynolds Evening Shade program from 1991-1993. In Malone, he plays a bully that gets his butt kicked on a bridge by Malone, played by Burt Reynolds.",
+      "options": [
+        "Charles Durning",
+        "Michael Jeter",
+        "Dennis Burkley",
+        "Tracy Walter"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "This actor, famous for starring in the Matrix series, plays Tres father in the 1991 film Boyz N the Hood.",
+      "options": [
+        "Yaphet Kotto",
+        "Laurence Fishburne",
+        "Denzel Washington",
+        "Danny Glover"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Laurence_Fishburne_at_53rd_Saturn_Awards_2026.jpg",
+      "imageAttribution": "\"Laurence Fishburne at 53rd Saturn Awards 2026\" by Kevin Paul is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "What 1991 biopic about a popular rock band was directed by Oliver Stone?",
+      "options": [
+        "The Rolling Stones",
+        "The Doors",
+        "Deep Purple",
+        "The Beatles"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Parked_bicycle_with_graffitied_building_facade_and_doors_in_Amsterdam.jpg",
+      "imageAttribution": "Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What 1991 movie has this tag?  Each of us is matched somewhere in the world, by our exact double - someone who shares our thoughts and dreams",
+      "options": [
+        "Delicatessen",
+        "The City of Lost Children",
+        "Three Lives and Only One Death",
+        "The Double Life of Véronique"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What 1991 movie was the winner of the Academy Award for Best Picture at the 64th Academy Awards in 1992?",
+      "options": [
+        "The Prince of Tides",
+        "The Silence of the Lambs",
+        "Beauty and the Beast",
+        "JFK"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1092/1120961779_035df9092b.jpg",
+      "imageAttribution": "\"Anthony Hopkins in Silence of the Lambs\" by scriptingnews is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What 1991 movie won the Golden Raspberry Award for Worst Picture?",
+      "options": [
+        "Nothing But Trouble",
+        "Hudson Hawk",
+        "Cool as Ice",
+        "Return to the Blue Lagoon"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5235/13960278457_13ea23957d.jpg",
+      "imageAttribution": "\"My mom rescued a hawk with a broken wing today. I shall call him Hudson Hawk. @maggietranquila @jdotjdot11 @rebeccarawlinson\" by jonrawlinson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What actor portrayed the cannibalistic Dr. Hannibal Lecter in the 1991 horror movie The Silence of the Lambs?",
+      "options": [
+        "Dustin Hoffman",
+        "Jack Nicholson",
+        "Gene Hackman",
+        "Anthony Hopkins"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Anthony_Hopkins_Red_Sea_Festival_2025_Portrait.jpg",
+      "imageAttribution": "\"Anthony Hopkins Red Sea Festival 2025 Portrait\" by Omar David Sandoval Sida is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What celebrated supermodel did Richard Gere marry in 1991?",
+      "options": [
+        "Elle Macpherson",
+        "Christy Turlington",
+        "Christie Brinkley",
+        "Cindy Crawford"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Cindy_Crawford_in_London.jpg",
+      "imageAttribution": "Ibsan73 / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What director worked on the 1991 movie Thelma  Louise?",
+      "options": [
+        "Ridley Scott",
+        "Quentin Tarantino",
+        "Martin Scorsese",
+        "Oliver Stone"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ridley_Scott_by_Gage_Skidmore.jpg",
+      "imageAttribution": "Gage Skidmore / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What does killer Jame Gumb do with the skins taken from his victims in the 1991 movie The Silence of the Lambs?",
+      "options": [
+        "He intends to make a suit out of them.",
+        "He keeps them as trophies on his walls.",
+        "He makes furniture from them.",
+        "He eats them."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of Whoopi Goldbergs character in the 1991 movie Soapdish?",
+      "options": [
+        "Celeste Talbert",
+        "Lori Craven",
+        "Rose Schwartz",
+        "Montana Moorehead"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/609/21990541132_32020222b2_b.jpg",
+      "imageAttribution": "\"Emma Rose Schwartz\" by Maine State Ballet is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What must the Beast do in order to become human again in the 1991 animated movie Beauty and the Beast?",
+      "options": [
+        "Sacrifice his life for a loved one",
+        "Kill the woman he loves",
+        "All of these",
+        "Find a woman who will love him back"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1344/5125072378_34372f825c_b.jpg",
+      "imageAttribution": "\"The Children Together\" by Kah Wai Sin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What title was considered for the 1991 movie Point Break, co-produced by James Cameron?",
+      "options": [
+        "High Tide",
+        "Riders on the Storm",
+        "Higher Gliders",
+        "Curbing the Ocean"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/83/265745811_37f6fcaaaa_b.jpg",
+      "imageAttribution": "\"Dawn Brancheau - Riders on the Storm\" by eschipul is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What year did Eve of Destruction hit the screen?",
+      "options": [
+        "1998",
+        "1991",
+        "1984",
+        "1987"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What year did the film What About Bob? come out?",
+      "options": [
+        "1987",
+        "1989",
+        "1991",
+        "1993"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What year was the film Cape Fear released?",
+      "options": [
+        "1987",
+        "1991",
+        "1993",
+        "1989"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these actors did not star in Martin Scorseses 1991 thriller Cape Fear?",
+      "options": [
+        "Juliette Lewis",
+        "Nick Nolte",
+        "Jessica Lange",
+        "Daniel Day-Lewis"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Daniel_Day-Lewis%2C_Jaguar%2C_Mille_Miglia_2013_cropped.jpg",
+      "imageAttribution": "\"Daniel Day-Lewis, Jaguar, Mille Miglia 2013 cropped\" by Jaguar MENA is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who won the Razzie Award for Worst actor for 1991?",
+      "options": [
+        "Vanilla Ice Cool as Ice",
+        "Sylvester Stallone for Oscar",
+        "Kevin Costner for Robin Hood: Prince of Thieves",
+        "Bruce Willis for Hudson Hawk"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8444/7979545005_3bb0ece380.jpg",
+      "imageAttribution": "\"Robin Hood's Tree at Hadrian's Wall\" by Jimmy McIntyre - Editor HDR One Magazine is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "300 lbs of blood were used in the last scene of this 1992 Peter Jackson film.",
+      "options": [
+        "The Necro Files",
+        "Killing Birds",
+        "Bad Taste",
+        "Dead Alive"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2892/11193705586_b6ebcfd906_b.jpg",
+      "imageAttribution": "\"The dead alive!\" by Thomas Fisher Rare Book Library, UofT is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "I have crossed oceans of time to find you. (1992)",
+      "options": [
+        "Moulin Rouge",
+        "Notting Hill",
+        "A Knights Tale",
+        "Dracula"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Bela_Lugosi_as_Dracula%2C_anonymous_photograph_from_1931%2C_Universal_Studios.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "If he loved you with all the power of his soul for a whole lifetime, he couldnt love you as much as I do in a single day. (1992)",
+      "options": [
+        "Romeo and Juliet",
+        "Wuthering Heights",
+        "Shakespeare in Love",
+        "Sideways"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3452/3223739943_8590962a24_b.jpg",
+      "imageAttribution": "\"Wuthering Heights\" by F. C. Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In this 1992 movie, directed by Charles Robert Carner, two girls take their pretty friend to a creek, where they torture and finally kill her.",
+      "options": [
+        "A Friendship To Die For",
+        "A Kidnapping In The Family",
+        "Friends Till The End",
+        "A Killer Among Friends"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7150/6588788267_d12352aac0_b.jpg",
+      "imageAttribution": "\"The Scarf of a Man Shot in Tahrir Square Three Hours Earlier - Morning 20 December 2011\" by alisdare1 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In this 1992 thriller, Bridget Fonda plays a woman who seeks a roommate through an ad.",
+      "options": [
+        "Crazy Is Never Enough",
+        "Roomies",
+        "Single White Female",
+        "The Ad"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/49433835271_c4a5c0c2ba_m.jpg",
+      "imageAttribution": "\"Lisa Brokop and Chely Wright - Single White Females\" by sing-smile-sing is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Robert Downey, Jr. became the first actor to be nominated for an Academy Award for the portrayal of a previous Oscar nominee. What actor did he portray in a 1992 movie?",
+      "options": [
+        "Charlie Chaplin",
+        "Dean Martin",
+        "Fred Astaire",
+        "Spencer Tracy"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2128/1535376771_c2fdb233ec_b.jpg",
+      "imageAttribution": "\"Charlie Chaplin\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Raspberry Award for Worst Picture for 1992 was given to this movie.",
+      "options": [
+        "Shining Through",
+        "Final Analysis",
+        "Christopher Columbus: The Discovery",
+        "The Bodyguard"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Artist%E2%80%99s_impression_of_a_gamma-ray_burst_shining_through_two_young_galaxies_in_the_early_Universe.jpg",
+      "imageAttribution": "ESO/L. Calçada / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "These are the last lines spoken in this 1992 movie by Robert Rodriguez which was set up as a prequel to Desperado.  All I wanted was to be a ***, like my ancestors. But the city I thought would bring me luck brought only a curse.  I lost my guitar, my hand, and her.  With this injury, I may never play the guitar again.  Without her, I have no love.  But with the dog and the weapons, Im prepared for the future.",
+      "options": [
+        "Bedhead",
+        "The Faculty",
+        "El Mariachi",
+        "From Dusk till Dawn"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3066/2952132731_ef40a27fe6_b.jpg",
+      "imageAttribution": "\"El mariachi\" by Armando Maynez is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 1992 movie received the Oscar for Best Picture at the 65th Academy Awards in 1993?",
+      "options": [
+        "Unforgiven",
+        "A Few Good Men",
+        "Scent of a Woman",
+        "The Crying Game"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Burt_Lancaster_-_Audrey_Hepburn_-_1960.JPG",
+      "imageAttribution": "MGM / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This 1992 movie, directed by Michael Ray Rhodes, tells the story of a woman suffering from a manic depressive disorder. As she is unable to take care of her children, they are sent to live with foster parents.",
+      "options": [
+        "In the Best Interest of the Child",
+        "Kates Secret",
+        "In the Best Interest of the Children",
+        "Keys to Her Past"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Combining_School_Divisions_-_In_the_Best_Interest_of_Students.pdf",
+      "imageAttribution": "Ugo Nnah / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This 1992 movie, starring Geena Davis and Madonna, centers on a group of women trying to start a female baseball team.",
+      "options": [
+        "A League of Their Own",
+        "BABE Ruths",
+        "The Sandlot",
+        "Angels in the Outfield"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/47096216464_fa31cdac8c_b.jpg",
+      "imageAttribution": "\"A League of Her Own\" by Tom Hilton is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This actor played Jody, a kidnapped British soldier held by an IRA foot soldier with a transvestite lover in the 1992 film The Crying Game.",
+      "options": [
+        "Stephan Rea",
+        "Forest Whitaker",
+        "Adrian Dunbar",
+        "Peter MacNicol"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Forest_Whitaker_2014.jpg",
+      "imageAttribution": "\"Forest Whitaker 2014\" by Siebbi is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "This actor played William Munny the 1992 movie Unforgiven.  William was an old  bounty hunter, who had turned into a widowed pig farmer with two kids.",
+      "options": [
+        "Rob Campbell",
+        "Clint Eastwood",
+        "Gene Hackman",
+        "Morgan Freeman"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/214/475003437_2f9151659a_b.jpg",
+      "imageAttribution": "\"Clint Eastwood\" by Siebbi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This actor was voted Worst Actor for 1992 at the Golden Raspberry Awards.",
+      "options": [
+        "Sylvester Stallone in Stop! Or My Mom Will Shoot!",
+        "Michael Douglas in Basic Instinct",
+        "Kevin Costner in The Bodyguard",
+        "Jack Nicholson in Hoffa"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Tom Cruise starred opposite this Hollywood actress in the 1992 movie Far and Away.",
+      "options": [
+        "Daryl Hannah",
+        "Meg Ryan",
+        "Kim Basinger",
+        "Nicole Kidman"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7210/6902628805_423d79c121_b.jpg",
+      "imageAttribution": "\"Nicole Kidman\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What 1992 black-and-white movie, written and directed by Woody Allen, stars Madonna as a tightrope artist?",
+      "options": [
+        "Play It Again, Sam",
+        "Another Woman",
+        "Shadows and Fog",
+        "Manhattan"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2711/4281503940_39e9b66c7a_b.jpg",
+      "imageAttribution": "\"Shadows and Fog\" by It's No Game is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1992 comedy film is the following quote from: A gun rack... a gun rack. I dont even own *a* gun, let alone many guns that would necessitate an entire rack. What am I gonna do... with a gun rack??",
+      "options": [
+        "Night at the Rocksbury",
+        "Waynes World",
+        "Tommy Boy",
+        "Superstar"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/33/35748896_a93e1eec8d_b.jpg",
+      "imageAttribution": "\"Garth's AMC Pacer from Wayne's World\" by alistairmcmillan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What 1992 movie contains the quote, You are not content with the stories, so I was obliged to come.?",
+      "options": [
+        "Candyman",
+        "The Nightmare on Elm Street",
+        "Leprechaun",
+        "Buried Alive"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3013/3113653423_4754e5b294_b.jpg",
+      "imageAttribution": "\"The BBC HD Candyman\" by William Hook is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What African American actor starred as Sidney Deane in the 1992 movie White Men Cant Jump?",
+      "options": [
+        "Wesley Snipes",
+        "Eriq La Salle",
+        "Will Smith",
+        "Denzel Washington"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Wesley_Snipes_%2841969097750%29_%28cropped%29.jpg",
+      "imageAttribution": "\"Wesley Snipes (41969097750) (cropped)\" by Gage Skidmore from Peoria, AZ, United States of America is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

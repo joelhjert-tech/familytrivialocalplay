@@ -1,0 +1,704 @@
+{
+  "id": "otq-general-059",
+  "title": "General Knowledge — Pack 59",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "Which of these calendars does not follow the Earths revolution around the Sun and is not a solar calendar?",
+      "options": [
+        "Coptic calendar",
+        "Islamic calendar",
+        "Julian calendar",
+        "Gregorian calendar"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Islamic_Calendar_LACMA_M.89.21.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these came first?",
+      "options": [
+        "Busch Gardens",
+        "Freedomland",
+        "Disneyland",
+        "Knotts Berry Farm"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1003/4724267409_b39ec90f01_b.jpg",
+      "imageAttribution": "\"Aerial view of Knott's Berry Farm, looking south, 1977\" by Orange County Archives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these cartoon characters is Bugs Bunnys rival?",
+      "options": [
+        "Martian Marvin",
+        "All of these",
+        "Yosemite Sam",
+        "Elmer Fudd"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these cats could appear and disappear at will?",
+      "options": [
+        "Pussy Galore",
+        "Puss in Boots",
+        "Felix",
+        "The Cheshire Cat"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3642/3417279702_6ca7d86255.jpg",
+      "imageAttribution": "\"Cheshire Cat (Alice in Wonderland)\" by Ken's Oven is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these celebrities was named after the Biblical character who was Namomis daughter-in-law?",
+      "options": [
+        "Moonunit Zappa",
+        "Uma Thurman",
+        "Oprah Winfrey",
+        "Penelope Cruz"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2735/4226311468_372c33cfb4_b.jpg",
+      "imageAttribution": "\"Oprah Winfrey\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these characters created by French writer Alexandre Dumas is not correctly matched with the novel?",
+      "options": [
+        "Gérard de Villefort - Twenty Years After",
+        "Milady de Winter - The Three Musketeers",
+        "DArtagnan - Twenty Years After",
+        "La Mole - Queen Margot"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/My_memoirs_%28IA_cu31924088381078%29.pdf",
+      "imageAttribution": "Dumas, Alexandre, 1802-1870\nWaller, Emily Mary, tr\nLang, Andrew, 1844-1912 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these characters portrayed by actor Alec Baldwin was not a real life person?",
+      "options": [
+        "Jimmy Swaggart (Great Balls of Fire!)",
+        "James Doolittle (Pearl Harbor)",
+        "Juan Trippe (The Aviator)",
+        "Jack Ryan (The Hunt for Red October)"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these chemical compounds is added to table salt as an anti-caking agent?",
+      "options": [
+        "Calcium carbonate",
+        "All of these",
+        "Magnesium carbonate",
+        "Tricalcium phosphate"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these cities is not a capital of a country in the European Union?",
+      "options": [
+        "Warsaw",
+        "Copenhagen",
+        "Lisbon",
+        "Zurich"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/879/39510028660_e9b7efc641_b.jpg",
+      "imageAttribution": "\"Zurich, Switzerland\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these colors has the following connotations: warning, fall, warmth, hope, summer, electricity?",
+      "options": [
+        "Red",
+        "Blue",
+        "Yellow",
+        "White"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/63/178199167_ba4c4be6a8_b.jpg",
+      "imageAttribution": "\"Hills, grain elevator, and little yellow plane (really)\" by walla2chick is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these comedy teams consists of a husband and wife, whose son is an Emmy Award-winning actor?",
+      "options": [
+        "Bergen and McCarthy",
+        "Burns and Allen",
+        "Shields and Yarnell",
+        "Stiller and Meara"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Jerry_Stiller_-_Anne_Meara.JPG",
+      "imageAttribution": "Unstated / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these condiments has a high salt content and can pretty much fulfill the need for table salt?",
+      "options": [
+        "Fish sauce",
+        "Soy sauce",
+        "All of these",
+        "Oyster sauce"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these conditions is the most common reason for a doctor to prescribe Lithium?",
+      "options": [
+        "Bipolar disorder",
+        "Anemia",
+        "Diabetes",
+        "Glaucoma"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Disabled_Furries_-_bipolar_disorder_icon.png",
+      "imageAttribution": "GabrielGreenWolf / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Which of these countries does not border Georgia?",
+      "options": [
+        "Armenia",
+        "Belarus",
+        "Azerbaijain",
+        "Turkey"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2557/4190271273_542bb4550c_b.jpg",
+      "imageAttribution": "\"Belarus_3932 - Goodbye Belarus - Hello Poland\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these countries is NOT fictional?",
+      "options": [
+        "Central America",
+        "Central Korea",
+        "Central African Republic",
+        "Central Europe"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Central_African_Republic_-_Boy_in_Birao.jpg",
+      "imageAttribution": "hdptcar from Bangui, Central African Republic / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Which of these countries is a major producer of gold?",
+      "options": [
+        "South Africa",
+        "China",
+        "United States",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these countries is in Central Europe?",
+      "options": [
+        "Bulgaria",
+        "Poland",
+        "Portugal",
+        "Belgium"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5552/14231860348_95d2994579_b.jpg",
+      "imageAttribution": "\"Gdynia - Poland\" by altotemi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these countries is the oldest independent constitutional republic?",
+      "options": [
+        "Iceland",
+        "Monaco",
+        "San Marino",
+        "Costa Rica"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/San_Marino.png",
+      "imageAttribution": "\"San Marino\" by Aotearoa is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these diseases has been connected with vampires, as some of the symptoms were interpreted as vampirism?",
+      "options": [
+        "Plague",
+        "Epilepsy",
+        "Rabies",
+        "Neurosis"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3931/14932910503_e4b8f5b154_b.jpg",
+      "imageAttribution": "\"News Release: Bat Tests Positive for Rabies in Grand Canyon National Park\" by Grand Canyon NPS is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these elements has the highest melting point?",
+      "options": [
+        "Nitrogen",
+        "Hydrogen",
+        "Oxygen",
+        "Carbon"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7160/6839804377_f9ec7c5075.jpg",
+      "imageAttribution": "\"carbon-Credit-Card\" by charlesfettinger is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these events came first?",
+      "options": [
+        "The completion of he first standardized French dictionary",
+        "The completion of the first standard English dictionary",
+        "The completion of he first standardized Italian dictionary",
+        "The first use of the word scientist"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/The_encyclop%C3%A6dia_britannica%3B_a_dictionary_of_arts%2C_sciences%2C_literature_and_general_information_%28IA_cu31924014592335%29.pdf",
+      "imageAttribution": "Chisholm, Hugh, 1866-1924 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these facts refers to gold in its metallic form?",
+      "options": [
+        "It is the most malleable of all metals",
+        "It is not a good conductor of electricity",
+        "All of these",
+        "I is a good insulator of heat"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8066/8282029398_96468d93f8_b.jpg",
+      "imageAttribution": "\"Native copper (Portage Lake Volcanic Series, late Mesoproterozoic, 1.05 to 1.06 Ga; Upper Peninsula of Michigan, USA)\" by James St. John is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these famous American authors is not a Pulitzer Prize winner?",
+      "options": [
+        "Thornton Wilder",
+        "Mark Twain",
+        "Edith Wharton",
+        "Margaret Mitchell"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2149/2165226832_ce44be190e_b.jpg",
+      "imageAttribution": "\"Bowling Green vs Mark Twain\" by eagle102.net is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these famous Russian politicians was also famed as a literary critic?",
+      "options": [
+        "Khrushchev",
+        "Trotsky",
+        "Lenin",
+        "Stalin"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Memorial_-_Leon_Trotsky_House_Museum_-_Coyoacan_-_Mexico_City_-_Mexico.jpg",
+      "imageAttribution": "This picture has been taken by Oleg Yunakov. Contact e-mail: yunakovgmail.com. Image can be used in accordance with the terms of the СС-BY-SA license. Other photos can be seen here. / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Which of these famous baseball players became the first major league player to hit two grand slams in one game?",
+      "options": [
+        "Tony Lazzeri",
+        "Babe Ruth",
+        "Lou Gehrig",
+        "Bobby Bonds"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://ids.si.edu/ids/deliveryService?id=NMAH-ET2010-33369-002",
+      "imageAttribution": "\"1926 New York Yankees Autographed Baseball\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Which of these famous buildings is located on the Quai dOrsay, in Paris?",
+      "options": [
+        "The French Ministry of Foreign Affairs",
+        "The Tomb of Napoleon",
+        "The Picasso Museum of Paris",
+        "The Eiffel Tower"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Enterance_to_the_Ministry_of_Foreign_Affairs_of_Azerbaijan.png",
+      "imageAttribution": "Tapdıq Fərhadoğlu / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these famous people  was not an epileptic?",
+      "options": [
+        "Otto von Bismarck",
+        "Vladimir Ilyich Lenin",
+        "Rudi Dutschke",
+        "F.M. Dostoevsky"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Bundesarchiv_Bild_183-R29818%2C_Otto_von_Bismarck.jpg",
+      "imageAttribution": "\"Bundesarchiv Bild 183-R29818, Otto von Bismarck\" by UnknownUnknown is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/de/deed.en/. (BY-SA)"
+    },
+    {
+      "question": "Which of these films does not tell the story of a real life teacher?",
+      "options": [
+        "Stand and Deliver",
+        "Dangerous Minds",
+        "The Principal",
+        "The Ron Clark Story"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3152/3016899799_ac4801b6fa_b.jpg",
+      "imageAttribution": "\"Principal's Office\" by ecastro is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these fish is least likely to be found in seawater?",
+      "options": [
+        "Tench",
+        "Tuna",
+        "Tarpon",
+        "Trumpetfish"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4122/4783670944_1f6be5e148.jpg",
+      "imageAttribution": "\"Brielfy a new PB tench/fish: 4lb 12oz\" by zimpenfish is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these fruits has a variety called Abraham Lincoln?",
+      "options": [
+        "Nectarine",
+        "Tomato",
+        "Peach",
+        "Watermelon"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3160/2962762666_93a2027078_b.jpg",
+      "imageAttribution": "\"Tomatoes\" by The Ewan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these gods from different mythologies was not a sun god?",
+      "options": [
+        "Thor",
+        "Helios",
+        "Sol",
+        "Ra"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Marvel_Thor.svg",
+      "imageAttribution": "Own work / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Which of these groups was formed in Liverpool, England?",
+      "options": [
+        "The Bee Gees",
+        "The Beatles",
+        "The Kinks",
+        "The Rolling Stones"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/77/167157641_eb2ffb5f31_b.jpg",
+      "imageAttribution": "\"beatles - abbey road\" by oddsock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is NOT a state capital?",
+      "options": [
+        "Dover",
+        "Des Moines",
+        "Denver",
+        "Dallas"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8346/8222377646_51cdf68e34_b.jpg",
+      "imageAttribution": "\"dallas light rail train\" by jefzila is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is a character featured in the movie Ghostbusters?",
+      "options": [
+        "Van",
+        "Tom",
+        "Ray",
+        "Joe"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/91/270821384_a6b26c6dd3_b.jpg",
+      "imageAttribution": "\"Copenhagen sunrise after Kulturnatten 2006 with 'rays'\" by Kim Bach is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these is a genuine mathematical principle?",
+      "options": [
+        "The Pigeon Hole Principle",
+        "The Inner Calculus Principle",
+        "The Second Integral Theorem",
+        "The Continuum Principle"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/TooManyPigeons2.jpg",
+      "imageAttribution": "\"TooManyPigeons2\" by BenFrantzDale~commonswiki is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "Which of these is a major difference between New World monkeys (Platyrrhines) and Old World Monkeys (Cercopithecidae)?",
+      "options": [
+        "New World Monkeys can hang by their tail",
+        "Old world monkeys lack sitting pads.",
+        "Old World Monkeys have canines that can chew meat",
+        "New World monkeys can not walk on two legs"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4039/4285860710_a98aeac75a_b.jpg",
+      "imageAttribution": "\"Mission Impossible — Whole Earth Discipline in Costa Rica\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is a malapropism?",
+      "options": [
+        "He is at the pineapple of his career.",
+        "Round and round the ragged rock the ragged rascal ran.",
+        "Water, water everywhere, nor any drop to drink.",
+        "Able was I ere I saw Elba."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/54258297589_fd009fd56c_b.jpg",
+      "imageAttribution": "\"Heisey glass (1255 Pineapple and Fan half-pint tankard; Ruby stain) (1898-1907)\" by James St. John is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is a name of a Truffaut movie?",
+      "options": [
+        "Day for Night",
+        "Days of  Leaud",
+        "Days in Calabria",
+        "Days in Algiers"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8093/8503452179_1827f741c4_b.jpg",
+      "imageAttribution": "\"“日與夜 Day and Night” / Biohacks / SML.20130225.EOSM.02426.P1.L1\" by See-ming Lee (SML) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is a real award?",
+      "options": [
+        "The Ig Nobel Prize",
+        "The Poly Pulitzer Prize",
+        "The Niagara Falls Literature Award",
+        "The Academic Academy Award"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/107/262375027_a0b9e7fa17_b.jpg",
+      "imageAttribution": "\"Ig Nobel Prize Ceremony 2006 @ Harvard\" by Jeff.Dlouhy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is a real event  in the history of the pencil?",
+      "options": [
+        "The discovery of rubber in Malaysia in 1823",
+        "The discovery of lead in what is now Turkey, ca. 573 A.D.",
+        "The discovery that cedar wood has three times the tensile strength of any other wood",
+        "The discovery of graphite in Seathwaite, Burrowdale, England"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these is an existing country, recognized by the United Nations?",
+      "options": [
+        "North Vietnam",
+        "North Cyprus",
+        "North Korea",
+        "North Africa"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4104/5015252383_cccbfbf7ae_b.jpg",
+      "imageAttribution": "\"North Korea - Myohyang Mountains\" by Roman Harak is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which of these is best for cooling your mouth if you have just eaten very spicy food?",
+      "options": [
+        "Water",
+        "White wine",
+        "Red wine",
+        "Milk"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6201/6113708633_7eb70522f2_b.jpg",
+      "imageAttribution": "\"Milk\" by Sean MacEntee is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is characteristic of Rabbit, a fictional character in the series Winnie the Pooh?",
+      "options": [
+        "Bouncing and confident",
+        "Gloomy and pessimistic",
+        "Ashamed of being small",
+        "Busy and responsible"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/The_Busy_Bee_-_DPLA_-_3d47f9455428b4a8d8144f37e082a3ec.jpg",
+      "imageAttribution": "U.S. Senate. Office of Senate Curator.? / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these is considered the best selling English-language novel of all times?",
+      "options": [
+        "And Then There Were None",
+        "A Tale of Two Cities",
+        "The DaVinci Code",
+        "The Hobbit"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/A_Tale_of_Two_Cities_title_page.png",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these is covered by the second amendment to the US Constitution?",
+      "options": [
+        "the right to bear arms in order to maintain a militia",
+        "the right to not have soldiers living in our houses",
+        "the right to a fair and speedy trial",
+        "the right to vote"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/82/219610243_79b89b5b12_b.jpg",
+      "imageAttribution": "\"The 15th Amendment to US Constitution\" by dbking is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is not  a prime number?",
+      "options": [
+        "13",
+        "3",
+        "2",
+        "1"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these is not a quote by Groucho Marx?",
+      "options": [
+        "I have a memory like an elephant. In fact elephants often consult me.",
+        "The husband who wants a  perfect marriage should keep his mouth shut and his checkbook open.",
+        "Bloods not  thicker than money.",
+        "I was married by a judge. I should have asked for the jury."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/The_fall_of_Ulysses_-_an_elephant_story_%28IA_fallofulysses00willrich%29.pdf",
+      "imageAttribution": "Willard, Charles Dwight, 1866-1914\nGeorge H. Doran Company. pbl\nVer Beck, Frank, 1858-1933 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which of these is not among the reasons for which most pencils are yellow?",
+      "options": [
+        "To show that they come from China",
+        "To make them easier to see on a desk top",
+        "To show that they are top quality",
+        "To copy the style of the first pencils made in the USA"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/A_First_Course_in_Linear_Algebra_for_smartphones.pdf",
+      "imageAttribution": "Robert A. Beezer / Wikimedia Commons (GFDL)"
+    },
+    {
+      "question": "Which of these is not an American writer?",
+      "options": [
+        "Eugene ONeill",
+        "Ernest Hemingway",
+        "Joseph Conrad",
+        "John Steinbeck"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2052/4513141346_a9d1e96ff5_b.jpg",
+      "imageAttribution": "\"Joseph Conrad's writing desk and typewriter\" by Ben Sutherland is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is not an actual name of a sea?",
+      "options": [
+        "Red Sea",
+        "Yellow Sea",
+        "White Sea",
+        "Blue Sea"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3181/3011997080_4aba070414.jpg",
+      "imageAttribution": "\"Sorrento, Italy and the Deep Blue Sea\" by moonjazz is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

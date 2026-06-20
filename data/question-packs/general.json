@@ -1,0 +1,80 @@
+{
+  "id": "general",
+  "title": "General Party Trivia",
+  "description": "A beginner-friendly mix of local multiplayer trivia questions.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "What planet is known as the Red Planet?",
+      "options": [
+        "Earth",
+        "Mars",
+        "Venus",
+        "Jupiter"
+      ],
+      "correctIndex": 1,
+      "category": "Space",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": ""
+    },
+    {
+      "question": "Which ocean is the largest on Earth?",
+      "options": [
+        "Atlantic",
+        "Indian",
+        "Pacific",
+        "Arctic"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "difficulty": "Easy",
+      "timeLimit": 20,
+      "image": ""
+    },
+    {
+      "question": "What is the chemical symbol for gold?",
+      "options": [
+        "Ag",
+        "Au",
+        "Gd",
+        "Go"
+      ],
+      "correctIndex": 1,
+      "category": "Science",
+      "difficulty": "Medium",
+      "timeLimit": 15,
+      "image": ""
+    },
+    {
+      "question": "In which year did the first iPhone launch?",
+      "options": [
+        "2005",
+        "2007",
+        "2009",
+        "2011"
+      ],
+      "correctIndex": 1,
+      "category": "Technology",
+      "difficulty": "Medium",
+      "timeLimit": 15,
+      "image": ""
+    },
+    {
+      "question": "How many players are on the field for one soccer team during normal play?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "correctIndex": 2,
+      "category": "Sports",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": ""
+    }
+  ],
+  "subcategory": "Party Trivia",
+  "theme": "Mixed / Party"
+}

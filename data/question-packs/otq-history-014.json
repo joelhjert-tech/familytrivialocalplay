@@ -1,0 +1,654 @@
+{
+  "id": "otq-history-014",
+  "title": "History — Pack 14",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "History",
+  "questions": [
+    {
+      "question": "Name the author of Slaughterhouse-Five who died April 11th 2007 at the age of 84.",
+      "options": [
+        "Mickey Rourke",
+        "Kurt Vonnegut",
+        "Art Buchwald",
+        "Kurt Waldheim"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Kurt_Vonnegut_by_Bernard_Gotfryd_%281965%29.jpg",
+      "imageAttribution": "Bernard Gotfryd / Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "People Magazine named a 2007 Star of the Year. This star is the new face of Versace, plays around with a Grand-Am race car and became the father of two. Who is this Prince Charming?",
+      "options": [
+        "Johnny Depp",
+        "Brad Pitt",
+        "Tiger Woods",
+        "Patrick Dempsey"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Patrick_Dempsey_2016.jpg",
+      "imageAttribution": "\"Patrick Dempsey 2016\" by Georges Biard is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This singer, who sang the theme song for Rawhide, died on 6th February 2007 at the age of 93.",
+      "options": [
+        "Frankie Vallee",
+        "Lorne Greene",
+        "Frankie Laine",
+        "Frankie Avalon"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frankie_Laine_1954.JPG",
+      "imageAttribution": "Guild Films Company / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Time Magazine made a list of The Ten Best Buzzwords of 2007. The #1 Buzzword was a noun meaning an older woman who romantically pursues younger men.  What was Time Magazines # 1 Buzzword in 2007?",
+      "options": [
+        "Vixen",
+        "Fox",
+        "Cougar",
+        "Badger"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/47752782922_93b7d3141a_b.jpg",
+      "imageAttribution": "\"Male cougar in a tree\" by YellowstoneNPS is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Who was Time Magazines Person of the Year for 2007?",
+      "options": [
+        "Al Gore",
+        "J. K. Rowling",
+        "Vladimir Putin",
+        "Hu Jintao"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Vladimir_Putin_taking_the_Presidential_Oath%2C_7_May_2000.jpg",
+      "imageAttribution": "Presidential Press and Information Office / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Which statement about year 2009 is not true?",
+      "options": [
+        "It is year 1430 in Islamic calendar",
+        "It is the year of the ox in Chinese calendar",
+        "Hebrew year 5770 starts on 18 September 2009",
+        "It is a leap year"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1701/24645623994_f7a8b3b127_b.jpg",
+      "imageAttribution": "\"Leap Year postcard 4\" by Community Archives of Belleville & Hastings County is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "A fictional case of poisoning is observed in Agatha Christies And Then There Were None. In the novel, this character dies of poisoning.",
+      "options": [
+        "Dr. Edward George Armstrong",
+        "Emily Brent",
+        "William Henry Blore",
+        "Philip Lombard"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/June_Duprez_in_And_Then_There_Were_None_%281945%29.jpg",
+      "imageAttribution": "Film screenshot (20th Century Fox) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "A musical version of Carrie, the Stephen King story, was a huge flop on Broadway.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "A standard, incandescent light bulb emits light when a filament is heated. How does a fluorescent bulb  work?",
+      "options": [
+        "Light is emitted when a mercury filament reacts with great pressure inside a glass bulb.",
+        "Light is emitted when argon gas reacts with an electrical current.",
+        "Light is emitted when solar energy reacts with a silk thread.",
+        "Light is emitted when mercury vapor is heated."
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Decrease_in_ultra-violet_and_total_radiation_with_usage_of_quartz_mercury_vapor_lamps_%28IA_decreaseinultra15120cobl%29.pdf",
+      "imageAttribution": "Coblentz, W.W.; Long, M.B.; Kahler, H. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "A story says that a Spartan wife gave this advice to her husband, upon his departure for the battlefield.",
+      "options": [
+        "None of these",
+        "May Zeus strengthen you and return you home safely.",
+        "May the blood of your enemies be as red as your cloak.",
+        "Come home with your shield or upon it."
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "A week denotes 7 days. Where/when weeks were 10 days long?",
+      "options": [
+        "For ancient Balts",
+        "During French Revolution",
+        "During the October Revolution in Russia",
+        "In Mayan Empire"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5335/9808481583_585fa730bb_b.jpg",
+      "imageAttribution": "\"Luzern (Lucerne) Lion Monument to Swiss Guards Who Died Defending King Louis XVI During French Revolution\" by Gary Lee Todd, Ph.D. is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "About 2.7 billion years ago Stromatolites were widespread in the Precambrian seas and still exist in hypersaline areas such as Shark Bay, Australia.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Abraham Lincoln signed the Emancipation Proclamation shortly after the Battle of Gettysburg.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "According to a legend, what preacher was killed by pagans at the northern city of Dokkum in 754?",
+      "options": [
+        "Clovis",
+        "Patrick (Patricius)",
+        "Radboud",
+        "Bonifatius"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/20100707-044_Amersfoort_-_Afbeelding_van_Sint_Bonifatius_op_een_appartementencomplex_aan_de_Van_Randwijcklaan.jpg",
+      "imageAttribution": "\"File:20100707-044 Amersfoort - Afbeelding van Sint Bonifatius op een appartementencomplex aan de Van Randwijcklaan.jpg\" by Willemnabuurs is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "According to legend, Ancient Rome was founded by the brothers Romulus and Remus who were raised by what animal?",
+      "options": [
+        "Monkey",
+        "Wolf",
+        "Bear",
+        "Tiger"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/198/481388115_d2cf61149d.jpg",
+      "imageAttribution": "\"wolf\" by Laenulfean is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "According to statistics, approximately how many people lost their lives in World War II?",
+      "options": [
+        "52 million",
+        "42 million",
+        "72 million",
+        "62 million"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3573/3376549739_9a5572bc96_b.jpg",
+      "imageAttribution": "\"Nurses in Africa during World War II\" by gbaku is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Adolf Hitler was the leader of Nazi Germany and the head of which German party?",
+      "options": [
+        "National Christian-Democratic party",
+        "National German Communist party",
+        "National Socialist German Workers party",
+        "Conservative Peoples party"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3261/2907781081_c63eea3d53_b.jpg",
+      "imageAttribution": "\"The National Socialist German Worker's Party Provided Free Transportation to Auschwitz\" by Bogdan Migulski is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Adolf Hitlers father, Alois, changed his last name to Hitler. What was his original last name?",
+      "options": [
+        "Von Poppen",
+        "Schicklgruber",
+        "Hindenburg",
+        "Van Poppen"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Josef_Schicklgruber_im_Netz_-_SC_Rheindorf_Altach.jpg",
+      "imageAttribution": "\"File:Josef Schicklgruber im Netz - SC Rheindorf Altach.jpg\" by Steindy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/de/deed.en. (BY-SA)"
+    },
+    {
+      "question": "After Cleopatra and Anthonys death, who became guardian of their children?",
+      "options": [
+        "Octavia Minor, Anthonys fourth wife",
+        "Octavian",
+        "Cleopatras oldest son, Caesarion",
+        "The children were executed."
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Getty_Research_Institute_%28IA_portraitsofillus05lodg_0%29.pdf",
+      "imageAttribution": "Lodge, Edmund, 1756-1839\nDean, T.A., engraver\nWright, Thomas, engraver\nPicart, Charles, ca.1780-ca.1837, engraver\nScriven, Edward, 1775-1841, engraver\nFreeman, Samuel, 1773-1857, engraver\nRobinson, H., engraver\nCooper, Robert, fl. 1800-1836, engraver\nHoll, William, 1771-1838, engraver\nThomson, James, 1789-1850, engraver\nFry, William Thomas, 1789-1845, engraver\nCochran, John, engraver\nRydall, Henry Thomas, 1811-1867, engraver\nPurple Heather, engraver\nBlood, T., fl. 1809-1823, engraver\nJenkins, J., engraver\nKellaway, G., engraver\nParker, J., engraver\nAgar, John Samuel, approximately 1770-approximately 1835, engraver\nCook, Henry R., fl. 1800-1845, engraver\nParker, G., engraver\nPofselwhite, J., engraver\nMote, William Henry, fl. 1830-1864, engraver\nCochran, J., engraver\nLightfoot, Peter, 1805-1885, engraver\nHolbein, Hans, 1497-1543, ill\nTitian, approximately 1488-1576, ill\nGerard, Mark, ill\nFlick, Auguste Emile, ill\nMoore, Antonio, Sir, ill\nKetel, Cornelis, 1548-1616, ill\nZuccheri, Federico, 1540-1609, ill\nHilliard, Nicholas, 1547?-1619, ill\nPantoja de la Cruz, Juan, 1551-1608, ill\nJansen, ill\nMytens, Daniel, 1590-1648, ill\nVan Somer, ill\nMiereveld, Michiel Jansz van, ill\nVan Dyke, Anthony, Sir, 1599-1641, ill\nRubens, Peter Paul, 1577-1640, ill\nWalker, ill\nHonthorst, Gerrit van, 1590-1656, ill\nLely, Peter, 1618-1680, ill\nOliver, P., ill\nKnapton, ill\nVan Loo, ill\nJarvis, Charles, 1675?-1739, ill\nRamsay, ill\nHoare, Richard Colt, Sir, 1758-1838, ill\nReynolds, Joshua, Sir, 1723-1792, ill\nCotes, Francis,1726-1770, ill\nDance, George, 1741-1825, ill\nRosalba, 1675-1757, ill\nGainsborough, Thomas, 1727-1788, ill\nHoppner, John, 1758-1810, ill\nCopley, John Singleton, ca. 1738-1815, ill\nOpie, John, 1761-1807, ill\nRivers, J. A. (John Abbot), ill\nChalon, Alfred Edward, 1780-1860, ill\nKnight, ill / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "After conquering the vast majority of Western Europe, early in  World War II, the German High Command ordered the construction of a string of fortifications known as the Atlantic Wall. Parts of these barrier systems included mines, barbed wire, casemates and imitation stones. What were these imitation stones?",
+      "options": [
+        "Stone walls suggesting the presence of bunkers",
+        "Circular machine gun emplacements",
+        "Camouflaged bunkers",
+        "Pointed stakes just under water level, to sink landing craft"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3730/12172532306_6d1c0b3a4e_b.jpg",
+      "imageAttribution": "\"img_084_lg\" by PhotosNormandie is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "After his father was killed, this man sought revenge. He joined Quantrills fighting force. It was reported that he often frothed at his mouth in his almost psychopathic rage in battles. Some sources say he had a silk string with knots for every shot Yankee.",
+      "options": [
+        "Jim Murphy",
+        "Billy the Kid",
+        "William Bloody Bill Anderson",
+        "Sundance Kid"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Bloody-bill-anderson.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "After the 80 Years War (XVI-XVII century) a new colonial power was born in Europe. Which one?",
+      "options": [
+        "Spain",
+        "Portugal",
+        "Germany",
+        "The Netherlands"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1275/4691433768_dc0cf83f4a_b.jpg",
+      "imageAttribution": "\"Netherlands\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "After the Romans left in 412-413 AD present-day Netherlands was populated by the Franks, Saxons and what other tribe?",
+      "options": [
+        "Jutes",
+        "Goths",
+        "Angles",
+        "Frisians"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Frisian_languages_in_Europe.svg",
+      "imageAttribution": "\"Frisian languages in Europe\" by ArnoldPlaton, png: Hayden120 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "After the end of World War II, the European Recovery Plan (Recovery Plan for the reconstruction of Europe) was created. It was established by US Secretary of State George Marshall and is better known as The Marshall Plan.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Against which country were the two Gulf Wars fought?",
+      "options": [
+        "Israel",
+        "Iran",
+        "Vietnam",
+        "Iraq"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20
+    },
+    {
+      "question": "Against which of the following were the medieval Crusades fought?",
+      "options": [
+        "Against Jewish communities across Europe only",
+        "Against Moors on the Iberian Peninsula only",
+        "Against Turks in the Holy Land only",
+        "Against anybody the Pope would declare an enemy"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Examination_of_Lines_of_Alexander_Pope_%28IA_jstor-30074831%29.pdf",
+      "imageAttribution": "A. S. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Agamemnon, one of the most notable heroes of Greek mythology, was a ruler of Mycenae.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Alexander the Great commanded the Macedonian army and defeated Athens, Thebes and their allies at the Battle of Chaeronea (338 BC).",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Alexander the Great is a son of this European ruler.",
+      "options": [
+        "Demetrius II",
+        "Amyntas IV",
+        "Theodosius I",
+        "Philip II"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg",
+      "imageAttribution": "Sofonisba Anguissola / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "All of the Crusades were called upon by Popes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "All of these famous political leaders lost their power in the 80s, except one. Can you spot him?",
+      "options": [
+        "Augusto Pinochet",
+        "Ceausescu",
+        "Francois Mitterrand",
+        "Gustav Husak"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Plan_de_la_Biblioth%C3%A8que_Fran%C3%A7ois-Mitterrand%2C_Haut-de-jardin_et_Rez-de-jardin.svg",
+      "imageAttribution": "Paris 16 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "All recorded historical events occurred during this epoch.",
+      "options": [
+        "Pliocene",
+        "Miocene",
+        "Holocene",
+        "Pleistocene"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4059/4452880260_defc11fc78_b.jpg",
+      "imageAttribution": "\"Nurses Holocene 2.16.10\" by lesliebutler is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Along with the French general, this British general also led the campaign in Northern Africa during the World War II.  He was accused of not fighting bravely enough, after his lack of success in Operation Lightfoot.",
+      "options": [
+        "Dwight Eisenhower",
+        "Bernard Montgomery",
+        "Georg Stumme",
+        "John White"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7317/9201734972_c1ea19f18d.jpg",
+      "imageAttribution": "\"General Sir Bernard Montgomery (left)... General G. G. Simonds... 1st Canadian Infantry Division... / Le général sir Bernard Montgomery (à gauche)... le général G. G. Simonds... la 1re Division d’infanterie canadienne...\" by BiblioArchives / LibraryArchives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Although he spent 32 years as a criminal, this Wild West rogue killed only a single person. He was mainly engaged in robbing banks and became the first criminal to use an automobile for his escape.",
+      "options": [
+        "Burt Alvord",
+        "Henry Starr",
+        "Cherokee Bill",
+        "Frank Canton"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1518/24472566339_78344c6b0a_b.jpg",
+      "imageAttribution": "\"Henry Starr\" by FortSmithNPS is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Although it  looks a lot like the World War II bazooka, the US Army Javelin anti-armor weapon has this advantage over other weapons of its type.",
+      "options": [
+        "It is only 50% the weight of similar weapons.",
+        "It uses much cheaper munitions.",
+        "It leaves no heat  trail.",
+        "It is about 50% the cost of similar weapons."
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6100/6316010562_05afa92e8e_b.jpg",
+      "imageAttribution": "\"Grand Canyon National Park: North Kaibab Trail 1140\" by Grand Canyon NPS is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Although it had been around for a long time, it was not until this person used chloroform, that it became a popular anesthetic.",
+      "options": [
+        "Dr. Elizabeth Blackwell",
+        "Mary Todd Lincoln",
+        "Queen Victoria",
+        "Sarah Bernhard"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Queen_Victoria_surrounded_by_her_family_-_Coburg%2C_1894_%281_of_2%29.jpg",
+      "imageAttribution": "Eduard Uhlenhuth / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Although the Warsaw Ghetto Uprising wasnt successful, it was the first significant uprising in German-occupied Europe during WW II.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Although this criminal, who acted with his brother, would rob banks and trains, he was a favourite of the press of his day. In various journalistic materials he was often presented as the contemporary Robin Hood. It was a fact that he preferred to rob rich people, but it was simply because they had more money.",
+      "options": [
+        "Jesse James",
+        "Bill Miner",
+        "Joaquin Murieta",
+        "Jim Reed"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Jesse-james-farm.jpg",
+      "imageAttribution": "\"Jesse-james-farm\" by Americasroof is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Always a bridesmaid and never a bride. No more!  What daytime soap actress won an Emmy for her role as Erica Kane on her 19th try?",
+      "options": [
+        "Melody Thomas Scott",
+        "Jeanne Cooper",
+        "Eileen Fulton",
+        "Susan Lucci"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Susan_Lucci_2010_Daytime_Emmy_Awards_2_cropped.jpg",
+      "imageAttribution": "\"Susan Lucci 2010 Daytime Emmy Awards 2 cropped\" by Greg Hernandez is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Ancient Greece was the birthplace of the chariot.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Animals did not evolve during the Precambrian.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Anne of Austria was the mother of Louis XIV of France (the Sun King).",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Anomalocaris was a predatory arthropod of the Cambrian period which could reach a length of 100 cm or more.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    },
+    {
+      "question": "Approximately how long was The Spanish-American War?",
+      "options": [
+        "2 years",
+        "3 years",
+        "11-12 months",
+        "3-4 months"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8166/7160794283_23240265b9_b.jpg",
+      "imageAttribution": "\"Young soldier boy, probably Spanish ca 1900\" by whatsthatpicture is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Approximately what age are the oldest known fossils?",
+      "options": [
+        "4.5 billion years old",
+        "2.5 billion years old",
+        "540 million years old",
+        "3.8 billion years old"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2899/13948300897_8ed138a4bf.jpg",
+      "imageAttribution": "\"A Huge Slice of the Moon\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Arbeit macht frei was a popular German slogan during World War II, placed mainly on the entrances of which of these?",
+      "options": [
+        "German concentration camps",
+        "German factories",
+        "German schools",
+        "German field hospitals"
+      ],
+      "correctIndex": 0,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/German_Concentration_Camp_Majdanek_%282%29.jpg",
+      "imageAttribution": "\"German Concentration Camp Majdanek (2)\" by M.Bucka is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Arsenic became a popular murder weapon in the Middle Ages, because symptoms resembled those of this disease.",
+      "options": [
+        "Pneumonia",
+        "Plague",
+        "Cholera",
+        "Leprosy"
+      ],
+      "correctIndex": 2,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3226/2593271199_41e5d0204a_b.jpg",
+      "imageAttribution": "\"Love in the Time of Cholera - El amor en los tiempos del cólera\" by Luz Adriana Villa A. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "As a popular style in the beginning of the 80s it became somewhat politically bound, these started appearing as common clothing adornments.",
+      "options": [
+        "Fringes",
+        "Artificial stains",
+        "Artificial patches",
+        "Political and social slogans"
+      ],
+      "correctIndex": 3,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/84/210830196_5d2126e4e4_b.jpg",
+      "imageAttribution": "\"Misstic #6 - Paris 13ème, France.\" by gillesklein is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "As samurai warriors were supposed to set a good example to those beneath them - they were bound by Bushido, a strict ethic code. Bushido means way of the warrior and one of its central points states that a samurai must be completely loyal towards this person.",
+      "options": [
+        "The shogun",
+        "His daimyo",
+        "His kaishaku",
+        "The emperor"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3041/2868743109_804d71a1bc_b.jpg",
+      "imageAttribution": "\"115\" by ragesoss is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "At the end of the Nazi rule, Hitler expressed his sincere regret for all the deaths he and his subordinates had caused during the Holocaust.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "History",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "History",
+  "theme": "History"
+}

@@ -1,0 +1,706 @@
+{
+  "id": "otq-celebrities-050",
+  "title": "Celebrities — Pack 50",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Pop Culture",
+  "questions": [
+    {
+      "question": "What is the birth  name of Chevy Chase?",
+      "options": [
+        "none of these",
+        "Cornelius Crane Chase",
+        "Chevelle Crane Chase",
+        "Charlie John Chase"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/ChevyChaseMar10.jpg",
+      "imageAttribution": "\"ChevyChaseMar10\" by Jesse Chang is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the birth name of American rapper and actress Eve?",
+      "options": [
+        "Eleonore",
+        "Eveline",
+        "Emily",
+        "Eve"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3746/11004432276_38f08a9383_b.jpg",
+      "imageAttribution": "\"Eve Bio — next gen DNA sequencing with Craig Venter\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the birth name of Grammy Award-winning rapper and producer Timbaland?",
+      "options": [
+        "Tom",
+        "Timothy",
+        "Thomas",
+        "Tim"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3178/3020317790_1765c988fe_b.jpg",
+      "imageAttribution": "\"Timothy O'Sullivan: Anasazi ruins (the 'White House'), Canyon de Chelly, Arizona, 1873\" by trialsanderrors is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the birth name of actor Jack Nicholson?",
+      "options": [
+        "John Nicholson",
+        "Jeremiah Nicholson",
+        "James Nicholson",
+        "Jeffrey Nicholson"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/John_Nicholson_by_Kilburn.jpg",
+      "imageAttribution": "William Edward Kilburn / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the birth name of singer and model Rihanna?",
+      "options": [
+        "Robyn",
+        "Roberta",
+        "Rachel",
+        "Ravana"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7041/6853631646_19f5e3b74d_b.jpg",
+      "imageAttribution": "\"David Potter, Robyn Lucas\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the capital city of Australia?",
+      "options": [
+        "Canberra",
+        "Melbourne",
+        "Sydney",
+        "Perth"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/ANZAC_Parade_from_the_Australian_War_Memorial%2C_Canberra_ACT.jpg",
+      "imageAttribution": "Thennicke / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the capital of Argentina?",
+      "options": [
+        "Buenos Aires",
+        "San Juan",
+        "Rosario",
+        "La Plata"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4201/34689959841_66895a2c3d_b.jpg",
+      "imageAttribution": "\"Região de Buenos Aires e do Rio da Prata\" by Coordenação-Geral de Observação da Terra/INPE is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the color of Brad Pitts eyes?",
+      "options": [
+        "brown",
+        "green",
+        "blue",
+        "hazel"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4124/5072490175_c07741df5d.jpg",
+      "imageAttribution": "\"Brad Pitt\" by Perfect Boys is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the currency of Argentina?",
+      "options": [
+        "colón",
+        "peso",
+        "dollar",
+        "daler"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Flag_map_of_the_Argentine_Republic_%28From_his_own_perspective%29.svg",
+      "imageAttribution": "Henrykez / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the decision of Judge Wyler in the movie Whose Life Is It Anyway?, starring Richard Dreyfuss?",
+      "options": [
+        "Harrison has the right to demand that his death be induced by injection.",
+        "Harrison has no right to have his tubes turned off.",
+        "Harrison has no right to demand his own death.",
+        "Harrison has the right to have his tubes turned off."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/The_Storrs_%26_Harrison_Co._Painesville_Nurseries_-_spring_1930_%28catalog%29_%28IA_CAT31334558%29.pdf",
+      "imageAttribution": "Storrs &amp; Harrison Co\nHenry G. Gilbert Nursery and Seed Trade Catalog Collection / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the favorite food of actress and singer Lindsay Lohan, according to her fan site?",
+      "options": [
+        "Cheese Pizza",
+        "Grilled Chicken",
+        "Salmon",
+        "Sushi"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5264/5644913296_afab9a6b75_b.jpg",
+      "imageAttribution": "\"Sushi\" by slgckgc is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the first movie directed by Sylvester Stallone, in which he also starred as Cosmo Carboni?",
+      "options": [
+        "Escape to Victory",
+        "F.I.S.T.",
+        "Paradise Alley",
+        "Nighthawks"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Sunshine_of_Paradise_Alley_advertisement_in_Moving_Picture_World_on_January_1%2C_1927.jpg",
+      "imageAttribution": "Chadwick Pictures / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the first name of Hank Williams Jr.s son?",
+      "options": [
+        "Shelton",
+        "John",
+        "Merle",
+        "Bobby"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Blake_Shelton_July_2017_%28cropped%29.jpg",
+      "imageAttribution": "\"Blake Shelton July 2017 (cropped)\" by DoD News is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the link between Stephen Fry and popular boy-wizard Harry Potter?",
+      "options": [
+        "Fry is J K Rowlings cousin.",
+        "Fry owned the cafeteria at which J K Rowling wrote a lot of the early notes for Harry Potter and the Philosophers Stone.",
+        "Fry is the voice of the audiobook versions of the Harry Potter stories and their videogame adaptations.",
+        "Fry was originally offered the part of Dumbledore in the Harry Potter films."
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Stephen_Fry_signature.svg",
+      "imageAttribution": "\"Stephen Fry signature\" by IIVeaa is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the little jaguar named Jag terrified of in the book for children written by Grammy-winning singer LeAnn Rimes?",
+      "options": [
+        "Water",
+        "School",
+        "Ants",
+        "Mice"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2825/33458975670_6f975996c9.jpg",
+      "imageAttribution": "\"Water\" by The-World-According-To-Pleiades is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What is the meaning of the slang phrase Im Swayze, popular in hip-hop culture and referring to Patrick Swayzes role in Ghost?",
+      "options": [
+        "Im leaving",
+        "Im dead tired",
+        "Im a great lover",
+        "Im here even when youre unaware"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7621/16947719231_0681028109_b.jpg",
+      "imageAttribution": "\"Well im arriving and guess im leaving to watch tv:)\" by ZZ Bottom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the meaning of the word from which the name Austria is derived?",
+      "options": [
+        "Southern land",
+        "Eastern realm",
+        "Land in the mountains",
+        "Little Australia"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7107/7496459416_38626c6cd0_b.jpg",
+      "imageAttribution": "\"BT Artbox - Tomodachi\" by Karen Roe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the middle name of Captain James Kirk who was portrayed by William Shatner in Star Trek: The Original Series?",
+      "options": [
+        "Tiberius",
+        "Thresher",
+        "Thornton",
+        "Tavarian"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Solidus-Maurice_Tiberius-sb0481.jpg",
+      "imageAttribution": "\"File:Solidus-Maurice Tiberius-sb0481.jpg\" is licensed under CC BY-SA 3.0. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the middle name of John Stamos?",
+      "options": [
+        "Jesse",
+        "Ronald",
+        "Roy",
+        "Phillip"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Phillip_St._Ours_at_Ketch_Secor_Chris_%27Critter%27_Fuqua_Our_Community_Place_benefit_concert_Little_Grill_Collective_Harrisonburg_VA_January_2012.jpg",
+      "imageAttribution": "Michael J. Farrand / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the middle name of Meryl Streep?",
+      "options": [
+        "Elisa",
+        "Jane",
+        "Erika",
+        "Louise"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4141/4745229944_550d21caae_b.jpg",
+      "imageAttribution": "\"Lake Louise\" by nateeag is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the missing word from these lyrics of Elvis Presleys song Heartbreak Hotel: And although its always crowded, you still can find some ...?",
+      "options": [
+        "Room",
+        "Space",
+        "Silence",
+        "Solitude"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the missing word from this verse of Elviss Dont Be Cruel: Baby, if I made you ... for something I might have said, please, lets forget the past, the future looks bright ahead?",
+      "options": [
+        "Mad",
+        "Sad",
+        "Hurt",
+        "Cry"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3287/2799615362_8eb0e7133e_b.jpg",
+      "imageAttribution": "\"Mad Magazine corridor: Cheney cover, NYC, NY.JPG\" by gruntzooki is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the missing word in these lyrics by Aerosmith: “I was _____ when I met you, now Im dying to forget you”?",
+      "options": [
+        "Angry",
+        "Crazy",
+        "Cryin",
+        "Sad"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/P26%2C_Harper%27s_Magazine_1903_-_First_thing_I_knew_I_was_cryin%27_too.jpg",
+      "imageAttribution": "Author Mary E. Wilkins Freeman\n\nArtist Edwin B. Child / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the missing word in these lyrics from System of a Downs song Chic N Stu: This ballgames in the refrigerator, The door is closed, The lights are out, And the butters getting .............?",
+      "options": [
+        "smart",
+        "hard",
+        "soft",
+        "dark"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Hubble_ultra_deep_field.jpg",
+      "imageAttribution": "NASA and the European Space Agency. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the most popular nickname of TV talk show host Jay Leno?",
+      "options": [
+        "The Boss",
+        "The Grandpa",
+        "The Wig",
+        "The Chin"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5547/11579219856_f51a9eb5dd_b.jpg",
+      "imageAttribution": "\"Chin / Aspiration - aspire to help others thereby leading to their and your own success - fire above, earth below\" by Wonderlane is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "What is the motto of Argentina?",
+      "options": [
+        "Por la Razón o la Fuerza",
+        "La unión es la fuerza!",
+        "Ordem e Progresso",
+        "En unión y libertad"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6067/6118452803_38f8260697_b.jpg",
+      "imageAttribution": "\"En Unión y Libertad\" by Sabrinarck is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What is the name of Aretha Franklins debut album, recorded when she was fourteen?",
+      "options": [
+        "Amazing Grace",
+        "Aretha Arrives",
+        "Songs of Faith",
+        "Aretha"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Quiet_in_Heaven_Song_of_Liberty_by_Faith_No_Man_US_single_back_cover.jpg",
+      "imageAttribution": "Ministry of Propaganda Records / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of Demi Moores first-born daughter?",
+      "options": [
+        "None of these",
+        "Scout LaRue Willis",
+        "Rumer Glenn Willis",
+        "Tallulah Belle Willis"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Rumer_Willis_2019_by_Glenn_Francis.jpg",
+      "imageAttribution": "\"Rumer Willis 2019 by Glenn Francis\" by Toglenn is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of Jack Black and Tanya Hadens first child?",
+      "options": [
+        "David",
+        "Jonathan",
+        "Samuel",
+        "Jessica"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2485/3831297318_a129905452_b.jpg",
+      "imageAttribution": "\"A_20 College Hill - H. P. Lovecraft's Final Home - The Samuel B. Mumford House (1825) - 65 Prospect Street - Looking North-East\" by CthulhuWho1 (Will Hart) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of John Lennons first wife?",
+      "options": [
+        "Cilla",
+        "Celia",
+        "Cynthia",
+        "Carolyn"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52406651653_5bfbdafe5a_b.jpg",
+      "imageAttribution": "\"Mike and Cynthia\" by minka6 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of Mark Cubans production company that is responsible for the movies Villains, The Chosen Few, and What Just Happened?",
+      "options": [
+        "Provo Productions",
+        "Pittsburgh Productions",
+        "AllNet",
+        "2929"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the name of Michael Jacksons third child?",
+      "options": [
+        "Count Michael Jackson II",
+        "King Michael Jackson II",
+        "Duke Michael Jackson II",
+        "Prince Michael Jackson II"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Michael_Jackson_and_his_children_in_Disneyland_Paris_%283720831634%29.jpg",
+      "imageAttribution": "JJ Merelo / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "What is the name of Milla Jovovichs mother?",
+      "options": [
+        "Natasha Loginova",
+        "Galina Jovovich",
+        "Bogdana Jovovich",
+        "Milica Loginova"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Galina_Jovovich.jpg",
+      "imageAttribution": "Mikhail Popov / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the name of Rachael Rays magazine?",
+      "options": [
+        "None of these",
+        "Rachael Ray Lifestyle",
+        "Tasty Travels",
+        "Everyday with Rachael Ray"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/X-ray_and_high_frequency_in_medicine_%28IA_xrayhighfrequenc00burdrich%29.pdf",
+      "imageAttribution": "Burdick, Gordon Granger, 1862- / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of Scarlett Johanssons twin brother, also an actor?",
+      "options": [
+        "Jason",
+        "Romeo",
+        "Steven",
+        "Hunter"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4102/4912516634_7dc402a74a_b.jpg",
+      "imageAttribution": "\"Hunter horse\" by sk8geek is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of Tom Hanks character in the movie A League of Their Own?",
+      "options": [
+        "Carl Hanratty",
+        "Ray Petersen",
+        "Chuck Noland",
+        "Jimmy Dugan"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Devil%27s_Cargo_lobby_card.jpg",
+      "imageAttribution": "Paramount Pictures / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of Tom Hanks character in the movie Catch Me If You Can?",
+      "options": [
+        "Allen Bauer",
+        "Carl Hanratty",
+        "Jimmy Dugan",
+        "Paul Edgecomb"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Catch-Me-If-You-Can.jpg",
+      "imageAttribution": "Stefano Zocca / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the name of Tom Hanks character in the movie Sleepless in Seattle?",
+      "options": [
+        "Walter Fielding Jr.",
+        "Sam Baldwin",
+        "Allen Bauer",
+        "Rick Gasko"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3657/3437491353_50137639c3_b.jpg",
+      "imageAttribution": "\"The end of the road\" by TimOve is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of Tom Hanks character in the movie The Green Mile?",
+      "options": [
+        "Paul Edgecomb",
+        "Rick Gasko",
+        "Ray Petersen",
+        "Chuck Noland"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5255/5407546071_8fb258a43c_b.jpg",
+      "imageAttribution": "\"THE GREEN MILE ...\" by mrbill78636 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of Tom Hanks character in the movie The Money Pit?",
+      "options": [
+        "Joe Banks",
+        "Carl Hanratty",
+        "Sam Baldwin",
+        "Walter Fielding Jr."
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Bundesarchiv_Bild_183-J16362%2C_Erwin_Rommel.jpg",
+      "imageAttribution": "Winkelmann / Wikimedia Commons (CC BY-SA 3.0 de)"
+    },
+    {
+      "question": "What is the name of Tom Hanks character is the movie The Burbs?",
+      "options": [
+        "Sam Baldwin",
+        "Ray Petersen",
+        "Allen Bauer",
+        "Joe Banks"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/1963_Chevrolet_Impala_El_Ray_Petersen_Automotive_Museum.jpg",
+      "imageAttribution": "\"1963 Chevrolet Impala El Ray Petersen Automotive Museum\" by TaurusEmerald is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of Vanessa Williams character in the popular TV show Ugly Betty?",
+      "options": [
+        "Victoria",
+        "Penelope",
+        "Wilhelmina",
+        "Elizabeth"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Queen_Wilhelmina_%26_Juliana.jpg",
+      "imageAttribution": "Image source: - Bain Collection -. http://lcweb2.loc.gov/pp/ggbainhtml/ggbainabt.html / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of Will Smiths illustrated book for children containing the lyrics of the song Big Willie Style from his first solo album?",
+      "options": [
+        "Chasing Forever",
+        "Dont Say Nothing",
+        "Just the Two of Us",
+        "Its All Good"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4015/4519337722_effb340f6c_b.jpg",
+      "imageAttribution": "\"just the two of us\" by sasha diamanti is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of actor Ashton Kutchers twin brother?",
+      "options": [
+        "Christopher",
+        "Henry",
+        "Michael",
+        "George"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6166/6216839324_ce9c873ba1.jpg",
+      "imageAttribution": "\"Michael Bublé\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of actor Christopher Walkens first-born child?",
+      "options": [
+        "Sandra",
+        "Deborah",
+        "None of these",
+        "Matthew"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Piazza_Cavour%2C_urban_square_in_None%2C_Italy.jpg",
+      "imageAttribution": "K.Weise / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the name of actor and director Forest Whitakers first-born son?",
+      "options": [
+        "Ocean",
+        "Woodland",
+        "River",
+        "Sea"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7141/6835296497_3d0b504e69_b.jpg",
+      "imageAttribution": "\"Billy Ocean\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the English film and stage actor Joseph Fiennes twin brother?",
+      "options": [
+        "Benjamin",
+        "Noah",
+        "Jordan",
+        "Jacob"
+      ],
+      "correctIndex": 3,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3739/9180756642_65ba127b6b_b.jpg",
+      "imageAttribution": "\"Glenn Jacobs & Vince Vaughn\" by Gage Skidmore is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the Oxfordshire town, where  the members of Radiohead met for the first time ?",
+      "options": [
+        "Burford",
+        "Abingdon",
+        "Woodstock",
+        "Banbury"
+      ],
+      "correctIndex": 1,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5144/5646774752_61e0f71470_b.jpg",
+      "imageAttribution": "\"Abingdon School\" by Reading Tom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the album released by John Lennon and Yoko Ono just weeks before Lennons murder?",
+      "options": [
+        "Double Fantasy",
+        "Some Time in New York City",
+        "Rock n Roll",
+        "Mind Games"
+      ],
+      "correctIndex": 0,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5014/5390444858_6877943212.jpg",
+      "imageAttribution": "\"double fantasy\" by chinnian is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the aunt with whom Lennon lived as a youth?",
+      "options": [
+        "Julia",
+        "Ada",
+        "Mimi",
+        "Minnie"
+      ],
+      "correctIndex": 2,
+      "category": "Celebrities",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2197/2072257904_b868ecb0ab_b.jpg",
+      "imageAttribution": "\"Tom Cruise and Mimi Rogers\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Celebrities",
+  "theme": "Celebrities"
+}

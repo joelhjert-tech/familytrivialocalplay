@@ -1,0 +1,746 @@
+{
+  "id": "swedish-food-trivia",
+  "title": "Swedish Food",
+  "description": "50 questions about Swedish cuisine, from meatballs and herring to fika and festive treats. Images: CC-licensed photos via Wikimedia Commons/Openverse where available.",
+  "category": "Hobbies & Lifestyle",
+  "subcategory": "Food & Drink",
+  "theme": "Swedish Food",
+  "questions": [
+    {
+      "question": "What is the name of the Swedish meatball dish traditionally served with lingonberry jam?",
+      "options": [
+        "Köttbullar",
+        "Kroppkakor",
+        "Raggmunk",
+        "Falukorv"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Swedish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Swedish_meatballs_with_egg_noodles.jpg",
+      "imageAttribution": "RandomKatze / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Which fish, often pickled, is a staple of the Swedish smörgåsbord?",
+      "options": [
+        "Herring",
+        "Salmon",
+        "Cod",
+        "Mackerel"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Swedish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/American_Herring_Gull%2C_Brooklyn_Army_Terminal_%2801813%29.jpg",
+      "imageAttribution": "Rhododendrites / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is 'fika' in Swedish culture?",
+      "options": [
+        "A formal dinner",
+        "A coffee break with pastries",
+        "A fish stew",
+        "A drinking song"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Swedish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Breakfast_coffee_bread_MB01.jpg",
+      "imageAttribution": "Marajozkee / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What type of bread is 'knäckebröd'?",
+      "options": [
+        "Sweet bun",
+        "Flatbread taco",
+        "Sourdough loaf",
+        "Crispbread"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Knaeckebroed.jpg",
+      "imageAttribution": "Cymydog Naakka / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Surströmming is a famously pungent Swedish dish made from what?",
+      "options": [
+        "Smoked reindeer",
+        "Fermented herring",
+        "Pickled cabbage",
+        "Aged cheese"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Serving_Surstr%C3%B6mming.jpg",
+      "imageAttribution": "Wrote / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What is the traditional Swedish Christmas ham called?",
+      "options": [
+        "Julskinka",
+        "Janssons frestelse",
+        "Pepparkakor",
+        "Lutfisk"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8087/8471739334_8ab11bbf57_b.jpg",
+      "imageAttribution": "\"Såg ni att Willys rear ut sin julskinka nu? Passa på, innan Findus gör lasagne av den. #matfusk #matsnusk\" by ddesk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Lutfisk, eaten at Christmas, is made by soaking dried fish in what?",
+      "options": [
+        "Vinegar",
+        "Wine",
+        "Brine",
+        "Lye"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Swedish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/3895/14598790469_f947206aa7_b.jpg",
+      "imageAttribution": "\"018 – Motorbikes stolen from Lye\" by West Midlands Police is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is the name of the famous Swedish cinnamon bun?",
+      "options": [
+        "Kanelbulle",
+        "Semla",
+        "Prinsesstårta",
+        "Mazarin"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Swedish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/4142/4818297516_9642dda73d_b.jpg",
+      "imageAttribution": "\"Kanelbulle som är hembakad / Home made cinnamon bun\" by andreasivarsson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Semlor, eaten before Lent, are buns filled with almond paste and what?",
+      "options": [
+        "Jam",
+        "Chocolate",
+        "Custard",
+        "Whipped cream"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/And_some_whipped_cream_%284315201282%29.jpg",
+      "imageAttribution": "jeffreyw / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "What is the main ingredient in 'ärtsoppa', a traditional Thursday dish?",
+      "options": [
+        "Potatoes",
+        "Lentils",
+        "Yellow peas",
+        "Carrots"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Lathyrus_aphaca_var._aphaca1LEST.jpg",
+      "imageAttribution": "Leif Stridvall / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "Pressed caviar served on toast in Sweden is known as what?",
+      "options": [
+        "Räkmacka",
+        "Gravlax",
+        "Toast Skagen",
+        "Kalles kaviar"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Kalles_Kaviar_%28cropped%29.jpg",
+      "imageAttribution": "Petey21 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "'Gravlax' refers to salmon that has been cured with salt, sugar, and what?",
+      "options": [
+        "Garlic",
+        "Lemon",
+        "Dill",
+        "Pepper"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Swedish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/2644/4182290262_6ea1eea89f_b.jpg",
+      "imageAttribution": "\"Confused dill\" by Saucy Salad is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What dessert is shaped like a dome and covered in green marzipan?",
+      "options": [
+        "Semla",
+        "Mazarin",
+        "Prinsesstårta",
+        "Kladdkaka"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/PrincessCake.jpg",
+      "imageAttribution": "Jonathunder / Wikimedia Commons (GFDL 1.2)"
+    },
+    {
+      "question": "Which Swedish dish translates literally to 'Jansson's Temptation'?",
+      "options": [
+        "A meatball stew",
+        "A fish soup",
+        "A potato and anchovy gratin",
+        "A cabbage roll"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Swedish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/The_dinner_bell_-_a_gastronomic_manual_teaching_the_mistress_how_to_rule_a_dainty_and_thrifty_cuisine%2C_and_the_cook_how_to_prepare_a_great_variety_of_dishes_with_economy_%28IA_b28140564%29.pdf",
+      "imageAttribution": "Jerrold, Blanchard, 1826-1884 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What small, sweet potato dumplings are filled with pork and traditionally served with lingonberries?",
+      "options": [
+        "Plättar",
+        "Kroppkakor",
+        "Pannkakor",
+        "Köttbullar"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Swedish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/6156/6169646613_b72a546c99_b.jpg",
+      "imageAttribution": "\"Sarasota - Kroppkakor\" by roger4336 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'lingonsylt'?",
+      "options": [
+        "A rye bread",
+        "Lingonberry jam",
+        "A type of cheese",
+        "A spiced sausage"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Swedish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/8593/16166919192_27ee908f6d.jpg",
+      "imageAttribution": "\"Rock Troll Festival Meatballs from Olaf's Snow Fest at Disney's California Adventure. #Scandinavian #meatballs in cream sauce with lingonberry jam. Not bad. IKEA is better. #foodporn #lunch #disneyland #disneyfood\" by L.A. Foodie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which Swedish dessert is a sticky chocolate cake often served with whipped cream?",
+      "options": [
+        "Kladdkaka",
+        "Semla",
+        "Prinsesstårta",
+        "Ostkaka"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1036/5188550575_607306fe62_b.jpg",
+      "imageAttribution": "\"Orkla Awards - Göteborgs Kex (Ballerina Kladdkaka)\" by Orkla is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'Falukorv'?",
+      "options": [
+        "A type of smoked sausage",
+        "A rye crispbread",
+        "A potato pancake",
+        "A fermented fish"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2509/4044424134_5edede483a_b.jpg",
+      "imageAttribution": "\"plaintain, yuca and sweet potato chips\" by Dana Moos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Swedish pancakes, 'pannkakor', are traditionally thin and similar to what other dish?",
+      "options": [
+        "Waffles",
+        "Crepes",
+        "Blini",
+        "Tortillas"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Swedish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/3169/3097935110_31c3a7bdc5_b.jpg",
+      "imageAttribution": "\"On the grill - Banana, Ricotta, Almond, Maple Syrup Crepe - Concorde Creperie\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is the traditional drink often consumed alongside snaps during festive Swedish meals?",
+      "options": [
+        "Mead",
+        "Glögg",
+        "Punsch",
+        "Aquavit"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7227/7301477306_c7a10a77ae_b.jpg",
+      "imageAttribution": "\"Charlotte Amalie - Aalborg Aquavit\" by roger4336 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Glögg' is a spiced version of what beverage, popular at Christmas?",
+      "options": [
+        "Beer",
+        "Coffee",
+        "Cider",
+        "Mulled wine"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Swedish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/65535/50770406802_9b2b43ec91_b.jpg",
+      "imageAttribution": "\"Gingerbread house and mulled wine\" by 35mmMan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What cheese, often eaten with crispbread, is a classic Swedish breakfast item alongside cured meats?",
+      "options": [
+        "Feta",
+        "Brie",
+        "Västerbottensost",
+        "Halloumi"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Swedish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ostens_lager-Anaset.jpg",
+      "imageAttribution": "\"Ostens lager-Anaset\" by Xauxa (Håkan Svensson) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+    },
+    {
+      "question": "Toast Skagen is a classic Swedish appetizer made primarily with what seafood?",
+      "options": [
+        "Shrimp",
+        "Mussels",
+        "Lobster",
+        "Crab"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3436/3736981007_d44d2779d1_b.jpg",
+      "imageAttribution": "\"amazing shrimp and zucchini grill\" by woodleywonderworks is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'ostkaka', a traditional regional dessert?",
+      "options": [
+        "A fruit tart",
+        "A sponge cake",
+        "A cream pie",
+        "A baked cheesecake"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Swedish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/203/513092634_4eeecc0097.jpg",
+      "imageAttribution": "\"Successful Baked Cheesecake\" by c.j.b is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which dish consists of thin potato slices layered with onions and anchovies, baked in cream?",
+      "options": [
+        "Janssons frestelse",
+        "Pytt i panna",
+        "Raggmunk",
+        "Kalops"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Janssons_frestelse.jpg",
+      "imageAttribution": "\"Janssons frestelse\" by No machine-readable author provided. Andejons assumed (based on copyright claims). is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+    },
+    {
+      "question": "'Pytt i panna' is a traditional dish made from leftover what, fried with onions and potatoes?",
+      "options": [
+        "Vegetables only",
+        "Fish",
+        "Bread",
+        "Meat"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/16/88520530_9e4f733e16.jpg",
+      "imageAttribution": "\"Meat\" by jbrisch is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What type of small pancake, made from grated potatoes, is often served with pork and lingonberries?",
+      "options": [
+        "Wallenbergare",
+        "Plättar",
+        "Raggmunk",
+        "Kroppkakor"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Swedish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Raggmunk_.jpg",
+      "imageAttribution": "\"Raggmunk\" by Traveler100 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/."
+    },
+    {
+      "question": "'Wallenbergare' is a Swedish dish made from minced what, mixed with cream?",
+      "options": [
+        "Veal",
+        "Chicken",
+        "Pork",
+        "Fish"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Swedish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/3178/3061206804_f8ec975974_b.jpg",
+      "imageAttribution": "\"Kulbasti Char-grilled Veal with Mustard Sauce - degustation - Ottoman Cuisine\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is the name of the traditional Swedish almond cake often served at celebrations?",
+      "options": [
+        "Kladdkaka",
+        "Tosca",
+        "Prinsesstårta",
+        "Mazarin"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Hotel_de_ville_de_Chilly-Mazarin.jpg",
+      "imageAttribution": "\"Hotel de ville de Chilly-Mazarin\" by Aslak Raanes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which root vegetable mash is a common accompaniment to Swedish meatballs alongside potatoes?",
+      "options": [
+        "Mashed rutabaga",
+        "Mashed carrots",
+        "Mashed turnip greens",
+        "Mashed parsnip"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8198/8175288613_3920fe6939_b.jpg",
+      "imageAttribution": "\"Salted pig knuckle & vegetable soup\" by Bernt Rostad is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the Swedish word for the cured salmon dish served with mustard sauce?",
+      "options": [
+        "Surströmming",
+        "Sill",
+        "Gravlax",
+        "Lutfisk"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Swedish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Gravlax_on_crackers_with_pepper_and_lemon.jpg",
+      "imageAttribution": "\"Gravlax on crackers with pepper and lemon\" by Charles Haynes is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Sill' refers to which fish, commonly pickled and served at Midsummer celebrations?",
+      "options": [
+        "Cod",
+        "Herring",
+        "Trout",
+        "Eel"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Swedish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/American_Herring_Gull%2C_Brooklyn_Army_Terminal_%2801813%29.jpg",
+      "imageAttribution": "Rhododendrites / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What sweet treat is traditionally eaten on Fat Tuesday (Fettisdagen) in Sweden?",
+      "options": [
+        "Semla",
+        "Kanelbulle",
+        "Chokladboll",
+        "Pepparkaka"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7435/16450862575_e85fe1e24d.jpg",
+      "imageAttribution": "\"Semla\" by @lattefarsan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Chokladboll' is a no-bake treat made primarily from oats, cocoa, and what?",
+      "options": [
+        "Marshmallow",
+        "Butter and sugar",
+        "Cream cheese",
+        "Honey"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Swedish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/20/71922825_32c10588c2_b.jpg",
+      "imageAttribution": "\"Butter and sugar melt together\" by jessicafm is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "True or False: Reindeer meat is a traditional ingredient in some northern Swedish dishes.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Swedish Food",
+      "difficulty": "Easy",
+      "timeLimit": 10
+    },
+    {
+      "question": "What is 'Smörgåstårta'?",
+      "options": [
+        "A sweet layer cake",
+        "A type of bread",
+        "A savory sandwich cake",
+        "A fish stew"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Swedish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/3694/10300808613_bb0f6c4b55_b.jpg",
+      "imageAttribution": "\"Nico Hua and Robert Hawryszcuk KCI_0861_medium\" by kurmanstaff is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which Swedish dish is essentially a beef stew flavored with allspice and bay leaves?",
+      "options": [
+        "Wallenbergare",
+        "Pytt i panna",
+        "Kalops",
+        "Köttbullar"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Sk%C3%A5nsk_kalops_med_grillad_sparris.jpg",
+      "imageAttribution": "\"Skånsk kalops med grillad sparris\" by Pelle Sten is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is 'messmör'?",
+      "options": [
+        "A type of sausage",
+        "A pickled vegetable",
+        "A hard cheese",
+        "A whey-based spread"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Swedish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    },
+    {
+      "question": "What traditional gingerbread cookie is associated with Swedish Christmas?",
+      "options": [
+        "Mazarin",
+        "Semla",
+        "Lussekatter",
+        "Pepparkakor"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Swedish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/5141/5625385379_2259144131_b.jpg",
+      "imageAttribution": "\"Pacman pepparkakor\" by Mimsen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "'Lussekatter' are saffron-flavored buns eaten on which holiday?",
+      "options": [
+        "New Year's Eve",
+        "Midsummer",
+        "St. Lucia's Day",
+        "Easter"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4037/4160305329_8926714124_b.jpg",
+      "imageAttribution": "\"St Lucia Day = lots of sweets n' goodies\" by juhansonin is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "True or False: Crayfish parties (kräftskiva) are a popular late-summer Swedish tradition.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Swedish Food",
+      "difficulty": "Easy",
+      "timeLimit": 10
+    },
+    {
+      "question": "What beverage is traditionally paired with crayfish at a Swedish kräftskiva?",
+      "options": [
+        "Tea",
+        "Beer only",
+        "Wine",
+        "Schnapps"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/De_Kuyper_Butterscotch_Schnapps_01.jpg",
+      "imageAttribution": "Indrajit Das / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the main grain used in traditional Swedish 'knäckebröd'?",
+      "options": [
+        "Wheat",
+        "Barley",
+        "Oats",
+        "Rye"
+      ],
+      "correctIndex": 3,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Secale_cereale_MHNT.BOT.2015.2.40.jpg",
+      "imageAttribution": "Roger Culos / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which dish is described as 'small fried potato dumplings with a filling of bacon and onion'?",
+      "options": [
+        "Kroppkakor",
+        "Raggmunk",
+        "Plättar",
+        "Falukorv"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Swedish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/6156/6169646613_b72a546c99_b.jpg",
+      "imageAttribution": "\"Sarasota - Kroppkakor\" by roger4336 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is 'Janssons frestelse' traditionally served during?",
+      "options": [
+        "Midsummer",
+        "Easter brunch",
+        "Christmas (julbord)",
+        "Birthday parties"
+      ],
+      "correctIndex": 2,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/Julbord_1990b.jpg",
+      "imageAttribution": "Holger.Ellgaard / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "True or False: Swedish 'fika' almost always includes coffee.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Swedish Food",
+      "difficulty": "Easy",
+      "timeLimit": 10
+    },
+    {
+      "question": "Which sauce, made from cream and mustard, commonly accompanies gravlax?",
+      "options": [
+        "Bechamel",
+        "Hovmästarsås",
+        "Hollandaise",
+        "Aioli"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Swedish Food",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Gravlax_med_hovm%C3%A4stars%C3%A5s.jpg",
+      "imageAttribution": "Tomas er / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the Swedish term for a buffet-style spread of many dishes?",
+      "options": [
+        "Fika",
+        "Smörgåsbord",
+        "Kräftskiva",
+        "Julbord"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Swedish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Swedish_buffet-Sm%C3%B6rg%C3%A5sbord-01.jpg",
+      "imageAttribution": "by bigmick / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "'Julbord' refers specifically to a smörgåsbord served during which season?",
+      "options": [
+        "Christmas",
+        "Easter",
+        "Summer",
+        "Autumn harvest"
+      ],
+      "correctIndex": 0,
+      "category": "Food: Swedish Food",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/7519/16086302912_868ba25fb7_b.jpg",
+      "imageAttribution": "\"Merry Christmas ! [ Explored ]\" by Sunny M5 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What small, round, deep-fried doughnut-like pastries are a traditional Swedish treat, often dusted with sugar?",
+      "options": [
+        "Semlor",
+        "Munkar",
+        "Kanelbullar",
+        "Mazariner"
+      ],
+      "correctIndex": 1,
+      "category": "Food: Swedish Food",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8050/8111994400_a37880ff92_b.jpg",
+      "imageAttribution": "\"Munkar\" by Tekniska museet is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    }
+  ]
+}

@@ -1,0 +1,670 @@
+{
+  "id": "otq-hobbies-001",
+  "title": "Hobbies — Pack 1",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Hobbies & Lifestyle",
+  "questions": [
+    {
+      "question": "Having been cultivated for more than 1000 years, this is one of the oldest spices in the world. However, you should be aware of its hallucinogenic properties it taken in large quantities. In Asia, It was highly appreciated for its aphrodisiac qualities.",
+      "options": [
+        "Black pepper",
+        "Nutmeg",
+        "Turmeric powder",
+        "Cinnamon"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5501/14320374155_7602b5aaf8_b.jpg",
+      "imageAttribution": "\"A Brush with Nutmeg\" by CarbonNYC [in SF!] is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what European country did the first modern perfume originate in 1370?",
+      "options": [
+        "Hungary",
+        "France",
+        "Poland",
+        "Italy"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Esztergom_by_night_01_-_Simor_J%C3%A1nos_utca.jpg",
+      "imageAttribution": "Pudelek / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In 1536 cheese-makers in Veneto, Italy, created the oldest precedent of falsification by trying to make what cheese?",
+      "options": [
+        "Parmesan",
+        "Brie",
+        "Kashkaval",
+        "Gouda"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8283/7515839684_f9d35afc40_b.jpg",
+      "imageAttribution": "\"Parmesan Baked Tomatoes\" by Migle Seikyte is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Although there are Chinese, English, Polish, Spanish, Italian, and Turkish variations of this game, played on a board of black and red square spaces, its origins can be traced back to 1600 BC ancient Egypt.",
+      "options": [
+        "Checkers",
+        "Othello",
+        "Go",
+        "Chess"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Draughts_%E2%80%A2_p1070_%E2%80%A2_Scammell%27s_Cyclopedia_of_Valuable_Receipts_%281897%29.tif",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This distillery, founded in 1608 in a small village in Northern Ireland, is the oldest licenced whiskey distillery in the world.",
+      "options": [
+        "Old Bushmills Distillery",
+        "Cooley Distillery",
+        "Tullamore Distillery",
+        "Heaven Hill"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5555/15032260022_d9c5fef6d2_b.jpg",
+      "imageAttribution": "\"Whisky barrels in the old Bushmills distillery\" by shwethashankar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which of these is a Polish beer brand, established in 1629?",
+      "options": [
+        "Saku",
+        "Tyskie",
+        "Kalnapilis",
+        "A. Le Coq"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3404/3573719215_6ca96a989b.jpg",
+      "imageAttribution": "\"Slubice (Poland) - Tyskie Beer\" by roger4336 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1666 the first legal document to mention cheese was issued in Toulouse and it referred to what sort of cheese?",
+      "options": [
+        "Fromage Frais",
+        "Roquefort",
+        "Gouda",
+        "Brie"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/98/389029812_37c3be7ba6.jpg",
+      "imageAttribution": "\"Pork Chops with Roquefort Butter and Fat Fries - Il Fornaio\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "One of the most popular casino games in the world, its precursor , vingt-et-un originated in French casinos around 1700.",
+      "options": [
+        "Bingo",
+        "Roulette",
+        "Two-up",
+        "Blackjack"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3031/5857826966_9359f93ccc_b.jpg",
+      "imageAttribution": "\"Winning Blackjack hand\" by Images_of_Money is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what country was the Garden strawberry first bred in 1740?",
+      "options": [
+        "Germany",
+        "Italy",
+        "France",
+        "United States"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4855/45813049321_c56f3c6661_b.jpg",
+      "imageAttribution": "\"President Trump and First Lady Melania Trump's Visit to France\" by The White House is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In what country was the garden strawberry first bred in 1740?",
+      "options": [
+        "France",
+        "Germany",
+        "India",
+        "China"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4855/45813049321_c56f3c6661_b.jpg",
+      "imageAttribution": "\"President Trump and First Lady Melania Trump's Visit to France\" by The White House is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "This vegetable comes from the Andes in Peru and Bolivia, where people have known it for 2400 years. It became popular in Europe in 1780, when it first appeared in Ireland.",
+      "options": [
+        "Potato",
+        "Cabbage",
+        "Beans",
+        "Peas"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3041/4569119702_ea5af61ccd_b.jpg",
+      "imageAttribution": "\"Lay's potato chips bag\" by espensorvik is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The federal tax on liquor and distilled drinks imposed in 1791 by Alexander Hamilton caused public protests and an uprising, known as the Whiskey Rebellion’, which culminated in 1794. In which US state did the riot break out?",
+      "options": [
+        "Florida",
+        "Virginia",
+        "Kentucky",
+        "Pennsylvania"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6216/6328451618_56baef57cd_b.jpg",
+      "imageAttribution": "\"University of Pennsylvania\" by InSapphoWeTrust is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "After retiring from the US Presidency in 1797, this person became one of the most successful American distillers of whiskey.",
+      "options": [
+        "James Maddison",
+        "George Washington",
+        "John Adams",
+        "Andrew Jackson"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5539/9387869605_5ba254d2dc_b.jpg",
+      "imageAttribution": "\"USS George Washington arrival Brisbane-01=\" by Sheba Also 18 Million Views is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The first industrial production of cheese in the world started in 1815,  in which country?",
+      "options": [
+        "Denmark",
+        "Switzerland",
+        "France",
+        "Austria"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg",
+      "imageAttribution": "Giles Laurent / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "North Americans believed these were poisonous until 1820, when Colonel Robert Gibbon Johnson disproved that myth during a public demonstration on the courthouse steps in Salem, NJ.  They were imported from Mexico to Europe in the middle of 16th century.",
+      "options": [
+        "Strawberries",
+        "Cherries",
+        "Peppers",
+        "Tomatoes"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3160/2962762666_93a2027078_b.jpg",
+      "imageAttribution": "\"Tomatoes\" by The Ewan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1853, this jeans producer started the first denim clothing business, intended to supply the miners in California with strong clothing.",
+      "options": [
+        "Levi Strauss",
+        "Lee Jeans",
+        "Wrangler",
+        "D  G"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6003/6017410400_f2bf19c7e8_b.jpg",
+      "imageAttribution": "\"claude levi strauss - annotated\" by uair01 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who is credited with the invention of the potato chip on August 24, 1853?",
+      "options": [
+        "Rodger Alvarez",
+        "George Crum",
+        "Peter Queen",
+        "Abraham Smith"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1618/26086695794_d21a3caf72_b.jpg",
+      "imageAttribution": "\"George Crum tombstone, Malta Ridge Cemetery, Malta NY\" by P_R_F is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The first hotdog stand in New York was opened in 1867.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The worlds first mobile popcorn machine was introduced in Chicago, Illinois in 1885 by this man.",
+      "options": [
+        "Cloid Smith",
+        "Charles Cretors",
+        "Felix de Azara",
+        "Percy Spencer"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The first sales of the Coca Cola drink were made at Jacobs Pharmacy in Atlanta, Georgia, in what year?",
+      "options": [
+        "1886",
+        "1798",
+        "1900",
+        "1800"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What year was Coca-Cola developed?",
+      "options": [
+        "1920",
+        "1886",
+        "1870",
+        "1790"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "This food was invented in 1890 by a doctor, for his patients with decayed teeth. Before the 1960s it was hardly consumed outside America, as the rest of the world did not relish it.",
+      "options": [
+        "Butter",
+        "Peanut butter",
+        "Olive oil",
+        "Cream"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4037/4203888876_5547bca7ae_b.jpg",
+      "imageAttribution": "\"Peanut butter blossoms\" by bochalla is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When was Pepsi first made?",
+      "options": [
+        "1780",
+        "1870",
+        "1890",
+        "1980"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "The popular breakfast cereal dish muesli was invented in 1900 in which country?",
+      "options": [
+        "Sweden",
+        "Switzerland",
+        "Ireland",
+        "Turkey"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg",
+      "imageAttribution": "Giles Laurent / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "A lilac colored cow is the symbol of this brand of chocolate, a best-seller for Kraft Foods, created in 1901 in Neuchâtel, Switzerland by chocolatier Philippe Suchard.",
+      "options": [
+        "Nestle",
+        "Milka",
+        "Svoge",
+        "Lindt"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/79/205364389_e3bc694809_b.jpg",
+      "imageAttribution": "\"Milka Duno\" by Mulsanne is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which American soft drink company was established by pharmacist Claude A. Hatcher in 1905?",
+      "options": [
+        "Royal Crown Cola Corp.",
+        "Tropical Fantasy",
+        "National Beverage Corp.",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "This snack food company, founded in 1906, is famous for its peanuts and the Mr. Peanut icon.",
+      "options": [
+        "Skippy",
+        "Diamond Foods",
+        "Planters",
+        "Con-Agra Foods"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Planters-Trail-Mix.jpg",
+      "imageAttribution": "Evan-Amos / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "In what year did William Kolb invent the first red candy apple?",
+      "options": [
+        "1908",
+        "1914",
+        "1910",
+        "1921"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "As the most ardent consumers of absinthe, the French produced these amounts in 1910, just for domestic use.",
+      "options": [
+        "15 million liters",
+        "11 million liters",
+        "10 million liters",
+        "36 million liters"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6014/5896775761_006361cd9b_b.jpg",
+      "imageAttribution": "\"French bulldog\" by br1dotcom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When was popcorn first introduced in movie theaters?",
+      "options": [
+        "1929",
+        "1935",
+        "1912",
+        "1900"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Absinthe was prohibited in this year, because it was believed to be reason for elevated crime rates.",
+      "options": [
+        "1915",
+        "1919",
+        "1961",
+        "1906"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which of these remarks about Champagne was made by Sir Winston Churchill in 1918?",
+      "options": [
+        "Gentlemen, in the little moment that remains to us between the crisis and the catastrophe, we may as well drink a glass of champagne.",
+        "Remember gentlemen, it’s not just France we are fighting for, it’s Champagne!",
+        "In victory, you deserve Champagne, in defeat, you need it.",
+        "Some people wanted Champagne and caviar when they should have had beer and hot dogs."
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 1919, Isaac Carasso established the first industrialized production of yogurt under the name Danone. What does Danone mean?",
+      "options": [
+        "Every day",
+        "Longevity",
+        "Health",
+        "Little Daniel"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2826/12920669834_0d90757a27_b.jpg",
+      "imageAttribution": "\"'Make no little plans' — the new architect on our lobby wall\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When was the first loaf of sliced bread sold?",
+      "options": [
+        "March 29, 1925",
+        "June 17, 1921",
+        "September 21, 1916",
+        "July 7, 1928"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6006/5928125530_741498038f_b.jpg",
+      "imageAttribution": "\"Grand Canyon: Yavapai Museum of Geology 7707\" by Grand Canyon NPS is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Who prompted the marketing of sliced bread in 1928?",
+      "options": [
+        "Gustav Papendick",
+        "Otto Rohwedder",
+        "Herbert Dinklebrot",
+        "W.E. Long"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/GeorgeWashingtonDeLong_%28cropped%29.jpg",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "When was Wonder Bread  first marketed in the USA as pre-sliced bread?",
+      "options": [
+        "1934",
+        "1926",
+        "1925",
+        "1930"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "This board game, first published by the Milton Bradley Company in 1931, derived from a guessing paper and pencil game, and has also a one-person puzzle version.",
+      "options": [
+        "Liu po",
+        "Titan",
+        "Battleship",
+        "Stratego"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5533/11272974494_894ba1bfd1_b.jpg",
+      "imageAttribution": "\"Battleship Texas 1969\" by okchomeseller is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Lego Group, best known for the manufacture of Lego-brand toys, was founded in 1932 in this country.",
+      "options": [
+        "Denmark",
+        "Sweden",
+        "Austria",
+        "The Netherlands"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Two_beached_fishing_vessels%2C_N%C3%B8rre_Vorup%C3%B8r%2C_Denmark%2C_2015-07-09-5588.jpg",
+      "imageAttribution": "Slaunger / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This popular board game, patented in 1935 by salesman Charles Darrow, is known for the long hours a single game could take to complete.",
+      "options": [
+        "Go",
+        "Snakes and ladders",
+        "Sorry!",
+        "Monopoly"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3291/3113732771_cf25f13c5f_b.jpg",
+      "imageAttribution": "\"Monopoly Packaging Design 3\" by andymangold is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The first label, which was sewn on the outside of a pair of  jeans in 1936, represented what?",
+      "options": [
+        "A bear",
+        "A red flag",
+        "A cowboy hat",
+        "A hawk"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2194/2195946360_d91215d1b7_b.jpg",
+      "imageAttribution": "\"The Red Flag\" by Tim Green aka atoach is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Scrabble, a popular family board game created by architect Alfred Mosher Butts in 1938, words are formed on a 15x15 game board, with each letter giving the player different number of points (the rarer the letter, the more points it gives). How many points does the letter w award according to standard scrabble rules?",
+      "options": [
+        "7",
+        "3",
+        "4",
+        "9"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Scrabble, an amusing family game created by architect Alfred Mosher Butts in 1938, is what type of game?",
+      "options": [
+        "Dare game",
+        "Chance game",
+        "Word game",
+        "Athletic game"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3313/4600583562_b030d51064_m.jpg",
+      "imageAttribution": "\"Scrabble, Word Games\" by Amy fricano is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Americas entry into World War Two led to a ban on sliced bread starting in August 1943.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Lionel Sterberger grilled the first cheeseburger in 1945.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The fabric hook-and-loop fasteners with the brand name, Velcro, were invented by Swiss engineer Georges de Mestral in what year?",
+      "options": [
+        "1969",
+        "1948",
+        "1960",
+        "1965"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Where were the oldest ears of popcorn found in 1948?",
+      "options": [
+        "Mammoth, Kentucky",
+        "Crystal Cave, California",
+        "Wyandotte Cave, Indiana",
+        "Bat Cave, New Mexico"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4755/25920222388_c4f9613701_b.jpg",
+      "imageAttribution": "\"Puerto Princesa Subterranean River National Park, One of The New 7 Wonders of Nature, Palawan\" by Ray in Manila is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What plastic toy, invented by George Lerner in 1949, has the distinction of being the first toy advertised on television?",
+      "options": [
+        "Raggedy Ann Doll",
+        "Barbie",
+        "Mr. Potato Head",
+        "Mrs. Potato Head"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2091/5811445227_b02ee05dd7.jpg",
+      "imageAttribution": "\"Mr. Potato Head Has His Nose in a Book\" by Enokson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1953, several European countries ratified this convention to protect some sorts of cheese from conterfeiting.",
+      "options": [
+        "The Stresa Convention",
+        "The Swiss Convention",
+        "The Milan Convention",
+        "The Geneva Convention"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Palazzo_dei_Congressi_-_Stresa_-_Convention_centre.jpg",
+      "imageAttribution": "\"Palazzo dei Congressi - Stresa - Convention centre\" by FranTanc55 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In 1953, this New Zealander developed the technique of continuous fermentation, which is applied in the production of the famous beer brand Guinness.",
+      "options": [
+        "Charlie Mopps",
+        "Morton W. Coutts",
+        "James Death",
+        "Daniel Wheeler"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What year were the first frozen pizzas introduced in grocery stores?",
+      "options": [
+        "1957",
+        "1956",
+        "1950",
+        "1951"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    }
+  ],
+  "subcategory": "Hobbies",
+  "theme": "Hobbies"
+}

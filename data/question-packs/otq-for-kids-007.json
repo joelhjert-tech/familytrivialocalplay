@@ -1,0 +1,616 @@
+{
+  "id": "otq-for-kids-007",
+  "title": "For Kids — Pack 7",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Kids",
+  "questions": [
+    {
+      "question": "In the series The Adventures of Jimmy Neutron: Boy Genius, Jimmy has a crush on Cindy.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the show Jimmy Neutron, Jimmy goes to Mars in search of a major power source and runs into some huge rock creatures living on Mars. What substance are these creatures vulnerable to?",
+      "options": [
+        "Water",
+        "Fire",
+        "Air",
+        "Light"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2825/33458975670_6f975996c9.jpg",
+      "imageAttribution": "\"Water\" by The-World-According-To-Pleiades is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "In the sixth book of the Harry Potter series, Professor Slughorn became the Head of Slytherin.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the sixth book of the Harry Potter series, which of the following characters eventually formed a couple?",
+      "options": [
+        "Harry - Ginny",
+        "Harry - Hermione",
+        "Harry - Cho",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/466/31965064401_7e0e74a710_b.jpg",
+      "imageAttribution": "\"Harry Potter and the Deathly Hallows 03 – Better than Firewhisky\" by Umm, Who? is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the third book of the Chronicles of Narnia, the three children are rescued from the sea by Caspian and the crew of the Dawn Treader, who are on a voyage east from Narnia to find what?",
+      "options": [
+        "A wife for Caspian to make Queen of Narnia",
+        "Queen Susans horn",
+        "Seven Lords of Narnia banished by Caspians uncle, Miraz",
+        "Five Rings of Power created by Aslan"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what Canadian province do Marilla and Matthew Cuthbert live in the book Anne of Green Gables?",
+      "options": [
+        "None of these",
+        "Prince Edward Island",
+        "New Brunswick",
+        "Nova Scotia"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Badge_of_the_Lieutenant-Governor_of_Prince_Edward_Island.svg",
+      "imageAttribution": "\"Badge of the Lieutenant-Governor of Prince Edward Island\" by Flag_of_the_Lieutenant-Governor_of_Prince_Edward_Island.svg: derivative work: Fry1989 (talk) 02:13, 2 September 2010 (UTC) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In what Disney film does the following exchange take place: I want to do something for her... but what? Well, theres the usual things: flowers... chocolates... promises you dont intend to keep... ?",
+      "options": [
+        "The Black Cauldron",
+        "Sleeping Beauty",
+        "Lady and the Tramp",
+        "Beauty and the Beast"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6028/5928556095_af12802767_b.jpg",
+      "imageAttribution": "\"The Beauty and the Beast\" by Giovana Medeiros is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what Harry Potter book did the Brockdale Bridge collapse?",
+      "options": [
+        "Harry Potter and the Half-Blood Prince",
+        "Harry Potter and the Order of the Phoenix.",
+        "Harry Potter and the Prisoner of Azkaban",
+        "Harry Potter and the Chamber of Secrets"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Hamster_and_Harry_Potter_and_the_Half-Blood_Prince.jpg",
+      "imageAttribution": "aimee rivers / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "In what book of the Harry Potter series does professor Trelawney get fired?",
+      "options": [
+        "Harry Potter and the Philosophers Stone",
+        "Harry Potter and the Half-Blood Prince",
+        "Harry Potter and the Order of the Phoenix",
+        "She doesnt get fired in the books"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Harry_Potter_5_logo.png",
+      "imageAttribution": "HBO Max / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In what episode of The Adventures of Jimmy Neutron: Boy Genius are Jimmy and friends diagnosed with superpowers?",
+      "options": [
+        "Super  Justice League",
+        "The Tomorrow Boys",
+        "The N-Men",
+        "Fundemonium"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Constellation_Mensa.jpg",
+      "imageAttribution": "Till Credner / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In what fairy tale does a curious wife find the dead bodies of her husbands previous wives?",
+      "options": [
+        "Beauty and the Beast",
+        "King Thrushbeard",
+        "Rumpelstiltskin",
+        "Bluebeard"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/4231110809_f1087b4352_b.jpg",
+      "imageAttribution": "\"The Children and the Woman Bluebeard, Mrs. Gunness, 1908 - Belle Gunness\" by Shook Photos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what type of vehicle did Ron and Harry Potter fly to Hogwarts from London?",
+      "options": [
+        "Ford Anglia",
+        "Apache helicopter",
+        "Boeing 767",
+        "Flying carpet"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Ford_Anglia_Sportsman_-_Charleroi_2019_-_07.jpg",
+      "imageAttribution": "Jmh2o / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In which Harry Potter novel did Sirius Black make his first major appearance?",
+      "options": [
+        "Harry Potter and The Sorcerers Stone",
+        "Harry Potter and The Prisoner of Azkaban",
+        "Harry potter and The Chamber of Secrets",
+        "Harry Potter and the Deathly Hallows"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Harry-potter-and-the-prisoner-of-azkaban-logo.svg",
+      "imageAttribution": "\"Harry-potter-and-the-prisoner-of-azkaban-logo\" by Cygomezm is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In which book by Lemony Snicket does the phrase, It takes a village to raise a child, affect the Baudelaires?",
+      "options": [
+        "The Penultimate Peril",
+        "The Wide Window",
+        "The Vile Village",
+        "The Bad Beginning"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3219/3052856373_6ed7773766_b.jpg",
+      "imageAttribution": "\"Historic Port Simpson (Lax Kw'alaams), BC\" by A.Davey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which book of A Series of Unfortunate Events are there two pages that are almost identical?",
+      "options": [
+        "The Carnivorous Carnival",
+        "The Reptile Room",
+        "The Grim Grotto",
+        "The Vile Village"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7663/16838742397_23a63e98df_b.jpg",
+      "imageAttribution": "\"Butterwort in blue pot\" by tsearcher2011 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which book of A Series of Unfortunate Events did Klauss glasses break?",
+      "options": [
+        "Book 4",
+        "Book 5",
+        "Book 2",
+        "Book 3"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/109/251895310_a86a8c610e_b.jpg",
+      "imageAttribution": "\"Banned Books #4\" by ellen.w is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which book of the Harry Potter series, Harry, Ron and Hermione start attending the Divination class, taught by Professor Trelawney?",
+      "options": [
+        "Harry potter and the Order of the Phoniex",
+        "Harry Potter and the Half-Blood Prince",
+        "Harry Potter and the Chamber of Secrets",
+        "Harry Potter and the Prisoner of Azkaban"
+      ],
+      "correctIndex": 3,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Harry-potter-and-the-prisoner-of-azkaban-logo.svg",
+      "imageAttribution": "\"Harry-potter-and-the-prisoner-of-azkaban-logo\" by Cygomezm is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In which house is Susan Bones, one of the characters in the Harry Potter series?",
+      "options": [
+        "Ravenclaw",
+        "Hufflepuff",
+        "Gryffindor",
+        "Slytherin"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Wizarding_World_of_Harry_Potter_Castle.jpg",
+      "imageAttribution": "Carlos Cruz / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In which movie did Hermione Granger say the following: Im going to bed, before either one of you have another clever idea to get us killed, or worse, expelled",
+      "options": [
+        "Harry Potter and the Chamber of Secrets",
+        "Harry Potter and the Goblet of Fire",
+        "Harry Potter and the Sorcerers Stone",
+        "Harry Potter and the Prisoner of Azkaban"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Harry-potter-and-the-sorcerers-stone-logo.svg",
+      "imageAttribution": "Cygomezm / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In which of Lemony Snickets books does Jaques Snicket die?",
+      "options": [
+        "The Miserable Mill",
+        "The Bad Beginning",
+        "The Vile Village",
+        "The Penultimate Peril"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3219/3052856373_6ed7773766_b.jpg",
+      "imageAttribution": "\"Historic Port Simpson (Lax Kw'alaams), BC\" by A.Davey is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of the first six books does Ron face Voldemort?",
+      "options": [
+        "Goblet of Fire",
+        "Never",
+        "Half-Blood Prince",
+        "Sorcerers Stone"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51855237421_a6db7ca1a1_m.jpg",
+      "imageAttribution": "\"We are never alone\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which two books did Harry Potter make a Patronus because he thought he saw a dementor, even though it was not really a dementor?",
+      "options": [
+        "Books 3 and 5",
+        "Books 3 and 4",
+        "Books 4 and 5",
+        "Books 3 and 6"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/4_-_Flickr_-_Pratham_Books_%283%29.jpg",
+      "imageAttribution": "Pratham Books from India / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Initially Harry Potter and Ron did not like Hermione and considered her annoying, interfering and snobby.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Is Flitwick head of Huffllepuff house in the Harry Potter series of books?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is Harry Potter a member of Gryffindor house?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is Peter the second of the Pevensie children to enter Narnia in the film The Lion, the Witch and the Wardrobe?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is Remus Lupin related to Sirius Black?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is fictional character Snape the Half-Blood Prince?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that Mrs. Arabella Figg, a character from the Harry Potter books, is a Squib?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that in the movie The Lion, the Witch and the Wardrobe, Lucy discovered the wardrobe, while the children were playing hide and seek?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is there a host for the Arcade on Webkinz?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is this correct? 2-3+1-4+4-=0",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "It is a big animal with brown fur and it likes eating fish and honey. It has 42 teeth.",
+      "options": [
+        "Fox",
+        "Bear",
+        "Cheetah",
+        "Horse"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg",
+      "imageAttribution": "Robert F. Tobler / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "It is mentioned in Harry Potter and the Deathly Hallows that Bill had a real knack for guessing the passwords for the radio.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "It is stated in the Harry Potter books that Hermione Grangers parents are teachers.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Jamie Lynn Spears plays Zoey on Zoey 101.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Joe has 20 apples. He gave 2 away to a friend and then he ate one. How many apples did he have after that?",
+      "options": [
+        "20",
+        "17",
+        "19",
+        "16"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Josh and Parker star on this Nickelodeon show which takes place mostly at a fast food restaurant. What is the name of the show?",
+      "options": [
+        "Mr. Fast Food",
+        "Mr. Meaty",
+        "Mr. Meat",
+        "Dr. Burger"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3043/2558985646_5a8e55355f.jpg",
+      "imageAttribution": "\"Meaty goodness\" by pnoeric is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Kittens use the litter box as a place to what?",
+      "options": [
+        "Play in",
+        "Sleep in",
+        "Use the bathroom in",
+        "Eat in"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5014/5528644355_99d360fb59_b.jpg",
+      "imageAttribution": "\"We.... don't use that bathroom...\" by chadskeers is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "LEGO was the first company in Denmark to buy and use a plastic injection-molding machine for toys.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Lavender Brown and Ron Won Won Weasley start going out in chapter 9 of Harry Potter and the Half-Blood Prince.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Leah is making chocolate chip cookies. She has 6 groups of 5 chocolate chips each. If she adds one more group of 5 chocolate chips, how many chocolate chips will she have?",
+      "options": [
+        "30",
+        "35",
+        "45",
+        "40"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 20
+    },
+    {
+      "question": "Linny, Tuck, and Ming MIng too! These schoolhouse animals are always using teamwork to save baby animals in trouble.",
+      "options": [
+        "The Teamwork Trio",
+        "The Super Squirrels",
+        "The Wonder Pets",
+        "The Amazing Animals"
+      ],
+      "correctIndex": 2,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7671/16439507004_80f58d709f.jpg",
+      "imageAttribution": "\"Headless dogs make wonderful pets: no licking, barking, eating or puking. No dog breath is a real plus.\" by Tobyotter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Logan Ryan is the spoiled rich boy on Zoey 101.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Lord Voldemort had the ability to talk to these creatures.",
+      "options": [
+        "Snakes",
+        "Wolves",
+        "Spiders",
+        "Centaurs"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/22/32689486_9c0666ca67_b.jpg",
+      "imageAttribution": "\"Robo-snakes\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Lord Voldemort is related to Harry Potter.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Luna Lovegood was reading the Quippler on the Hogwarts Express.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "McLaggen, who was first introduced in Harry Potter and the Half Blood Prince hit Harry in the back of his head with a wooden bat.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "For Kids",
+      "timeLimit": 15
+    },
+    {
+      "question": "Mike has to be to school at 8:00 a.m. If it takes him 25 minutes to walk to school, what time should he leave?",
+      "options": [
+        "7:35 a.m.",
+        "7:45 a.m.",
+        "8:25 a.m",
+        "7:25 a.m."
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Taxus_baccata_MHNT.jpg",
+      "imageAttribution": "Didier Descouens / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Nagini, one of Voldemorts Horcruxes, is a snake.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "For Kids",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "For Kids",
+  "theme": "For Kids"
+}

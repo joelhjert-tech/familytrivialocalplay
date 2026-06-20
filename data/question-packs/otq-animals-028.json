@@ -1,0 +1,166 @@
+{
+  "id": "otq-animals-028",
+  "title": "Animals — Pack 28",
+  "description": "14 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "Why were the insects known as snakeflies given this interesting name?",
+      "options": [
+        "They hiss.",
+        "They have a venomous bite.",
+        "Their body is elongated.",
+        "They have snake skin color patterns on their back."
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Gold_earring_with_elongated_body_MET_DP135971.jpg",
+      "imageAttribution": "Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "Wolf pups are usually born with irises of this color, which changes with time.",
+      "options": [
+        "Black",
+        "Golden",
+        "Green",
+        "Blue"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2775/4177103525_865a276fb7.jpg",
+      "imageAttribution": "\"blue water texture\" by ErrorTribune is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Wolves can live in snowy areas at certain times of the year?",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Wolves do not wag their tails as dogs do when they are happy.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Wombats are endemic to this geographical area.",
+      "options": [
+        "Australia and Tasmania",
+        "South America",
+        "Madagascar",
+        "Indonesia and the Philippines"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8259/8701938990_759dbb8006_b.jpg",
+      "imageAttribution": "\"Elizabeth Street and the Union Bank of Australia, Hobart, Tasmania - circa 1900\" by Aussie~mobs is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Wombats have an incredibly fast metabolism.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Worm casts (waste) is richer in nutrients and essential particles than the first 6 inches of topsoil.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Yorkshire Terrier show dogs have a height standard.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Yorkshire Terriers are the smallest breed of dog in the world.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "You can go to jail for intentionally killing a praying mantis as it is an endangered species.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "You can kill a butterfly if you hold its wings.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Zebras are related to rhinos.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Zoophobia is the fear of animals.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "which of these stories and books have a fox character involved in the storyline?",
+      "options": [
+        "Pippi Longstocking",
+        "The Adventures of Pinocchio",
+        "The Little Match Girl",
+        "Thumbelina"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5267/5691295714_c48fd76c71_b.jpg",
+      "imageAttribution": "\"The adventures of Pinocchio\" by hansbaas71 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

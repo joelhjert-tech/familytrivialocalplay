@@ -1,0 +1,706 @@
+{
+  "id": "otq-geography-014",
+  "title": "Geography — Pack 14",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "What river, draining into the Caspian Sea, is the longest in Europe?",
+      "options": [
+        "Danube",
+        "Ural",
+        "Dnieper",
+        "Volga"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Volga_Ulyanovsk-oliv.jpg",
+      "imageAttribution": "\"Volga Ulyanovsk-oliv\" by No machine-readable author provided. Olegivvit assumed (based on copyright claims). is licensed under CC BY 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.5/. (BY)"
+    },
+    {
+      "question": "What sea borders Egypt to the east?",
+      "options": [
+        "Black Sea",
+        "Yellow Sea",
+        "Mediterranean Sea",
+        "Red Sea"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Red_Sea_Sunrise_BWP.jpg",
+      "imageAttribution": "Betty Wills (Atsme) / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What sea is known to be the only sea without shores?",
+      "options": [
+        "The Sargasso Sea",
+        "The Norwegian Sea",
+        "The Labrador Sea",
+        "The Celtic Sea"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/1891_SargassoSee_Krummel_Petermanns_lores.jpg",
+      "imageAttribution": "Otto Krümmel (1854-1912), Christian Peip (1843),  Bruno Hassenstein, Carl Schmidt (actif 1886-1902), Justus Perthes (Firm : Gotha, Germany), / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What song is used as a de facto anthem of Sweden?",
+      "options": [
+        "Beautiful Sweden",
+        "The Song of the King",
+        "We Bow Before Thee",
+        "Thou Ancient, Thou Free"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Ancient_Meitei_character_%22THOU%22_%28%EA%AF%8A%29_represents_as_well_as_means_%22chest%22.jpg",
+      "imageAttribution": "User:صلاح الأوكراني and User:Michiel de Wit / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What sport is rated as the most popular sport among Egyptians?",
+      "options": [
+        "Football (soccer)",
+        "Baseball",
+        "Handball",
+        "Tennis"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8520/8611640753_30e6d95e18_b.jpg",
+      "imageAttribution": "\"“雨天不是讀書天 Rainy day is not for studying” / 香港公共屋邨足球康樂全景 Hong Kong Public Housing Football (Soccer) Recreation Facilities Panorama / SML.20130331.7D.37218-SML.20130331.7D.37226-Pano.Panini.114x82\" by See-ming Lee (SML) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What term refers to the horizontal line, 23.5 degrees S, which passes through South America, Africa, and Australia?",
+      "options": [
+        "Tropic of Cancer",
+        "Prime Meridian",
+        "Tropic of Capricorn",
+        "Equator"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/World_map_with_tropic_of_capricorn.svg",
+      "imageAttribution": "\"World map with tropic of capricorn\" by Thesevenseas (talk) is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "What two colors are featured on the flag and coat of arms of Malta, a country consisting of seven Mediterranean islands?",
+      "options": [
+        "Green and black",
+        "Yellow and purple",
+        "White and red",
+        "Blue and yellow"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8595/15874484664_307cdbf6d1_b.jpg",
+      "imageAttribution": "\"Smoke Art - Hearts (White on red)\" by MattysFlicks is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What two countries border the Netherlands?",
+      "options": [
+        "Germany and Lithuania",
+        "Germany and France",
+        "France and Belgium",
+        "Belgium and Germany"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Belgium-Germany_border.jpg",
+      "imageAttribution": "US Department of State / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What type of climate does North Korea have?",
+      "options": [
+        "Oceanic",
+        "Humid subtropical",
+        "Continental",
+        "Tropical"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3637/3499150096_a3ba345187_b.jpg",
+      "imageAttribution": "\"Continental Trailways Golden Eagle\" by twm1340 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of food is the popular Swedish dish called Surstromming?",
+      "options": [
+        "Fish",
+        "Salad",
+        "Soup",
+        "Dessert"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Oweston_sting_fish_for_sale_at_Tsukiji_Fishmarket%2C_Tokyo-30.jpg",
+      "imageAttribution": "MichaelMaggs / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What type of food is the traditional Brazilian dish called Moqueca?",
+      "options": [
+        "Dessert",
+        "Drink",
+        "Salad",
+        "Stew"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/202/497786134_a63bf1a165.jpg",
+      "imageAttribution": "\"Julia's Yam and Roast Pork Stew\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What type of government does Norway have?",
+      "options": [
+        "Absolute monarchy",
+        "Constitutional monarchy",
+        "Democratic republic",
+        "Presidential republic"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/JAPAN-10-Constitutional_Monarchy-One_Yen_%281873%29.jpg",
+      "imageAttribution": "National Museum of American History / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What type of government does Sweden have?",
+      "options": [
+        "Absolute monarchy",
+        "Constitutional monarchy",
+        "None of these",
+        "Presidential republic"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/JAPAN-10-Constitutional_Monarchy-One_Yen_%281873%29.jpg",
+      "imageAttribution": "National Museum of American History / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What type of meal is the godro-godro, which is very popular in the Madagascar cuisine?",
+      "options": [
+        "Seafood meal",
+        "Rice meal",
+        "Pudding",
+        "Vegetable stew"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3220/3105212729_8dbb34bc0b_b.jpg",
+      "imageAttribution": "\"Panetone Bread and Butter Pudding - Enoteca Vino Bar AUD8.50\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What volcano located on the island of Tenerife represents the highest mountain on Spanish territories?",
+      "options": [
+        "Teide",
+        "Stromboli",
+        "Santorini",
+        "Duvalo"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2410/1774560102_411dd7bb19_b.jpg",
+      "imageAttribution": "\"Cañadas del Teide, seen from Pico del Teide\" by excitingextravaganza is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the favorite weapon of Harada Sanosuke, the 10th unit captain of the Shinsengumi?",
+      "options": [
+        "Kozuka Blade",
+        "Spear",
+        "Sword",
+        "Shuriken"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5009/5313361739_42638dd51e_b.jpg",
+      "imageAttribution": "\"Morph Britney Spears (By:Bbspears\" by Radar - Bbspears is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the former name of the city of Istanbul ?",
+      "options": [
+        "Constantinople",
+        "Persia",
+        "Zaire",
+        "Siam"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3709/11312038135_469bda6a21_b.jpg",
+      "imageAttribution": "\"Turkey-03166 - Walls of Constantinople\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What was the name of the great fortification built in 37-31 BC by Roman king Herod I on a high hill above the Dead Sea?",
+      "options": [
+        "Masada",
+        "Kadesh-Barnea",
+        "Herods Citadel",
+        "Vespasians Citadel"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Israel-2013-Aerial_21-Masada.jpg",
+      "imageAttribution": "Godot13 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What was the popular slogan of the Colorado Gold Rush?",
+      "options": [
+        "Westward Ho",
+        "Colorado Gold to Go",
+        "Go West Young Men",
+        "Pikes Peak or Bust"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7447/9734072244_562492a07e_b.jpg",
+      "imageAttribution": "\"Pikes Peak Dump Truck Tourists\" by ajmexico is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "When René-Robert Cavelier, Sieur de La Salle (Yikes!) claimed the territory he named it La Louisiane, which means....",
+      "options": [
+        "Land of Lords or Land of the Lords.",
+        "Land of France or Long Live France.",
+        "Land of Life or The Life.",
+        "Land of Louis or The Lousiana."
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Iowa-_het_land_voor_emigranten_%28IA_iowahetlandvoore00iowa%29.pdf",
+      "imageAttribution": "Iowa. Board of immigration. [from old catalog] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "When Yugoslavia collapsed, one of its republics became an independent state known as FYROM. To which country does the acronym refer?",
+      "options": [
+        "Albania",
+        "Bosnia and Herzegovina",
+        "Montenegro",
+        "Macedonia"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3905/14957966109_bc111c6ef6_b.jpg",
+      "imageAttribution": "\"Church of St. John Kaneo in Ohrid, Macedonia\" by Monika Kostera (urbanlegend) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When is the national holiday called Hispanic Day celebrated annually in Spain?",
+      "options": [
+        "October 12",
+        "August 15",
+        "December 6",
+        "December 8"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Gotland_Grand_National_October_2023_12.jpg",
+      "imageAttribution": "Arild Vågen / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "When the streams Biya and Katun join in Altai Krai, they form this mighty river. It is located in West Siberia, Russia and has many names- the Siberian Tatars call it Omar or Umar, the Samoyedes- Kolta or Kuay and to the Ostiaks it is known as the As, Yag, Kolta and Yema. It joins the Irtysh river, forming the longest river flow in Russia. What is its name?",
+      "options": [
+        "Ural",
+        "Volga",
+        "Ob",
+        "Lena"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3167/3099917092_76309543db_b.jpg",
+      "imageAttribution": "\"Summer 1974. Wiffen's stage service in Saffron Walden with Bedford OB Duple Vista SEV 777.\" by sludgegulper is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "When was the Skylon Tower, Niagaras most famous landmark, built?",
+      "options": [
+        "in the 1950s",
+        "in the 1940s",
+        "in the 1960s",
+        "in the 1990s"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8200/8192550447_78d81c978e_b.jpg",
+      "imageAttribution": "\"Skylon Tower\" by Prayitno / Thank you for (12 millions +) view is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where are the origins of the Rhine?",
+      "options": [
+        "Switzerland",
+        "Austria",
+        "Belgium",
+        "Germany"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4119/4882931163_838fc79992_b.jpg",
+      "imageAttribution": "\"Switzerland\" by Grzegorz Jereczek is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where does the Freedom Trail begin and end?",
+      "options": [
+        "Kings Chapel, Bunker Hill Monument",
+        "Trinity Church, Long Wharf",
+        "Boston Public Gardens, Old North Church",
+        "Boston Common, Charlestown Navy Yard"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8593/16321344489_4afa16eaf5_b.jpg",
+      "imageAttribution": "\"La tripulacion del Aroragado (sic) 'Rivadavia' a' su llegada al arsenal de Charlestown, Mass., U.S.A., 24ch Agosto de 1914 LCCN2007661938\" by Fæ is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where is Madagascar?",
+      "options": [
+        "Off the Southeast Coast of South America",
+        "Off the Southeast Coast of South America",
+        "Off the Southwest Coast of Africa",
+        "Off the Southeast Coast of Africa"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4512/37906460882_cd534ff07b.jpg",
+      "imageAttribution": "\"Narrow-barred Mackerel, colour. Scomberomorus commerson (Lacepede). Marshall's 'Tropical Fishes of the Great Barrier Reef' (1966) B/W plate 49 No 349A/B\" by Queensland State Archives is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Where is New Guinea ranked in terms of size, among the islands of the world?",
+      "options": [
+        "New Guinea is the third largest island in the world.",
+        "New Guinea is the fourth largest island in the world.",
+        "New Guinea is the second largest island in the world.",
+        "New Guinea is the largest island in the world."
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Where is the European Unions westernmost point not counting overseas territories?",
+      "options": [
+        "In Spains Canary islands",
+        "In Portugals Azores islands",
+        "In Iceland",
+        "In Ireland"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/31/58482229_536694dff1_b.jpg",
+      "imageAttribution": "\"Parque Atlântico - Ponta Delgada (Portugal)\" by Portuguese_eyes is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where is the southernmost point in all 50 states?",
+      "options": [
+        "Texas",
+        "Hawaii",
+        "Florida",
+        "California"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4037/4272952887_b628af5646_b.jpg",
+      "imageAttribution": "\"Hawaii - Group\" by Drregor is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where is the third-tallest waterfall on the planet, Ramnefjellsfossen, located?",
+      "options": [
+        "Norway",
+        "Finland",
+        "Switzerland",
+        "Denmark"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6240/6340766344_56e8cae039_b.jpg",
+      "imageAttribution": "\"Norway\" by Nouhailler is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where was Omar Sharif, one of the most famous Egyptian actors, born?",
+      "options": [
+        "Paris, France",
+        "New York City, USA",
+        "Hamburg, Germany",
+        "Alexandria, Egypt"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8032/7979339873_29c106f2aa_b.jpg",
+      "imageAttribution": "\"Alexandria Egypt Apr 1944\" by Sowr is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Where was the colonial settlement New Amsterdam located?",
+      "options": [
+        "UK",
+        "New Jersey",
+        "Holland",
+        "The state of New York"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/New_York_state_geographic_map-en.svg",
+      "imageAttribution": "Ikonact / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Where was the late medieval kingdom of Aragon situated?",
+      "options": [
+        "Ireland and parts of Scotland",
+        "Eastern Spain, major islands on the Mediterranean Sea and southern Italy",
+        "Tolkiens fiction",
+        "Syria, Turkey and northern Iraq"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Where was the monastic state of the Teutonic Knights located?",
+      "options": [
+        "Seperated spots on modern day German territory",
+        "Northern Poland, southern Lithuania, part of Latvia and the Russian enclave of Kaliningrad",
+        "Southern France (Provance)",
+        "Malta and other islands on the Mediterranean"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Teutonic_Knights_Arms.svg",
+      "imageAttribution": "\"Teutonic Knights Arms\" by Ipankonin is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "Where were the Boer Republics located?",
+      "options": [
+        "In the Netherlands",
+        "Across South Africa",
+        "They were early Puritan settlements in the eastern North America",
+        "Minor British isles"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3031/3031052312_e65b222e50_b.jpg",
+      "imageAttribution": "\"View from the train across south africa\" by rabble is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where would you find the Ore Mountains Euroregion?",
+      "options": [
+        "Greece and Bulgaria",
+        "Spain and France",
+        "Czech Republic and Germany",
+        "Norway and Sweden"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7512/16118667459_0019d632f4_b.jpg",
+      "imageAttribution": "\"Original Böhmisch Pils, Pivovar Breznák (Heineken), Czech Republic, Berlin Germany\" by PDX Beer Geek is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Where would you find the Tornio River Valley Euroregion?",
+      "options": [
+        "Sweden / Finland",
+        "Italy / Slovenia",
+        "Italy / France",
+        "Austria / Italy"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Sweden-finland_Floorball_U19_Women_2020-02-01_Maja_Vistr%C3%B6m_3_%28cropped%29.jpg",
+      "imageAttribution": "\"Sweden-finland Floorball U19 Women 2020-02-01 Maja Viström 3 (cropped)\" by Rolandhino1 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Where would you find the shortest river in the world?",
+      "options": [
+        "Wales",
+        "Ecuador",
+        "Tasmania",
+        "Montana"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3585/3468797943_5aab020c94_b.jpg",
+      "imageAttribution": "\"U-Valley, Going-to-the-Sun Road, Glacier National Park, Montana\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which 20-kilometre artificial island, situated in the river Danube, was nicknamed the Copa Kagrana?",
+      "options": [
+        "Peberholm",
+        "Burj al-Arab",
+        "Odaiba",
+        "Donauinsel"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Wien_-_Donauinsel_mit_den_Donaubr%C3%BCcken.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "imageAttribution": "\"Wien - Donauinsel mit den Donaubrücken\" by C.Stadler/Bwag is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Which EU country or US state is not entirely situated on (an) island(s)?",
+      "options": [
+        "UK",
+        "Hawaii",
+        "Rhode Island",
+        "Cyprus"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51312600445_910e910785_b.jpg",
+      "imageAttribution": "\"Pawtucket, Rhode Island\" by jjbers is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which EU member has a significant part of its territory below sea level?",
+      "options": [
+        "Belgium",
+        "The Netherlands",
+        "Poland",
+        "Estonia"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1275/4691433768_dc0cf83f4a_b.jpg",
+      "imageAttribution": "\"Netherlands\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which EU member is divided into a Greek and a Turkish part?",
+      "options": [
+        "Greece",
+        "Slovenia",
+        "Cyprus",
+        "Bulgaria"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1949/45146872302_c89728492d_b.jpg",
+      "imageAttribution": "\"Cyprus | Zypern\" by Astro_Alex is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which EU member state was known to the ancient Greeks and Romans as Dacia?",
+      "options": [
+        "Macedonia",
+        "Bulgaria",
+        "Romania",
+        "Slovenia"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5068/5572974976_07927bdd18_b.jpg",
+      "imageAttribution": "\"Romania, Germany, Canada, Hungary\" by Cohen.Canada is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which EU member was the largest country in Europe in XIV century, but now has land area of just 65 000 sq. km?",
+      "options": [
+        "Denmark",
+        "Lithuania",
+        "Austria",
+        "Netherlands"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Vilnius_Modern_Skyline_At_Dusk%2C_Lithuania_-_Diliff.jpg",
+      "imageAttribution": "Diliff / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "Which European Union member has the greatest number of islands?",
+      "options": [
+        "Greece",
+        "Italy",
+        "UK",
+        "Denmark"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Thira_%28Santorini%29_-_Ia-01.jpg",
+      "imageAttribution": "Taxiarchos228 / Wikimedia Commons (FAL)"
+    },
+    {
+      "question": "Which European Union member is home to Santa Claus?",
+      "options": [
+        "Finland",
+        "Cyprus",
+        "Turkey",
+        "Sweden"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4384/35705270533_6f9c5b255b_b.jpg",
+      "imageAttribution": "\"Lumikki, Rovaniemi, Finland\" by pom'. is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Which European Union member was the first country to reject communist rule and thus sparkle the liberation of so called Eastern Block?",
+      "options": [
+        "Czech Republic",
+        "Romania",
+        "Germany",
+        "Poland"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5552/14231860348_95d2994579_b.jpg",
+      "imageAttribution": "\"Gdynia - Poland\" by altotemi is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which French Mediterranean island is the birthplace of Napoléon Bonaparte?",
+      "options": [
+        "Cyprus",
+        "Gozo",
+        "Corsica",
+        "Montecristo"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6157/6133924385_3eb129f1a7_b.jpg",
+      "imageAttribution": "\"Corsica\" by fairlybuoyant is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Which Indonesian island is shared by four Indonesian provinces and two other nations: the eastern half of Malaysia and the tiny oil-rich sultanate of Brunei?",
+      "options": [
+        "New Guinea",
+        "Sumatra",
+        "Borneo",
+        "Flores"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Sapong_Sabah_Gereja-Sidang-Injil-Borneo-SIB-Sapong-05.jpg",
+      "imageAttribution": "CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)"
+    }
+  ],
+  "subcategory": "Geography",
+  "theme": "Geography"
+}

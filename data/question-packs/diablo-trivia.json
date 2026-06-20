@@ -1,0 +1,300 @@
+{
+  "id": "diablo-trivia",
+  "title": "Diablo",
+  "description": "20 questions about the Lord of Terror and the dark world of Sanctuary. Images: CC-licensed photos via Wikimedia Commons/Openverse where available.",
+  "category": "Science, Tech & Gaming",
+  "subcategory": "Gaming",
+  "theme": "Diablo",
+  "questions": [
+    {
+      "question": "What is the name of the burning hell-lord who serves as the primary antagonist of the original Diablo?",
+      "options": [
+        "Mephisto",
+        "Andariel",
+        "Baal",
+        "Diablo"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Diablo",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/199/461050208_b2d1c9f4de_b.jpg",
+      "imageAttribution": "\"CHP and Lamborghini Diablo\" by Richard Masoner / Cyclelicious is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "In Diablo II, which class specializes in summoning skeletal minions and golems?",
+      "options": [
+        "Sorceress",
+        "Paladin",
+        "Necromancer",
+        "Barbarian"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Diablo",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3766/11622190245_6c7e72b43f_b.jpg",
+      "imageAttribution": "\"DSC01676Lego Custom Minifigure - Charcoal The Necromancer Ver 2.0\" by Marco Hazard is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What town serves as the central hub and starting location in the original Diablo?",
+      "options": [
+        "Tristram",
+        "Caldeum",
+        "Lut Gholein",
+        "Kurast"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Diablo",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/65535/48211081427_09a4de051e_b.jpg",
+      "imageAttribution": "\"Tristram’s Starling\" by Ray in Manila is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which of the three Prime Evils is known as the Lord of Destruction?",
+      "options": [
+        "Diablo",
+        "Belial",
+        "Mephisto",
+        "Baal"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Diablo",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Et_baal.jpg",
+      "imageAttribution": "\"Et baal\" by Einar Helland Berger is licensed under CC BY-SA 2.5. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.5/."
+    },
+    {
+      "question": "What type of magical item in Diablo II provides set bonuses when multiple pieces are worn together?",
+      "options": [
+        "Set items",
+        "Runewords",
+        "Unique items",
+        "Charms"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Diablo",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7732/16747428563_3e1edb9df4_b.jpg",
+      "imageAttribution": "\"Department 56 The Old Puppeteer 3-Piece Accessory Set, Item 58025. Introduced In 1992 And Retired In 1995, Made In Taiwan\" by France1978 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which Diablo II character class is known for using a bow and arrow as a primary weapon?",
+      "options": [
+        "Assassin",
+        "Druid",
+        "Paladin",
+        "Amazon"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Diablo",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://live.staticflickr.com/1904/31695025038_ccba89e456_b.jpg",
+      "imageAttribution": "\"Amazon rainforest\" by Astro_Alex is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of the archangel of Justice who appears throughout the Diablo series?",
+      "options": [
+        "Itherael",
+        "Imperius",
+        "Tyrael",
+        "Malthael"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Diablo",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3172/2627184852_134b1edf6a.jpg",
+      "imageAttribution": "\"Diablo 3 - Tyrael\" by gamerscoreblog is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "Which Diablo III expansion introduced the Crusader class?",
+      "options": [
+        "Reaper of Souls",
+        "Eternal Collection",
+        "Rise of the Necromancer",
+        "Wrath of the Lich King"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Diablo",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    },
+    {
+      "question": "What item, central to Diablo II crafting, allows players to transmute and combine items outside of town?",
+      "options": [
+        "Cauldron of Jordan",
+        "Charsi's Imbue",
+        "Cube of Fate",
+        "Horadric Cube"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Diablo",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    },
+    {
+      "question": "In which Act of Diablo II do players journey through the jungles surrounding the city of Kurast?",
+      "options": [
+        "Act III",
+        "Act I",
+        "Act II",
+        "Act IV"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Diablo",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2804/4387297071_31c44cefc2.jpg",
+      "imageAttribution": "\"X-men Airport Patriot Act III _DDC4942\" by Abode of Chaos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "What is the name of the angelic council that governs the High Heavens in Diablo lore?",
+      "options": [
+        "The Horadrim",
+        "The Zakarum",
+        "The Angiris Council",
+        "The Triune"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Diablo",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    },
+    {
+      "question": "Which demon, one of the Lesser Evils, is known as the Lord of Lies?",
+      "options": [
+        "Azmodan",
+        "Belial",
+        "Duriel",
+        "Andariel"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Diablo",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://live.staticflickr.com/765/32287455432_1a2b46c5f4_b.jpg",
+      "imageAttribution": "\"Endelus belial Obenberger\" by NHM Beetles and Bugs is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+    },
+    {
+      "question": "Which item type, introduced in Diablo II, can be inserted into socketed equipment for special effects?",
+      "options": [
+        "Runes",
+        "Charms",
+        "Talismans",
+        "Essences"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Diablo",
+      "difficulty": "Medium",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which Barbarian skill allows the character to spin rapidly, striking all nearby enemies?",
+      "options": [
+        "Berserk",
+        "Whirlwind",
+        "Frenzy",
+        "Leap Attack"
+      ],
+      "correctIndex": 1,
+      "category": "Gaming: Diablo",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/F5_tornado_Elie_Manitoba_2007.jpg",
+      "imageAttribution": "Justin Hobson (Justin1569 at English Wikipedia) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What is the popular nickname for Diablo II's hidden bovine-themed secret level?",
+      "options": [
+        "The Secret Cow Level",
+        "Tristram Ruins",
+        "The Forgotten Tower",
+        "The Pit"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Diablo",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Red_Cow_level_crossing_-_geograph.org.uk_-_8109930.jpg",
+      "imageAttribution": "DS Pugh / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "Which Diablo III class specializes in voodoo, spirit magic, and summoning creatures?",
+      "options": [
+        "Wizard",
+        "Monk",
+        "Demon Hunter",
+        "Witch Doctor"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Diablo",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Shona_witch_doctor_%28Zimbabwe%29.jpg",
+      "imageAttribution": "Hans Hillewaert / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What item rarity tier, above Magic and Rare, refers to a single named item with a fixed set of properties?",
+      "options": [
+        "Unique",
+        "Crafted",
+        "Set",
+        "Legendary"
+      ],
+      "correctIndex": 0,
+      "category": "Gaming: Diablo",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Unique%2C_Iowa.jpg",
+      "imageAttribution": "Brandonrush / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What is the name of the endless, randomized dungeons players tackle in Diablo III's end-game?",
+      "options": [
+        "Nightmare Dungeons",
+        "Pandemonium Fortress",
+        "The Worldstone Chamber",
+        "Greater Rifts"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Diablo",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Cloud_rifts_%3B_poems_.._%28IA_cloudriftspoems00live%29.pdf",
+      "imageAttribution": "Lively, W. Irven. [from old catalog] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Which weapon type does the Paladin class in Diablo II typically rely on alongside a shield?",
+      "options": [
+        "Wand",
+        "Staff",
+        "Bow",
+        "Sword"
+      ],
+      "correctIndex": 3,
+      "category": "Gaming: Diablo",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3218/2607516312_895f89ea5e_b.jpg",
+      "imageAttribution": "\"NZXT Sword\" by Lemsipmatt is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+    },
+    {
+      "question": "What is the name of the fortified meteor-crystal at the heart of the world that the Worldstone protects?",
+      "options": [
+        "The Crystal Arch",
+        "The Soulstone",
+        "The Worldstone",
+        "The Black Soulstone"
+      ],
+      "correctIndex": 2,
+      "category": "Gaming: Diablo",
+      "difficulty": "Hard",
+      "timeLimit": 25
+    }
+  ]
+}

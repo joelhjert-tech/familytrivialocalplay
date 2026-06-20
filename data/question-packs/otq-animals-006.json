@@ -1,0 +1,678 @@
+{
+  "id": "otq-animals-006",
+  "title": "Animals — Pack 6",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Nature & Animals",
+  "questions": [
+    {
+      "question": "Grizzly bears are strict carnivores.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Grizzly bears can be found in Europe and North America.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Grizzly bears hibernate through the winter.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Groundhogs are mostly herbivorous rodents that sometimes eat animal matter. What kind of animals would they feed on?",
+      "options": [
+        "Larvae",
+        "Grasshoppers",
+        "All of these",
+        "Snails"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Guinea pigs are very intelligent, highly social animals that use special vocalization to communicate. What does their whistling or wheeking sound express?",
+      "options": [
+        "Excitement",
+        "Danger or pain",
+        "Discomfort",
+        "Warning"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Five_year_old_girl_in_a_state_of_excitement_and_agitation%2C_listening_to_trance_music_at_a_trance_music_party.jpg",
+      "imageAttribution": "Vyacheslav Argenberg / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "Have sharks been around for about 400 million years?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "Hippopotamuses may seem slow, lazy and bulky but in fact are one of the most dangerous African animals. Which of the following should you avoid in order to prevent a hippopotamus attack?",
+      "options": [
+        "Standing between the hippopotamus and its calf",
+        "All of these",
+        "Surprising the hippopotamus",
+        "Blocking the hippopotamus’ way"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Hippos are related to cetaceans (whales and porpoises).",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "Hippos secrete a red substance known as blood sweat that protects them from the sun.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 15
+    },
+    {
+      "question": "How are cockroaches classified according to the way they deliver their young?",
+      "options": [
+        "They are viviparous.",
+        "All of these",
+        "They are ovoviviparous.",
+        "They are oviparous."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How are most foxes generally classified according to their diet?",
+      "options": [
+        "Omnivores",
+        "Specialized eaters",
+        "Insectivores",
+        "Carnivores"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3409/3256983922_c67e8b8cfb_b.jpg",
+      "imageAttribution": "\"The life and times of an omnivore\" by bandita is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How are the young Box turtles classified according to their diet, which differs from the diet of mature Box turtles?",
+      "options": [
+        "Specialized eaters",
+        "Omnivores",
+        "Carnivores",
+        "Herbivores"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg",
+      "imageAttribution": "Tisha Mukherjee / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "How can jaguars be described in terms of social activity?",
+      "options": [
+        "Solitary",
+        "Sociable",
+        "Group animals",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Solitary_sandpiper_in_swamps.jpg",
+      "imageAttribution": "Jakub Fryš / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "How deep can a bottlenose dolphin dive?",
+      "options": [
+        "300 meters",
+        "800 meters",
+        "1250 meters",
+        "700 meters"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2902/33118957112_cbb218412e_b.jpg",
+      "imageAttribution": "\"300 Meter Target\" by Georgia National Guard is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How did Hummingbirds get their interesting name?",
+      "options": [
+        "None of these",
+        "They are named after their discoverer, Michael Hummings.",
+        "Because of their singing",
+        "Because of the noise they produce when they fly"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5100/5465127891_0e3f104894_b.jpg",
+      "imageAttribution": "\"Turned mahogany bud vase, made from a weathered tree branch\" by Noah Sussman is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How did the Black Mamba snake get its name?",
+      "options": [
+        "Because of its color",
+        "Because its eggs are black",
+        "Because its mouth is black",
+        "Because its venom is black"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3701/10860897573_b60cfb892d_b.jpg",
+      "imageAttribution": "\"Looking NW at Washington Navy Yard from 11th Street Bridges 01 - 2013-09-17\" by Tim Evanson is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How did the glass lizard, also known as glass snake, get its interesting name?",
+      "options": [
+        "It can climb on glass.",
+        "Its eyes are glass-like.",
+        "It is almost transparent.",
+        "It breaks easily."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2876/10990416835_a0be9da4ab_b.jpg",
+      "imageAttribution": "\"@Petzl clips for Myo headlamp are pretty useless, they break easily, even if you carefully follow the instructions\" by dullhunk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How did the smallest bird in the world, the Bee Hummingbird, get its name?",
+      "options": [
+        "Because of its black-and-yellow plumage",
+        "Because it is approximately the size of a large bee",
+        "Because of the sound it make with its wings",
+        "Because it feeds on bees"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How do dolphins generally sleep if they are in the wild?",
+      "options": [
+        "None of these",
+        "like land mammals",
+        "They dont sleep at all.",
+        "with only one brain hemisphere in slow-wave sleep"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How do elephants protect their skin from the aggressive UV-radiation?",
+      "options": [
+        "By wallowing in their own feces",
+        "By hiding in the shadow of thick branches",
+        "By wallowing in mud",
+        "None of these"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51873411012_d2c9b0861f_b.jpg",
+      "imageAttribution": "\"After a wallow in mud\" by Rod Waddington is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How do fire ants, a type of venomous ants, introduce their venom?",
+      "options": [
+        "All of these",
+        "Through biting",
+        "Through biting and then spraying the wound with venom",
+        "Through stinging"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7359/15874682484_cd7c8f0187_b.jpg",
+      "imageAttribution": "\"Attack of the Moonjellies\" by John William Hammond is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "How do male kangaroos fight to win the privilege to fertilize the female?",
+      "options": [
+        "They push each other.",
+        "All of these",
+        "They kick each other.",
+        "They hit each other by boxing."
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How do most bat species spend the cold winter months?",
+      "options": [
+        "They migrate south to to regions with warmer climates.",
+        "They do not change their behavior in the winter.",
+        "None of these",
+        "They hibernate."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7644/16765122352_c1c71d75bb_b.jpg",
+      "imageAttribution": "\"Rapid Rat Hibernator\" by granada_turnier is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How do platypuses reproduce?",
+      "options": [
+        "None of these",
+        "Platypuses reproduce asexually.",
+        "Platypuses lay eggs.",
+        "Platypuses are metatherian."
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8344/8187241869_5192479841_b.jpg",
+      "imageAttribution": "\"A Rare Platypus in the Yarra at Bulleen just below the suspension bridge\" by PsJeremy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How do scientists calculate the age of a fish?",
+      "options": [
+        "They count all the teeth in the fishs mouth.",
+        "They measure the size of the fish and compare that to the average size of that type of  fish.",
+        "They count the growth rings on the ear bone.",
+        "They count the teeth in the fishs lower lip."
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4107/5157905153_0133f9c8a2_b.jpg",
+      "imageAttribution": "\"post0166\" by NOAA Photo Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How do wolves mark their territory?",
+      "options": [
+        "By urinating",
+        "By defecating",
+        "By rubbing against objects",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How does the platypus feed its young for the first three to four months?",
+      "options": [
+        "The mother is feeding them with insects.",
+        "The mother is breastfeeding them.",
+        "The young rely on their yolk sacs for food.",
+        "The mother is lactating, but she has no teats."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How fast can a black bear run?",
+      "options": [
+        "61km/hour",
+        "48 km/hour",
+        "39 km/hour",
+        "53 km/hour"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2659/3936159552_d259e23f0c_b.jpg",
+      "imageAttribution": "\"Batteries 2 and 3, Chalmette Battlefield, War of 1812, Battle of New Orleans (21)\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How fast can a domestic cat sprint?",
+      "options": [
+        "15 MPG",
+        "30 MPH",
+        "17 MPH",
+        "25 MPH"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8334/8442432208_88880176e4_b.jpg",
+      "imageAttribution": "\"Mary Arden's House / Farm - Wilmcote - Palmer's Farmhouse - Dovecote - 30 mph\" by ell brown is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How fast can a zebra run?",
+      "options": [
+        "30 mph (50 km/h)",
+        "25 mph (40 km/h)",
+        "50 mph (80 km/h)",
+        "40 mph (65 km/h)"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8175/8071293256_a523e84508_b.jpg",
+      "imageAttribution": "\"Tropical Storm Gaemi approaching Vietnam\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How heavy was the largest verified wild Komodo Dragon?",
+      "options": [
+        "154 lbs.",
+        "275 lbs.",
+        "200 lbs.",
+        "365 lbs."
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5132/5418187901_a981d8cb7c.jpg",
+      "imageAttribution": "\"The Komodo Dragon\" by Adhi Rachdian is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How is the body of the jellyfish oxygenated?",
+      "options": [
+        "osmosis",
+        "active transport",
+        "diffusion",
+        "photosynthesis"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Diffusion_of_ideas.svg",
+      "imageAttribution": "Rogers Everett / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "How is the chinchilla classified according to the peak of its activeness throughout the day?",
+      "options": [
+        "None of these",
+        "Nocturnal",
+        "Crepuscular",
+        "Duirnal"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Crepuscular_rays_09-11-2010_1.jpg",
+      "imageAttribution": "Brocken Inaglory / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "How is the lemur Aye-aye classified according to its diet?",
+      "options": [
+        "Herbivore",
+        "Omnivore",
+        "Carnivore",
+        "Specialized eater"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3409/3256983922_c67e8b8cfb_b.jpg",
+      "imageAttribution": "\"The life and times of an omnivore\" by bandita is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How long can a goldfish live in optimal conditions?",
+      "options": [
+        "5 years",
+        "8 years",
+        "10 years",
+        "20 years"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8669/16149052746_3594ae5b91_b.jpg",
+      "imageAttribution": "\"Solar Wind Workhorse Marks 20 Years of Science Discoveries\" by NASA Goddard Photo and Video is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How long can a zebra live in captivity?",
+      "options": [
+        "30 years",
+        "20 years",
+        "40 years",
+        "15 years"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2671/3748930529_faf9ecd0bd_b.jpg",
+      "imageAttribution": "\"NCO wraps up 40 years with Africa tour\" by US Army Africa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How long does a Clydesdale horse’s pregnancy last?",
+      "options": [
+        "9 months",
+        "24 Months",
+        "15 Months",
+        "11 Months"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5511/11413193094_0874790f52_b.jpg",
+      "imageAttribution": "\"11 Months Pregnant - HA (34 Weeks)\" by Pretty Poo Eater is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How long does a panda usually live in captivity?",
+      "options": [
+        "10 - 15 years",
+        "80 - 90 years",
+        "20 - 30 years",
+        "55 - 65 years"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4117/4951683343_deda23b136_b.jpg",
+      "imageAttribution": "\"Looking Up at the Ash Trees at Big Pond (Catskills). I was looking up at all the ash trees around the lake, and realizing that within 20-30 years they will all be gone. The maples will most likely replace them, but they also risk the Asian Longhorn Beetle\" by andyarthur is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How long does it take for a sloth to digest its food completely?",
+      "options": [
+        "1 week",
+        "More than 2 weeks",
+        "A month or more",
+        "About 3 months"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1542/24030293286_7294926473_b.jpg",
+      "imageAttribution": "\"#2015bestnine these were your favorite photos of 2015. Four are within the past month, & three more were from the same weekend in May, so I wonder how well this works. #newyear #2015 #likes\" by Shockingly Tasty is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How long does the gestation period of elephants last?",
+      "options": [
+        "22 months",
+        "30 months",
+        "18 months",
+        "12 months"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4123/4909047200_ccd916b7d2_b.jpg",
+      "imageAttribution": "\"Levi's 501 Raw's: 22 Months later\" by carianoff is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How long in years is the life span of an average wild hippopotamus?",
+      "options": [
+        "10-20",
+        "40-50",
+        "30-40",
+        "20-30"
+      ],
+      "correctIndex": 1,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1286/4674414223_2187c00819_b.jpg",
+      "imageAttribution": "\"Amar En Tiempos Revueltos 2º X 08 Madrid España años '40 '50 & '60.\" by JaraGuzman (jacoibo5731) Mamá ha muerto. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How long is a giraffes gestation period?",
+      "options": [
+        "18 - 20 months",
+        "10 months",
+        "14- 15 months",
+        "9 months"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3059/2667355573_425d50c9f1_b.jpg",
+      "imageAttribution": "\"doors 'n windows silhouttes - wallpaper calendar for december 2008, india\" by nevil zaveri (thank you for 20+M views:) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How long is the Red Foxs lifespan in the wild?",
+      "options": [
+        "3 years",
+        "8 years",
+        "6 years",
+        "10 years"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7132/8155961497_9a3f2bdf4f_b.jpg",
+      "imageAttribution": "\"Red Fox\" by AcrylicArtist is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How long is the average lifespan of an elephant?",
+      "options": [
+        "70 years",
+        "15 years",
+        "110 years",
+        "35 years"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/BLR_Medal_%2770_years_of_the_Liberation_of_the_Republic_of_Belarus_from_the_Nazi_Invaders%27_ribbon.svg",
+      "imageAttribution": "\"BLR Medal '70 years of the Liberation of the Republic of Belarus from the Nazi Invaders' ribbon\" by Borodun is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "How long is the average mudpuppy?",
+      "options": [
+        "1 1/2 -3 inches",
+        "5-7 inches",
+        "12 inches",
+        "13-16 inches"
+      ],
+      "correctIndex": 3,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Iowa_16_inch_Gun.svg",
+      "imageAttribution": "Voytek S / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "How long is the female gestation period in wolves?",
+      "options": [
+        "90 days",
+        "25 days",
+        "63 days",
+        "200 days"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mercedes-AMG_SL_63_%28R232%29_Classic-Days_2022_DSC_0078.jpg",
+      "imageAttribution": "Alexander Migl / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "How long is the gestation period for a female tiger shark?",
+      "options": [
+        "15-16 months",
+        "20-21 months",
+        "10-12 weeks",
+        "9-10 Months"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3059/2667355573_425d50c9f1_b.jpg",
+      "imageAttribution": "\"doors 'n windows silhouttes - wallpaper calendar for december 2008, india\" by nevil zaveri (thank you for 20+M views:) is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "How long is the gestation period of a tiger?",
+      "options": [
+        "16 weeks",
+        "22 weeks",
+        "10 weeks",
+        "14 weeks"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5441/9488325955_44538e744a_b.jpg",
+      "imageAttribution": "\"16 Weeks (4 Months)\" by Pretty Poo Eater is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "How many arms do octopuses have?",
+      "options": [
+        "8",
+        "5",
+        "0",
+        "2"
+      ],
+      "correctIndex": 0,
+      "category": "Animals",
+      "timeLimit": 20
+    },
+    {
+      "question": "How many babies do female sloths give birth to per one pregnancy?",
+      "options": [
+        "Four",
+        "Three",
+        "One",
+        "Two"
+      ],
+      "correctIndex": 2,
+      "category": "Animals",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2413/2893549851_ef5121f78b_b.jpg",
+      "imageAttribution": "\"one\" by andrechinn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Animals",
+  "theme": "Animals"
+}

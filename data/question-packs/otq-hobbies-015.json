@@ -1,0 +1,702 @@
+{
+  "id": "otq-hobbies-015",
+  "title": "Hobbies — Pack 15",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Hobbies & Lifestyle",
+  "questions": [
+    {
+      "question": "This is a special Eskimo dish. They gut this animal and stuff it with dead seagulls. Its left underground to mature for a while and then they would have a dinner feasts.",
+      "options": [
+        "Retsina",
+        "Gull-stuffed dog",
+        "Borscht",
+        "Gull-stuffed walrus"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "This is a traditional Scottish dish, boiled in a sheep’s stomach. Some of the main ingredients are sheep’s pluck, onion, salt and spices.",
+      "options": [
+        "Ratatouille",
+        "Haggis",
+        "Marmite",
+        "Hot Pot"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8238/8538462097_235ed734a3_b.jpg",
+      "imageAttribution": "\"Probably the best picture of a haggis ever ;)\" by JanetR3 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This is a traditional dish in Austria and Germany made of a thin peace of veal meat coated with flour, egg and bread crumb.",
+      "options": [
+        "Currywurst",
+        "Stollen",
+        "Wiener Schnitzel",
+        "Spanferkel"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Wiener-Schnitzel02.jpg",
+      "imageAttribution": "Kobako / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "This is a type of punch. In a big bowl pour the following ingredients: 1 bottle red wine, shotglass of lime juice, 2 shots Bacardi and add random fruit. Chill the mixture overnight.",
+      "options": [
+        "Godfather",
+        "Greyhound",
+        "Sangria",
+        "Gin Buck"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2639/3918621551_7f86bb7a7f_b.jpg",
+      "imageAttribution": "\"Sangria\" by divya_ is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This is a variety of ring-shaped pasta, typically stuffed with a mix of meat and usually served in broth, with cream, or sometimes with a ragù. It originated in the Italian region of Emilia.",
+      "options": [
+        "cannelloni",
+        "tortellini",
+        "ravioli",
+        "gnocchi"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "This is a vegetable with no homeland, dispersed all over the world.  In Egypt, it was worshipped for its spherical shape and concentric rings, believed to be symbols of eternity.",
+      "options": [
+        "Carrot",
+        "Garlic",
+        "Parsley",
+        "Onions"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Mixed_onions.jpg",
+      "imageAttribution": "Colin / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This is an Italian delicacy consisting of raw beef, tuna or veal that has been pounded and cut into very thin slices. It is served with a mustard sauce and is usually placed on a bed of arugula and green with an olive oil/lemon juice dressing.",
+      "options": [
+        "Retsina",
+        "Cibreo",
+        "Capi",
+        "Carpaccio"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Orange_002_2014_03_19.jpg",
+      "imageAttribution": "Friedrich Haag / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This is another sign ruled by Venus. The people under this zodiac sign are really material. Good food, good clothing and furniture, good sex can really make them feel wonderful. They are possessive, but are calm and have great inner peace.",
+      "options": [
+        "Capricorn",
+        "Aquarius",
+        "Taurus",
+        "Aries"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Taurus_symbol_%28planetary_color%29.svg",
+      "imageAttribution": "\"Taurus symbol (planetary color)\" by Kwamikagami is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This is considered to have been the first mall.",
+      "options": [
+        "The Grand Shoppes at  Kent",
+        "The Magnificante at Toledo",
+        "Isfahan Grand Bazaar",
+        "Tashkent Roayl Bazaar"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/881/39788920160_45bff2bc07_b.jpg",
+      "imageAttribution": "\"Isfahan Grand Bazaar\" by DavidSandoz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This is how much the risk of breast cancer increases, if a woman eats meat daily, as opposed to once a week only.",
+      "options": [
+        "2.8 times",
+        "2 times",
+        "3.8 times",
+        "3 times"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Reuters%2C_3_Times_Square.jpg",
+      "imageAttribution": "Eden, Janine and Jim / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "This is one of the earliest cultivated foods. The protein in these nuts is very much like the protein in human breast milk. This makes it suitable for inclusion in baby foods.",
+      "options": [
+        "Walnuts",
+        "Peanuts",
+        "Almonds",
+        "Chestnuts"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Almonds_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_blanched.jpg",
+      "imageAttribution": "Ivar Leidus / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This is one of the fashion designers whose designs were included in Barbie Dolls collection of couture.",
+      "options": [
+        "Yves Saint Laurent",
+        "John Galiano",
+        "Gucci",
+        "Shiseido"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2089/2293457550_a28bbdf8cc.jpg",
+      "imageAttribution": "\"Gucci Shop in Wien\" by pbr10021 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This is one of the few non-fish oils that contains linolenic acid, an omega-3 fatty acid. This will lower your chances of having a heart disease. It also contains no cholesterol.",
+      "options": [
+        "Sunflower oil",
+        "Soybean oil",
+        "Olive oil",
+        "Palm oil"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3811/10059605564_c8d53dfcf5_b.jpg",
+      "imageAttribution": "\"Soybean Oil Poured\" by UnitedSoybeanBoard is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This is the age difference between Barbie and her boyfriend Ken.",
+      "options": [
+        "3 years",
+        "4 years",
+        "1 year",
+        "2 years"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Barbie_%282023_movie_logo%29.png",
+      "imageAttribution": "Mattel / Warner Bros. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This is the best selling Barbie doll ever.",
+      "options": [
+        "Totally Hair Barbie",
+        "Midge",
+        "Philippine Barbie Doll",
+        "Olympic Athlete Barbie"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5716/20387901320_f3167974d0_b.jpg",
+      "imageAttribution": "\"Growin' Pretty Hair Barbie and Francie\" by RomitaGirl67 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This is the dictionarys meaning of this meal: stuffed derma; roasted fowl intestines with a seasoned filling of matzo meal and suet.",
+      "options": [
+        "Criadillas",
+        "Limburger",
+        "Lutefisk",
+        "Kishke"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Kishke.jpg",
+      "imageAttribution": "\"Kishke\" by stu_spivack is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This is the kind of rice you should use for your risotto.",
+      "options": [
+        "Round or semi-round rice",
+        "Brown rice",
+        "Chinese rice",
+        "Long grained rice"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Commission_Regulation_%28EEC%29_No_1316-77_of_20_June_1977_opening_an_invitation_to_tender_for_the_mobilization_of_round_grain_semi-milled_rice_as_food_aid_for_the_International_Committee_of_the_Red_Cross_%28EUR_1977-1316%29.pdf",
+      "imageAttribution": "Wikimedia Commons (OGL 3)"
+    },
+    {
+      "question": "This is the largest mall in the North American continent.",
+      "options": [
+        "The Mall at 4",
+        "The  Bergen Mall",
+        "The Center",
+        "The West Edmonston Mall"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "This is the largest mall in the USA.",
+      "options": [
+        "The Center",
+        "The Bergen Mall",
+        "The Mall at 4",
+        "The King of Prussia Mall"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8204/8221349131_253b7357f2_b.jpg",
+      "imageAttribution": "\"King of Prussia Mall Marcus Nieman\" by Montgomery County Planning Commission is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This is the location of the largest mall in Europe.",
+      "options": [
+        "Lyon, France",
+        "Istanbul, Turkey",
+        "Barcelona, Spain",
+        "Moscow, Russia"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4830/45597877584_a409d242c5_b.jpg",
+      "imageAttribution": "\"Istanbul, Turkey\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This is the location of the oldest mall in England.",
+      "options": [
+        "Canterbury",
+        "Surrey",
+        "Kent",
+        "Oxford"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Clarendon_Building%2C_Oxford%2C_England_-_May_2010.jpg",
+      "imageAttribution": "Diliff / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This is the location of the oldest mall still in use.",
+      "options": [
+        "Istanbul",
+        "Paris",
+        "Kent",
+        "Tashkent"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/20101106_Galata_Tower_Istanbul_Turkey_Panorama.jpg",
+      "imageAttribution": "User:Ggia / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This is the reason why vegetarian diet is good for humans.",
+      "options": [
+        "Anatomically, humans resemble herbivores",
+        "Meat is slightly toxic",
+        "Humans were herbivores at the beginning of their existence",
+        "Fruits and vegetables remain in the intestines longer"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/The_Romance_of_Natural_History%2C_2nd_Series_%28IA_dli.granth.74568%29.pdf",
+      "imageAttribution": "Gosse, Philip Henry / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This is the recommended beneficial daily dose of wine.",
+      "options": [
+        "Five glasses",
+        "Three to four glasses",
+        "One to two glasses",
+        "Six glasses"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2780/4095496200_c9d890652b_b.jpg",
+      "imageAttribution": "\"Chinese Aviatrix Receives Gift Of New Plane From Colonel Roscoe Turner, Washington, D.C. [1939] Harris & Ewing [RESTORED]\" by ralphrepo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This is the vitamin that vegetarians should take, as it is not found in plants.",
+      "options": [
+        "A",
+        "C",
+        "B 12",
+        "E"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2901/14248146514_ae31245c18_b.jpg",
+      "imageAttribution": "\"Slide Fire Heli Drop (Set B, #12)\" by Coconino NF Photography is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This is what Barbie Doll is made of.",
+      "options": [
+        "Polyvinyl Chloride",
+        "Polyester",
+        "Rubber",
+        "Nylon"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Pure_Polyvinyl_Chloride_powder.jpg",
+      "imageAttribution": "LHcheM / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This is what most graffiti artists prefer to be called.",
+      "options": [
+        "Sprayers",
+        "Artists",
+        "Writers",
+        "Painters"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8065/8226570181_e9e2fde4fd.jpg",
+      "imageAttribution": "\"bing writers\" by kbowenwriter is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This is what they call a straight shot of absinthe served over a cube of sugar.",
+      "options": [
+        "Traditional",
+        "Short",
+        "Neat",
+        "Van Gogh Crazy"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4089/5070535427_774f546e06_b.jpg",
+      "imageAttribution": "\"KLIMT ...\" by mrbill78636 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This kind of beer, produced from wild yeast through a process called spontaneous fermentation, has a distinctive, cidery flavour with slightly sour aftertaste.",
+      "options": [
+        "cantillon beer",
+        "boon beer",
+        "lambic beer",
+        "chapeau beer"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3257/3113991874_da35f3d417.jpg",
+      "imageAttribution": "\"Lindemans Pêche Lambic Beer\" by sillygwailo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This leading American brand of denim jeans, introduced in the mid-1940s, was originally developed for rodeo use.",
+      "options": [
+        "Wrangler",
+        "Levis",
+        "Gap",
+        "Armani"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4109/5002073538_8f0926a070_b.jpg",
+      "imageAttribution": "\"Jeep Wrangler\" by Spanish Coches is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This low-carb vegetable was first seen along Atlantic coasts of Europe. Its in the same group as cauliflower, broccoli, kale, collards, kohlrabi, and Brussels sprouts.",
+      "options": [
+        "Cabbage",
+        "Lettuce",
+        "Dill",
+        "Carrot"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Chou_cabus_blanc_01.jpg",
+      "imageAttribution": "Coyau / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This member of Czech cuisine, consists of a marinated sausage, usually served with slices of Czech bread.",
+      "options": [
+        "Drstkova",
+        "Utopenec",
+        "Polevka",
+        "Knedliky"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/P%C5%99%C3%ADrodn%C3%AD_pam%C3%A1tka_Utopenec_41.jpg",
+      "imageAttribution": "\"File:Přírodní památka Utopenec 41.jpg\" by Petr1888 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "This member of the cabbage family was admitted to European and American cuisine in the beginning of the 20th century. However, it was very common in the Roman Empire and was first cultivated on the territory of present day Turkey",
+      "options": [
+        "Peas",
+        "Green beans",
+        "Broccoli",
+        "Cabbage"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Broccoli_and_cross_section_edit.jpg",
+      "imageAttribution": "Fir0002 / Wikimedia Commons (GFDL 1.2)"
+    },
+    {
+      "question": "This model is famous for her provocative series of Calvin Klein jeans ads in the 1990s and for posing nude in an advertisement for Calvin Kleins perfume brand.",
+      "options": [
+        "Naomi Campbell",
+        "Tyra Banks",
+        "Heidi Klum",
+        "Kate Moss"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8381/29361852635_48d460f530_b.jpg",
+      "imageAttribution": "\"'The key to Attraction' starring Kate Moss\" by Thijs Paanakker is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This more complex cocktail requires 1 1/2 oz light rum, 1 tbsp triple sec, 1 1/2 oz lime juice, 1 tsp sugar, 1 cherry and 1 cup crushed ice. Except the cherry, combine all ingredients and blend them for 5 seconds in a blender. Pour the mixture into a champagne glass and top with the cherry.",
+      "options": [
+        "Kats Kiss",
+        "Acapulco",
+        "Frozen Daiquiri",
+        "La Florida"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Daiquiri%2C_Floridita_bar%2C_Havana%2C_Cuba.jpg",
+      "imageAttribution": "Mike Fleming from London, England / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "This nation brews and drinks the most varied and numerous collection of beers in the world varying from the popular pale lager to the esoteric appeal of lambic.",
+      "options": [
+        "The Czech Republic",
+        "Belgium",
+        "Germany",
+        "The Netherlands"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Durbuy_-_L%27Ourthe_et_le_ch%C3%A2teau.jpg",
+      "imageAttribution": "JackyM59 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This nut is also a source of folic acid, which diminishes the risk of birth defects and heart diseases. It is often combined with chocolate.",
+      "options": [
+        "Hazelnut",
+        "Peanut",
+        "Chestnut",
+        "Walnut"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Hazelnuts.jpg",
+      "imageAttribution": "Fir0002 at English Wikipedia / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This nut, used in a number of cola drinks both for its aroma and refreshing qualities, contains caffeine, which explains its energizing effect.",
+      "options": [
+        "Hazelnut",
+        "Peanut",
+        "Chestnut",
+        "Kola nut"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5694/21635466168_991298e62f_b.jpg",
+      "imageAttribution": "\"Kola Nut seller at a market in Kédougou, Southeast Sénégal, December, 1981\" by gbaku is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This oil is said to be the richest natural source of vitamin E. It is widely used in cosmetics as an anti-ageing substance.",
+      "options": [
+        "Olive oil",
+        "Wheat germ oil",
+        "Palm oil",
+        "Sunflower oil"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/WheatgermOil.png",
+      "imageAttribution": "Itineranttrader / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This orange vegetable was first discovered in Afghanistan 5000 years ago. Paintings were found on the walls of temples in Egypt, where it is believed to have been used for  treatment of diseases.",
+      "options": [
+        "Tomato",
+        "Carrot",
+        "Pumpkin",
+        "Broccoli"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "This part of the worlds population is on a vegetarian diet.",
+      "options": [
+        "1/4",
+        "1/20",
+        "1/2",
+        "1/10"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/VSE-2005-5-4_1.jpg",
+      "imageAttribution": "Araisyohei(talk) / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This pastas name is the Italian word for little bell. It has fluted, petal-like edges and a hollow center for capturing sauce. It is usually found in a casserole or served with a thick sauce.",
+      "options": [
+        "ditalini",
+        "campanelle",
+        "elicoidali",
+        "pennette"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6042/6309091252_a91bf83d0b_b.jpg",
+      "imageAttribution": "\"LAVERDA 750. ITALIAN FOUR STROKE TWIN.1970s\" by ronsaunders47 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This peanut related sandwich, common in the USA and Canada, is often served with a glass of milk.",
+      "options": [
+        "Peanut butter and jelly",
+        "Peanut butter and tuna fish",
+        "Grilled cheese and peanuts",
+        "Peanut sauce and broccoli"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Peanut-Butter-Jelly-Sandwich.jpg",
+      "imageAttribution": "Evan-Amos / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "This perennial bulbous plant from the family of Liliaceae is the national flower of Iran.",
+      "options": [
+        "Lily",
+        "Rose",
+        "Sagebrush",
+        "Tulip"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Red_and_white_tulip_at_Myddelton_House%2C_Enfield%2C_London.jpg",
+      "imageAttribution": "Acabashi / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This perennial herb from the mint family, that grows in wet soil, comes in two forms, a creeping variety and a more upright one.",
+      "options": [
+        "Water Lily",
+        "Sassafras",
+        "Cannabis",
+        "Pennyroyal"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8678/27922821833_4701f10436_b.jpg",
+      "imageAttribution": "\"Мята болотная (Мята блошница) / Mentha pulegium / Pennyroyal (Squaw mint, Mosquito plant, Pudding grass) / Блатна мента / Polei-Minze\" by katunchik is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This perennial herb was once used to make absinthe.",
+      "options": [
+        "Wormwood",
+        "Muscal Buttons",
+        "Mandrake",
+        "Woodruff"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4028/5079406940_4bfc73917c_b.jpg",
+      "imageAttribution": "\"Wormwood building no. 3\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This plant can be used as a herbal medicine to treat gastric and intestinal problems, migraine, asthma, anemia, depression, anxiety and nervous ailments, among others.",
+      "options": [
+        "Tobacco",
+        "Asafetida",
+        "Saint Johns Wort",
+        "Cowhage"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1754/28958126788_b54fed77ac_b.jpg",
+      "imageAttribution": "\"Saint John's wort\" by hedera.baltica is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This plant grows wild in the dry, desert ground of Texas and Mexico and is one of the very few spineless varieties among some two thousand different types of cacti growing in the world.",
+      "options": [
+        "Peyote",
+        "Sorcerers Cherry",
+        "Sunbirch",
+        "Stickletop"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Lophophora_williamsii_Bl%C3%BCte.JPG",
+      "imageAttribution": "Dav Hir / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "This plant has a long and colorful history and its legal status varies from country to country.",
+      "options": [
+        "Catnip",
+        "Cannabis",
+        "Phalaris Grass",
+        "Juniper"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3919/14370151288_298b41df5f_b.jpg",
+      "imageAttribution": "\"Canada / Cannabis Day, Marijuana Party 2014 @ Art Gallery\" by GoToVan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This plant with small blue flower heads, often regarded as a weed in the past, is the national flower of Estonia.",
+      "options": [
+        "Daisy",
+        "Lily",
+        "Blue cornflower",
+        "Dahlia"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3669/9631003379_33252f4042_b.jpg",
+      "imageAttribution": "\"Blue Cornflower\" by tdlucas5000 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    }
+  ],
+  "subcategory": "Hobbies",
+  "theme": "Hobbies"
+}

@@ -1,0 +1,290 @@
+{
+  "id": "world-geography",
+  "title": "World Geography",
+  "description": "Capitals, landmarks, rivers, and borders from every corner of the globe. 20 questions, evenly split across Easy, Medium, and Hard.",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "The Great Barrier Reef is located off the coast of which country?",
+      "options": [
+        "Brazil",
+        "Australia",
+        "Thailand",
+        "Mexico"
+      ],
+      "correctIndex": 1,
+      "category": "Landmarks",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Aerial_shots_of_The_Great_Barrier_Reef%2C_Queensland%2C_Australia_%28Ank_Kumar%29_01.jpg"
+    },
+    {
+      "question": "Which desert is the largest hot desert in the world?",
+      "options": [
+        "Gobi",
+        "Kalahari",
+        "Sahara",
+        "Mojave"
+      ],
+      "correctIndex": 2,
+      "category": "Landforms",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Sahara_desert.jpg"
+    },
+    {
+      "question": "Which European country is shaped like a boot?",
+      "options": [
+        "Greece",
+        "Spain",
+        "Italy",
+        "Portugal"
+      ],
+      "correctIndex": 2,
+      "category": "Countries",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Italy_relief_location_map.jpg"
+    },
+    {
+      "question": "Which continent is the Sahara Desert located on?",
+      "options": [
+        "Asia",
+        "Africa",
+        "South America",
+        "Australia"
+      ],
+      "correctIndex": 1,
+      "category": "Landforms",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Sahara_desert.jpg"
+    },
+    {
+      "question": "What is the capital city of France?",
+      "options": [
+        "Lyon",
+        "Marseille",
+        "Paris",
+        "Nice"
+      ],
+      "correctIndex": 2,
+      "category": "Capitals",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg"
+    },
+    {
+      "question": "Which ocean is located between Africa and Australia?",
+      "options": [
+        "Atlantic",
+        "Arctic",
+        "Indian",
+        "Pacific"
+      ],
+      "correctIndex": 2,
+      "category": "Oceans",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg"
+    },
+    {
+      "question": "Which country is famous for the Eiffel Tower?",
+      "options": [
+        "Italy",
+        "Spain",
+        "France",
+        "Germany"
+      ],
+      "correctIndex": 2,
+      "category": "Landmarks",
+      "difficulty": "Easy",
+      "timeLimit": 15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg"
+    },
+    {
+      "question": "What is the capital city of Australia?",
+      "options": [
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Perth"
+      ],
+      "correctIndex": 2,
+      "category": "Capitals",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/ANZAC_Parade_from_the_Australian_War_Memorial%2C_Canberra_ACT.jpg"
+    },
+    {
+      "question": "Which is the longest river in the world?",
+      "options": [
+        "Amazon",
+        "Nile",
+        "Yangtze",
+        "Mississippi"
+      ],
+      "correctIndex": 1,
+      "category": "Rivers",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Nile_composite_NASA.jpg"
+    },
+    {
+      "question": "Which country has the largest population in the world?",
+      "options": [
+        "United States",
+        "India",
+        "China",
+        "Indonesia"
+      ],
+      "correctIndex": 1,
+      "category": "Countries",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg"
+    },
+    {
+      "question": "Which canal connects the Mediterranean Sea to the Red Sea?",
+      "options": [
+        "Panama Canal",
+        "Suez Canal",
+        "Corinth Canal",
+        "Kiel Canal"
+      ],
+      "correctIndex": 1,
+      "category": "Landmarks",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/SuezCanal-EO.JPG"
+    },
+    {
+      "question": "Which country is home to Machu Picchu?",
+      "options": [
+        "Mexico",
+        "Peru",
+        "Chile",
+        "Bolivia"
+      ],
+      "correctIndex": 1,
+      "category": "Landmarks",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Machu_Picchu%2C_Peru.jpg"
+    },
+    {
+      "question": "Which African country was formerly known as Abyssinia?",
+      "options": [
+        "Kenya",
+        "Ethiopia",
+        "Sudan",
+        "Egypt"
+      ],
+      "correctIndex": 1,
+      "category": "Countries",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Sahara_desert.jpg"
+    },
+    {
+      "question": "Which sea separates Europe from Africa at its narrowest point?",
+      "options": [
+        "Adriatic Sea",
+        "Strait of Gibraltar",
+        "Aegean Sea",
+        "Tyrrhenian Sea"
+      ],
+      "correctIndex": 1,
+      "category": "Oceans",
+      "difficulty": "Medium",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Washington_Monument_Dusk_Jan_2006.jpg"
+    },
+    {
+      "question": "Which mountain range separates Europe from Asia?",
+      "options": [
+        "Alps",
+        "Andes",
+        "Ural Mountains",
+        "Himalayas"
+      ],
+      "correctIndex": 2,
+      "category": "Landforms",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Ural_Mountains%2C_Russia_%28ASTER%29.jpg"
+    },
+    {
+      "question": "Mount Everest sits on the border between Nepal and which other country/region?",
+      "options": [
+        "India",
+        "Bhutan",
+        "Tibet (China)",
+        "Pakistan"
+      ],
+      "correctIndex": 2,
+      "category": "Landforms",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Mount_Everest_as_seen_from_Drukair2.jpg"
+    },
+    {
+      "question": "What is the smallest country in the world by land area?",
+      "options": [
+        "Monaco",
+        "San Marino",
+        "Vatican City",
+        "Liechtenstein"
+      ],
+      "correctIndex": 2,
+      "category": "Countries",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Vatican_City_map.svg"
+    },
+    {
+      "question": "Which landlocked sea is the largest enclosed inland body of water by area?",
+      "options": [
+        "Dead Sea",
+        "Caspian Sea",
+        "Aral Sea",
+        "Black Sea"
+      ],
+      "correctIndex": 1,
+      "category": "Oceans",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Caspian_Sea_from_orbit.jpg"
+    },
+    {
+      "question": "Which African lake is the source of the White Nile?",
+      "options": [
+        "Lake Victoria",
+        "Lake Chad",
+        "Lake Tanganyika",
+        "Lake Malawi"
+      ],
+      "correctIndex": 0,
+      "category": "Rivers",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Lake_Victoria_Basin_OSM.svg"
+    },
+    {
+      "question": "Which strait separates the continents of Asia and North America?",
+      "options": [
+        "Strait of Malacca",
+        "Bering Strait",
+        "Strait of Hormuz",
+        "Cook Strait"
+      ],
+      "correctIndex": 1,
+      "category": "Landforms",
+      "difficulty": "Hard",
+      "timeLimit": 25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bering_Strait_ESA390553.jpg"
+    }
+  ],
+  "subcategory": "Geography",
+  "theme": "World Geography"
+}

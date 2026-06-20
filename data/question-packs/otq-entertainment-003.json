@@ -1,0 +1,606 @@
+{
+  "id": "otq-entertainment-003",
+  "title": "Entertainment — Pack 3",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "In the Marvel comics universe, Horus is the God of fire.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the Mortal Kombat storyline, Liu Kang was brutally murdered by which character?",
+      "options": [
+        "Shang Tsung",
+        "Goro",
+        "Shao Kahn",
+        "Kung Lao"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7103/7316457504_6fddbe0b66_b.jpg",
+      "imageAttribution": "\"'Your Soul is Mine!' VOL. Shang Tsung\" by Instant Vantage is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the cartoon Calvin and Hobbes, Calvin enjoys the dinners that his mom makes.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the cartoon series Calvin and Hobbes, what is Hobbes?",
+      "options": [
+        "A stuffed leopard",
+        "A boy",
+        "A stuffed tiger",
+        "A beagle"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6184/6104059414_ce0b0be744_b.jpg",
+      "imageAttribution": "\"Stuffed tiger head\" by U. S. Fish and Wildlife Service - Northeast Region is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In the comic strip Bloom County, Bill the cat became a televangelist. What was his name?",
+      "options": [
+        "Oral Bill",
+        "Fundamentally mental Bill",
+        "Bill Roberts",
+        "Fundamentally Oral Bill"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "In the comic strip Dilbert, the real name of Dilberts pointed-haired boss is Phil.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the comic strip FoxTrot, what is the name of the only girl in the Fox family?",
+      "options": [
+        "Sarah",
+        "Piage",
+        "Page",
+        "Paige"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3591/3489939205_4275216da5_b.jpg",
+      "imageAttribution": "\"Paige\" by Ⅿeagan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the comics FoxTrot, Roger Fox is writing a novel.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "In the e-mail animal, Homestar Runner character Strong Bad is asked to make-up an animal. What is NOT one of the animals that he creates?",
+      "options": [
+        "Sterrance",
+        "Da Huuuuuudge",
+        "Deep Sea Fangly Fish",
+        "La Mongo"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5076/5861063954_c63d43a875_b.jpg",
+      "imageAttribution": "\"~ Pump a la Mongo ~\" by DaMongMan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the e-mail secret recipes, Strong Bad claims he has a secret family recipe for cooking which of the following?",
+      "options": [
+        "Cheek",
+        "Chekt",
+        "Chort",
+        "Chemp"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Christ_and_his_religion_%28IA_christhisreligio00reidrich%29.pdf",
+      "imageAttribution": "Reid, John, fl. 1865-1891 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In the film Judge Dredd, who plays the title character?",
+      "options": [
+        "Arnold Schwarzenegger",
+        "Lou Ferrigno",
+        "The Rock",
+        "Sylvester Stallone"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Flickr_-_nicogenin_-_66%C3%A8me_Festival_de_Venise_%28Mostra%29_-_Sylvester_Stallone_%2826%29.jpg",
+      "imageAttribution": "nicolas genin from Paris, France / Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "question": "In the music video game Guitar Hero 3, what is the encore song you play in the first set of songs?",
+      "options": [
+        "Rock All Night",
+        "Cult of Your Personality",
+        "Rage Against the Machine",
+        "The Devil Went Down to Georgia"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8122/8710541001_465b27f397.jpg",
+      "imageAttribution": "\"DJ Agana on the ones and twos. Kept the party at Empujando Tinta rocking all night long!\" by dignidadrebelde is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which of the Rocky movies did Hulk Hogan have a part?",
+      "options": [
+        "Rocky",
+        "Rocky III",
+        "Rocky IV",
+        "Rocky II"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Logo_Rocky_III.png",
+      "imageAttribution": "\"Logo Rocky III\" by Nickscm is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "Indiana Beach has a water and ski show.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Is it true that Nermal, who makes unannounced visits into Garfields home, is a male kitten?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that the comic strip Garfield inspired a CD titled Am I Cool or Not?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "Johnny Cakes Auville once stayed in a coffin in order to win a bet.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Judge Dredd once lived in an apartment block named after a character from Rawhide.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Marvel character Zeus ruled the underworld.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Miss America always goes on to compete in the Miss Universe pageant.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Music video game Guitar Hero 3 is rated T for teen.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Name Emmett Kellys birth state, which is also the location of the Emmett Kelly Museum.",
+      "options": [
+        "Iowa",
+        "Kansas",
+        "Nevada",
+        "Nebraska"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7134/7469668204_9880ef68c6_b.jpg",
+      "imageAttribution": "\"Andy F. Scott and the Anderson Special Race Car, Kansas City, Missouri 1915\" by crackdog is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Olive Oyl was created before Popeye.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Omega Red, a foe of the X-Men, serves which country?",
+      "options": [
+        "Germany",
+        "Russia",
+        "The United States",
+        "Japan"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7498/29580038603_815e0c7f87_b.jpg",
+      "imageAttribution": "\"Autumn, Moscow, Russia\" by Lex Kravetski is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "On Fridays, Big Daddy Kev comes in for a segment on the morning Junkies show to talk about fantasy sports.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "On what radio station do the Junkies broadcast?",
+      "options": [
+        "WAVA",
+        "NPR",
+        "WTOP",
+        "WJFK"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Daedalus-and-icarus.png",
+      "imageAttribution": "John Williamson / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Pong was first installed at a high school.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "SeaWorld has an official airline and one of its Boeing 737 jetliners is painted to look like a flying Killer Whale. Name this airline.",
+      "options": [
+        "U.S Air",
+        "Delta",
+        "Southwest",
+        "Jetblue"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/The_Sentinels_in_Southwest_National_Park%2C_TAS.jpg",
+      "imageAttribution": "Shuttles12000 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Seth is the Egyptian god of evil and death in the Marvel Comics universe.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "Shortly after its creation the Hagar the Horrible comic strips distributed to how many newspapers worldwide?",
+      "options": [
+        "1,900",
+        "2,400",
+        "3,000",
+        "800"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20
+    },
+    {
+      "question": "Slash, a character in the Guitar Hero 3 music video game, is also a real life musician that became popular with which of these bands?",
+      "options": [
+        "AFI",
+        "Dragonforce",
+        "Korn",
+        "Guns N Roses"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2403/2007866071_aa9b32751b.jpg",
+      "imageAttribution": "\"Guns N' Roses\" by Mediatejack is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Sonic the Hedgehog is a mascot of Sony Playstation.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Dark Knight is an indoor roller coaster.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "The FU is the signature move of this wrestler, who also performs a pre-ending move called U Cant See Me.",
+      "options": [
+        "The Undertaker",
+        "Jeff Hardy",
+        "John Cena",
+        "Edge"
+      ],
+      "correctIndex": 2,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2090/2137784096_694349c32e_b.jpg",
+      "imageAttribution": "\"Randy Orton taking down the 'WWE Champion' John Cena\" by seanrefer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Marvel character Anubis is also known as The Guardian of the Veil .",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "The Miss America Pageant is the number one provider of which of the following?",
+      "options": [
+        "Medical insurance for women in the United States",
+        "Battered women shelters",
+        "Job opportunities for women in the United States",
+        "Scholarships for women in the United States"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/51991323900_002f555fdd.jpg",
+      "imageAttribution": "\"Burna, Shane 2008\" by Northridge Alumni Bear Facts is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The Twilight Tower of Terror is a free fall thrill ride located in Hollywood Studios.  It is based on a television show from the 1950s.  What was the name of that show?",
+      "options": [
+        "Tales From the Crypt",
+        "The Alfred Hitchcock Show",
+        "Goosebumps",
+        "The Twilight Zone"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6044/6349673901_ac166752df_b.jpg",
+      "imageAttribution": "\"Twilight Zone\" by halfrain is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The WWE wrestlers Jeff Hardy and Matt Hardy tag-team with each other a lot.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "The giant city, Mega City One, where Judge Dredd is a lawkeeper, is located in which area that we would recognise nowadays?",
+      "options": [
+        "West coast USA",
+        "East coast USA",
+        "Australia",
+        "The British Isles"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1889/43771048715_85313ecc8a_b.jpg",
+      "imageAttribution": "\"Costa Leste dos EUA, Furacão Florence / East Coast USA, Florence Hurricane\" by Coordenação-Geral de Observação da Terra/INPE is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "The most common talents performed are singing and dancing, but there have been a variety of other odd talents as well.  Which talent was performed at a Miss America pageant?",
+      "options": [
+        "Blowing bubbles through a straw",
+        "Self-defense",
+        "Gymnastic moves",
+        "Packing a suitcase"
+      ],
+      "correctIndex": 3,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Messy_Suitcase_Packing_for_a_Holiday.jpg",
+      "imageAttribution": "Familydestinationsguide.com Images / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "The original Batgirl was related to what familiar Batman character?",
+      "options": [
+        "Alfred",
+        "Batwoman",
+        "The Joker",
+        "Commissioner Gordon"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3711/13564003114_81439fa560_b.jpg",
+      "imageAttribution": "\"Batwoman (computer composite)\" by greyloch is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "There are five unlockable characters in the music video game Guitar Hero 3.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "There has never been a wooden roller coaster with an inversion.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "There is more than one Killer Whale named Shamu in the SeaWorld parks in the U.S.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "There was a TV Christmas special that centered on the famous comic strip character Opus.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "There was once a musical based on the Andy Capp comic strip.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 15
+    },
+    {
+      "question": "These comic book superheroes were trained in Professor Xaviers School for Gifted Youngsters.",
+      "options": [
+        "The Fantastic Four",
+        "The X-Men",
+        "Power Pack",
+        "The Avengers"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3321/3516008114_bd54764cd1_b.jpg",
+      "imageAttribution": "\"X-Men Special FX\" by JD Hancock is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "These fictional superheroes were born, when a container of radioactive waste bounced off a truck and struck a young boy, turning him into Daredevil.",
+      "options": [
+        "Teenage Mutant Ninja Turtles",
+        "Pre-teen Dirty Jean Kung-fu Kangaroos",
+        "Adolescent Radioactive Blackbelt Hamsters",
+        "Miami Mice"
+      ],
+      "correctIndex": 0,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7287/8738005036_64099a4863_b.jpg",
+      "imageAttribution": "\"Teenage Mutant Ninja Turtles The Movie\" by Delvise Ngeaw is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This DC Comics superhero, whose true identity is Bruce Wayne, decided to train himself to the peak of physical perfection after witnessing the murder of his parents.",
+      "options": [
+        "V (For Vendetta)",
+        "Batman",
+        "The Hulk",
+        "Spawn"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6138/5986773132_cdc410cac4_b.jpg",
+      "imageAttribution": "\"batman highmark signal pittsburgh\" by brdonovan is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This Marvel Comics superhero, whose birth name was Peter Benjamin Parker, first used his new found superpowers as a professional wrestler.",
+      "options": [
+        "Superman",
+        "Spiderman",
+        "The Thing",
+        "Green Arrow"
+      ],
+      "correctIndex": 1,
+      "category": "Entertainment",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/54/119193394_67cc9e4b89_b.jpg",
+      "imageAttribution": "\"Spiderman III Filming\" by ericrichardson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Entertainment",
+  "theme": "Entertainment"
+}

@@ -1,0 +1,650 @@
+{
+  "id": "otq-general-023",
+  "title": "General Knowledge — Pack 23",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "General Knowledge",
+  "questions": [
+    {
+      "question": "I ran outside but stopped dead due to my anthophobia. What was I afraid of?",
+      "options": [
+        "Pollen",
+        "Paved roads",
+        "Neighbors",
+        "Flowers"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2926/14562828728_cbecd1c2e3_b.jpg",
+      "imageAttribution": "\"A Bubble Among Flowers\" by Scott 97006 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "I ran to my room and my daughter brought me a bowl of vegetable soup, but I couldnt eat it due to my phagophobia. What was I afraid of?",
+      "options": [
+        "Liquids",
+        "Swallowing",
+        "Hot objects",
+        "Celery"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Landsvale.jpg",
+      "imageAttribution": "Malene Thyssen / Wikimedia Commons (CC BY 2.5)"
+    },
+    {
+      "question": "I sat back down on my bed and looked around my room. This triggered my autophobia. What was I afraid of?",
+      "options": [
+        "Being late for work",
+        "Being alone",
+        "Dust",
+        "An unmade bed"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Solitude%2C_loneliness_in_snow_storm%2C_Don_River_in_ice%2C_Rostov-on-Don%2C_Russia.jpg",
+      "imageAttribution": "Vyacheslav Argenberg / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "I tried to run away, but I couldnt get far due to my agyrophobia. What was I afraid of?",
+      "options": [
+        "Getting a muscle cramp",
+        "Crossing roads",
+        "Grass",
+        "Driving"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3432/3760097007_9bec5e3f9d_b.jpg",
+      "imageAttribution": "\"Cross Road\" by TheChristianAlert.org is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "I was trying to calm myself when my mind settled on my greatest fear, defined as taphopobia. I freaked out. What was I afraid of?",
+      "options": [
+        "Spiders",
+        "Being buried alive",
+        "Germs",
+        "Needles"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Premature_Burial_Vault.JPG",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "I went to my closet to get dressed for work, but this threw me into a panic due to my decidophobia. What was I afraid of?",
+      "options": [
+        "Shoes",
+        "Making decisions",
+        "Clothing",
+        "Getting undressed"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5828/20160732374_55d9a3151b_b.jpg",
+      "imageAttribution": "\"Life does not make decisions. The universe is not planning itself.\" by brenkee is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/. (CC0)"
+    },
+    {
+      "question": "Identical twins have identical fingerprints.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "If I mix the following ingredients together, what drink would I have? 1/2 fluid ounce vodka, 1/2 fluid ounce cointreau, 1 teaspoon fresh lime juice, 1 1/2 fluid ounces cranberry juice, 1 twist lime zest, garnish",
+      "options": [
+        "Moscow Mule",
+        "Long Island Ice Tea",
+        "Basil Vodka Gimlet",
+        "Cosmopolitan"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2233/2136138602_7c0061db34_b.jpg",
+      "imageAttribution": "\"Cosmopolitan sea\" by Lua Ahmed is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "If I were to visit the wrist-wrestling capital of the world, where would I go?",
+      "options": [
+        "Riga, Latvia",
+        "Sofia, Bulgaria",
+        "Norman, Oklahoma",
+        "Petaluma, California."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5092/5518753748_a58c9fac45_b.jpg",
+      "imageAttribution": "\"Petaluma, California Scenery - December 2010\" by ShardsOfBlue is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "If a TV program is rated G then this is true.",
+      "options": [
+        "It contains moderate violence.",
+        "It contains mild sexual situations.",
+        "It is suitable for all audiences.",
+        "It is suitable for young children."
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Classind_AL.svg",
+      "imageAttribution": "Original: Ministério da Justiça / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "If a red house is made out of red bricks, a black house is made out of black bricks, and a white house is made out of white bricks, what is a greenhouse made out of?",
+      "options": [
+        "green bricks",
+        "leaves",
+        "none of the above",
+        "glass"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Glass_Beach_Fort_Bragg_2.jpg",
+      "imageAttribution": "Jef Poskanzer / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "If bactrian equals two, what equals one?",
+      "options": [
+        "Dromedary",
+        "Diamond",
+        "Daschund",
+        "Dynasty"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2707/4355606704_ee5b7085dd_b.jpg",
+      "imageAttribution": "\"Dromedary Camel (Camelus dromedarius)\" by Dallas Krentzel is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "If swallowed, ink is harmless.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "If the world were a village of 100 people, how many people would possess 59% of the worlds wealth?",
+      "options": [
+        "20",
+        "2",
+        "60",
+        "6"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 100 people, how many would be female?",
+      "options": [
+        "60",
+        "40",
+        "52",
+        "46"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 100 people, how many would be from the Eastern Hemisphere?",
+      "options": [
+        "72",
+        "86",
+        "45",
+        "63"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 100 people, how many would be homosexual?",
+      "options": [
+        "1",
+        "31",
+        "21",
+        "11"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 100 people, how many would be illiterate?",
+      "options": [
+        "70",
+        "50",
+        "40",
+        "60"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 100 people, how many would be of other religious beliefs besides Christianity?",
+      "options": [
+        "50",
+        "60",
+        "70",
+        "80"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 100 people, how many would be white?",
+      "options": [
+        "18",
+        "37",
+        "32",
+        "25"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 100 people, how many would have a college education?",
+      "options": [
+        "1",
+        "5",
+        "14",
+        "20"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 100 people, how many would live in substandard housing?",
+      "options": [
+        "80",
+        "20",
+        "40",
+        "60"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 100 people, how many would own a computer?",
+      "options": [
+        "1",
+        "5",
+        "15",
+        "11"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If the world were a village of 100 people, how many would suffer from malnutrition?",
+      "options": [
+        "50",
+        "30",
+        "20",
+        "40"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If there is a one way street and there are two cars going the opposite direction, is either of the drivers breaking the law?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "If x is positive, then x^2  x.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "If you roll two fair dice, what is the probability you will get a seven?",
+      "options": [
+        "1/36",
+        "7/36",
+        "1/6",
+        "7/6"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7014/6439933919_766605f453_b.jpg",
+      "imageAttribution": "\"HSC major work 1/6\" by guitara is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "If you say that you would like the eggs sunny side up, what does that mean?",
+      "options": [
+        "The yolk is liquid, the eggs are cooked on both sides",
+        "The eggs are mixed with cream",
+        "The yolk is liquid, the eggs are cooked only on one side",
+        "The yolk is hard, the eggs are cooked on both sides"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/One_hundred_ways_of_cooking_eggs_%28IA_onehundredwaysof00fili%29.pdf",
+      "imageAttribution": "Filippini, Alexander / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "If you stick bubble gum in your hair, you can remove it with a small amount of this substance.",
+      "options": [
+        "Peanut butter",
+        "Water",
+        "Flour",
+        "Alcohol"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Peanut-Butter-Jelly-Sandwich.jpg",
+      "imageAttribution": "Evan-Amos / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "If you were a baker, what would you be called in Spanish?",
+      "options": [
+        "panadero",
+        "marinero",
+        "carpintero",
+        "cerrajero"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Spanish_Civil_War_-_Mass_grave_-_Est%C3%A9par%2C_Burgos.jpg",
+      "imageAttribution": "Mario Modesto Mata / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "If you wish to surrender, you will do one of these white things.",
+      "options": [
+        "You will drive a white car.",
+        "You will visit the White House.",
+        "You will wear white underwear.",
+        "You will raise a white flag."
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4098/5409762481_a83ba66c96_b.jpg",
+      "imageAttribution": "\"Protest Face Paint\" by AhmadHammoud is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "If your pencil has a  reddish brown grain and a smell, what does that usually indicate?",
+      "options": [
+        "It is made of  incense-cedar.",
+        "It is made from non-incense-cedar.",
+        "It is made from plastic.",
+        "It is made of rainforest wood."
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4545/26813843609_89d0d0ec90_b.jpg",
+      "imageAttribution": "\"E20171122-0001—Calocedrus decurrens—RPBG\" by John Rusk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "If your pencil has a pinkish grain and little or no smell, then it is probably made from which substance?",
+      "options": [
+        "incense-cedar",
+        "tropical rainforest wood",
+        "plastic",
+        "non-incense-cedar"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3187/2735667602_e46d01b429_m.jpg",
+      "imageAttribution": "\"Yes - Plastic bottles\" by Montgomery Cty Division of Solid Waste Services is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "If youre a butterfingers and in your haste to get started on the daily chores you drop your breakfast toast, is it more likely to fall with butter side down?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In 2008s Iron Man, Iron Mans suit is made of iron.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "In 64 AD there were terrible fires in Rome. Which Roman Emperor was busy playing his fiddle while the fires were burning?",
+      "options": [
+        "Caligula",
+        "Nero",
+        "None of the Emperors",
+        "Vespasian"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/MSK_Th%C3%A9odore_Canneel_Keizer_Karel_met_zijn_minnares_Johanna_Van_der_Geynst_bij_de_wieg_van_hun_dochter_Margaretha_van_Parma_17-03-2009_11-56-11_17-03-2009_11-56-11.JPG",
+      "imageAttribution": "\"<div class='fn'> <div style='font-weight:bold;display:inline-block;'><div style='display:inline-block' dir='ltr' lang='en'><i>Emperor Karel with his mistress Johanna Van der Geynst at the cradle of their daughter Margaret of Parma</i></div></div><div style='display: none;'>label QS:Len,'Emperor Karel with his mistress Johanna Van der Geynst at the cradle of their daughter Margaret of Parma'</div> <div style='display: none;'>label QS:Lnl,'Keizer Karel en zijn minnares Johanna van der Gheynst bij de wieg van hun dochter Margaretha'</div></div>\" by Théodore-Joseph Canneel is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In 800 Philip IV the Fair of France was coronated by the Pope.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Adrian Lynes movie Unfaithful, Constance (Diane Lane), who is married to Edward (Richard Gere), has a fling with Paul (Olivier Martinez), a mysterious Frenchman who buys and sells used books. How does the movie end?",
+      "options": [
+        "Constance and Edward confront each other and she subsequently commits suicide.",
+        "Constance discovers that Edward has killed Paul and tells him they will get through the crisis together.",
+        "Paul murders Edward.",
+        "Constance and Edward confront each other and she kills him."
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/15/18825812_2a65ed8121_b.jpg",
+      "imageAttribution": "\"Colin Lyne (Adrian Kelly Riley to his left)\" by JustABoy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Ambrose Bierces satirical book The Devils Dictionary, what is called “one of the sauces which serve the French in place of a state religion”?",
+      "options": [
+        "Mayonaise",
+        "Ketchup",
+        "Hollendaise",
+        "Mustard"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2773/4249862162_26939f52cf_b.jpg",
+      "imageAttribution": "\"Calamari, Chips, Felafel, Peas, Mayonaise - Limor's leftovers\" by avlxyz is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In Anglo-Saxon times the bride stood on the left of the groom to allow him to keep his right sword hand free so that he could fight off anyone trying to kidnap the bride.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    },
+    {
+      "question": "In Australia the expression silvertail is used as a synonym of which of these?",
+      "options": [
+        "Golddigger",
+        "Wealthy",
+        "Corrupted",
+        "Hypocrite"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3941/32954114163_d3c058405d_b.jpg",
+      "imageAttribution": "\"Wonderful face of an apparently quite wealthy local village lady\" by PiktourUK is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Bigfoot Lore, who was Albert Ostman?",
+      "options": [
+        "The first scientist to declare Bigfoot a hoax",
+        "A man who claimed to be kidnapped by a Bigfoot",
+        "Owner of the Bigfoot restaurant in Portland, Oregon",
+        "The first man to see Bigfoot"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20
+    },
+    {
+      "question": "In Black Sunday, Michael Lander played by Bruce Dern, conspires with a Palestinian terrorist group to kill masses of innocent people in what way?",
+      "options": [
+        "by detonating a nuclear device inside the Pentagon",
+        "by detonating a bomb, housed in the undercarriage of a blimp, over a football stadium during the Super Bowl",
+        "by hijacking a 747 and taking it to Syria",
+        "by infecting a water supply with the black plague"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3136/2371358836_603c1a686d.jpg",
+      "imageAttribution": "\"Black Sunday at Bondi\" by Robert Cutts is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In Bram Stokers horror novel, vampires are the henchmen of this Count.",
+      "options": [
+        "Vlad",
+        "Dracula",
+        "Van Helsing",
+        "Frankenstein"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Bela_Lugosi_as_Dracula%2C_anonymous_photograph_from_1931%2C_Universal_Studios.jpg",
+      "imageAttribution": "Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In English medieval castles and houses, what room was usually called solar room?",
+      "options": [
+        "A room for solitary activities",
+        "A room designed for sunbathing",
+        "A room where food was stored",
+        "A room where the family gathered for dinner"
+      ],
+      "correctIndex": 0,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Salad_for_the_solitary_%28IA_saladforsolitary01saun%29.pdf",
+      "imageAttribution": "[Saunders, Frederick], 1807-1902. [from old catalog] / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In Europe and Latin America, a league is a measurement unit of what physical quantity?",
+      "options": [
+        "Volume",
+        "Weight",
+        "Distance",
+        "Speed"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/216/496405042_ff8a2e5bf4_b.jpg",
+      "imageAttribution": "\"distance\" by Laenulfean is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In Freuds psychoanalytic theory, the defense mechanism in which anxiety-producing or unacceptable emotions are replaced by their direct opposites is defined by which term?",
+      "options": [
+        "Hysteria",
+        "Positivism",
+        "Reaction formation",
+        "Transference"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3626/3572095252_a43ca95002_b.jpg",
+      "imageAttribution": "\"Belousov Zhabotinsky reaction\" by stephen w morris is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In German the word for blue is used to describe that a person is this.",
+      "options": [
+        "Married",
+        "Crazy",
+        "Rich",
+        "Drunk"
+      ],
+      "correctIndex": 3,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/23/25551007_70c7a32d19.jpg",
+      "imageAttribution": "\"my drunk cat\" by Ibrahim Owais is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In Greek it is Sayapo, in Lakota it is Techihhila, in Lithuanian it is Tave myliu, in Albanian it is te dua. What is it in English?",
+      "options": [
+        "I need help",
+        "Hello",
+        "I love you",
+        "Good morning"
+      ],
+      "correctIndex": 2,
+      "category": "General Knowledge",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2536/3910950654_f99cc391a4.jpg",
+      "imageAttribution": "\"P.S I love you\" by motiqua is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In Greek mythology, Atlas was an Olympian god.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "General Knowledge",
+      "timeLimit": 15
+    }
+  ],
+  "subcategory": "General Knowledge",
+  "theme": "General Knowledge"
+}

@@ -1,0 +1,684 @@
+{
+  "id": "otq-movies-013",
+  "title": "Movies — Pack 13",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "All the listed actresses were nominees for the Golden Raspberry Award for Worst Actress for 1987. Name the lucky winner.",
+      "options": [
+        "Debra Sandlund for Tough Guys Dont Dance",
+        "Lorraine Gary for Jaws: The Revenge",
+        "Madonna for Whos That Girl?",
+        "Sharon Stone for Allan Quatermain and the Lost City of Gold"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Madonna-whos-that-girl-sire-back-to-back-hits.jpg",
+      "imageAttribution": "Maverick / Warner Bros. Records / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Damon Wayans was not in the 1987 movie Hollywood Shuffle.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "In 1987 Larroquette starred in a broad comedy that featured Kim Bassinger, Bruce Willis, William Daniels, Phil Hartman,and Joyce Van Patten. What was the name of this movie ?",
+      "options": [
+        "A Certain Stranger",
+        "Kissing the Stranger",
+        "Blind Date",
+        "The One"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5614/15539167831_2d45cd8242_b.jpg",
+      "imageAttribution": "\"Blind dates\" by brucelanza002 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In the 1987 movie Dirty Dancing, Baby says she was named after whom?",
+      "options": [
+        "the first woman to walk on the moon",
+        "her mother",
+        "the first woman to become president",
+        "the first woman in the cabinet"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3750/9861239216_1b673ee3ae_b.jpg",
+      "imageAttribution": "\"Guy Dirty Dancing with Old Lady at South Street Seaport\" by david_shankbone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In the 1987 thriller Fatal Attraction, what is the occupation of Michael Douglas character Dan Gallagher?",
+      "options": [
+        "Doctor",
+        "Book publisher",
+        "Ad executive",
+        "Attorney"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7323/9624639014_0e9ca38f66_b.jpg",
+      "imageAttribution": "\"City Attorney D.P. Jenkins\" by Seattle Municipal Archives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what 1987 horror movie does this conversation occur: -Wait a minute, who am I here? -Jerry? -Thats right. Jerry Blake. Thanks, honey.?",
+      "options": [
+        "The Stepfather",
+        "American Gothic",
+        "Shocker",
+        "Brain Damage"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Band_Stepfather_Fred.jpg",
+      "imageAttribution": "Pakeha / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "In what 1987 horror movie were these lines delivered: I thought Id gone to the limits. I hadnt. The Cenobites gave me an experience beyond limits... pain and pleasure, indivisible.?",
+      "options": [
+        "The Evil Dead",
+        "Nightmare on Elm Street",
+        "Hellraiser",
+        "The Serpent and the Rainbow"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Hellraiser_Puzzle_Box.jpg",
+      "imageAttribution": "Formanavt / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "The movie Steel Magnolias was released in 1987.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "The movie The Lost Boys was released  July 31, 1987.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 15
+    },
+    {
+      "question": "This 1987 movie directed by Peter Jackson involved aliens who wanted to use humans as meat for their fast food chain.",
+      "options": [
+        "Bad Taste",
+        "Basket Case",
+        "McDougals",
+        "The Beyond"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Bad_taste.jpg",
+      "imageAttribution": "Achim Hering / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "question": "This actor played partner/ sidekick and fellow escaped convict to John Goodmans character, in the 1987 Coen brothers movie Raising Arizona.",
+      "options": [
+        "William H. Macy",
+        "John Turturro",
+        "Nicholas Cage",
+        "William Forsythe"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4814/45119641145_f69300a6ac_b.jpg",
+      "imageAttribution": "\"Artifact suite by William Forsythe at the Bolshoi — November 24, 2018\" by Dr. Alexey Yakovlev is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "This actress played the daughter of a Vietnam War vet, who repairs Malones mustang in the 1987 film Malone.",
+      "options": [
+        "Jill St. John",
+        "Cynthia Gibb",
+        "Sandra Locke",
+        "Susan St. James"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Cynthia_Gibb_at_SBIFF_2023.jpg",
+      "imageAttribution": "\"Cynthia Gibb at SBIFF 2023\" by DPNews is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "This director/writer/producer/actress was married to writer Dan Greenburgand and journalist Carl Bernstein. In 1987 she married her third husband, Nicholas Pileggi.",
+      "options": [
+        "Lee Grant",
+        "Melanie Mayron",
+        "Betty Kaplan",
+        "Nora Ephron"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Nora_Ephron.jpg",
+      "imageAttribution": "\"Nora Ephron\" by David Shankbone is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "This is Babys real name in Dirty Dancing (1987).",
+      "options": [
+        "Barbara",
+        "Frances",
+        "Susan",
+        "Jennifer"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4855/45813049321_c56f3c6661_b.jpg",
+      "imageAttribution": "\"President Trump and First Lady Melania Trump's Visit to France\" by The White House is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "What 1987 film received the Academy Award for Best Picture at the 60th Academy Awards in 1988?",
+      "options": [
+        "Hope and Glory",
+        "Fatal Attraction",
+        "Moonstruck",
+        "The Last Emperor"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1415/5158765497_8292d52c6f.jpg",
+      "imageAttribution": "\"Last Emperor of China\" by tonynetone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1987 movie is this quote from: They can get to anyone, they can kill anybody. You want them to know who you are? Do you??",
+      "options": [
+        "Dark Tower",
+        "The Believers",
+        "Hellraiser",
+        "The Wind"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Surah_Al-Mu%27minoon.png",
+      "imageAttribution": "عبدالعزيز علي / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What 1987 movie received the Golden Raspberry Award for Worst Picture?",
+      "options": [
+        "Whos That Girl",
+        "Leonard Part 6",
+        "Jaws: The Revenge",
+        "Tough Guys Dont Dance"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3192/2946205315_7f8377bc5d_b.jpg",
+      "imageAttribution": "\"Clearance Books I bought at Half Price Books\" by brewbooks is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What actor received the Razzie Award for Worst Actor for 1987?",
+      "options": [
+        "Sylvester Stallone for Over the Top",
+        "Ryan ONeal for Tough Guys Dont Dance",
+        "Bill Cosby for Leonard Part 6",
+        "Judd Nelson for From the Hip"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Documents_about_Martin_Luther_King%2C_Jr.%2C_Executive_Order_14176%2C_44-kc-760_404058_169-03-part_2_of_4.pdf",
+      "imageAttribution": "Federal Government of the United States (Q48525) / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What actor starred in the 1987 comedy movie Raising Arizona?",
+      "options": [
+        "Faye Dunaway",
+        "Bruce Willis",
+        "All of these",
+        "Nicolas Cage"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/212/455943112_a4df3d966f_b.jpg",
+      "imageAttribution": "\"Nicolas Cage\" by Kirk W is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of Bruce Willis debut music album released in 1987?",
+      "options": [
+        "The Return of Bruno",
+        "Brave",
+        "If It Dont Kill You, It Just Makes You Stronger",
+        "Classic Bruce Willis: The Universal Masters Collection"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3876/14542217971_44d161edac.jpg",
+      "imageAttribution": "\"The Return of Bruno by Bruce Willis. Yes this is a real vinyl album. Mother of god. #wtf #lol\" by Clexow is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What is the name of the grandmother in the 1987 movie Flowers in the Attic, played by actress Louise Fletcher?",
+      "options": [
+        "Corrine Dollanganger",
+        "Cathy Dollanganger",
+        "Carrie Foxworth",
+        "Olivia Foxworth"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What is the pet animal that Glenn Closes deranged character cooks in the 1987 movie Fatal Attraction?",
+      "options": [
+        "Rabbit",
+        "Turtle",
+        "Cat",
+        "Parrot"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2118/2425318471_2f36defac7_b.jpg",
+      "imageAttribution": "\"Rabbit\" by KevinJump is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What language was spoken in the 1987 comedy movie Moonstruck, apart from English?",
+      "options": [
+        "French",
+        "German",
+        "Italian",
+        "Spanish"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Bergwandeltocht_van_Peio_Paese_naar_Lago_Covel_%281%2C839_m%29_in_het_Nationaal_park_Stelvio_%28Italy%29_23.jpg",
+      "imageAttribution": "Agnes Monkelbaan / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What was the tagline for the 1987 movie Wall Street directed by Oliver Stone?",
+      "options": [
+        "Every dream has a price.",
+        "Poor is the man who does not realize what he possesses.",
+        "You can never be too wealthy.",
+        "The more you get, the more you want."
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Walpole%3B_or%2C_Every_man_has_his_price%3B_a_comedy_in_rhyme_in_three_acts_%28IA_cu31924013518844%29.pdf",
+      "imageAttribution": "Lytton, Edward Bulwer Lytton, Baron, 1803-1873 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What year did the movie Adventures in Babysitting premiere?",
+      "options": [
+        "1985",
+        "1986",
+        "1988",
+        "1987"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What year was the movie Dirty Dancing first released?",
+      "options": [
+        "1981",
+        "1989",
+        "1987",
+        "1985"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Where does Chers character, Loretta Castorini, work in the 1987 romantic comedy Moonstruck?",
+      "options": [
+        "In a pastry shop",
+        "In a beauty salon",
+        "In a funeral parlor",
+        "In a flower shop"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Funeral_parlor_for_the_Park_Won-soon%2C_Mayor_of_Seoul.jpg",
+      "imageAttribution": "\"Funeral parlor for the Park Won-soon, Mayor of Seoul\" by This photo was taken with Samsung Galaxy S6 is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (BY)"
+    },
+    {
+      "question": "Which 1987 movie won the Best Picture Award?",
+      "options": [
+        "My Fair Lady",
+        "The Last Emperor",
+        "On the Waterfront",
+        "Gigi"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1415/5158765497_8292d52c6f.jpg",
+      "imageAttribution": "\"Last Emperor of China\" by tonynetone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Which military conflict does the 1987 film Full Metal Jacket concern?",
+      "options": [
+        "Korean War",
+        "Vietnam War",
+        "World War II",
+        "World War I"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3174/2756504709_5350048ebb.jpg",
+      "imageAttribution": "\"Vietnam War\" by tonynetone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In 1988 Roddy Piper, Keith David and George Flower starred in this cult favorite about some special sunglasses that let you see the world as it really is.",
+      "options": [
+        "Lifeforce",
+        "Return of the Living Dead",
+        "Videodrome",
+        "They Live"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3723/9896250863_2334fa7aa8_b.jpg",
+      "imageAttribution": "\"Rihanna live on stage at the 2013 Singapore Formula 1 Grand Prix\" by Gethen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what 1988 horror movie does the following conversation occur: - I didnt think anyone could hurt me. But, last night I got shot. And you know something? It hurt. Why is that, John? -Youre turning human. - What? - The more time you spend in that body, the more human you become.?",
+      "options": [
+        "The Fly",
+        "Childs Play",
+        "Cannibal Holocaust",
+        "Candyman"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3796/13249469194_2db1dabc69_b.jpg",
+      "imageAttribution": "\"Child playing\" by damonnofar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what year did the movie Cocktail premiere?",
+      "options": [
+        "1986",
+        "1987",
+        "1988",
+        "1989"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In what year did the movie Die Hard come out?",
+      "options": [
+        "1984",
+        "1982",
+        "1990",
+        "1988"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Name the winner of the Golden Raspberry Award for Worst Picture for 1988.",
+      "options": [
+        "Hot to Trot",
+        "Caddyshack II",
+        "Rambo III",
+        "Cocktail"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3526/3979205355_bcf926eca5_b.jpg",
+      "imageAttribution": "\"Cocktails\" by Identity Photogr@phy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "The performance of this actor in a 1988 movie brought him the Golden Raspberry Award for Worst Actor.",
+      "options": [
+        "Sylvester Stallone in Rambo III",
+        "Burt Reynolds in Rent-A-Cop",
+        "Jackie Mason in Caddyshack II",
+        "Tom Cruise in Cocktail"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Sylvester_Stallone.jpg",
+      "imageAttribution": "\"Sylvester Stallone\" by Towpilot is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "This 1988 anime feature, set in Tokyo, is about a military project that endangers the city when it turns a biker gang member into a rampaging psychopath.",
+      "options": [
+        "Heavy Metal",
+        "Felix",
+        "Gummo",
+        "Akira"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3233/2664423205_9f6382ab63_m.jpg",
+      "imageAttribution": "\"Akira Kurosawa\" by tonynetone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "This 1988 drama movie, starring Meryl Streep, follows the real-life case of Azaria Chamberlain, a baby who disappeared in 1980.",
+      "options": [
+        "A Child in the Storm",
+        "A Cry in the Dark",
+        "A Tear in the Silence",
+        "A Soul in the Wind"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Nina_Mercedez%2C_Satine_Phoenix_at_Evil_Angel_Party_3.jpg",
+      "imageAttribution": "Photo from www.lukeford.net / Wikimedia Commons (CC BY-SA 2.5)"
+    },
+    {
+      "question": "This 1988 film won the Oscar for Best Picture at the 61st Academy Awards in 1989.",
+      "options": [
+        "The Accidental Tourist",
+        "Dangerous Liaisons",
+        "Working Girl",
+        "Rain Man"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Let_it_rain_on_me.jpg",
+      "imageAttribution": "Mohamed Hozyen / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "This singer and actress won the Razzie Award for Worst Actress for the 1988 films Arthur 2: On the Rocks, and Rent-A-Cop.",
+      "options": [
+        "Whitney Houston",
+        "Janet Jackson",
+        "Vanessa Williams",
+        "Liza Minnelli"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/97/211213385_c46c24c903_b.jpg",
+      "imageAttribution": "\"Liza Minnelli\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1988 horror movie contains the quote, Lieutenant, Ive been going over your report. Seems you automatically assume it was a police officer instead of some lunatic son-of-a-b@@ch dressed up like a cop.?",
+      "options": [
+        "Maniac Cop",
+        "Silver Bullet",
+        "Creepshow",
+        "Zombie Cop"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "What 1988 movie contains this quote: Ive often thought that there should be beauty contests for the *insides* of bodies.?",
+      "options": [
+        "Puppetmaster",
+        "Dead Ringers",
+        "Dr. Caligari",
+        "The Serpent and the Rainbow"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4021/4251076412_f16a91c4f3_b.jpg",
+      "imageAttribution": "\"Dead ringer\" by kevin dooley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What 1988 movie is this quote from: Outside the limit of our sight, feeding off us, perched on top of us, from birth to death, are our owners! Our owners!?",
+      "options": [
+        "Hellraiser",
+        "The Gate",
+        "They Live",
+        "The Hills Have Eyes"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3723/9896250863_2334fa7aa8_b.jpg",
+      "imageAttribution": "\"Rihanna live on stage at the 2013 Singapore Formula 1 Grand Prix\" by Gethen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Academy Award-winning actor stars in the 1988 comedy movie Big?",
+      "options": [
+        "Robin Williams",
+        "Tom Hanks",
+        "Dustin Hoffman",
+        "Sean Penn"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2150/2071457619_0d39f4db56_b.jpg",
+      "imageAttribution": "\"Tom Hanks\" by Alan Light is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Robert Zemeckis movie was released in 1988?",
+      "options": [
+        "Who Killed Roger Rabbit",
+        "Toon Patrol",
+        "Return to Oz",
+        "Who Framed Roger Rabbit"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7071/13440241643_49e44ae995_b.jpg",
+      "imageAttribution": "\"Who framed Roger Rabbit?\" by waitscm is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What condition does the brother of Tom Cruises character suffer from in the 1988 Oscar-winning drama movie Rain Man?",
+      "options": [
+        "Obsessive–compulsive disorder",
+        "Schizophrenia",
+        "Bipolar disorder",
+        "Autism"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/WikiHow_Autism_1.png",
+      "imageAttribution": "MissLunaRose12 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What is the first name of Dan Akroyds character in the 1988 movie The Great Outdoors?",
+      "options": [
+        "Gene",
+        "Roger",
+        "Roman",
+        "Richard"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3900/14965000476_e88422f0fc.jpg",
+      "imageAttribution": "\"Roman Theatre, Cartagena, Spain\" by KJGarbutt is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of Bruce Willis character in the 1988 movie Die Hard?",
+      "options": [
+        "Harry Ellis",
+        "Richard Thornburg",
+        "John McClane",
+        "Al Powell"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4168/34495960066_57150be2b5_b.jpg",
+      "imageAttribution": "\"Bruce Willis as John McClane\" by big-ashb is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What is the name of the fish from the title of the 1988 comedy movie starring John Cleese?",
+      "options": [
+        "Wanda",
+        "Wilma",
+        "Susan",
+        "Betty"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Wanda_Rutkiewicz%2C_G%C3%B3ry_Sokole%2C_fot._Seweryn_Bidzi%C5%84ski.jpg",
+      "imageAttribution": "Seweryn Bidziński / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What popular American martial artist did Jean-Claude Van Damme portray in the 1988 movie Bloodsport?",
+      "options": [
+        "Stuart Wilson",
+        "Bob Anderson",
+        "Frank Dux",
+        "Gordon Richiusa"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Which character from the 1988 movie Beetlejuice said, Live people ignore the strange and unusual. I myself am strange and unusual?",
+      "options": [
+        "Beetlejuice",
+        "Charles",
+        "Lydia",
+        "Barbara"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/St._Lydia_church.jpg",
+      "imageAttribution": "MrPanyGoff / Wikimedia Commons (CC BY-SA 3.0)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

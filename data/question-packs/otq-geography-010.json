@@ -1,0 +1,702 @@
+{
+  "id": "otq-geography-010",
+  "title": "Geography — Pack 10",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Geography",
+  "questions": [
+    {
+      "question": "Three of the enlisted national garments are African, while the fourth one is Norwegian. Which one?",
+      "options": [
+        "Sanafil",
+        "Bunad",
+        "Dashiki",
+        "Boubou"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/BUNAD_Telemarksbunad_dame_Kvinnebunad_%C3%98st-Telemark_beltestakk_Liv_Skjorte_Knapper_S%C3%B8lje_Belte_broderier_Norwegian_traditional_folk_costume._Utstillingsvindu_Window_display_T%C3%B8nsberg_Norway_2022_IMG_3984.jpg",
+      "imageAttribution": "Wolfmann / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Three of the following US states have a motto consisting of one single word in English. Which one does not belong to the group?",
+      "options": [
+        "Utah",
+        "Texas",
+        "West Virginia",
+        "Rhode Island"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Grist-mill-creek-reflections_-_West_Virginia_-_ForestWander.jpg",
+      "imageAttribution": "ForestWander / Wikimedia Commons (CC BY-SA 3.0 us)"
+    },
+    {
+      "question": "Three of these US states have an official motto related to liberty. Spot the odd one.",
+      "options": [
+        "Iowa",
+        "Oklahoma",
+        "New Jersey",
+        "New Hampshire"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Greetings_from_Oklahoma%2C_the_Sooner_State_-_Large_Letter_Postcard_%2814444360595%29.jpg",
+      "imageAttribution": "Steve Shook from Moscow, Idaho, USA / Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "question": "Tiananmen Square, which has been the site of a number of political events and student protests, is located in what Chinese city?",
+      "options": [
+        "Beijing",
+        "Shanghai",
+        "Guangzhou",
+        "Taipei"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4154/5062716585_8cede90290_b.jpg",
+      "imageAttribution": "\"Panda Bears, Beijing Zoo\" by D-Stanley is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "To which countrys territory does the Dead Sea belong?",
+      "options": [
+        "Egypt and Israel share ownership",
+        "Israel and Jordan share ownership",
+        "Israels territory",
+        "Saudi Arabias territory"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/God%27s_covenant_man_-_British-Israel_%28IA_godscovenantmanb00odluiala%29.pdf",
+      "imageAttribution": "Odlum, Edward, 1850-1935 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Today people visit Colorado to go skiing, hiking, mountain biking and to enjoy the scenery. But 100 years ago, tourists more often went to the mountains to do what?",
+      "options": [
+        "Soak in hot springs",
+        "Play golf",
+        "Record music",
+        "Go horseback riding"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Relaxing_during_a_hot_spring_soak_in_New_Mexico%27s_Santa_Fe_National_Forest_%2820200708-FS-RHL-001%29.jpg",
+      "imageAttribution": "Forest Service Photography / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Topeka is the capital city of which U.S. state?",
+      "options": [
+        "Kansas",
+        "Arkansas",
+        "Missouri",
+        "Colorado"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7134/7469668204_9880ef68c6_b.jpg",
+      "imageAttribution": "\"Andy F. Scott and the Anderson Special Race Car, Kansas City, Missouri 1915\" by crackdog is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Towards the beginning of the new millennium, three of these four countries had a population of approximately 32 million people. Which is the odd one?",
+      "options": [
+        "Algeria",
+        "Kenya",
+        "Colombia",
+        "Morocco"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1522/25024382055_6e849ec926_b.jpg",
+      "imageAttribution": "\"Bogota, Colombia\" by szeke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "USA is considered to be one of the most popular destinations, where thousands of immigrants come to seek asylum. Just one of these four states is similar in to USA in this respect.",
+      "options": [
+        "France",
+        "Finland",
+        "Japan",
+        "Portugal"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4855/45813049321_c56f3c6661_b.jpg",
+      "imageAttribution": "\"President Trump and First Lady Melania Trump's Visit to France\" by The White House is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "Valletta is the capital city of this island country in the Mediterranean.",
+      "options": [
+        "Majorca",
+        "Malta",
+        "Corsica",
+        "Cyprus"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Esponja_%28Scalarispongia_scalaris%29%2C_%C4%8Airkewwa%2C_Malta%2C_Malta%2C_2021-08-24%2C_DD_31.jpg",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "Victoria is the capital of the Republic of Seychelles.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 15
+    },
+    {
+      "question": "Was Isabella Bird the first woman to climb Longs Peak, the highest point in Rocky Mountain National Park?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20
+    },
+    {
+      "question": "Wat Chiang Man is a temple in Thailand. In it, fifteen of these animals represent a sea of unformed matter upon which the cosmos of the Chedi floats.",
+      "options": [
+        "Fish",
+        "Monkeys",
+        "Birds",
+        "Elephants"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8362/8316352776_f1b5186b00_b.jpg",
+      "imageAttribution": "\"Elephant\" by Noveltyy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Canadian lake is the largest in the world, located on an island?",
+      "options": [
+        "Nettilling Lake",
+        "Aral",
+        "Winnipeg",
+        "Michigan"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Landscape_near_Nettilling_lake_%2868981%29.jpg",
+      "imageAttribution": "\"Landscape near Nettilling lake\" by Joseph Dewey Soper is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What Egyptian city is the largest city not only in Africa, but also in the whole Middle East?",
+      "options": [
+        "Cairo",
+        "Alexandria",
+        "Giza",
+        "Ismailia"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Woman_reading_the_Quran_during_Ramadan_in_Cairo%2C_Egypt.jpg",
+      "imageAttribution": "مصطفى الشربجى / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What European island is partially occupied by a neighbouring island nation, which has led to centuries of dispute?",
+      "options": [
+        "Sardinia",
+        "Sicily",
+        "Iceland",
+        "Ireland"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Ireland_%28MODIS%29.jpg",
+      "imageAttribution": "Jeff Schmaltz / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What Filipino word means money in English?",
+      "options": [
+        "tindahan",
+        "mura",
+        "pera",
+        "wala"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2295/1866818846_4d4d7cfc89_b.jpg",
+      "imageAttribution": "\"To Beseech Thee\" by The Wandering Angel is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What Mediterranean island is divided between a Greek community and a Turkish community (although the latter is not internationally recognized as a separate entity)?",
+      "options": [
+        "Cyprus",
+        "Crete",
+        "Corsica",
+        "Malta"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1949/45146872302_c89728492d_b.jpg",
+      "imageAttribution": "\"Cyprus | Zypern\" by Astro_Alex is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What Portuguese explorer was the first to sight the island of Madagascar?",
+      "options": [
+        "Henry the Navigator",
+        "Diego Dias",
+        "Diogo Cao",
+        "Vasco da Gama"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/200/495547910_f10e57c212_b.jpg",
+      "imageAttribution": "\"Mother is mother!\" by Luz Adriana Villa A. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What South American island is shared by Chile and Argentina?",
+      "options": [
+        "Islas Malvinas",
+        "Tierra Del Fuego",
+        "Islas Galapagos",
+        "Isla De Pascua"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/ARG-2016-Aerial-Tierra_del_Fuego_%28Ushuaia%29%E2%80%93Valle_Carbajal_01.jpg",
+      "imageAttribution": "Godot13 / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What South Carolina Senator lived to be one hundred years old while still holding office?",
+      "options": [
+        "Strom Thurmond",
+        "Mike Mansfield",
+        "James, (Jimmy)  Byrnes",
+        "Fritz Hollings"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7262/13638027383_2e20e73d4f.jpg",
+      "imageAttribution": "\"Strom Thurmond Federal Building\" by Conny Sandland is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What U.S. interstate runs east and west through Colorado?",
+      "options": [
+        "I-40",
+        "I-80",
+        "I-90",
+        "I-70"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3043/2852890875_87a84bf721_b.jpg",
+      "imageAttribution": "\"Exit 16, I-70, Interstate 695 Near Baltimore, Maryland\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What U.S. state is nicknamed Land of Infinite Variety?",
+      "options": [
+        "South Carolina",
+        "Florida",
+        "Delaware",
+        "South Dakota"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5563/15025717909_8fdc12f293_b.jpg",
+      "imageAttribution": "\"Gold-quartz placer nugget (derived from auriferous Precambrian basement rocks; Elk Creek, west of Rt. 285 & southeast of Lead, Black Hills, South Dakota, USA) 2\" by James St. John is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What US state borders the states of Virginia, Kentucky, Ohio, Pennsylvania and Maryland?",
+      "options": [
+        "Tennessee",
+        "Virginia",
+        "West Virginia",
+        "North Carolina"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Grist-mill-creek-reflections_-_West_Virginia_-_ForestWander.jpg",
+      "imageAttribution": "ForestWander / Wikimedia Commons (CC BY-SA 3.0 us)"
+    },
+    {
+      "question": "What US state is known as The Volunteer State?",
+      "options": [
+        "Utah",
+        "Delaware",
+        "Tennessee",
+        "Colorado"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/52333254469_a93af04942_b.jpg",
+      "imageAttribution": "\"Gatlinburg ,Tennessee. 2022\" by RG in TLV is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What US state is known as the Peach State?",
+      "options": [
+        "Louisiana",
+        "Georgia",
+        "Montana",
+        "Connecticut"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8345/8187912420_4cd9a514e8_b.jpg",
+      "imageAttribution": "\"Georgia May Jagger\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What animal is depicted on the Coat of Arms of Norway?",
+      "options": [
+        "Lion",
+        "Bear",
+        "Deer",
+        "Wolf"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Lion_%28Panthera_leo%29_male_6y.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "What are Maryland’s two official state nicknames?",
+      "options": [
+        "“The Old Line State” and “The Free State”",
+        "“The Crab State” and “Our Chesapeake Heritage”",
+        "“The Crab State” and “The Old Line State”",
+        "“The Free State” and “Our Chesapeake Heritage”"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7469/15790651948_0c9b39deb0_b.jpg",
+      "imageAttribution": "\"Swallow Fall Stairway\" by Bold Frontiers is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What are the 2 main languages spoken in Madagascar?",
+      "options": [
+        "Italian and French",
+        "French and English",
+        "English and Malagasy",
+        "French and Malagasy"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Two_sides_to_Madagascar%2C_during_Madame_Gu%C3%A9rin%27s_time_-_French_and_Malagasy.jpg",
+      "imageAttribution": "\"Two sides to Madagascar, during Madame Guérin's time - French and Malagasy\" by Heatherannej is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What are the Tropic of Cancer and the Tropic of Capricorn?",
+      "options": [
+        "Lines of latitude",
+        "Lines of longitude",
+        "Parallel to the Greenwhich Meridian",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Line_of_latitude_at_the_27th_Parallel_North_Latitude_Memorial_Square_202603_02.jpg",
+      "imageAttribution": "\"Line of latitude at the 27th Parallel North Latitude Memorial Square 202603 02\" by Kugel~commonswiki is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "What are the colors of the national flag of Sweden?",
+      "options": [
+        "Blue and yellow",
+        "White and blue",
+        "White and red",
+        "Red and yellow"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8072/8442758340_ace1872f19_b.jpg",
+      "imageAttribution": "\"work in blue and yellow\" by Thomas Leth-Olsen is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What are the colors of the national flag of the Federative Republic of Brazil?",
+      "options": [
+        "Yellow, green, black and blue",
+        "White, blue, green and yellow",
+        "Red, green and yellow",
+        "Green and black"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/99/312460637_e116fb2672.jpg",
+      "imageAttribution": "\"Pencil Crayon Tree\" by *Sally M* is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What are the colors of the three vertical stripes on the national flag of Spain?",
+      "options": [
+        "Blue, white, blue",
+        "Yellow, red and black",
+        "Red, yellow, red",
+        "White, blue and red"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Fragment_with_brown%2C_tan%2C_red%2C_yellow_%2C_red-purple_bands_-_YDEA_-_25098.jpg",
+      "imageAttribution": "\"<div class='fn'> <div style='font-weight:bold;display:inline-block;'><div style='display:inline-block' dir='ltr' lang='en'><i>Fragment with brown, tan, red, yellow , red-purple bands, Yale University Art Gallery, inv. 1938.5430</i></div></div><div style='display: none;'>label QS:Len,'Fragment with brown, tan, red, yellow , red-purple bands, Yale University Art Gallery, inv. 1938.5430'</div> <div style='display: none;'>label QS:Lar,'جزء من شرائط من البني والتان والأحمر والأصفر والأحمر الأرجواني, معرض فنون جامعة ييل، رقم الجرد. 1938.5430'</div></div>\" by anonymous is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en. (CC0)"
+    },
+    {
+      "question": "What are the colors on the flag of  The Bronx, NY?",
+      "options": [
+        "Red, White, Blue",
+        "Blue, White, Green",
+        "Blue, White, Orange",
+        "Red, Green, Orange"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8010/7323458412_9b1c288b5f_b.jpg",
+      "imageAttribution": "\"Blue White Orange\" by p_a_h is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What are the largest cities in the Philippines in terms of land area?",
+      "options": [
+        "Manila and Davao City",
+        "Zamballes and Puerto Princesa City",
+        "Zamballes and Manila",
+        "Davao City and Puerto Princesa City"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/A_pronouncing_gazetteer_and_geographical_dictionary_of_the_Philippine_Islands%2C_United_States_of_America_with_maps%2C_charts_and_illustrations_%28IA_pronouncinggazet00unitrich%29.pdf",
+      "imageAttribution": "United States. Bureau of Insular Affairs\nUnited States. 57th Congress (1st session, 1901-1902)\nKeim, De B. Randolph (De Benneville Randolph), 1841-1914 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "What are the official languages spoken in Madagascar?",
+      "options": [
+        "Malagasy, French and English",
+        "Malagasy and English",
+        "Malagasy and French",
+        "English and French"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/145/433818662_426d6c7dcb_b.jpg",
+      "imageAttribution": "\"Dypsis lutescens\" by Dinesh Valke is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What are the three Benelux countries?",
+      "options": [
+        "Belgium, Netherlands and Luxembourg",
+        "Finland, Sweden and Denmark",
+        "The U.S.A., Canada and Mexico",
+        "Honduras, Nicaragua and Belize"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7297/9594753902_23836408a4.jpg",
+      "imageAttribution": "\"Holiday Again - 2013 - I'm Off for Now\" by archer10 (Dennis) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What are the three colours of the national flag of the Netherlands from top to bottom?",
+      "options": [
+        "Red, white, and blue",
+        "Blue, yellow, and red",
+        "Red, blue, and white",
+        "Green, red, and white"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8366/8471770251_6be7543c7e_b.jpg",
+      "imageAttribution": "\"Red, White and Blue\" by jurvetson is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What best describes the climate of Eilat?",
+      "options": [
+        "Hot and dry all year",
+        "Humid and hot  summers and humid and cool winters",
+        "Humid, hot summers and dry, cool winters",
+        "Hot, dry summers and humid, cool winters"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3084/2689753381_d5176e8c0b.jpg",
+      "imageAttribution": "\"Sahara\" by tonynetone is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What body of water feeds the Dead Sea?",
+      "options": [
+        "The Euphrates River",
+        "The Mediterranean Ocean",
+        "The Red Sea",
+        "The Jordan River"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Jordan_River_valley_02.jpg",
+      "imageAttribution": "Staselnik / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What city boasts the most parks in the US?",
+      "options": [
+        "Colorado Springs, Colorado",
+        "Golden, Colorado",
+        "Denver, Colorado",
+        "Aspen, Colorado"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/15/68184844_6a11904df0_b.jpg",
+      "imageAttribution": "\"Colorado State Capitol, Denver, Colorado\" by Ken Lund is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What city in Colorado is known as the Richest Square Mile on Earth?",
+      "options": [
+        "Central City, Colorado",
+        "Denver, Colorado",
+        "Leadville, Colorado",
+        "Colorado Springs, Colorado"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4017/5126490418_5ac4e93266_b.jpg",
+      "imageAttribution": "\"Pre-Halloween Party Group - Central City, Colorado.\" by The Cardboard America Archives is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What city is home of Broadway Theatre?",
+      "options": [
+        "Washington",
+        "Boston",
+        "New Orleans",
+        "New York"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/149/424710073_18f6701cea_b.jpg",
+      "imageAttribution": "\"New York City Public Library front\" by melanzane1013 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What city is the capital and largest city of Madagascar?",
+      "options": [
+        "Fianarantsoa",
+        "Mahajanga",
+        "Antananarivo",
+        "Toliara"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Lake_Anosy%2C_Central_Antananarivo%2C_Capital_of_Madagascar%2C_Photo_by_Sascha_Grabow.jpg",
+      "imageAttribution": "Sascha Grabow www.saschagrabow.com / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What city is the capital of Madagascar?",
+      "options": [
+        "Antananarivo",
+        "Toamasina",
+        "Harare",
+        "Maputo"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Lake_Anosy%2C_Central_Antananarivo%2C_Capital_of_Madagascar%2C_Photo_by_Sascha_Grabow.jpg",
+      "imageAttribution": "Sascha Grabow www.saschagrabow.com / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "What design is depicted on the national flag of Switzerland?",
+      "options": [
+        "Sun",
+        "Cross",
+        "Star",
+        "Leaf"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2154/2350566557_80bd2bcca8_b.jpg",
+      "imageAttribution": "\"Cross\" by Glen's Pics is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does the Filipino word lungsod mean in English?",
+      "options": [
+        "market",
+        "city",
+        "island",
+        "province"
+      ],
+      "correctIndex": 1,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3467/3195435737_f23c49924a_b.jpg",
+      "imageAttribution": "\"The Filipino Boy Vs. The Army Of Food\" by DaveFayram is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What does the Filipino word salita mean in English?",
+      "options": [
+        "word",
+        "phrase",
+        "sentence",
+        "meaning"
+      ],
+      "correctIndex": 0,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3467/3195435737_f23c49924a_b.jpg",
+      "imageAttribution": "\"The Filipino Boy Vs. The Army Of Food\" by DaveFayram is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "What does the Indonesian name of the Mount Merapi volcano, Gunung Merapi, mean in English?",
+      "options": [
+        "Gods Wrath",
+        "Cursed Mountain",
+        "Mountain of Fire",
+        "Hell Mountain"
+      ],
+      "correctIndex": 2,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3012/2942945071_07fbd52cc2_b.jpg",
+      "imageAttribution": "\"Mountain of Fire - Sesnon Road Porter Ridge Park\" by Chris Yarzab is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "What does the Mohawk name of the Saint Lawrence River, Kaniatarowanenneh, mean?",
+      "options": [
+        "Female river",
+        "Murmur of the gods",
+        "Burning water",
+        "Big waterway"
+      ],
+      "correctIndex": 3,
+      "category": "Geography",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Istanbul_and_Bosporus_big.jpg",
+      "imageAttribution": "Astronaut photograph ISS008-E-21752 / Wikimedia Commons (Public domain)"
+    }
+  ],
+  "subcategory": "Geography",
+  "theme": "Geography"
+}

@@ -1,0 +1,706 @@
+{
+  "id": "otq-movies-050",
+  "title": "Movies — Pack 50",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Movies & TV",
+  "questions": [
+    {
+      "question": "In this movie Alvy comes to his ex-girlfriend’s rescue and heroically battles the spider in her bathroom with a tennis racquet.",
+      "options": [
+        "All That Jazz",
+        "Annie Hall",
+        "The Goodbye Girl",
+        "Heaven Can Wait"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7200/6880110212_0c0ff2a13c.jpg",
+      "imageAttribution": "\"Annie Hall (1977)\" by Susanlenox is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In this movie Ray Millands character, who suffers a writer’s block, scours his apartment for that bottle of rye he just doesn’t remember finishing.",
+      "options": [
+        "Dial M. For Murder",
+        "The Lost Weekend",
+        "Double Indemnity",
+        "Days of Wine and Roses"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7449/9674933669_8b36916f89_b.jpg",
+      "imageAttribution": "\"Lost Weekend at Burnside's Tavern\" by MarkScottAustinTX is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In this movie Santa Claus and “Cloudy” Russo rough up the punk, demanding to know if he “ever picks his feet in Poughkeepsie.”",
+      "options": [
+        "Rocky",
+        "The French Connection",
+        "The Sting",
+        "The Hustler"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2414/1807011109_22647ae461_b.jpg",
+      "imageAttribution": "\"the French connection\" by e³°°° is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In this movie an English auctioneer unwittingly gets involved with his fiances mob family.",
+      "options": [
+        "Eyes Wide Shut",
+        "Notting Hill",
+        "The Talented Mr. Ripley",
+        "Mickey Blue Eyes"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3450/3390752470_0d19beaf13_b.jpg",
+      "imageAttribution": "\"Mickey Blue Eye\" by vindoe40 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In this movie, John Wayne played the sheriff of a small town, who has to hold in jail the brother of a powerful rancher. The movie was directed by Howard Hawks.",
+      "options": [
+        "The Horse Soldiers",
+        "The Man Who Shot Liberty Valance",
+        "Rio Bravo",
+        "Neath The Arizona Skies"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Rio_Grande_river_Laredo.jpg",
+      "imageAttribution": "Miguel Angel Omaña Rojas / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "question": "In this movie, a crushed and dying Steven Boyd hisses to the victorious Jew to seek his family “in the valley of the lepers!”",
+      "options": [
+        "The Fall of the Roman Empire",
+        "Ben Hur",
+        "Spartacus",
+        "The Ten Commandments"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Strobridge_%26_Co._Lith.-_Ben-Hur_-_Klaw_%26_Erlanger%27s_Stupendous_Production.jpg",
+      "imageAttribution": "Adam Cuerden / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In this movie, a high schoolers family and friends become convinced she is homosexual and send her to a residential therapy camp to cure her.",
+      "options": [
+        "Chutney Popcorn",
+        "Mumford",
+        "Election",
+        "But Im a Cheerleader"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Vg_20150418_0008.jpg",
+      "imageAttribution": "\"File:Vg 20150418 0008.jpg\" by Frank Voigt is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In this type of animation, a real, physical object is photographed. It is then moved very slightly and photographed again. Playing the series of frames as a continuous sequence, creates the illusion of motion.",
+      "options": [
+        "phyicratic  animation.",
+        "stop motion animation",
+        "CGI generation I animation",
+        "frazinothrope animation"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In this1990 film Lt. John J. Dunbar is accepted as an honorary member of the Sioux tribe and helps them locate a herd of buffalo.",
+      "options": [
+        "At Play in the Fields of the Lord",
+        "Grey Owl",
+        "Dances with Wolves",
+        "The Worlds Fastest Indian"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4110/5034514669_465bc6433d_b.jpg",
+      "imageAttribution": "\"Dances with Wolves\" by Phil Roeder is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In three of these movies James Bond drove an Aston Martin DB5. Can you spot the odd one?",
+      "options": [
+        "Goldfinger",
+        "GoldenEye",
+        "Dr. No",
+        "Thunderball"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/23/24362424_2b56b47e55_b.jpg",
+      "imageAttribution": "\"Dr. Brinkley Estate, Del Rio, Tx\" by Charles & Clint is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what Best Picture does Peter Lorre, playing a sniveling petty criminal, scream and beg Richard Blaine to save him, as the police arrest him in Blaine’s nightclub and drag him away for murdering two soldiers?",
+      "options": [
+        "Lawrence of Arabia",
+        "Casablanca",
+        "Treasure of the Sierra Madre",
+        "The Longest Day"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5460/6919835830_576c46c97b_b.jpg",
+      "imageAttribution": "\"Community Management à Casablanca\" by luc legay is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what Disney film does the following exchange take place: I want to do something for her... but what? Well, theres the usual things: flowers... chocolates... promises you dont intend to keep... ?",
+      "options": [
+        "The Black Cauldron",
+        "Beauty and the Beast",
+        "Lady and the Tramp",
+        "Sleeping Beauty"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6028/5928556095_af12802767_b.jpg",
+      "imageAttribution": "\"The Beauty and the Beast\" by Giovana Medeiros is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what Disney film was the following question asked: What do you want me to do, dress in drag and do the hula?",
+      "options": [
+        "Fun and Fancy Free",
+        "Aladdin",
+        "Hercules",
+        "The Lion King"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5471/11823492013_9e3f07417c_b.jpg",
+      "imageAttribution": "\"Lion King\" by the_jetboy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what Georgian town was the movie Facing the Giants filmed?",
+      "options": [
+        "Savannah",
+        "Charlotte",
+        "Albany",
+        "Blairesville"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1844/43354924905_1f94a04efc_b.jpg",
+      "imageAttribution": "\"Hot air balloons on lake, Albany Oregon\" by Bonnie Moreland (free images) is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. (PDM)"
+    },
+    {
+      "question": "In what Manhattan neighbourhood did the boys in the movie Sleepers live?",
+      "options": [
+        "Heavens Kitchen",
+        "Hells Kitchen",
+        "Heaven Lounge room",
+        "Hells Lounge room"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3650/3472489536_4737e6d05c_b.jpg",
+      "imageAttribution": "\"Bar, Hell's Kitchen, Manhattan, New York\" by flickr4jazz is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what U.S. state was actor Richard Gere born?",
+      "options": [
+        "Pennsylvania",
+        "Maryland",
+        "Delaware",
+        "West Virginia"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/ISS033-E-22378_-_View_of_Pennsylvania.jpg",
+      "imageAttribution": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In what black comedy does a struggling documentary filmmaker, played by Woody Allen, address the following words to his wife: Honey, youre the one who stopped sleeping with me, ok. Itll be a year come April 20th. I remember the date exactly, because it was Hitlers birthday.?",
+      "options": [
+        "Stardust Memories",
+        "Alice",
+        "Hannah and Her Sisters",
+        "Crimes and Misdemeanors"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Israeli_public_officials_convicted_of_crimes_or_misdemeanors.png",
+      "imageAttribution": "\"Israeli public officials convicted of crimes or misdemeanors\" by Gabi S. is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "In what car does James Bond chase the villains henchwoman in A View to a Kill?",
+      "options": [
+        "Volvo",
+        "Mercedes",
+        "Rover",
+        "Peugeot"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Concesionario_de_Mercedes-Benz%2C_M%C3%BAnich%2C_Alemania%2C_2013-03-30%2C_DD_25.JPG",
+      "imageAttribution": "Diego Delso / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In what city is the movie 8 Mile set?",
+      "options": [
+        "Jackson, New Jersey",
+        "L.A. California",
+        "Detroit, Michigan",
+        "Hudson, Florida"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Hecker_House_-_Detroit_Michigan.jpg",
+      "imageAttribution": "\"Hecker House - Detroit Michigan\" by Andrew Jameson at en.wikipedia is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (BY-SA)"
+    },
+    {
+      "question": "In what city is the train station with the storage locker located in the movie Rat Race?",
+      "options": [
+        "Silver City, NM",
+        "Sun City, AZ",
+        "Colorado City, AZ",
+        "Santa Rosa, NM"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/NM_Silver_City_1909_125000.jpg",
+      "imageAttribution": "USGS / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In what city of Oregon was the movie The Goonies set and filmed in?",
+      "options": [
+        "Ashland",
+        "Oregon City",
+        "Astoria",
+        "Salem"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4850/45994123475_d1a2cdd285_b.jpg",
+      "imageAttribution": "\"Reopening of Broadway station on the Astoria Line\" by MTAPhotos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what country was Scarlett Johansson born?",
+      "options": [
+        "In Germany",
+        "In the USA",
+        "In Canada",
+        "In Denmark"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3705/11371664213_6f7e9c1329_b.jpg",
+      "imageAttribution": "\"San Fransico, USA\" by Emmanuel Dyan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what country was the movie Zodiac filmed?",
+      "options": [
+        "Australia",
+        "USA",
+        "New Zealand",
+        "Canada"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3705/11371664213_6f7e9c1329_b.jpg",
+      "imageAttribution": "\"San Fransico, USA\" by Emmanuel Dyan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what movie can the following conversation be heard? Sir Leigh Teabing: And this is from the gospel of Mary Magdalene herself. Sophie Neveu: She wrote a gospel? Robert Langdon: She may have.",
+      "options": [
+        "The Da Vinci Code",
+        "Angels and Demons",
+        "Passion of Christ",
+        "The Seventh Sign"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/40/74661968_38ca9bd831_m.jpg",
+      "imageAttribution": "\"The Da Vinci Code\" by warrantedarrest is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what movie did Jennifer Aniston star alongside Jim Carrey as his girlfriend Grace?",
+      "options": [
+        "The Cable Guy",
+        "Man on the Moon",
+        "Bruce Almighty",
+        "Ace Ventura: When Nature Calls"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7369/13004207043_2118ecdd9c.jpg",
+      "imageAttribution": "\"Prop Clock from 'Bruce Almighty' Movie\" by JeepersMedia is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what movie did Leonardo DiCaprio star alongside Sharon Stone and Russell Crowe?",
+      "options": [
+        "The Basketball Diaries",
+        "Marvins Room",
+        "The Quick and the Dead",
+        "The Man in the Iron Mask"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3811/33101966731_b88a5a97c7_b.jpg",
+      "imageAttribution": "\"The quick and the dead\" by ManelTor is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what movie did Lt Kaffee ask Col. Jessep, Did you order the Code Red? DID YOU ORDER THE CODE RED!",
+      "options": [
+        "Twelve Angry Men",
+        "A Few Good Men",
+        "JFK",
+        "Witness for the Prosecution"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/A_Few_Good_Men_at_Haymarket_Theatre_London.jpg",
+      "imageAttribution": "\"File:A Few Good Men at Haymarket Theatre London.jpg\" by Nitin Parmar from Bath is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0. (BY-SA)"
+    },
+    {
+      "question": "In what movie did Robert De Niro deliver the famous line You talkin to me??",
+      "options": [
+        "Taxi Driver",
+        "The Godfather, Part II",
+        "The Deer Hunter",
+        "Raging Bull"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2810/10907485103_38c72d074d_b.jpg",
+      "imageAttribution": "\"Taxi Driver\" by Street Photography candid is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what movie did Scarlett Johansson play a character named Katherine Kay Lake?",
+      "options": [
+        "A Good Woman",
+        "The Nanny Diaries",
+        "The Black Dahlia",
+        "The Spirit"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2797/4112297511_95038409ae_b.jpg",
+      "imageAttribution": "\"Black Dahlia\" by darkwood67 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what movie does Father Barry get crushed by a falling crate, after preaching to his flock of stevedores to oppose local crime boss Johnnie Friendly.",
+      "options": [
+        "Marty",
+        "A Streetcar Named Desire",
+        "One-Eyed Jacks",
+        "On the Waterfront"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Darwin_%28AU%29%2C_Darwin_Waterfront_--_2019_--_4423-5.jpg",
+      "imageAttribution": "Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In what movie, featuring Viggo Mortenson, does Ed Harris co-star as the ruthless one-eyed Carl Fogarty?",
+      "options": [
+        "A History of Violence",
+        "Eastern Promises",
+        "Carlitos Way",
+        "China Moon"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7790/26911668450_bb8f1f252b_b.jpg",
+      "imageAttribution": "\"A History of Violence\" by jijake1977 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what popular animated movie did Matthew Broderick voice the character Simba the lion?",
+      "options": [
+        "The Lion King II: Simbas Pride",
+        "The Lion King",
+        "All of these",
+        "The Lion King 1 1/2"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what scene does George Lucas make his appearance in Episode III: Revenge of the Sith?",
+      "options": [
+        "In the Jedi Council chamber",
+        "At the Opera House",
+        "On Mustafar",
+        "On General Grievous ship"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/46/114537716_c079763956_b.jpg",
+      "imageAttribution": "\"Sydney opera house\" by jimmyharris is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what southern state is the movie Steel Magnolias set?",
+      "options": [
+        "Louisiana",
+        "Alabama",
+        "Georgia",
+        "Florida"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/65535/48746486783_73fbce534c_b.jpg",
+      "imageAttribution": "\"20190224 80 Lake Charles, Louisiana\" by davidwilson1949 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what state does the classic movie The Color Purple take place?",
+      "options": [
+        "Louisiana",
+        "Georgia",
+        "Alabama",
+        "South Carolina"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8345/8187912420_4cd9a514e8_b.jpg",
+      "imageAttribution": "\"Georgia May Jagger\" by Eva Rinaldi Celebrity Photographer is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which Bourne movie/movies is there a shootout  in Moscow?",
+      "options": [
+        "The Bourne Identity and The Bourne Ultimatum",
+        "The Bourne Supremacy",
+        "The Bourne Chase",
+        "The Bourne Ultimatum and Bourne Supremacy"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8002/29584639616_57ea70ceb8_b.jpg",
+      "imageAttribution": "\"Jason Bourne (2016) by Paul Greengrass\" by deepskyobject is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which Lord of the Rings movie does Boromir die?",
+      "options": [
+        "Return of the King",
+        "The Fellowship of the Ring",
+        "The Two Towers",
+        "He doesnt die."
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Il_Signore_degli_Anelli_-_La_Compagnia_dell%27Anello.png",
+      "imageAttribution": "New Line Cinema / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In which city does the action in the film The Conversation occur?",
+      "options": [
+        "San Francisco",
+        "New York City",
+        "Chicago",
+        "Los Angeles"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2314/2437746896_c6b700525a_b.jpg",
+      "imageAttribution": "\"San Francisco Conservatory of Flowers\" by leslieak is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which city does the action in the movie The Crow  take place?",
+      "options": [
+        "Seattle",
+        "New York",
+        "None of these",
+        "Detroit"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Piazza_Cavour%2C_urban_square_in_None%2C_Italy.jpg",
+      "imageAttribution": "K.Weise / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In which fantasy-action film directed by Russell Mulcahy, the main character was born in the village of Glenfinnan on the shores of Loch Shiel?",
+      "options": [
+        "Labyrinth",
+        "Dune",
+        "Highlander",
+        "The Hitcher"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/1640/24614266059_098889ab44_b.jpg",
+      "imageAttribution": "\"The Highland Castle\" by Neillwphoto is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which film can you hear the following line? All right you proved your point. You broke into my vault. Congratulations, youre a dead man.",
+      "options": [
+        "The Usual Suspects",
+        "Oceans 13",
+        "Oceans 12",
+        "Oceans 11"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8057/8202203602_1511a82bff_b.jpg",
+      "imageAttribution": "\"Ocean's 11\" by justin_vidamo is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which film did Penelope Cruz and Tom Cruise star together?",
+      "options": [
+        "Collateral",
+        "Open Your Eyes",
+        "Vanilla Sky",
+        "The Girl of Your Dreams"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6145/5916922349_9e0e65e247_b.jpg",
+      "imageAttribution": "\"Blumenau's Vanilla Sky\" by Ed Pichler is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which film did Salma Hayek play the role of a famous woman-artist?",
+      "options": [
+        "In the Time of the Butterflies",
+        "Frida",
+        "After the Sunset",
+        "Traffic"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Frida_Kahlo_signature_firma.svg",
+      "imageAttribution": "\"Frida Kahlo signature firma\" by DinoraCLecaransa is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. (BY-SA)"
+    },
+    {
+      "question": "In which film did the main character have to get rid of his vices such as smoking, drinking, gambling in order to inherit a large sum of cash?",
+      "options": [
+        "Brewsters Millions",
+        "Heaven Can Wait",
+        "Arthur 2-On the Rocks",
+        "Easy Money"
+      ],
+      "correctIndex": 3,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6216/6316755358_81418a6a7c_b.jpg",
+      "imageAttribution": "\"Easy Money\" by Glen Bledsoe is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which horror movie does the police discover that some mysterious deaths are linked to an Internet site whose every visitor dies in a horrible way?",
+      "options": [
+        "Sphere",
+        "Fear dot Com",
+        "The Cubic",
+        "Thirteenth Ghost"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5669/20635245050_1e085c32e6_b.jpg",
+      "imageAttribution": "\"“It’s hard, now, not to think that we didn’t deserve 1999. It was a year that was simply too good for this world.” ―Doree Shafrir\" by anokarina is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which movie does Alan Rickman play ranch owner Elliot Marston opposite Tom Selleck?",
+      "options": [
+        "Quigley Down Under",
+        "Judas Kiss",
+        "Robin Hood: Prince of Thieves",
+        "Love Actually"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/History_of_the_families_of_McKinney-Brady-Quigley_%28IA_historyoffamilie00swop%29.pdf",
+      "imageAttribution": "Swope, Mrs. Belle McKinney Hays, 1867-\nLinn, John Blair, 1831-1899 / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In which movie was the line, Ill be back delivered?",
+      "options": [
+        "The Matrix Reloaded",
+        "The Terminator",
+        "Back to the Future",
+        "The Matrix"
+      ],
+      "correctIndex": 1,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3032/2865697714_b18659595a.jpg",
+      "imageAttribution": "\"APRA termination letter\" by jamtea is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which movies do you hear the famous line, A martini, shaken, not stirred?",
+      "options": [
+        "The Terminator Series",
+        "The Bourne Series",
+        "James Bond movies",
+        "Indiana Jones Series"
+      ],
+      "correctIndex": 2,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7317/8722774370_3d67a8c48c_b.jpg",
+      "imageAttribution": "\"as seen on James Bond Movie\" by Prayitno / Thank you for (12 millions +) view is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which movies does Rambo fight the Russians?",
+      "options": [
+        "Rambo III and First Blood pt. II",
+        "First Blood and First Blood pt. II",
+        "He doesnt fight the Russians.",
+        "Rambo III and Rambo"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20
+    },
+    {
+      "question": "In which of the following movies did Scarlett Johansson appear?",
+      "options": [
+        "All of these",
+        "The Black Dahlia",
+        "The Island",
+        "The Prestige"
+      ],
+      "correctIndex": 0,
+      "category": "Movies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    }
+  ],
+  "subcategory": "Movies",
+  "theme": "Movies"
+}

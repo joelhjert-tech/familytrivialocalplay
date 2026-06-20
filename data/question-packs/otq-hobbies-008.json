@@ -1,0 +1,676 @@
+{
+  "id": "otq-hobbies-008",
+  "title": "Hobbies — Pack 8",
+  "description": "50 questions from OpenTriviaQA (CC BY-SA 4.0) — https://github.com/uberspot/OpenTriviaQA. Images are individually licensed; see in-game captions for attribution.",
+  "category": "Hobbies & Lifestyle",
+  "questions": [
+    {
+      "question": "In what country is the popular Spice cake believed to have originated?",
+      "options": [
+        "Brazil",
+        "the United States",
+        "France",
+        "Philippines"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3509/3928496281_f906248523_b.jpg",
+      "imageAttribution": "\"Financial Responsibility in the United States\" by Bart Claeys is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what country is the popular tomato festival called La Tomatina celebrated annually?",
+      "options": [
+        "Chile",
+        "Mexico",
+        "Ecuador",
+        "Spain"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3950/15002938523_b2657a4f1e_b.jpg",
+      "imageAttribution": "\"Marbella /\\\\ Spain\" by Nick Kenrick.. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what country is the yogurt Zabady produced?",
+      "options": [
+        "China",
+        "South Africa",
+        "Ghana",
+        "Egypt"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4098/5396682516_4c2c538def_b.jpg",
+      "imageAttribution": "\"Photo Diary of #Egypt Revolution on 28 Jan 2011 by @SultanAlQassemi #Jan25\" by kentbye is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what country of the UK was Dunlop cheese created?",
+      "options": [
+        "England",
+        "Ireland",
+        "Scotland",
+        "Wales"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3199/2536398784_f02cebfb35_b.jpg",
+      "imageAttribution": "\"Nature (Scotland)\" by orgthingy is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what country was the Chihuahua cheese created?",
+      "options": [
+        "Argentina",
+        "Portugal",
+        "Mexico",
+        "Spain"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8147/7176065195_0c814342a8_b.jpg",
+      "imageAttribution": "\"World Naked Bike Ride (Mexico City) 59\" by Carl Campbell is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In what part of the potato is most of its protein located?",
+      "options": [
+        "It is evenly distributed.",
+        "Just under the skin",
+        "In the skin",
+        "In its center"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5013/5431797963_0b398dbb8f_b.jpg",
+      "imageAttribution": "\"iPhone Background - Tart Lemon\" by Patrick Hoesly is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what shape is the Caciocavallo cheese traditionally produced?",
+      "options": [
+        "Tear-drop",
+        "Ball",
+        "Braid",
+        "Cylinder"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Micrograph_of_a_tear_drop_cell_%28dacrocyte%29.jpg",
+      "imageAttribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features (List of HIPAA identifiers) in the media and case information (See also HIPAA case reports guidance). / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "In what shape is the Japanese cake called Taiyaki traditionally made?",
+      "options": [
+        "Baby",
+        "Octopus",
+        "Crescent moon",
+        "Fish"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2110/2456788026_f6c7d0709a_b.jpg",
+      "imageAttribution": "\"Fish\" by PhotogragherGirl is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what shape is the Spanish dessert Tortell traditionally prepared?",
+      "options": [
+        "Heart shape",
+        "O-shape",
+        "Fish shape",
+        "Star shape"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Mc_Livinho_mostra_o_shape.2.jpg",
+      "imageAttribution": "\"Mc Livinho mostra o shape.2\" by TOGURO is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/. (BY)"
+    },
+    {
+      "question": "In what time of the day is the traditional Chinese meal called You tiao usually eaten?",
+      "options": [
+        "Morning",
+        "Afternoon",
+        "Evening",
+        "Lunch"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Eerste_zonnestralen_strijken_over_een_winters_landschap._Pad_tussen_Put_van_Nederhorst_en_Langweerderwielen._Locatie%2C_Langweerderwielen_%28Langwarder_Wielen%29_en_omgeving_01.jpg",
+      "imageAttribution": "Dominicus Johannes Bergsma / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In what type of leaves is Valdeon cheese traditionally wrapped before being sent to the market?",
+      "options": [
+        "Vine leaves",
+        "Fig leaves",
+        "Chestnut leaves",
+        "Cabbage leaves"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7016/6438934295_1c07aeef6a_b.jpg",
+      "imageAttribution": "\"CHESTNUT LEAVES\" by whologwhy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In what way should an animal be slaughtered in order to be suitable for eating according to Jewish dietary laws?",
+      "options": [
+        "All of these",
+        "In a single cutting movement",
+        "With a sharp unserrated knife",
+        "By a trained person"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "In which U.S. city is the Blackjack Hall of Fame located?",
+      "options": [
+        "San Diego",
+        "New York",
+        "Los Angeles",
+        "Las Vegas"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3401/3526237724_eff000d997.jpg",
+      "imageAttribution": "\"FUERTE DE SAN DIEGO\" by LALO VAZQUEZ is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which country does the typical breakfast consist of Caffè e latte and a pastry?",
+      "options": [
+        "Italy",
+        "Cambodia",
+        "Scotland",
+        "England"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/8443/7851642002_0645cb6328_b.jpg",
+      "imageAttribution": "\"Italy, Florence, Duomo, Basilica of Saint Mary of the Flower (2) August 2012\" by Smo_Q is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which country was coffee first roasted and brewed?",
+      "options": [
+        "Brasil",
+        "Zimbabwe",
+        "Ethiopia",
+        "Indonesia"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Ethiopia_Banna_tribe_kids.jpg",
+      "imageAttribution": "WAVRIK / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "In which of the following card games is the Queen of Spades to be avoided?",
+      "options": [
+        "Bridge",
+        "Whist",
+        "Spades",
+        "Hearts"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Heart_numlabels.svg",
+      "imageAttribution": "Wapcaplet. / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In which of these U.S. cities did the first worldwide Monopoly championship take place?",
+      "options": [
+        "Chicago",
+        "Washington DC",
+        "Las Vegas",
+        "New York"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/149/424710073_18f6701cea_b.jpg",
+      "imageAttribution": "\"New York City Public Library front\" by melanzane1013 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which of these hairstyles the sides and back of the hair are kept short, while the front is kept long and combed forward?",
+      "options": [
+        "Hi-top fade",
+        "Ducktail",
+        "Devilock",
+        "Bangs"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/DevilockSteven.jpg",
+      "imageAttribution": "Itsquitealright / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "question": "In which of these hobbies is the hacky sack used?",
+      "options": [
+        "Circle kicking",
+        "Network security hacking",
+        "Hiking",
+        "Tourism"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Comets_Kick_up_Dust_in_Helix_Nebula_%28PIA09178%29.jpg",
+      "imageAttribution": "NASA/JPL-Caltech/Univ. of Ariz. / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "In which of these season do the fruit of the apple tree ripen?",
+      "options": [
+        "Late summer",
+        "Early summer",
+        "Late spring",
+        "Fall"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3172/2947274184_05f9eaeb0a_b.jpg",
+      "imageAttribution": "\"fall\" by eschipul is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "In which part of the world are living animals traditionally and commonly eaten?",
+      "options": [
+        "Far East",
+        "Australia and Tasmania",
+        "South America",
+        "Africa"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Far_East_with_Political_Subdivisons.png",
+      "imageAttribution": "Yellowpanda4444 / Wikimedia Commons (CC0)"
+    },
+    {
+      "question": "In which part of the world was coffee first prepared as a beverage?",
+      "options": [
+        "China",
+        "Peru",
+        "Colombia",
+        "Ethiopia"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Ethiopia_Banna_tribe_kids.jpg",
+      "imageAttribution": "WAVRIK / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "India Pale Ale was originally made in India.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Is irregularly shaped land good to build your home on?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that root beer comes in two forms: alcoholic and soft drink?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Is it true that the word corn may refer to any cereal that is grown in a country?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "Island coffees are some of the smoothest and most expensive in the world. Where do they come from?",
+      "options": [
+        "Hawaii",
+        "Jamaica",
+        "All of these",
+        "St. Helena"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/3176/2700535875_bbf38a0e53_b.jpg",
+      "imageAttribution": "\"All you need is...\" by Yumi Mariane Momoi is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "It is a Yin Sign associated with the Wood Element, that some people like as a pet.  The sign before it can be fierce and the sign which follows it can fly.",
+      "options": [
+        "Monkey",
+        "Goat",
+        "Rabbit",
+        "Dog"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2752/4178076177_0c08f92b0f_b.jpg",
+      "imageAttribution": "\"Rabbits / Kaninchen\" by Robobobobo is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "It is a widespread myth that vegetarians cannot provide this to their body, because it could only be supplied from meat. However, it is found in soy, beans, nuts, milk, cheese, eggs, etc.",
+      "options": [
+        "Calories",
+        "Vitamins",
+        "Minerals",
+        "Protein"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7144/6660182481_631a15cfa4_b.jpg",
+      "imageAttribution": "\"Paleo Bodybuilder - Paleolithic Diet Crossfit Fitness Caveman Primal Inuit Masai Mark Sisson Robb Wolf Freetheanimal Movnat Muscle Protein Info\" by Paleo-Caveman-Omnivore-LowCarb-Meat-Diet-Info is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "It is considered that Chinese astrology emerged around this time.",
+      "options": [
+        "3000 BC",
+        "2000 AD",
+        "1000 BC",
+        "5000 BC"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Qustul_Incense_Burner%2C_Qustal%2C_Nubia%2C_Cemetery_L%2C_tomb_24%2C_A-Group%2C_3200-3000_BC%2C_limestone_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC08007.JPG",
+      "imageAttribution": "\"Qustul Incense Burner, Qustal, Nubia, Cemetery L, tomb 24, A-Group, 3200-3000 BC, limestone - Oriental Institute Museum, University of Chicago - DSC08007\" by Daderot is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. (CC0)"
+    },
+    {
+      "question": "It is considered that the consumption of these animals transmitted a predecessor of HIV to humans.",
+      "options": [
+        "Primates",
+        "Birds of prey",
+        "Rats",
+        "Wild animals"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Mountain_gorilla_%28Gorilla_beringei_beringei%29_yawn.jpg",
+      "imageAttribution": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "It is generally accepted that this drink, introduced in England by the Greek professor Servopoulos, acts as a stimulant. It  invigorates the body, enhances the mental activity and fights drowsiness and fatigue.",
+      "options": [
+        "Wine",
+        "Tea",
+        "Hot chocolate",
+        "Coffee"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/7246/7760020848_fdd11c7cd2_b.jpg",
+      "imageAttribution": "\"Coffee\" by sk8geek is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "It is generally accepted that whiskey has been made in Ireland since Irish monks brought the distillation process from the Middle East. In Gaelic, the drink was known as Uisge Beatha, which means what in English?",
+      "options": [
+        "Spirit of life",
+        "Water of the gods",
+        "Water from heaven",
+        "Water of life"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/The_Water_of_Life_-_Brothers_Grimm_-_Infographic.svg",
+      "imageAttribution": "Natália Katarína Červinková / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "It is national flower of Venezuela, and its family consists of more than 25 000 species.",
+      "options": [
+        "Peony",
+        "Orchid",
+        "Camellia",
+        "Magnolia"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Orchidaceae_flowers_-_magenta_colour.jpg",
+      "imageAttribution": "Mister rf / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "It is not the alcohol in wine that causes hangover.  Hangover is actually caused by these.",
+      "options": [
+        "Antioxidants",
+        "Polyphenols",
+        "Carbides",
+        "Impurities"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Home_water_filters%2C_water_purifiers%2C_and_bottled_water_in_India.jpg",
+      "imageAttribution": "FacetsOfNonStickPans / Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "question": "It is the 12th Sign of the Chinese Zodiac.  It is a Yin Sign associated with the Water Element.",
+      "options": [
+        "Snake",
+        "Rabbit",
+        "Rat",
+        "Pig"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6144/5920147794_27cdd3ff45_b.jpg",
+      "imageAttribution": "\"Bearded pig\" by Marie Hale is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "It is the ninth Sign of the Chinese Zodiac.  It is best described as this.",
+      "options": [
+        "Powerful",
+        "Active and Agile",
+        "Soft and Fentle",
+        "Steady  Persistent"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5101/5694623456_fde26ee3bf_b.jpg",
+      "imageAttribution": "\"TWU Gymnastics - [Beam] Brittany Johnson\" by Erin Costa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "It takes 40 litres (10 gallons) of maple sap to make 2 litres (a half gallon) of maple syrup.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Its your first day on the job at your favorite diner!  The waitress next to you yells out to the short order cook that she needs two cows, make them cry, and paint em red.  What has she requested the short order cook to prepare?",
+      "options": [
+        "Two hamburgers with onions, cover in ketchup",
+        "Two orders of beef liver and onions with ketchup",
+        "Salisbury steak with American sauce.",
+        "Double cheeseburger, no onions, special sauce"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20
+    },
+    {
+      "question": "John Wagner, the first American to produce lager beer, had a brewery in which state?",
+      "options": [
+        "New Jersey",
+        "Pennsylvania",
+        "New York",
+        "Maine"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/6216/6328451618_56baef57cd_b.jpg",
+      "imageAttribution": "\"University of Pennsylvania\" by InSapphoWeTrust is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Julie Child, known to many as The French Chef, was not French.",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Keep off the grass in diner-speak means this.",
+      "options": [
+        "Tomato only",
+        "Like the sign says...",
+        "No parsley",
+        "Hold the lettuce"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/2613/4050295479_917508b3ec_b.jpg",
+      "imageAttribution": "\"Maya Nayak with Window Farms by Britta Riley / Eyebeam Open Studios Fall 2009 / 20091023.10D.55539.P1.L1 / SML\" by See-ming Lee (SML) is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. (BY-SA)"
+    },
+    {
+      "question": "Lacoste offers clothing for kids, men and women.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Layer ingredients in a shot glass in the following order: 15 ml Creme De Cacao white liqueur, 15 ml  Blue curacao liqueur, 15 ml Scotch Whisky.",
+      "options": [
+        "Kiss Me Quick",
+        "Martini Perfect",
+        "Mexican Coffee",
+        "African Violet"
+      ],
+      "correctIndex": 3,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4051/4268937302_e8e121875b_b.jpg",
+      "imageAttribution": "\"Macro of white african violet flower\" by Horia Varlan is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Letterboxing is usually what type of hobby?",
+      "options": [
+        "Outdoor",
+        "Indoor",
+        "Water",
+        "Writing"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Outdoor_gym_at_the_VIII_Lyceum_them._Adam_Asnyk_in_%C5%81%C3%B3d%C5%BA._Poland.jpg",
+      "imageAttribution": "WrS.tm.pl / Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Literally translated Feng Shui means wind and water.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "category": "Hobbies",
+      "timeLimit": 15
+    },
+    {
+      "question": "Mace is one of the spices, derived from the fruit of this evergreen tree, indigenous to tropical southeast Asia and Australasia.",
+      "options": [
+        "Paprika",
+        "Nutmeg",
+        "Primrose",
+        "Poppy"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/5501/14320374155_7602b5aaf8_b.jpg",
+      "imageAttribution": "\"A Brush with Nutmeg\" by CarbonNYC [in SF!] is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Malcolm McLaren and Vivienne Westwood had a famous boutique in London whose name was often changed through the years. Which of these is not one of the boutiques names?",
+      "options": [
+        "Seditionaries",
+        "Sex",
+        "God Save the Queen",
+        "Too Fast to Live, Too Young to Die"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/United_States_Navy_Band_-_God_Save_the_Queen.oga",
+      "imageAttribution": "Wikimedia Commons (Public domain)"
+    },
+    {
+      "question": "Malt, one of the main ingredients of beer, undergoes a process in which the grain kernels are crushed and later the smaller pieces are separated from the husk. What is the name of the resulting product?",
+      "options": [
+        "zymurgy",
+        "vermiculite",
+        "grist",
+        "wort"
+      ],
+      "correctIndex": 2,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://live.staticflickr.com/4038/4548610892_1b8c629494_b.jpg",
+      "imageAttribution": "\"What I got to do to make you love me?\" by VanessaO is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. (BY)"
+    },
+    {
+      "question": "Mascarpone is a  vegetarian Italian cheese, traditionally included in the recipe for  what layered dessert?",
+      "options": [
+        "Semlor",
+        "Tiramisu",
+        "Pepparkakor",
+        "Aebleflaesk"
+      ],
+      "correctIndex": 1,
+      "category": "Hobbies",
+      "timeLimit": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Dolce_Tiramis%C3%B9_monoporzione.jpg",
+      "imageAttribution": "Anna.Massini / Wikimedia Commons (CC BY 4.0)"
+    }
+  ],
+  "subcategory": "Hobbies",
+  "theme": "Hobbies"
+}
